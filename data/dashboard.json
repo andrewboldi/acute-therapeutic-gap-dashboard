@@ -1,5 +1,5 @@
 {
-  "generated": "2026-06-22T22:48:59.702Z",
+  "generated": "2026-06-22T22:57:39.305Z",
   "drug_facts_retrieved": "2026-06-22",
   "ontology": [
     {
@@ -9,6 +9,22 @@
       "type": "disease",
       "burden": {
         "dalys": null,
+        "mortality": 0.51,
+        "evidence": {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Turner PJ, Jerschow E, Umasunthar T, Lin R, Campbell DE, Boyle RJ. Fatal Anaphylaxis: Mortality Rate and Risk Factors. J Allergy Clin Immunol Pract 2017;5(5):1169-1178. US fatal drug-induced anaphylaxis rose from 0.27 per million population (1999-2001) to 0.51 per million (2008-2010); food-anaphylaxis case-fatality up to 1%; venom 0.09-0.13 per million.",
+          "doi_pmid": "28888247",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5589409/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "US/global anaphylaxis mortality cross-read: Turner 2017 fatality registry (PMC5589409) vs Turner 2019 Global Trends review (PMC7152797, case-fatality 0.5-1% for anaphylaxis hospitalizations) vs WAO 2020 guidance (PMC7607509 L31: drug 0.05-0.51, food 0.03-0.32, venom 0.09-0.13 per million/year); figures concordant. No clean standalone GBD DALY cause exists for anaphylaxis, so dalys=null and mortality is reported as fatal drug-anaphylaxis rate per million population/year.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
         "unverified": true
       },
       "inclusion": {
@@ -111,6 +127,22 @@
       "type": "syndrome",
       "burden": {
         "dalys": null,
+        "mortality": 11000000,
+        "evidence": {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Rudd KE, Johnson SC, Agesa KM, et al. Global, regional, and national sepsis incidence and mortality, 1990-2017: analysis for the Global Burden of Disease Study. Lancet 2020;395(10219):200-211.",
+          "doi_pmid": "PMID:31954465 / 10.1016/S0140-6736(19)32989-7",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6970225/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Full-text read of GBD 2017 sepsis paper Findings (L24) and Sepsis-related mortality table (L82): 48.9 million (UI 38.9-62.9) incident sepsis cases and 11.0 million (UI 10.1-12.0) sepsis-related deaths worldwide in 2017, representing 19.7% of all global deaths; 7.7 million of these deaths occurred among adults >=20 years.",
+            "concurring_sources": 1,
+            "conflicting_sources": 0,
+            "status": "single"
+          }
+        },
         "unverified": true
       },
       "inclusion": {
@@ -138,6 +170,22 @@
       "type": "syndrome",
       "burden": {
         "dalys": null,
+        "mortality": 0.26,
+        "evidence": {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Sanchez S, Rincon F. Status Epilepticus: Epidemiology and Public Health Needs. J Clin Med. 2016;5(8):71.",
+          "doi_pmid": "PMC4999791",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4999791/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Cross-checked US/EU status epilepticus epidemiology and adult case-fatality against a second independent review (Ascoli et al., Front Neurol 2021, PMC8254099): overall SE incidence ~9.9-41 per 100,000/year (US figure 41/100,000/yr from DeLorenzo 1996; 760,117 US SE hospital discharges 1979-2010 per Dham 2014); adult SE mortality ~26-30%, up to ~40% in refractory SE. Both sources concur. mortality field encodes adult case-fatality (~26%); annual US death count not separately citable.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
         "unverified": true
       },
       "inclusion": {
@@ -180,6 +228,22 @@
       "type": "syndrome",
       "burden": {
         "dalys": null,
+        "mortality": null,
+        "evidence": {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Cohen AT, Welsh RC, Leentjens J, et al. Incidence and outcomes of major bleeding among first-time oral factor Xa inhibitor users: multinational observational cohort studies. Res Pract Thromb Haemost 2026.",
+          "doi_pmid": "10.1016/j.rpth.2026.103351",
+          "url": "https://citations.gxl.ai/papers/PMC12990360#L18,L20,L22",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Pooled multinational registry (>358,000 new oral FXa-inhibitor users, 23,418 major bleeds); cross-checked against Williams et al. Medicare oral FXa-inhibitor major-bleeding analysis (PMC10202196).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
         "unverified": true
       },
       "inclusion": {
@@ -207,6 +271,22 @@
       "type": "syndrome",
       "burden": {
         "dalys": null,
+        "mortality": null,
+        "evidence": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Belay Y, Yirdaw K, Enawgaw B. Tumor Lysis Syndrome in Patients with Hematological Malignancies. J Oncol 2017;2017:9684909.",
+          "doi_pmid": "PMC5688348",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5688348/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "cross-read against Howard NEJM 2011 review and Darmon 2013 prospective multicenter cohort (BJH 2013;162:489) cited therein",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
         "unverified": true
       },
       "inclusion": {

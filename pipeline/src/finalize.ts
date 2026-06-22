@@ -19,11 +19,11 @@ import {
   recomputeCSystem,
 } from "@acute/shared";
 import { coverage } from "./aggregate";
+import { auditDoD } from "./audit";
 import { cConfidence, decayFor } from "./engines/confidence";
 import { bestTier } from "./engines/socState";
 import { EvidenceLog } from "./evidenceLog";
 import { ACUTE_NODES, EXCLUDED } from "./ontology/acute";
-import { type DalyDatum, attachBurden } from "./ontology/burden";
 import { writeTCR } from "./schema/writeTcr";
 
 const ROOT = process.cwd();
@@ -80,18 +80,22 @@ function main(): void {
     : [];
   const raws: RawFile[] = files.map((f) => JSON.parse(readFileSync(join(RAW_DIR, f), "utf8")));
 
-  // Cited burden → DALY table → weights.
-  const dalyTable: Record<string, DalyDatum> = {};
-  for (const r of raws) {
-    if (r.burden?.dalys != null && r.burden.evidence) {
-      dalyTable[r.disease_id] = {
-        dalys: r.burden.dalys,
-        mortality: r.burden.mortality ?? undefined,
-        evidence: r.burden.evidence,
-      };
-    }
-  }
-  const nodes = attachBurden(ACUTE_NODES, dalyTable);
+  // Attach cited burden (dalys AND/OR mortality) to each built node — carry the
+  // figures even when DALYs are absent so display + landscape sizing work.
+  const burdenByDisease = new Map(raws.map((r) => [r.disease_id, r.burden]));
+  const nodes = ACUTE_NODES.map((n) => {
+    const b = burdenByDisease.get(n.id);
+    if (!b) return n;
+    return {
+      ...n,
+      burden: {
+        dalys: b.dalys ?? null,
+        mortality: b.mortality ?? null,
+        evidence: b.evidence,
+        unverified: b.dalys == null,
+      },
+    };
+  });
   const nodesById = new Map(nodes.map((n) => [n.id, n]));
 
   // Burden weight basis: prefer ABSOLUTE annual deaths (comparable across acute
@@ -153,11 +157,19 @@ function main(): void {
   if (!existsSync(DATA_DIR)) mkdirSync(DATA_DIR, { recursive: true });
   writeFileSync(join(DATA_DIR, "dashboard.json"), JSON.stringify(dashboard, null, 2));
 
+  // §13 Definition-of-Done audit over the built data.
+  const dod = auditDoD(tcrs);
+  writeFileSync(join(DATA_DIR, "dod-report.json"), JSON.stringify(dod, null, 2));
+
   console.log(
     `Finalized ${tcrs.length} TCRs across ${cov.built_nodes}/${cov.total_nodes} nodes.`,
   );
   console.log(`  C_system  strict=${strict.value.toFixed(3)}  biosimilar=${biosim.value.toFixed(3)}`);
   console.log(`  states:`, cov.byState);
+  console.log(
+    `  DoD P2-P7: ${dod.passed ? "PASS" : `FAIL (${dod.violations.length})`}` +
+      (dod.passed ? "" : `\n   ${dod.violations.join("\n   ")}`),
+  );
   if (cov.unbuilt.length) console.log(`  unbuilt (flagged): ${cov.unbuilt.map((u) => u.id).join(", ")}`);
 }
 

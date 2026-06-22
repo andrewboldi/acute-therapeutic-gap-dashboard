@@ -25,6 +25,11 @@ gap_class: R≥0.90 NEGLIGIBLE · 0.70–0.90 MODERATE · 0.40–0.70 SUBSTANTIA
 ## Adversarial verification (Axiom 7) — REQUIRED
 For the frontier drug, the generic drug, and the gap claim: confirm against a **second independent source**. Record it in that EvidenceRef's `verification`: `{ method, concurring_sources, conflicting_sources, status: "concur"|"conflict"|"single" }`. If sources disagree, set `status:"conflict"` (the writer will flag the record `REVIEW`).
 
+**Use a UNIQUE paperclip repo** — run `paperclip repo init wave-<disease_id>` (or `repo checkout -` to work without one) so concurrent agents don't cross-contaminate a shared repo. If repo verification is flaky, verify by reading the line-numbered full text directly and cite those lines — that is equally valid.
+
+## Burden block — for consistent weighting
+`mortality` MUST be **absolute annual deaths** as an integer (state global or US; GLOBAL preferred for GBD comparability). Per-capita rates, "per million", or case-fatality percentages are NOT usable for weighting — if that's all you can cite, put it in the evidence citation text and set `mortality: null`. Set `dalys` to GBD 2021 DALYs only if a clean GBD cause exists, else null. Always attach a cited `evidence` ref.
+
 ## OUTPUT — write exactly one file: `data/tcrs-raw/<disease_id>.json`
 Shape (validated):
 ```jsonc
