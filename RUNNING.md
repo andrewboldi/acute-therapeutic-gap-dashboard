@@ -1,6 +1,6 @@
 # Running the Acute Therapeutic Gap Dashboard
 
-> The build spec is `README.md`; the design + plan are under `docs/superpowers/`. This file is how to run it.
+> The build spec is `docs/BUILD_SPEC.md`; the design + plan are under `docs/superpowers/`. This file is how to run it.
 
 ## What this is
 
