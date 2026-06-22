@@ -1,0 +1,603 @@
+{
+  "disease_id": "acute-agitation",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Saucedo Uribe E, Bravo Rodriguez CA, Navarrete Juarez ME, et al. Pharmacological management of acute agitation in psychiatric patients: an umbrella review. Front Psychiatry. 2025;16:1525463.",
+      "doi_pmid": "PMC11934566",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11934566/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Acute agitation is a symptom/behavioral-emergency presentation, not a discrete GBD cause, so absolute annual deaths and a clean GBD DALY cause do not exist (mortality and dalys set null). Burden magnitude is captured by ED utilization: psychiatric-agitation episodes account for ~1.7 million US emergency department visits per year and ~10% of all emergency psychiatric care (Saucedo Uribe umbrella review L25, read verbatim). Cross-verified for occupational impact by DiGuglielmo et al. (Am J Emerg Med 2025, PMC12510624 L21, read directly): an Aug-2022 ACEP poll found 55% of emergency physicians had been personally assaulted by a patient (up from 47% in 2018). Both sources concur that agitation is highly prevalent and hazardous; no citable absolute mortality figure.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "acute-agitation",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, behavioral emergency"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "haloperidol",
+            "brand": "Haldol",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: haloperidol is a long-off-patent first-generation antipsychotic; no unexpired innovator patent blocker resolved (t_cliff not applicable). 24 ANDA (generic) applications on file in openFDA drugsfda.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22haloperidol%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 24 ANDA applications for haloperidol (generic widely available). openFDA shortages lists only 'Haloperidol Decanoate Injection' (long-acting depot) as 'To Be Discontinued' — the acute-use IM haloperidol lactate is NOT in shortage; in_shortage set false for this acute stratum. Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22haloperidol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "lorazepam",
+            "brand": "Ativan",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8999393", "expiry": "2034-01-08" }
+              ],
+              "cliff_date": "2034-01-08",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for lorazepam (resolved in data/drug-facts.json). The listed innovator patent (8999393, an extended-release oral product) does not block the 14 already-marketed generics of the injectable used for acute agitation.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: lorazepam has 14 marketed generics (generic exists) but lorazepam injection is currently in shortage ('Current' per openFDA), resolved in data/drug-facts.json. Shortage is handled by the dashboard's exclude-shortaged toggle, not by erasing the generic.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "olanzapine",
+            "brand": "Zyprexa",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: no unexpired patent/exclusivity blocker resolved for olanzapine (t_cliff UNVERIFIABLE in data/drug-facts.json); the molecule lost exclusivity in 2011 and is broadly genericized.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 29,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: olanzapine has 29 marketed generics and is not in shortage (data/drug-facts.json). IM olanzapine is the alternative single-agent frontier option.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22olanzapine%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "diphenhydramine",
+            "brand": "Benadryl",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: diphenhydramine is a decades-old generic (no unexpired innovator blocker); optional third component (the 'B52' = haloperidol+lorazepam+diphenhydramine) to limit extrapyramidal symptoms.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diphenhydramine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 19 ANDA applications for diphenhydramine (generic widely available); no shortage record. Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22diphenhydramine%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "First-line IM rapid tranquilization for the undifferentiated behavioral emergency: a first-generation antipsychotic (haloperidol, D2 antagonist) combined with a benzodiazepine (lorazepam, GABA-A) — frequently with diphenhydramine (H1 antagonist) to blunt extrapyramidal symptoms (the 'B52') — OR a single second-generation antipsychotic (IM olanzapine). All component molecules are generic.",
+        "efficacy": {
+          "endpoint": "Time to adequate sedation (validated 6-level scale) and proportion adequately sedated at 60 min after a single 5 mg IM dose",
+          "value": [11.5, 23.0],
+          "comparator": "head-to-head IM antipsychotic vs benzodiazepine vs antipsychotic (no placebo; undifferentiated agitation requiring parenteral sedation)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Chan EW, Lao KSJ, Lam L, et al. Intramuscular midazolam, olanzapine, or haloperidol for the management of acute agitation: A multi-centre, double-blind, randomised clinical trial. EClinicalMedicine. 2021;32:100751.",
+            "doi_pmid": "10.1016/j.eclinm.2021.100751",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7910711/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Pragmatic double-blind RCT in 6 Hong Kong EDs (NCT02380118), read directly at L25-L29: 5 mg IM midazolam vs olanzapine vs haloperidol. Median time to adequate sedation 8.5 / 11.5 / 23.0 min respectively; at 60 min adequately sedated in 98% / 87% / 97%; statistically faster sedation for midazolam vs olanzapine (p=0.03) and vs haloperidol (p=0.002); similar adverse-event rates. Interpretation (L29): 'Midazolam and olanzapine are preferred over haloperidol's slower time to sedation.' value [11.5,23.0] encodes the antipsychotic-arm median sedation times (olanzapine fastest, haloperidol slowest). Concurs with DiGuglielmo droperidol-vs-haloperidol cohort (PMC12510624) and Project BETA consensus.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "haloperidol/droperidol: QTc prolongation (droperidol carries an FDA boxed warning haloperidol does not), torsades de pointes (rare), extrapyramidal symptoms (dystonia, akathisia) — EPS ~20% with haloperidol alone vs ~6% when combined with lorazepam",
+            "lorazepam/benzodiazepines: oversedation, respiratory depression and hypotension (esp. with alcohol or other CNS depressants)",
+            "olanzapine: somnolence, hypotension; manufacturer cautions against IM olanzapine + parenteral benzodiazepine co-administration (cardiorespiratory depression, esp. in alcohol-intoxicated patients)",
+            "diphenhydramine: anticholinergic effects, sedation"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Wilson MP, Pepper D, Currier GW, Holloman GH, Feifel D. The Psychopharmacology of Agitation: Consensus Statement of the American Association for Emergency Psychiatry Project BETA Psychopharmacology Workgroup. West J Emerg Med. 2012;13(1):26-34.",
+            "doi_pmid": "10.5811/westjem.2011.9.6866",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3298219/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Project BETA (AAEP) psychopharmacology consensus, read directly: 'no type of medication is best in all cases of agitation' (L19); three drug classes used most — first-generation antipsychotics, second-generation antipsychotics, benzodiazepines. Haloperidol 'frequently administered in combination with another medication such as lorazepam, promethazine, or diphenhydramine'; combination reduced EPS from 20% (haloperidol alone) to 6% and produced 'more rapid reduction in agitation' (L27). SGAs incl. IM olanzapine are at least as calming as haloperidol with lower EPS and are subjectively preferred (L31-L32). Haloperidol remains preferred for agitation in acute alcohol intoxication (L28). Cross-verified by Chan RCT (PMC7910711, [OK] direct read) and DiGuglielmo cohort (PMC12510624).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "DiGuglielmo F, D'Amico M, Martine J, Sastic C, Vuong T. Comparison of droperidol and haloperidol for acute agitation in the emergency department: A retrospective cohort study. Am J Emerg Med. 2025.",
+            "doi_pmid": "PMC12510624",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12510624/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "210-patient ED cohort, read directly (L20-L39): IM droperidol vs IM haloperidol for acute agitation; droperidol and haloperidol are butyrophenone D2 antagonists with congruent safety profiles (L22). Confirms both are first-line generic antipsychotics commonly administered for agitation; droperidol required fewer subsequent sedative doses at a lower initial dose with similar safety. Corroborates Project BETA. Occupational burden (L21): 55% of EM physicians personally assaulted (ACEP 2022).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "haloperidol",
+            "brand": "Haldol",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: haloperidol long off-patent, 24 ANDAs marketed; no innovator blocker. Identical to the frontier component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22haloperidol%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 24 ANDAs for haloperidol; only the long-acting decanoate depot is listed 'To Be Discontinued', the acute IM lactate is not in shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22haloperidol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "lorazepam",
+            "brand": "Ativan",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8999393", "expiry": "2034-01-08" }
+              ],
+              "cliff_date": "2034-01-08",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for lorazepam (data/drug-facts.json). The innovator patent (extended-release oral) does not block the 14 already-marketed generics of the IM injectable.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: lorazepam has 14 marketed generics (generic exists) but the injection is currently in shortage ('Current'). Shortage handled by the exclude-shortaged toggle, not by erasing the generic (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "olanzapine",
+            "brand": "Zyprexa",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: no unexpired blocker for olanzapine (data/drug-facts.json); genericized since 2011. IM olanzapine is a fully-generic single-agent alternative to the haloperidol+lorazepam combination.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 29,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: olanzapine has 29 marketed generics and is not in shortage (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22olanzapine%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the standard first-line rapid-tranquilization regimens — IM haloperidol + lorazepam (the antipsychotic+benzodiazepine combination) or single-agent IM olanzapine — are themselves entirely generic. The frontier here is NOT a newer expensive drug; the generics ARE the guideline standard of care.",
+        "efficacy": {
+          "endpoint": "Time to adequate sedation and proportion adequately sedated at 60 min after a single 5 mg IM dose",
+          "value": [11.5, 23.0],
+          "comparator": "head-to-head IM antipsychotic vs benzodiazepine (same Chan 2021 comparison as frontier; molecule-identical)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Chan EW, Lao KSJ, Lam L, et al. Intramuscular midazolam, olanzapine, or haloperidol for the management of acute agitation: A multi-centre, double-blind, randomised clinical trial. EClinicalMedicine. 2021;32:100751.",
+            "doi_pmid": "10.1016/j.eclinm.2021.100751",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7910711/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because every frontier molecule (haloperidol, lorazepam, olanzapine, diphenhydramine, +droperidol/midazolam) is generic-available, generic_best is molecule-identical to frontier_soc. Chan 2021 (read directly L25-L29) shows the generic IM antipsychotics achieve adequate sedation in the great majority by 60 min (olanzapine 87%, haloperidol 97%); no superior on-patent regimen exists for routine undifferentiated agitation. R=1.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical safety profile to frontier (same molecules): haloperidol QTc/EPS (EPS reduced ~20%->6% when combined with lorazepam); lorazepam oversedation/respiratory depression; olanzapine somnolence/hypotension and caution with co-administered parenteral benzodiazepines"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Wilson MP, Pepper D, Currier GW, Holloman GH, Feifel D. The Psychopharmacology of Agitation: Consensus Statement of the American Association for Emergency Psychiatry Project BETA Psychopharmacology Workgroup. West J Emerg Med. 2012;13(1):26-34.",
+            "doi_pmid": "10.5811/westjem.2011.9.6866",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3298219/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "The Project BETA consensus regimens (IM haloperidol +/- lorazepam +/- diphenhydramine; IM olanzapine/SGAs) are built entirely from generic molecules, so generic_best == frontier_soc. Read directly: combination haloperidol+lorazepam more rapid and lowers EPS to 6% (L27); IM olanzapine at least as calming as haloperidol (L31-L32). R=1, NEGLIGIBLE gap.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Chan EW, Lao KSJ, Lam L, et al. Intramuscular midazolam, olanzapine, or haloperidol for the management of acute agitation: A multi-centre, double-blind, randomised clinical trial. EClinicalMedicine. 2021;32:100751.",
+            "doi_pmid": "10.1016/j.eclinm.2021.100751",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7910711/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Head-to-head double-blind RCT of the generic IM agents themselves; all three achieve high adequate-sedation rates at 60 min (98/87/97%). Demonstrates the generic standard of care is the effective frontier. Read directly L25-L29.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "dexmedetomidine",
+              "brand": "Igalmi",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "FDA NDA215390 review, IGALMI (dexmedetomidine) sublingual/orally-dissolving film, BioXcel Therapeutics — approved 2022 for acute treatment of agitation in adults with schizophrenia or bipolar I/II disorder (505(b)(2)).",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215390Orig1s000TOC.cfm",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "IGALMI sublingual film (NDA215390) is the branded BioXcel product; no ANDA generic of the sublingual-film agitation formulation. (Generic dexmedetomidine HCl injection exists separately for ICU sedation, but the Igalmi sublingual-film agitation product is on-patent/branded.)",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215390Orig1s000TOC.cfm",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Alpha-2 adrenergic agonist as a sublingual/orally-dissolving film (non-injectable, self/assisted administration) — approved alternative route for agitation in schizophrenia/bipolar; an option but NOT shown superior to generic IM regimens for routine undifferentiated agitation, and limited to <=24 h use under healthcare-provider supervision.",
+          "efficacy": {
+            "endpoint": "Change in PEC (PANSS-Excited Component) agitation score at 2 h vs placebo (approved indication: schizophrenia/bipolar agitation)",
+            "value": 0,
+            "comparator": "placebo (two phase-3 RCTs; both 120 ug and 180 ug doses superior to placebo)"
+          },
+          "safety": {
+            "key_toxicities": ["hypotension", "bradycardia", "somnolence", "orthostatic hypotension"]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA review of IGALMI (dexmedetomidine sublingual film), NDA215390, BioXcel Therapeutics. Two phase-3 placebo-controlled trials showed both 120-ug and 180-ug doses significantly reduced agitation vs placebo in schizophrenia/bipolar; FDA determined a formal REMS was NOT required (risks managed via labeling).",
+              "doi_pmid": "NDA215390",
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/215390Orig1s000TOC.cfm",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda",
+              "verification": {
+                "method": "FDA NDA215390 review documents read directly: approval for acute agitation in schizophrenia/bipolar; efficacy vs placebo on PEC at 2 h; the FDA Division of Risk Management concluded no REMS is necessary (fda_a19541e2d846). Approved-alternative (newer route), not demonstrated superior to generic IM haloperidol/olanzapine for routine undifferentiated agitation.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ]
+        },
+        {
+          "drugs": [
+            {
+              "inn": "loxapine",
+              "brand": "Adasuve",
+              "modality": "device_combo",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "FDA review, ADASUVE (loxapine) inhalation powder, Alexza Pharmaceuticals — approved for acute treatment of agitation in adults with schizophrenia or bipolar I disorder; delivered via single-use inhaler device.",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022549",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "ADASUVE inhaled-loxapine is a branded drug-device combination under a restrictive REMS (no ANDA of the device-route product). Oral loxapine is generic, but the inhalation-powder agitation product is not.",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022549",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Inhaled (orally inhaled powder, device-delivered) first-generation antipsychotic for rapid agitation control in schizophrenia/bipolar — newer device-route option but NOT superior to generic IM regimens and restricted by a REMS for drug-induced bronchospasm.",
+          "efficacy": {
+            "endpoint": "Change in PEC agitation score at 2 h vs placebo (approved indication: schizophrenia/bipolar agitation)",
+            "value": 0,
+            "comparator": "placebo"
+          },
+          "safety": {
+            "key_toxicities": ["bronchospasm (boxed warning; REMS-restricted)", "dysgeusia", "sedation", "throat irritation"]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA review of ADASUVE (loxapine inhalation powder), Alexza Pharmaceuticals (NDA022549). A REMS is mandated for the risk of drug-induced bronchospasm: administration restricted to certified healthcare facilities with immediate on-site advanced airway management; patients screened for lung disease.",
+              "doi_pmid": "NDA022549",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022549",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda",
+              "verification": {
+                "method": "FDA ADASUVE review read directly (fda_d94c782a1794, fda_e2d47cbcbf60): REMS required for bronchospasm risk, restricting use to certified facilities equipped for intubation/mechanical ventilation. Approved but restricted device-route option; not superior to generic IM haloperidol/olanzapine for routine agitation.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Time to adequate sedation / agitation-score reduction after a single IM dose (Chan 2021 head-to-head; Project BETA SoC)",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Wilson MP, Pepper D, Currier GW, Holloman GH, Feifel D. The Psychopharmacology of Agitation: Consensus Statement of the American Association for Emergency Psychiatry Project BETA Psychopharmacology Workgroup. West J Emerg Med. 2012;13(1):26-34.",
+          "doi_pmid": "10.5811/westjem.2011.9.6866",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3298219/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Project BETA (AAEP) psychopharmacology consensus is the controlling US guidance for ED/behavioral-emergency agitation. Read directly: recommends matching agent to suspected etiology; IM haloperidol commonly combined with lorazepam (faster, EPS 20%->6%, L27); IM olanzapine/SGAs at least as calming as haloperidol with fewer EPS (L31-L32); haloperidol preferred in alcohol intoxication (L28). All recommended molecules are generic. Cross-verified by Chan RCT (PMC7910711) and DiGuglielmo cohort (PMC12510624).",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Chan EW, Lao KSJ, Lam L, et al. Intramuscular midazolam, olanzapine, or haloperidol for the management of acute agitation: A multi-centre, double-blind, randomised clinical trial. EClinicalMedicine. 2021;32:100751.",
+          "doi_pmid": "10.1016/j.eclinm.2021.100751",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7910711/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Landmark head-to-head ED RCT (NCT02380118) anchoring the SoC efficacy: median time to adequate sedation 8.5/11.5/23.0 min (midazolam/olanzapine/haloperidol), 60-min adequate sedation 98/87/97%, similar adverse events. Read directly L25-L29. Confirms the generic IM agents are the effective frontier.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

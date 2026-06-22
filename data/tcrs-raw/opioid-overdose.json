@@ -1,0 +1,444 @@
+{
+  "disease_id": "opioid-overdose",
+  "burden": {
+    "dalys": null,
+    "mortality": 80000,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Dahan A, Franko TS, Carroll JW, et al. Fact vs. fiction: naloxone in the treatment of opioid-induced respiratory depression in the current era of synthetic opioids. Front Public Health 2024;12:1346109. 'Opioid-induced respiratory depression (OIRD) deaths are ~80,000 a year in the US and are a major public health issue'; approximately 90% of fatal opioid-related deaths are due to synthetic opioids such as fentanyl (L13). Reported as absolute annual US deaths.",
+      "doi_pmid": "38481848",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10933112/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "US annual opioid-overdose death burden cross-read across three independent sources: Dahan 2024 (PMC10933112 L13: ~80,000 OIRD deaths/yr US, paperclip-verified [OK]) vs Britch & Walsh 2022 (PMC8986509 L10: opioid overdose deaths reached a record of over 74,000 in the 12 months ending April 2021, paperclip-verified [OK]) vs CDC/NCHS official tabulations (opioid-involved overdose deaths ~80,411 in 2021 and ~81,806 in 2022). Figures are concordant at the ~74,000-82,000/yr range; 80,000 is used as a round absolute annual US figure matching the OIRD endpoint. No clean standalone GBD cause matches 'opioid overdose' precisely, so dalys=null.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "opioid-overdose",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "naloxone",
+            "brand": "NARCAN (naloxone HCl) Nasal Spray 4 mg; generic naloxone HCl injection (0.4-2 mg IM/IV/SC) and generic 4 mg intranasal spray",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved in data/drug-facts.json from FDA Orange Book + openFDA (naloxone: tCliff UNVERIFIABLE i.e. no controlling formulation patent blocker, nGen=42 marketed generics, shortage=false, generic_available_strict=true). The naloxone molecule (FDA-approved 1971) is long off-patent; branded device patents on specific autoinjectors/sprays do not block generic injectable or generic intranasal naloxone, 42 of which are marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naloxone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 42,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (naloxone: nGen=42 marketed generics, shortage=false, generic_available_strict=true), resolved from openFDA drugsfda marketed-ANDA count and the FDA drug shortages database. Naloxone is a small molecule with 42 marketed generics, so generic_available=true; not in shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22naloxone%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Marketed-generic count (42 ANDAs) and not-in-shortage status both taken from FDA-resolved drug-facts.json (openFDA drugsfda + FDA shortages database). Small molecule with nGen>=1, so generic_available=true.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "pure competitive opioid (mu-opioid receptor) antagonist that displaces opioid agonists from the receptor, reversing opioid-induced respiratory depression, sedation and hypotension; given intranasally (4 mg spray) or intramuscularly/intravenously/subcutaneously (0.4-2 mg, repeat every 2-3 min as needed) for emergency overdose reversal",
+        "efficacy": {
+          "endpoint": "reversal of opioid-induced respiratory depression / survival after opioid overdose (vs no/delayed treatment)",
+          "value": 1,
+          "comparator": "no treatment / delayed reversal (no controlling RCT vs placebo; reversal of OIRD established by FDA label, guideline/standard-of-care statements and observational/meta-analytic survival data)",
+          "trial_ref": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "NARCAN (naloxone HCl) Nasal Spray US Prescribing Information, NDA208411, Emergent. 'NARCAN Nasal Spray is an opioid antagonist indicated for the emergency treatment of known or suspected opioid overdose, as manifested by respiratory and/or central nervous system depression' (L5/L43); naloxone antagonizes opioid effects by competing for the same receptor sites and reverses respiratory depression, sedation and hypotension (L125-L126).",
+            "doi_pmid": null,
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/208411Orig1s002lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "Naloxone-as-standard-of-care cross-verified across one FDA label and two independent literature sources: NARCAN FDA label (NDA208411 L5/L43/L125, opioid antagonist for emergency treatment of opioid overdose), Cipriano 2024 (PMC11771590 L12: 'naloxone is the current standard of care for reversing opioid overdoses', paperclip-verified [OK]) and Dahan 2024 (PMC10933112 L13: 'Naloxone is the main treatment used to reverse OIRD', paperclip-verified [OK]). Concur. Efficacy is FDA-label/guideline/observational (no naloxone-vs-placebo RCT exists or would be ethical), so value=1 denotes naloxone IS the standard with no superior pharmacologic frontier.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "precipitation of acute opioid withdrawal in opioid-dependent patients (agitation, nausea, vomiting, tachycardia); in neonates withdrawal may be life-threatening (NARCAN label 5.3)",
+            "risk of recurrent respiratory/CNS depression (renarcotization) because naloxone half-life (~30-90 min) is shorter than most opioids, especially fentanyl - repeat dosing and emergency follow-up required (NARCAN label 5.1)",
+            "incomplete reversal of partial/mixed agonists (e.g. buprenorphine, pentazocine) - larger or repeat doses may be required (NARCAN label 5.2)",
+            "abrupt postoperative reversal may cause adverse cardiovascular effects in patients with pre-existing CV disease (NARCAN label 5.3)",
+            "INEFFECTIVE against non-opioid co-intoxicants (e.g. xylazine, benzodiazepines) - naloxone reverses only the opioid component (Dahan 2024 PMC10933112 L27)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "NARCAN (naloxone HCl) Nasal Spray US Prescribing Information, NDA208411, Emergent - opioid antagonist indicated for emergency treatment of known or suspected opioid overdose manifested by respiratory and/or CNS depression (L5/L43); administer as quickly as possible, repeat every 2-3 min with a new device if no response or relapse into respiratory depression (L9/L54).",
+            "doi_pmid": null,
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/208411Orig1s002lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Cipriano A, Apseloff G, Kapil RP, et al. Time Course of Reversal of Fentanyl-Induced Respiratory Depression in Healthy Subjects by Intramuscular Nalmefene and Intramuscular and Intranasal Naloxone. J Clin Pharmacol 2024;64(12):1597-1609. 'The opioid receptor antagonist naloxone is the current standard of care for reversing opioid overdoses' (L12).",
+            "doi_pmid": "39347921",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11771590/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Britch SC, Walsh SL. Treatment of opioid overdose: current approaches and recent advances. Psychopharmacology (Berl) 2022;239(7):2063-2081. 'Naloxone is the primary opioid overdose reversal agent' (L10); 'Naloxone is the most widely used opioid overdose reversal agent... Clinical studies have demonstrated that naloxone is a safe and efficacious treatment for opioid overdose reversal' (L49).",
+            "doi_pmid": "35385972",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8986509/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "naloxone",
+            "brand": "generic naloxone HCl injection (0.4-2 mg IM/IV/SC) and generic naloxone 4 mg intranasal spray (42 marketed ANDAs)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as frontier (naloxone). Off-patent (tCliff UNVERIFIABLE per data/drug-facts.json, i.e. no controlling formulation patent blocker); generic injectable naloxone and generic intranasal naloxone are already marketed (42 ANDAs).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naloxone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 42,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (naloxone: nGen=42, shortage=false). The first-line frontier regimen is itself entirely generic-available, so generic_best == frontier_soc (same molecule, naloxone). Naloxone IS the standard of care and IS generic - there is no superior frontier to retain efficacy against.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22naloxone%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "pure competitive mu-opioid receptor antagonist (identical to frontier) - intranasal or intramuscular/IV/SC naloxone for emergency overdose reversal; the first-line regimen is itself a generic small molecule, so there is no separate 'best generic' to assemble",
+        "efficacy": {
+          "endpoint": "reversal of opioid-induced respiratory depression / survival after opioid overdose (vs no/delayed treatment)",
+          "value": 1,
+          "comparator": "no treatment / delayed reversal (identical to frontier; same molecule, same routes)",
+          "trial_ref": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "Generic naloxone is the identical molecule and regimen as the frontier standard of care (NARCAN/generic naloxone, NDA208411). Efficacy retention is 1 by identity - naloxone IS the standard of care and IS generic-available (42 ANDAs).",
+            "doi_pmid": null,
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/208411Orig1s002lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "Frontier and generic are the same molecule (naloxone), so R=1 by identity; corroborated by Cipriano 2024 (PMC11771590 L12, paperclip-verified [OK]) and Dahan 2024 (PMC10933112 L13, paperclip-verified [OK]) naming naloxone as the standard/main overdose-reversal treatment, plus drug-facts.json confirming 42 marketed generics. No superior pharmacologic frontier exists.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier (precipitated opioid withdrawal in dependent patients; renarcotization risk from short half-life; incomplete reversal of partial agonists; ineffective against non-opioid co-intoxicants such as xylazine)",
+            "not in shortage (drug-facts.json shortage=false)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "NARCAN/generic naloxone US Prescribing Information, NDA208411 - naloxone is the opioid antagonist for emergency treatment of opioid overdose; no superior pharmacologic frontier exists, so the generic-available molecule IS the frontier.",
+            "doi_pmid": null,
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/208411Orig1s002lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "data/drug-facts.json - naloxone has 42 marketed generic ANDAs (generic_available true), confirming the first-line molecule is generic-available; not in shortage.",
+            "doi_pmid": null,
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naloxone%22&limit=50",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "nalmefene",
+              "brand": "OPVEE (nalmefene HCl) nasal spray 2.7 mg, NDA217470, Opiant/Indivior",
+              "modality": "device_combo",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "OPVEE (nalmefene) nasal spray FDA Prescribing Information, NDA217470, approved May 22, 2023. The nalmefene molecule is itself old/generic (data/drug-facts.json: nalmefene nGen=2 marketed generics, generic_available_strict=true; generic nalmefene HCl injection re-approved Feb 2022), but the OPVEE intranasal device is a branded 505(b)(2) product. Listed as emerging because it is a newer (2023), longer-acting intranasal antagonist option.",
+                    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/217470Orig1s000.pdf",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": 2,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "data/drug-facts.json (nalmefene: nGen=2 marketed generics, shortage=false, generic_available_strict=true) - the nalmefene molecule has marketed generic injectable forms; the OPVEE 2.7 mg intranasal device (NDA217470) itself is branded. Surfaced in emerging as a newer/longer-acting frontier-route variant, not a superior agent for standard reversal.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nalmefene%22&limit=50",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "mu-opioid receptor antagonist with the same mechanism of action as naloxone but a longer half-life (8-11 h vs naloxone 30-90 min) and 3.6-5.4x greater mu-receptor affinity; 2.7 mg intranasal spray for emergency opioid overdose reversal in patients >=12 years. FDA approval bridged via PK/PD comparability to the listed drug Revex (efficacy RCTs in acute overdose infeasible).",
+          "efficacy": {
+            "endpoint": "reversal of fentanyl-induced respiratory depression (minute-volume recovery / PK-PD bridge); not a survival RCT",
+            "value": 1,
+            "comparator": "standard-of-care naloxone (IM 2 mg and IN 4 mg); IM nalmefene 1 mg gave reversal 'similar to or better than' naloxone in a healthy-volunteer OIRD crossover model",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Cipriano A, Apseloff G, Kapil RP, et al. Time Course of Reversal of Fentanyl-Induced Respiratory Depression in Healthy Subjects by Intramuscular Nalmefene and Intramuscular and Intranasal Naloxone. J Clin Pharmacol 2024;64(12):1597-1609. Randomized crossover OIRD model: IM nalmefene 1 mg achieved reversal of fentanyl-induced respiratory depression similar to or better than standard-of-care naloxone (IM/IN), with extended exposure and higher maintained minute volume; nalmefene shares naloxone's mechanism but has a longer half-life (8-11 h) and 3.6-5.4x mu-receptor affinity (L12-L14). Healthy volunteers, surrogate respiratory endpoint - not a clinical survival trial.",
+              "doi_pmid": "39347921",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11771590/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "Nalmefene profile verified in paperclip repo wave-opioid-overdose [OK] (PMC11771590 L11-L16): same MoA as naloxone, half-life 8-11 h, 3.6-5.4x mu affinity, IM nalmefene 1 mg reversal 'similar to or better than' SoC naloxone. Corroborated by the OPVEE FDA label (NDA217470 L51: 'while the duration of action of nalmefene is as long as most opioids, a recurrence of respiratory depression is possible') and by Dahan 2024. Nalmefene is NOT clearly superior for standard reversal: OPVEE label L57 notes that where titration to effect is preferred (e.g. neonates/postpartum) an alternative titratable antagonist (naloxone) is preferred. Concur that nalmefene is a longer-acting alternative, not a superior frontier.",
+                "concurring_sources": 3,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "precipitation of severe, and because of the long half-life potentially prolonged, opioid withdrawal in dependent patients (OPVEE label 5.3); enhanced pharmacovigilance for severe/prolonged withdrawal mandated by FDA",
+              "risk of recurrent respiratory/CNS depression still possible despite long duration (OPVEE label 5.1/5.5)",
+              "abrupt reversal CV effects; not indicated <12 years; titration-to-effect not possible with a fixed 2.7 mg unit dose - naloxone preferred where weight-based titration is needed (OPVEE label 5.3/8.4)"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "OPVEE (nalmefene) nasal spray US Prescribing Information, NDA217470, approved 22 May 2023 - opioid antagonist indicated for emergency treatment of known or suspected overdose induced by natural or synthetic opioids in patients >=12 years (L7/L28); 2.7 mg intranasal initial dose (L37/L46). A newer, longer-acting intranasal antagonist option, approved via PK/PD bridging, not a superior molecule for standard reversal.",
+              "doi_pmid": null,
+              "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/217470Orig1s000.pdf",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            },
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Cipriano A, et al. Time Course of Reversal of Fentanyl-Induced Respiratory Depression... J Clin Pharmacol 2024;64(12):1597-1609 - IM nalmefene 1 mg reversal of fentanyl OIRD similar to or better than SoC naloxone in a randomized healthy-volunteer crossover (surrogate respiratory endpoint).",
+              "doi_pmid": "39347921",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11771590/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        },
+        {
+          "drugs": [
+            {
+              "inn": "naloxone",
+              "brand": "higher-dose naloxone formulations: KLOXXADO 8 mg intranasal spray (NDA212045) and ZIMHI 5 mg prefilled IM/SC injection",
+              "modality": "device_combo",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Higher-dose naloxone device variants of the same molecule (naloxone). KLOXXADO 8 mg intranasal (Hikma) and ZIMHI 5 mg IM/SC (US WorldMeds) are branded 505(b)(2) drug-device combinations delivering higher single doses of naloxone for the synthetic-opioid (fentanyl) era. Same antagonist molecule, which is itself generic (42 ANDAs).",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212045",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": 42,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Same molecule as frontier naloxone (drug-facts.json nGen=42). Higher-dose KLOXXADO 8 mg IN and ZIMHI 5 mg IM/SC are branded high-dose device variants surfaced as emerging formulations for potent synthetic-opioid (fentanyl) overdose; the underlying naloxone molecule is generic.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naloxone%22&limit=50",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "same mu-opioid receptor antagonist (naloxone) at higher single doses (8 mg intranasal; 5 mg IM/SC) intended for more rapid/complete reversal of high-potency synthetic-opioid (fentanyl, nitazene) overdose by lay responders",
+          "efficacy": {
+            "endpoint": "rapidity/completeness of reversal of opioid-induced respiratory depression (higher systemic naloxone exposure); no survival RCT showing superiority over standard-dose naloxone",
+            "value": 1,
+            "comparator": "standard-dose naloxone (4 mg IN / 0.4-2 mg IM); higher doses expected to reverse synthetic-opioid overdose more rapidly but real-world superiority over standard dose is not established",
+            "trial_ref": {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Dahan A, et al. Fact vs. fiction: naloxone... Front Public Health 2024;12:1346109. Higher-dose 5-mg prefilled injection and 8-mg intranasal naloxone preparations are important additions for emergency treatment of OIRDs, expected to reverse a synthetic overdose more rapidly; however the authors note a lack of real-world evidence that higher naloxone doses are needed/superior, and high-dose formulations may precipitate more severe withdrawal (L13/L48).",
+              "doi_pmid": "38481848",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10933112/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "Higher-dose naloxone formulations verified in paperclip repo wave-opioid-overdose [OK] (PMC10933112 L13: 5-mg injection and 8-mg IN naloxone are important additions, expected to reverse synthetic overdose more rapidly). Corroborated by Britch & Walsh 2022 (PMC8986509 L49: KLOXXADO 8 mg IN and ZIMHI 5 mg IM/SC) and the Cipriano 2024 background (PMC11771590 L12: FDA has approved high-dose injectable and IN naloxone products). Concur that these are same-molecule higher-dose emerging variants, with superiority over standard dose not established (Dahan L48).",
+                "concurring_sources": 3,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "potentially more severe/prolonged precipitated opioid withdrawal at higher doses (debated; Dahan 2024 found no clear evidence higher doses directly prolong withdrawal)",
+              "same renarcotization risk as standard naloxone; same ineffectiveness against non-opioid co-intoxicants (xylazine)"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Dahan A, et al. Fact vs. fiction: naloxone in the treatment of opioid-induced respiratory depression... Front Public Health 2024;12:1346109 - new higher-dose 5-mg prefilled injection and 8-mg intranasal naloxone preparations are important additions for emergency treatment of OIRDs by lay responders (L13).",
+              "doi_pmid": "38481848",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10933112/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "reversal of opioid-induced respiratory depression / survival - frontier and generic are the SAME molecule and regimen (naloxone, intranasal/intramuscular). Naloxone IS the standard of care and IS generic-available; there is no superior pharmacologic frontier.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "NARCAN (naloxone HCl) Nasal Spray US Prescribing Information, NDA208411, Emergent - naloxone is the opioid antagonist indicated for emergency treatment of known or suspected opioid overdose manifested by respiratory and/or CNS depression (L5/L43/L125). It is the labeled standard agent for opioid overdose reversal.",
+          "doi_pmid": null,
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/208411Orig1s002lbl.pdf",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda",
+          "verification": {
+            "method": "Naloxone-as-standard cross-verified across an FDA label and two independent literature sources: NARCAN FDA label (NDA208411 L5/L43), Cipriano 2024 (PMC11771590 L12, 'naloxone is the current standard of care', paperclip-verified [OK]) and Britch & Walsh 2022 (PMC8986509 L10/L49, 'naloxone is the primary/most widely used opioid overdose reversal agent... safe and efficacious', paperclip-verified [OK]). Community naloxone distribution significantly reduces overdose deaths (Fischer 2025 CDC meta-analysis, PMC11934755). Concur.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Fischer LS, Asher A, Stein R, et al. Effectiveness of naloxone distribution in community settings to reduce opioid overdose deaths among people who use drugs: a systematic review and meta-analysis. (CDC authors) 2025; PMC11934755. Community naloxone distribution programs significantly reduce opioid overdose deaths, with higher survival when programs directly serve people who use drugs - establishing naloxone's survival benefit at the population level (paperclip-added, supports naloxone-as-standard).",
+          "doi_pmid": null,
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11934755/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "OPVEE (nalmefene) nasal spray US Prescribing Information, NDA217470 (approved 22 May 2023) - FDA confirms an opioid antagonist is the standard agent for emergency treatment of opioid overdose; nalmefene is a newer, longer-acting intranasal antagonist option (>=12 years) approved via PK/PD bridging, but for settings requiring titration to effect a titratable antagonist (naloxone) is preferred (label 5.3/8.4).",
+          "doi_pmid": null,
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/217470Orig1s000.pdf",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}
