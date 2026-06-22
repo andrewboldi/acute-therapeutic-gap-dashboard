@@ -106,6 +106,15 @@ test("exclude-shortaged collapses a stratum whose generic-best is in shortage", 
   ).toBe(1.0);
 });
 
+test("no assemblable generic regimen (generic_best=null) → retention 0", () => {
+  const t = tcr("a", 1.0);
+  t.generic_best = null;
+  t.gap = null;
+  expect(
+    strataRetention(t, { treatBiosimilarsAsGeneric: false, excludeShortaged: false }),
+  ).toBe(0);
+});
+
 test("perSystem contributions are reported and sorted", () => {
   const r = recomputeCSystem([tcr("a", 1.0), tcr("b", 0.5)], nodes, weights, {
     treatBiosimilarsAsGeneric: false,

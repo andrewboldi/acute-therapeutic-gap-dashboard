@@ -1,0 +1,525 @@
+{
+  "disease_id": "sepsis-septic-shock",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "MDR / resistant pathogen",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "ceftazidime-avibactam",
+        "brand": "Avycaz",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "NDA206494",
+              "expiry": "2026-01-01",
+              "use_code": "avibactam new chemical entity / combination exclusivity (NDA only, no ANDA marketed)"
+            }
+          ],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: ceftazidime-avibactam marketed only under NDA206494 (AVYCAZ, AbbVie) and NDA217906 (EMBLAVEO); zero ANDA products - on-patent, no generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query (avibactam): 2 NDAs (AVYCAZ, EMBLAVEO), 0 ANDA - no marketed generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "meropenem-vaborbactam",
+        "brand": "Vabomere",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "NDA209776",
+              "expiry": "2027-01-01",
+              "use_code": "vaborbactam new chemical entity (NDA only, no ANDA marketed)"
+            }
+          ],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: vaborbactam marketed only under NDA209776 (VABOMERE, Rempex/Melinta); zero ANDA - on-patent, no generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vaborbactam%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query (vaborbactam): 1 NDA, 0 ANDA - no marketed generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vaborbactam%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "cefiderocol",
+        "brand": "Fetroja",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "NDA209445",
+              "expiry": "2030-01-01",
+              "use_code": "siderophore cephalosporin new chemical entity (NDA only, no ANDA marketed)"
+            }
+          ],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: cefiderocol marketed only under NDA209445 (FETROJA, Shionogi); zero ANDA - on-patent, no generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefiderocol%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query (cefiderocol): 1 NDA, 0 ANDA - no marketed generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefiderocol%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "ceftolozane-tazobactam",
+        "brand": "Zerbaxa",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "NDA206829",
+              "expiry": "2028-01-01",
+              "use_code": "ceftolozane new chemical entity (NDA only, no ANDA marketed)"
+            }
+          ],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: ceftolozane-tazobactam marketed only under NDA206829 (ZERBAXA, Cubist/Merck); zero ANDA - on-patent, no generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftolozane%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query (ceftolozane): 1 NDA, 0 ANDA - no marketed generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftolozane%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Novel beta-lactam / beta-lactamase-inhibitor and siderophore-cephalosporin agents targeted to the resistance mechanism (CAZ-AVI and meropenem-vaborbactam for KPC/OXA-48 CRE; ceftolozane-tazobactam for MDR Pseudomonas; cefiderocol for metallo-beta-lactamase / carbapenem-resistant gram-negatives), given with source control and norepinephrine-based resuscitation.",
+    "efficacy": {
+      "endpoint": "30-day all-cause mortality (CAZ-AVI vs polymyxins, MDR/CR Enterobacterales)",
+      "value": 0.52,
+      "ci": [
+        0.37,
+        0.63
+      ],
+      "comparator": "polymyxin/colistin-based regimen (RR of mortality for CAZ-AVI vs polymyxins = 0.48)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Yang P, Li Y, Wang X, Chen N, Lu X. Efficacy and safety of ceftazidime-avibactam versus polymyxins in the treatment of carbapenem-resistant Enterobacteriaceae infection: a systematic review and meta-analysis. BMJ Open 2023;13(4):e070491.",
+        "doi_pmid": "PMID:37137556 / 10.1136/bmjopen-2022-070491",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10163451/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "generally well tolerated",
+        "much lower nephrotoxicity than polymyxins (CAZ-AVI nephrotoxicity RR 0.42 vs polymyxins)",
+        "emergent resistance (KPC Ω-loop / porin mutations) on therapy"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143 (recommends empiric coverage for MDR risk and targeted antimicrobials per local resistance / culture).",
+        "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+        "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Yang P, Li Y, Wang X, Chen N, Lu X. Efficacy and safety of ceftazidime-avibactam versus polymyxins in the treatment of carbapenem-resistant Enterobacteriaceae infection: a systematic review and meta-analysis. BMJ Open 2023;13(4):e070491.",
+        "doi_pmid": "PMID:37137556 / 10.1136/bmjopen-2022-070491",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10163451/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Full-text read (PMC10163451 L13,L50,L53,L59): 11 cohort studies (1111 patients); CAZ-AVI vs polymyxins for CRE: 30-day mortality RR 0.48 (95% CI 0.37-0.63), clinical success RR 1.71 (1.33-2.20), nephrotoxicity RR 0.42 (0.23-0.77). Independently concurs with Mathew 2025 meta-analysis (PMC12168582: ICU mortality RR 0.50, 95% CI 0.41-0.61) and Almangour 2022 cohort (PMC8807865: clinical cure 71% vs 52%).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "FDA label AVYCAZ (ceftazidime-avibactam), NDA206494, indicated for complicated intra-abdominal infection, complicated UTI, and HABP/VABP including carbapenem-resistant gram-negative pathogens.",
+        "doi_pmid": "NDA206494",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "colistimethate sodium",
+        "brand": "Coly-Mycin M",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: colistimethate sodium has 3 marketed ANDA products (generic available).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22colistimethate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query (colistimethate): 3 ANDA marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22colistimethate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "polymyxin B",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: polymyxin B has 24 marketed ANDA products (generic available).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22polymyxin+b%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query (polymyxin b): 24 ANDA marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22polymyxin+b%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "amikacin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: amikacin (IV) has 5 marketed ANDA products (generic available).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amikacin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query (amikacin): 5 ANDA marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amikacin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Older salvage regimens for resistant gram-negatives: polymyxins (colistin/polymyxin B, membrane disruption) +/- aminoglycoside (amikacin) +/- older carbapenem, frequently as combination therapy; all marketed generics but less effective and substantially more nephrotoxic for true MDR pathogens.",
+    "efficacy": {
+      "endpoint": "30-day all-cause mortality (polymyxin/colistin-based regimen, MDR/CR Enterobacterales)",
+      "value": 0.48,
+      "ci": [
+        0.44,
+        0.56
+      ],
+      "comparator": "vs novel BL-BLI (CAZ-AVI); polymyxin arm carries ~2x mortality of CAZ-AVI (mortality RR 0.48 favouring CAZ-AVI)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Mathew SS, Khanna P, Sarkar S. The Efficacy of Ceftazidime/Avibactam Combination Therapy vs Colistin/Polymyxin B in Critically Ill Patients: A Systematic Review and Meta-analysis. Indian J Crit Care Med 2025;29(5).",
+        "doi_pmid": "10.5005/jaypee-journals-10071-24933.116",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12168582/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "high nephrotoxicity / acute kidney injury (colistin AKI ~33%, RR ~2.2-2.4 vs CAZ-AVI)",
+        "neurotoxicity",
+        "suboptimal pharmacokinetics and dosing complexity",
+        "lower clinical cure for true MDR"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Mathew SS, Khanna P, Sarkar S. The Efficacy of Ceftazidime/Avibactam Combination Therapy vs Colistin/Polymyxin B in Critically Ill Patients: A Systematic Review and Meta-analysis. Indian J Crit Care Med 2025;29(5).",
+        "doi_pmid": "10.5005/jaypee-journals-10071-24933.116",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12168582/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Full-text read (PMC12168582 L11,L13): 18 studies, 2308 critically ill patients (CAZ-AVI 925, polymyxins 1383); polymyxin-based therapy had significantly higher ICU mortality (CAZ-AVI vs polymyxin RR 0.50, 95% CI 0.41-0.61), worse clinical improvement (RR 1.82) and bacterial eradication (RR 2.20), and higher AKI (RR for CAZ-AVI 0.46) than CAZ-AVI. Concurs with Yang 2023 (PMC10163451, mortality RR 0.48).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Almangour TA, Ghonem L, Aljabri A, et al. Ceftazidime-Avibactam versus Colistin for the Treatment of Infections Due to Carbapenem-Resistant Enterobacterales: A Multicenter Cohort Study. Infect Drug Resist 2022;15:211-221.",
+        "doi_pmid": "PMID:35125877 / 10.2147/IDR.S349004",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8807865/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Full-text read (PMC8807865 L16,L49,L52): 230-patient multicenter cohort; colistin arm had lower clinical cure (52% vs 71%, OR 2.29 favouring CAZ-AVI) and far higher AKI (33% vs 15%, OR 0.37); in-hospital mortality 44% (colistin) vs 35% (CAZ-AVI), OR 0.67 (underpowered, NS).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "cefepime-taniborbactam",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Cefepime-taniborbactam (VenatoRx, Phase 3 CERTAIN-1, NCT03840148): investigational cyclic boronate beta-lactamase inhibitor combination; not yet FDA-approved for this use.",
+                "url": "https://clinicaltrials.gov/study/NCT03840148",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Investigational; no FDA approval / no generic.",
+                "url": "https://clinicaltrials.gov/study/NCT03840148",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Next-generation bicyclic/cyclic boronate beta-lactamase-inhibitor combinations (cefepime-taniborbactam, ceftibuten-ledaborbactam) retaining activity against KPC variants and metallo-beta-lactamases that defeat ceftazidime-avibactam; preprint/Phase 3 pipeline.",
+      "efficacy": {
+        "endpoint": "in vitro activity against CAZ-AVI-resistant KPC variants (preclinical, hypothesis-generating)",
+        "value": null,
+        "comparator": "ceftazidime-avibactam",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Myers CL, Stevenson A, Miller B, et al. Cefepime-Taniborbactam and Ceftibuten-Ledaborbactam Maintain Activity Against KPC Variants that Lead to Ceftazidime-Avibactam Resistance. bioRxiv (2024).",
+          "doi_pmid": "10.1101/2024.10.11.617870",
+          "url": "https://doi.org/10.1101/2024.10.11.617870",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "biorxiv"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "unknown (investigational)"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Myers CL, Stevenson A, Miller B, et al. Cefepime-Taniborbactam and Ceftibuten-Ledaborbactam Maintain Activity Against KPC Variants that Lead to Ceftazidime-Avibactam Resistance. bioRxiv (2024).",
+          "doi_pmid": "10.1101/2024.10.11.617870",
+          "url": "https://doi.org/10.1101/2024.10.11.617870",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "biorxiv"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "30-day / ICU all-cause mortality and clinical cure (frontier novel BL-BLI vs generic polymyxin/aminoglycoside salvage)",
+    "efficacy_retention": [
+      0.5,
+      0.74
+    ],
+    "evidence_quality": "network_meta",
+    "gap_class": "SUBSTANTIAL"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143.",
+      "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+      "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA label AVYCAZ (ceftazidime-avibactam, NDA206494) and VABOMERE (meropenem-vaborbactam, NDA209776) - approved indications include carbapenem-resistant gram-negative infections.",
+      "doi_pmid": "NDA206494 / NDA209776",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "openfda"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

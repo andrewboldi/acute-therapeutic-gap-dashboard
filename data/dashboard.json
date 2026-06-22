@@ -1,0 +1,3774 @@
+{
+  "generated": "2026-06-22T22:48:59.702Z",
+  "drug_facts_retrieved": "2026-06-22",
+  "ontology": [
+    {
+      "id": "anaphylaxis",
+      "name": "Anaphylaxis",
+      "system": "Immune / Allergic",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "opioid-overdose",
+      "name": "Opioid overdose",
+      "system": "Toxicology",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "acute-ischemic-stroke",
+      "name": "Acute ischemic stroke",
+      "system": "Cerebrovascular",
+      "type": "disease",
+      "burden": {
+        "dalys": 70357912,
+        "mortality": 3591499,
+        "evidence": {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Li X-y, Kong X-m, Yang C-h, et al. Global, regional, and national burden of ischemic stroke, 1990-2021: an analysis of data from the global burden of disease study 2021. eClinicalMedicine 2024 (GBD 2021). Global ischemic stroke DALYs 2021 = 70,357,911.9 (95% UI 64,329,575.6-76,007,063); deaths = 3,591,498.6 (95% UI 3,213,281.3-3,888,326.8); age-standardized DALY rate 837.4/100,000.",
+          "doi_pmid": "PMC11327951",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11327951/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "gbd",
+          "verification": {
+            "method": "GBD 2021 ischemic-stroke DALY (70.36M) and death (3.59M) figures read verbatim from Table 1 (L55) and confirmed [OK] in paperclip repo verification; cross-consistent with Feigin et al. GBD 2021 overall-stroke analysis (Lancet Neurol 2024, PMC12254192) and Hou et al. (PMC11555022) reporting the same declining age-standardized DALY trend.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        "unverified": false
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "≤4.5h, LVO-eligible",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "stemi",
+      "name": "ST-elevation myocardial infarction",
+      "system": "Cardiovascular",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "primary PCI pathway",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "sepsis-septic-shock",
+      "name": "Sepsis / septic shock",
+      "system": "Infectious",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "biomarker": "non-MDR pathogen",
+          "population": "adult"
+        },
+        {
+          "line_of_therapy": "1L",
+          "biomarker": "MDR / resistant pathogen",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "status-epilepticus",
+      "name": "Status epilepticus",
+      "system": "Neurological",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "2L (established, post-benzodiazepine)",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "bacterial-meningitis",
+      "name": "Acute bacterial meningitis",
+      "system": "Infectious",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L empiric",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "anticoagulant-major-bleed",
+      "name": "Anticoagulant-related major bleed (reversal)",
+      "system": "Hematology",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L reversal",
+          "biomarker": "factor Xa inhibitor-associated",
+          "population": "adult"
+        },
+        {
+          "line_of_therapy": "1L reversal",
+          "biomarker": "dabigatran-associated",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "tumor-lysis-syndrome",
+      "name": "Tumor lysis syndrome",
+      "system": "Oncologic emergency",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "high-risk / established",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "febrile-neutropenia",
+      "name": "Febrile neutropenia",
+      "system": "Oncologic emergency",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L empiric",
+          "population": "high-risk adult"
+        }
+      ]
+    },
+    {
+      "id": "chemo-induced-nv",
+      "name": "Chemotherapy-induced nausea & vomiting (acute)",
+      "system": "Palliative / Supportive",
+      "type": "symptom",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L prophylaxis",
+          "stage": "highly emetogenic",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "postpartum-hemorrhage",
+      "name": "Postpartum hemorrhage",
+      "system": "Obstetric",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "hypertensive-emergency",
+      "name": "Hypertensive emergency",
+      "system": "Cardiovascular",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L IV",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "acute-severe-pain",
+      "name": "Acute severe pain (cancer crisis)",
+      "system": "Palliative",
+      "type": "symptom",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult, opioid-naive/tolerant"
+        }
+      ]
+    },
+    {
+      "id": "acute-pulmonary-embolism",
+      "name": "Acute pulmonary embolism (high-risk)",
+      "system": "Cardiopulmonary",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "high-risk / massive",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "acute-agitation",
+      "name": "Acute agitation (behavioral emergency)",
+      "system": "Psychiatric",
+      "type": "symptom",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    }
+  ],
+  "weights": {
+    "anaphylaxis": 0,
+    "opioid-overdose": 0,
+    "acute-ischemic-stroke": 0.24613639763810422,
+    "stemi": 0,
+    "sepsis-septic-shock": 0.7538636023618958,
+    "status-epilepticus": 0,
+    "bacterial-meningitis": 0,
+    "anticoagulant-major-bleed": 0,
+    "tumor-lysis-syndrome": 0,
+    "febrile-neutropenia": 0,
+    "chemo-induced-nv": 0,
+    "postpartum-hemorrhage": 0,
+    "hypertensive-emergency": 0,
+    "acute-severe-pain": 0,
+    "acute-pulmonary-embolism": 0,
+    "acute-agitation": 0
+  },
+  "excluded": [
+    {
+      "id": "early-type-2-diabetes",
+      "name": "Early / pre- type 2 diabetes",
+      "reason": "Frontier is behavioral (dietary change, time-restricted eating/fasting, weight loss), not a molecule. A drug is not the preferred first intervention at presentation."
+    },
+    {
+      "id": "uncomplicated-hypertension",
+      "name": "Uncomplicated essential hypertension",
+      "reason": "First-line frontier is lifestyle (sodium, weight, exercise); not an acute drug emergency."
+    },
+    {
+      "id": "hyperlipidemia",
+      "name": "Primary hyperlipidemia",
+      "reason": "Lifestyle-modifiable; chronic, not acute. Out of scope by design."
+    },
+    {
+      "id": "metabolic-syndrome",
+      "name": "Metabolic syndrome",
+      "reason": "Behaviorally driven and chronic; the frontier is lifestyle, not pharmacotherapy."
+    }
+  ],
+  "tcrs": [
+    {
+      "disease_id": "acute-ischemic-stroke",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "≤4.5h, LVO-eligible",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "tenecteplase",
+            "brand": "TNKase",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "TNKase (tenecteplase), BLA 103909, Genentech; licensed 2000-06-02 as a 351(a) reference product. EU equivalent Metalyse (Boehringer Ingelheim) gained an EMA acute-ischemic-stroke indication in January 2024.",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (tenecteplase: modality biologic, tCliff UNVERIFIABLE, biosimilarsMarketed UNVERIFIABLE, generic_available_strict=false), resolved from openFDA drugsfda + Purple Book.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tenecteplase%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": null,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Purple Book search for tenecteplase returns only the reference biologic (TNKase, BLA 103909); no licensed biosimilar or interchangeable product. As a biologic with no marketed biosimilar, tenecteplase fails generic availability under the strict definition; drug-facts gating count (biosimilarsMarketed) is UNVERIFIABLE so generic_available is recorded null.",
+                  "url": "https://purplebooksearch.fda.gov/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Web verification of FDA Purple Book + literature (StatPearls, drugpatentwatch) confirms NO US tenecteplase biosimilar is marketed as of mid-2026 (originator patents reported expiring 2025-2027, biosimilars only in development); concurs with data/drug-facts.json generic_available_strict=false.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Recombinant fibrin-specific tissue plasminogen activator (single 0.25 mg/kg IV bolus, max 25 mg) for thrombolysis, PLUS endovascular mechanical thrombectomy (stent-retriever / aspiration) for the large-vessel occlusion. Tenecteplase has a longer half-life and ~14-fold higher fibrin specificity than alteplase, enabling single-bolus 'bolus-and-ship' workflow before EVT.",
+        "efficacy": {
+          "endpoint": "excellent functional outcome (mRS 0-1) at 90 days",
+          "value": 53,
+          "ci": [
+            50,
+            56
+          ],
+          "comparator": "alteplase 0.9 mg/kg (± thrombectomy)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Xiong Y, Wang L, Li G, et al. Tenecteplase versus alteplase for acute ischaemic stroke: a meta-analysis of phase III randomised trials. Stroke Vasc Neurol 2024 (AcT, TRACE-2, NOR-TEST; 4094 patients) — excellent functional outcome (mRS 0-1) at 90 days 1089/2056 (53.0%) tenecteplase vs 1016/2012 (50.5%) alteplase; risk difference 0.03 (95% CI -0.00 to 0.06), I²=0%, non-inferior.",
+            "doi_pmid": "PMC11420912",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11420912/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "TNK-vs-tPA non-inferiority cross-verified against a 2nd independent meta-analysis (Hagag et al. Eur J Med Res 2025, PMC12333306: 13 RCTs / 9053 patients; TNK 0.25 mg/kg significantly better for mRS 0-1, p=0.008, no mortality difference) and the AcT primary trial (Lancet 2022: mRS 0-1 36.9% vs 34.8%, RD 2.1%, 95% CI -2.6 to 6.9) and TRACE-2 (mRS 0-1 62% vs 58%, RR 1.07). The pooled-meta sentence (53.0% vs 50.5%) was read verbatim at PMC11420912 L13; the [X] in the automated check was a line-format artifact (the '-0.00' token), not a content discrepancy.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "symptomatic intracranial hemorrhage (~3%, comparable to alteplase)",
+            "systemic/major bleeding",
+            "orolingual angioedema",
+            "reperfusion injury",
+            "thrombectomy-related: vessel perforation, dissection, embolization to new territory"
+          ],
+          "discontinuation_rate": 0.03
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Powers WJ, Rabinstein AA, Ackerson T, et al. Guidelines for the Early Management of Patients With Acute Ischemic Stroke: 2019 Update. Stroke 2019;50:e344-e418 — IV alteplase 0.9 mg/kg within 4.5h is foundational (Class I); tenecteplase 0.25 mg/kg single IV bolus (max 25 mg) may be reasonable over alteplase in patients eligible for mechanical thrombectomy (Class IIb, LOE B-R); mechanical thrombectomy with stent retriever is Class I for anterior-circulation LVO ≤6h (and selected ≤24h).",
+            "doi_pmid": "10.1161/STR.0000000000000211",
+            "url": "https://www.ahajournals.org/doi/10.1161/str.0000000000000211",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "The AHA/ASA 2019 tenecteplase recommendation (0.25 mg/kg, max 25 mg, bridging-to-thrombectomy, Class IIb, B-R) was read verbatim and confirmed [OK] from Wang et al. comprehensive review (PMC11179942 L24, L31) which quotes the guideline's reference 10, and is independently restated in Xiong et al. (PMC11420912 L25).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Menon BK, Buck BH, Singh N, et al. Intravenous tenecteplase compared with alteplase for acute ischaemic stroke in Canada (AcT): a pragmatic, multicentre, open-label, registry-linked, randomised, controlled, non-inferiority trial. Lancet 2022;400:161-169 — mRS 0-1 at 90-120d 36.9% (TNK) vs 34.8% (alteplase), unadjusted RD 2.1% (95% CI -2.6 to 6.9), met non-inferiority; sICH and 90-day death similar. Supported EMA marketing authorization of Metalyse for acute ischemic stroke (Jan 2024).",
+            "doi_pmid": "35779553",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12697637/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "AcT primary endpoint and the EMA Metalyse approval (Jan 2024) read verbatim from the AcT regulatory re-analysis (PMC12697637 L27, L60-L62; common OR 1.07, 95% CI 0.90-1.28) and corroborated in Wang et al. (PMC11179942 L28).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Campbell BCV, Mitchell PJ, Churilov L, et al. (EXTEND-IA TNK Investigators). Tenecteplase versus Alteplase before Thrombectomy for Ischemic Stroke. N Engl J Med 2018;378:1573-1582 — in LVO thrombectomy candidates within 4.5h, tenecteplase 0.25 mg/kg increased the absolute rate of substantial reperfusion (>50%) at first angiogram by ~12% vs alteplase, with better 90-day function.",
+            "doi_pmid": "29694815",
+            "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1716405",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "EXTEND-IA TNK reperfusion advantage (+12% absolute substantial reperfusion; lower 90-day death 10% vs 18%, aOR 0.4) read from Wang et al. comprehensive review (PMC11179942 L24, L178) which tabulates the original Campbell 2018 NEJM data.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "endovascular thrombectomy",
+            "brand": "mechanical thrombectomy (stent-retriever / aspiration)",
+            "modality": "device_combo",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "systematic_review",
+                  "authority_tier": 4,
+                  "citation": "Generic-best collapses to a PROCEDURE, not a drug: neither thrombolytic qualifies as generic. Both alteplase (Activase, BLA) and tenecteplase (TNKase, BLA) are biologics with NO US biosimilar (data/drug-facts.json: generic_available_strict=false for both; biosimilarsMarketed UNVERIFIABLE). Mechanical thrombectomy is multi-vendor, FDA-cleared, and not gated by any single drug patent.",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8862103/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "systematic_review",
+                  "authority_tier": 4,
+                  "citation": "Endovascular thrombectomy is a device-based procedure available from multiple cleared manufacturers (no drug-patent or biosimilar gate). For LVO-eligible patients it is fully assemblable without any branded biologic. NOTE: if the dashboard required a generic *thrombolytic* drug, NO generic regimen would be assemblable (both thrombolytics are non-genericized biologics) — a SUBSTANTIAL drug-availability gap; this record represents the procedure-based generic-best, which for this LVO stratum retains essentially full efficacy.",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8862103/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc",
+                  "verification": {
+                    "method": "Confirmed both thrombolytics are biologics lacking a marketed US biosimilar (data/drug-facts.json + FDA Purple Book web check, status concur); thrombectomy availability is intrinsic (procedure). The drug-only alternative generic-best is null (no generic thrombolytic).",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Mechanical revascularization of the occluded large vessel by stent-retriever and/or direct aspiration thrombectomy, WITHOUT any thrombolytic drug (direct/primary thrombectomy). This is the only fully generic-available reperfusion option for this LVO-eligible stratum, because no generic (biosimilar) thrombolytic exists.",
+        "efficacy": {
+          "endpoint": "functional independence (mRS 0-2) at 90 days",
+          "value": 46,
+          "ci": [
+            42,
+            50
+          ],
+          "comparator": "IV thrombolysis plus thrombectomy (bridging)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Lin C-H, Saver JL, Ovbiagele B, Huang W-Y, Lee M. Endovascular thrombectomy without versus with intravenous thrombolysis in acute ischemic stroke: a non-inferiority meta-analysis of randomized clinical trials. J NeuroInterv Surg 2022 (4 RCTs, 1633 LVO patients) — 90-day functional independence (mRS 0-2) 46.0% with EVT alone vs 45.5% with IVT+EVT; risk difference 1% (95% CI -4% to 5%); non-inferior at margins down to -5% (not at -1.3%).",
+            "doi_pmid": "PMC8862103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8862103/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "EVT-alone vs IVT+EVT head-to-head numbers (46.0% vs 45.5%, RD 1%, 95% CI -4% to 5%) read verbatim at PMC8862103 L13 and confirmed [OK] in paperclip repo verification; concordant with Chen et al. meta-analysis (PMC8710447: no significant difference in functional independence between direct EVT and bridging).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "vessel perforation / dissection",
+            "embolization to new vascular territory",
+            "symptomatic intracranial hemorrhage (~1-3%, numerically similar to bridging)",
+            "groin / access-site complications",
+            "no thrombolytic exposure (avoids systemic bleeding from lytic)"
+          ]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Lin C-H, Saver JL, Ovbiagele B, Huang W-Y, Lee M. Endovascular thrombectomy without versus with intravenous thrombolysis: a non-inferiority meta-analysis. J NeuroInterv Surg 2022 — EVT alone non-inferior to bridging IVT+EVT for 90-day functional independence (mRS 0-2; RD 1%, 95% CI -4% to 5%) in LVO.",
+            "doi_pmid": "PMC8862103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8862103/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Powers WJ, et al. AHA/ASA 2019 Guidelines for the Early Management of Acute Ischemic Stroke. Stroke 2019;50:e344-e418 — mechanical thrombectomy with a stent retriever is Class I (LOE A) for anterior-circulation LVO; supports thrombectomy as the definitive reperfusion modality for LVO.",
+            "doi_pmid": "10.1161/STR.0000000000000211",
+            "url": "https://www.ahajournals.org/doi/10.1161/str.0000000000000211",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "tenecteplase",
+              "brand": "TNKase (extended window / mobile stroke unit use)",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Emerging use only — tenecteplase 0.25 mg/kg in the 4.5-24h extended window and pre-hospital mobile-stroke-unit setting; not yet a controlling-guideline 1L recommendation for this window.",
+                    "url": "https://clinicaltrials.gov/search?cond=Ischemic%20Stroke&intr=tenecteplase&aggFilters=status:rec",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": null,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Biologic, no US biosimilar (see frontier cell). Listed for emerging context only.",
+                    "url": "https://clinicaltrials.gov/search?cond=Ischemic%20Stroke&intr=tenecteplase",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Tenecteplase in the extended (4.5-24h) time window and in pre-hospital mobile stroke units (e.g. TASTE-A: superior post-treatment perfusion-lesion reduction vs alteplase on the MSU), plus next-generation single-bolus thrombolytics (reteplase — RAISE trial; intra-arterial post-thrombectomy tenecteplase). Investigational for this stratum.",
+          "efficacy": {
+            "endpoint": "perfusion-lesion / reperfusion (surrogate); functional outcome under study",
+            "value": 0,
+            "comparator": "alteplase 0.9 mg/kg",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Wang Z, et al. Tenecteplase for Acute Ischemic Stroke at 4.5 to 24 Hours: A Meta-Analysis of RCTs. Stroke 2025 (PMC12721659) — TNK improved functional outcomes in the extended window, especially without EVT; still emerging, not guideline-controlling for the ≤4.5h LVO stratum.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12721659/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "medrxiv"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "symptomatic intracranial hemorrhage in extended windows",
+              "uncertain benefit-risk beyond imaging-selected patients"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Emerging only — extended-window tenecteplase meta-analysis (Wang Z, et al. Stroke 2025, PMC12721659) and MSU TASTE-A data (reported in Wang L, et al. comprehensive review PMC11179942 L40). Not used to back any SoC cell.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12721659/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "medrxiv"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "functional independence (mRS 0-2) at 90 days — head-to-head EVT alone vs IVT+EVT in LVO (Lin/Saver meta-analysis, 4 RCTs, 1633 patients): generic-best = thrombectomy alone (46.0%), frontier = thrombolysis + thrombectomy (45.5%)",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          0.91,
+          1
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Powers WJ, Rabinstein AA, Ackerson T, et al. Guidelines for the Early Management of Patients With Acute Ischemic Stroke: 2019 Update to the 2018 Guidelines. A Guideline for Healthcare Professionals From the American Heart Association/American Stroke Association. Stroke 2019;50:e344-e418.",
+          "doi_pmid": "10.1161/STR.0000000000000211",
+          "url": "https://www.ahajournals.org/doi/10.1161/str.0000000000000211",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Controlling Tier-1 guideline. Tenecteplase 0.25 mg/kg (Class IIb, B-R, bridging-to-thrombectomy) and stent-retriever thrombectomy (Class I) recommendations confirmed [OK] via Wang et al. (PMC11179942 L24/L31) and Xiong et al. (PMC11420912 L25); DOI/URL confirmed via FDA/AHA web search.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Wang L, Hao M, Wu N, Wu S, Fisher M, Xiong Y. Comprehensive Review of Tenecteplase for Thrombolysis in Acute Ischemic Stroke. J Am Heart Assoc / Stroke 2024 — synthesizes AcT, TRACE-2, ATTEST-2, EXTEND-IA TNK and the AHA/ASA 2019 + 2023 ESO recommendations supporting tenecteplase 0.25 mg/kg as alternative/preferred to alteplase within 4.5h.",
+          "doi_pmid": "PMC11179942",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11179942/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": 1,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "anaphylaxis",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "epinephrine",
+            "brand": "EpiPen (and other epinephrine 1 mg/mL injection / autoinjectors)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "8367734",
+                  "expiry": "2026-01-26"
+                },
+                {
+                  "patent_no": "11590286",
+                  "expiry": "2026-12-12"
+                },
+                {
+                  "patent_no": "8206360",
+                  "expiry": "2027-02-27"
+                },
+                {
+                  "patent_no": "7947017",
+                  "expiry": "2028-03-12"
+                },
+                {
+                  "patent_no": "8231573",
+                  "expiry": "2028-11-25"
+                },
+                {
+                  "patent_no": "8226610",
+                  "expiry": "2029-04-10"
+                },
+                {
+                  "patent_no": "8021344",
+                  "expiry": "2029-11-02"
+                },
+                {
+                  "patent_no": "9119876",
+                  "expiry": "2035-03-13"
+                },
+                {
+                  "patent_no": "9295657",
+                  "expiry": "2035-03-13"
+                },
+                {
+                  "patent_no": "10130592",
+                  "expiry": "2035-03-13"
+                },
+                {
+                  "patent_no": "12280024",
+                  "expiry": "2035-03-13"
+                },
+                {
+                  "patent_no": "11141540",
+                  "expiry": "2036-10-20"
+                },
+                {
+                  "patent_no": "10688244",
+                  "expiry": "2037-12-21"
+                },
+                {
+                  "patent_no": "10842938",
+                  "expiry": "2037-12-21"
+                },
+                {
+                  "patent_no": "11771830",
+                  "expiry": "2037-12-21"
+                },
+                {
+                  "patent_no": "11173209",
+                  "expiry": "2038-02-06"
+                },
+                {
+                  "patent_no": "10576156",
+                  "expiry": "2038-02-06"
+                },
+                {
+                  "patent_no": "11918655",
+                  "expiry": "2039-02-06"
+                },
+                {
+                  "patent_no": "11744895",
+                  "expiry": "2039-02-06"
+                },
+                {
+                  "patent_no": "11717571",
+                  "expiry": "2039-02-06"
+                },
+                {
+                  "patent_no": "11191838",
+                  "expiry": "2039-02-06"
+                },
+                {
+                  "patent_no": "10682414",
+                  "expiry": "2039-02-06"
+                },
+                {
+                  "patent_no": "12324838",
+                  "expiry": "2039-02-06"
+                },
+                {
+                  "patent_no": "11083698",
+                  "expiry": "2039-03-21"
+                },
+                {
+                  "patent_no": "10653646",
+                  "expiry": "2039-03-21"
+                },
+                {
+                  "patent_no": "11207280",
+                  "expiry": "2039-03-21"
+                },
+                {
+                  "patent_no": "12133837",
+                  "expiry": "2039-03-21"
+                },
+                {
+                  "patent_no": "12539283",
+                  "expiry": "2045-01-17"
+                }
+              ],
+              "cliff_date": "2045-01-17",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability and patent cliff resolved in data/drug-facts.json from FDA Orange Book + openFDA (epinephrine: tCliff 2045-01-17, nGen=27, shortage=true). Orange Book patents listed are device/formulation patents on branded epinephrine autoinjectors; the epinephrine molecule itself is unpatented and off-patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 27,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (epinephrine: nGen=27 marketed generics, shortage=true), resolved from openFDA drugsfda marketed-ANDA count and the FDA drug shortages database. Generic availability is independent of the active shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Marketed-generic count (27 ANDAs) and active shortage status both taken from FDA-resolved drug-facts.json (openFDA drugsfda + FDA shortages database); availability and shortage kept as separate fields per brief.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "non-selective adrenergic agonist (alpha-1 vasoconstriction reverses hypotension/mucosal edema; beta-1 inotropy/chronotropy; beta-2 bronchodilation and inhibition of mast-cell/basophil mediator release) given intramuscularly into the anterolateral thigh (vastus lateralis)",
+        "efficacy": {
+          "endpoint": "survival / reversal of life-threatening airway, breathing and circulatory compromise (vs no/delayed treatment)",
+          "value": 1,
+          "comparator": "no treatment / delayed epinephrine (no RCT; guideline- and registry-based standard of care)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization anaphylaxis guidance 2020. World Allergy Organ J 2020;13(10):100472. WAO states recommendations were developed in the absence of randomized controlled trials; intramuscular epinephrine continues to be the first-line treatment for anaphylaxis.",
+            "doi_pmid": "33204386",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607509/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Epinephrine-as-first-line cross-verified across two independent Tier-1 guidelines: WAO 2020 (PMC7607509 L20/L62, IM adrenaline first-line, anterolateral thigh) and the 2020 GRADE-based Clinical Practice Guideline for Emergency Management of Anaphylaxis (PMC8996305 L110: Strong recommendation, epinephrine first-line in GRADE II-IV). Both note absence of RCTs (efficacy is observational/guideline-based vs untreated). Concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "transient tachycardia, palpitations, pallor, tremor, anxiety (expected, self-limited at IM doses)",
+            "minor cardiotoxicity in ~5% of ED patients given IM epinephrine, mostly minor (Pauw 2024, PMC10771040)",
+            "serious arrhythmia / myocardial ischemia mainly with IV bolus or dosing error — IV route NOT recommended for initial treatment (WAO 2020 L63)",
+            "no absolute contraindication in anaphylaxis; benefit outweighs risk in all cases",
+            "SUPPLY CONSTRAINT: epinephrine is in active FDA shortage (drug-facts.json shortage=true) despite 27 marketed generics — dashboard 'exclude-shortaged' toggle applies; this is a supply issue, not an efficacy gap"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization anaphylaxis guidance 2020. World Allergy Organ J 2020;13(10):100472. 'Intramuscular epinephrine (adrenaline) continues to be the first-line treatment for anaphylaxis' (L20); inject into the vastus lateralis / antero-lateral thigh at 0.01 mg/kg, max 0.5 mg, repeat every 5-15 min (L62-L63); antihistamines and glucocorticoids are second/third-line (L66-L67).",
+            "doi_pmid": "33204386",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607509/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Li X, Ma Q, Yin J, et al. A Clinical Practice Guideline for the Emergency Management of Anaphylaxis (2020). Front Pharmacol 2022;13:845689. GRADE Strong recommendation: epinephrine is the first-line medicine in GRADE II to IV anaphylaxis, given intramuscularly; glucocorticoids and H1 antagonists weakly recommended only as second-line (L110, L1015).",
+            "doi_pmid": "35418863",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8996305/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "epinephrine",
+            "brand": "epinephrine injection 1 mg/mL (1:1000) and generic autoinjectors",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "8367734",
+                  "expiry": "2026-01-26"
+                },
+                {
+                  "patent_no": "9295657",
+                  "expiry": "2035-03-13"
+                },
+                {
+                  "patent_no": "12539283",
+                  "expiry": "2045-01-17"
+                }
+              ],
+              "cliff_date": "2045-01-17",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as frontier (epinephrine). Patent cliff (2045-01-17) reflects branded autoinjector device/formulation patents per data/drug-facts.json; generic injectable epinephrine and generic autoinjectors are already marketed (27 ANDAs).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 27,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). The first-line frontier regimen is itself entirely generic-available, so generic_best == frontier_soc (same molecule). Shortage is surfaced separately and handled by the dashboard's exclude-shortaged toggle.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "non-selective adrenergic agonist (identical to frontier) — intramuscular epinephrine into the anterolateral thigh; the first-line regimen is itself a generic small molecule, so there is no separate 'best generic' to assemble",
+        "efficacy": {
+          "endpoint": "survival / reversal of life-threatening airway, breathing and circulatory compromise (vs no/delayed treatment)",
+          "value": 1,
+          "comparator": "no treatment / delayed epinephrine (identical to frontier; same molecule, same route)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Generic IM epinephrine is the identical molecule and regimen as the frontier standard of care (WAO 2020, World Allergy Organ J 2020;13(10):100472). Efficacy retention is 1 by identity.",
+            "doi_pmid": "33204386",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607509/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Frontier and generic are the same molecule (IM epinephrine), so R=1 by identity; corroborated by both Tier-1 guidelines (PMC7607509, PMC8996305) naming IM epinephrine as the sole first-line therapy with no superior pharmacologic alternative.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier (transient tachycardia, palpitations, tremor; IV route hazards if misused)",
+            "active FDA shortage applies equally (drug-facts.json shortage=true) — supply constraint, not an efficacy gap"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Cardona V, et al. WAO anaphylaxis guidance 2020. World Allergy Organ J 2020;13(10):100472 — IM epinephrine is the first-line treatment; no superior pharmacologic frontier exists, so the generic-available molecule IS the frontier.",
+            "doi_pmid": "33204386",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607509/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "data/drug-facts.json — epinephrine has 27 marketed generic ANDAs (generic_available true), confirming the first-line molecule is generic-available; in active shortage (handled separately).",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "epinephrine",
+              "brand": "neffy (epinephrine nasal spray, ARS Pharmaceuticals, NDA214697)",
+              "modality": "device_combo",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "neffy (epinephrine nasal spray) FDA prescribing information, NDA214697, ARS Pharmaceuticals. FDA-approved (initial approval August 2024) for emergency treatment of type I allergic reactions including anaphylaxis; 2 mg dose into one nostril; later expanded to patients >=15 kg. A needle-free DEVICE variant delivering the same molecule (epinephrine).",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214697",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "neffy is a branded 505(b)(2) product (NDA214697); no generic of the nasal-spray device exists. Listed in emerging as an FDA-approved frontier DEVICE/route variant of epinephrine, not a superior pharmacologic agent.",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214697",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "epinephrine delivered intranasally (same adrenergic agonist; needle-free device addressing autoinjector deterrents). FDA approval bridged on PK/PD comparability to IM epinephrine (efficacy trials in acute anaphylaxis deemed infeasible).",
+          "efficacy": {
+            "endpoint": "systemic epinephrine exposure (PK/PD bridge to IM injection); not survival/symptom-reversal RCT",
+            "value": 1,
+            "comparator": "intramuscular epinephrine autoinjector (PK/PD comparability)",
+            "trial_ref": {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "neffy FDA review (NDA214697): because clinical efficacy trials for anaphylaxis are infeasible, approval rested on PK/PD bridging showing systemic epinephrine exposure comparable to approved IM injection products.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214697",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "nasal discomfort, throat irritation, headache, rhinorrhea",
+              "potentially altered absorption in patients with structural/anatomical nasal conditions (FDA Section 5.1)",
+              "EMA/CHMP initially raised major objections (not approvable as of that review) over nasal-absorption comparability in acute anaphylaxis — regulatory status differs by jurisdiction"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "neffy (epinephrine nasal spray) US Prescribing Information, NDA214697, ARS Pharmaceuticals — FDA-approved (Aug 2024) for emergency treatment of anaphylaxis; 2 mg into one nostril; PK/PD comparable to IM injection. An approved device/route variant of epinephrine, not a superior molecule.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214697",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            }
+          ]
+        },
+        {
+          "drugs": [
+            {
+              "inn": "epinephrine",
+              "brand": "FMXIN002 (intranasal epinephrine dry-powder spray, Formulex Pharma; investigational)",
+              "modality": "device_combo",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "FMXIN002 is investigational (no FDA approval); evaluated in a phase-1 PK study (ClinicalTrials.gov NCT06205134). Listed for emerging context only.",
+                    "url": "https://clinicaltrials.gov/study/NCT06205134",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": null,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational intranasal epinephrine dry-powder device; not approved, no generic status.",
+                    "url": "https://clinicaltrials.gov/study/NCT06205134",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "intranasal epinephrine dry-powder (same adrenergic agonist; needle-free first-in-class device); phase-1 PK/PD bridging only",
+          "efficacy": {
+            "endpoint": "epinephrine pharmacokinetics (proportion reaching 100 pg/mL threshold; AUC0-4min) vs IM autoinjector",
+            "value": 1,
+            "comparator": "intramuscular epinephrine autoinjector 0.3 mg (EpiPen)",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Lapidot T, Tal Y, Megiddo D, et al. First-in-class intranasal epinephrine spray for anaphylaxis: Dose finding clinical study. J Allergy Clin Immunol Glob 2025;4(3):100487. Open-label phase-1 PK crossover, 12 healthy adults (NCT06205134); FMXIN002 4.0 mg achieved faster/higher epinephrine absorption than 0.3 mg IM autoinjector with comparable PD and safety.",
+              "doi_pmid": "10.1016/j.jacig.2025.100487",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12151664/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "mild, self-resolved nasal/non-nasal symptoms in phase-1 (no serious adverse events)",
+              "small healthy-volunteer PK study only; no efficacy data in acute anaphylaxis"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Lapidot T, et al. First-in-class intranasal epinephrine spray for anaphylaxis: Dose finding clinical study. J Allergy Clin Immunol Glob 2025;4(3):100487 (phase-1, n=12, NCT06205134) — investigational only; emerging context.",
+              "doi_pmid": "10.1016/j.jacig.2025.100487",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12151664/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "survival / reversal of life-threatening airway, breathing and circulatory compromise — frontier and generic are the SAME molecule and regimen (IM epinephrine, anterolateral thigh)",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          1,
+          1
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization anaphylaxis guidance 2020. World Allergy Organ J 2020;13(10):100472 — intramuscular epinephrine is and remains the first-line (and only first-line) treatment for anaphylaxis; antihistamines/glucocorticoids are adjuncts only.",
+          "doi_pmid": "33204386",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607509/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Two independent Tier-1 guidelines concur that IM epinephrine is first-line and that no superior pharmacologic frontier exists: WAO 2020 (PMC7607509 L20/L62/L63) and the 2020 GRADE-based Emergency Management CPG (PMC8996305 L110, Strong recommendation). Both explicitly note the absence of RCTs. Concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Li X, Ma Q, Yin J, et al. A Clinical Practice Guideline for the Emergency Management of Anaphylaxis (2020). Front Pharmacol 2022;13:845689 — GRADE Strong recommendation that epinephrine is the first-line medicine (IM) in GRADE II to IV anaphylaxis; glucocorticoids and H1 antagonists weakly recommended as second-line only.",
+          "doi_pmid": "35418863",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8996305/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "neffy (epinephrine nasal spray) US Prescribing Information, NDA214697, ARS Pharmaceuticals — FDA confirms epinephrine is the standard agent for emergency treatment of type I allergic reactions including anaphylaxis (this newer device bridged via PK/PD to approved IM epinephrine).",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214697",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      ],
+      "confidence": 1,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "anticoagulant-major-bleed",
+      "stratum": {
+        "line_of_therapy": "1L reversal",
+        "biomarker": "factor Xa inhibitor-associated",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "andexanet alfa",
+            "brand": "Andexxa",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Andexxa (coagulation factor Xa recombinant, inactivated-zhzo), BLA 125586",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA CDER. Clinical Pharmacology BLA Review — ANDEXXA (andexanet alfa), Portola Pharmaceuticals. 2018.",
+                  "url": "https://citations.gxl.ai/fda/fda_8f663e53bf8b#L41",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "fda"
+                },
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Hughes S. Andexanet Alfa Pulled From US Market. TCTMD (Cardiovascular Research Foundation), Dec 22, 2025.",
+                  "url": "https://www.tctmd.com/news/andexanet-alfa-pulled-us-market",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Purple Book / BiologicsHQ. Andexxa (andexanet alfa) — no licensed biosimilar; on-patent recombinant biologic. Verified June 2026.",
+                  "url": "https://purplebooksearch.fda.gov/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "FDA Purple Book search + BiologicsHQ biologics registry: no andexanet alfa biosimilar licensed. Corroborated by AstraZeneca/FDA Dec 2025 withdrawal notice (sole U.S. source ceasing).",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "recombinant decoy factor Xa (sequesters direct/indirect FXa inhibitors, restores endogenous FXa activity)",
+        "efficacy": {
+          "endpoint": "hemostatic efficacy at 12h (ANNEXA-I composite: hematoma expansion <=35%, NIHSS rise <7, no rescue therapy)",
+          "value": 67,
+          "ci": [
+            13.4,
+            13.4
+          ],
+          "comparator": "usual care (predominantly 4-factor PCC)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Connolly SJ, Sharma M, Cohen AT, et al. Andexanet for Factor Xa Inhibitor-Associated Acute Intracerebral Hemorrhage (ANNEXA-I). N Engl J Med 2024;390:1745-1755.",
+            "doi_pmid": "38749032",
+            "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2313040",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ANNEXA-I RCT (n=530): hemostatic efficacy 67.0% andexanet vs 53.1% usual care, adjusted difference 13.4 pp (P=.003). Cross-verified vs ANNEXA-4 single-arm (Demchuk, PMC8140631) and meta-analysis vs SOC OR 1.68 (PMC12594910).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "thromboembolic events (ANNEXA-I 14.6% vs 6.9% usual care)",
+            "thrombosis-related death (2.5% vs 0.9% at 30d)",
+            "ischemic stroke",
+            "U.S. market withdrawal Dec 22, 2025 — FDA determined thromboembolic risks outweigh benefits"
+          ]
+        },
+        "cost": {
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Healio (Cardiology). Andexanet alfa pulled from US market due to thromboembolic risk. Dec 23, 2025.",
+            "url": "https://www.healio.com/news/cardiology/20251223/andexanet-alfa-pulled-from-us-market-due-to-thromboembolic-risk",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Connolly SJ, Sharma M, Cohen AT, et al. Andexanet for Factor Xa Inhibitor-Associated Acute Intracerebral Hemorrhage (ANNEXA-I). N Engl J Med 2024;390:1745-1755.",
+            "doi_pmid": "38749032",
+            "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2313040",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Demchuk AM, Yue P, Zotova E, et al. Hemostatic Efficacy and Anti-FXa Reversal With Andexanet Alfa in Intracranial Hemorrhage: ANNEXA-4 substudy. Stroke 2021;52:2096-2105.",
+            "doi_pmid": "10.1161/STROKEAHA.120.030565",
+            "url": "https://citations.gxl.ai/papers/PMC8140631#L25-L43",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ANNEXA-4 (prospective, open-label, single-arm; 227 ICrH patients): anti-FXa fell 93.8% (apixaban) / 92.6% (rivaroxaban) from baseline to nadir; verbatim from content.lines L25,L34,L43.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "FDA CDER. Clinical Pharmacology BLA Review — ANDEXXA (andexanet alfa). 2018.",
+            "url": "https://citations.gxl.ai/fda/fda_8f663e53bf8b#L41",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          }
+        ]
+      },
+      "generic_best": null,
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "ciraparantag",
+              "brand": "Amerin (PER977)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Ansell JE, et al. Ciraparantag reverses the anticoagulant activity of apixaban and rivaroxaban in healthy elderly subjects. Eur Heart J 2022.",
+                    "doi_pmid": "10.1093/eurheartj/ehab637",
+                    "url": "https://citations.gxl.ai/papers/PMC8900496",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Ansell JE, et al. Ciraparantag reverses apixaban/rivaroxaban anticoagulation in healthy elderly. Eur Heart J 2022.",
+                    "doi_pmid": "10.1093/eurheartj/ehab637",
+                    "url": "https://citations.gxl.ai/papers/PMC8900496",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "small-molecule universal anticoagulant reversal agent (binds FXa inhibitors and direct thrombin inhibitors via charge-charge interaction)",
+          "efficacy": {
+            "endpoint": "restoration of whole-blood clotting time after apixaban/rivaroxaban (PD biomarker, healthy elderly)",
+            "value": [
+              0,
+              0
+            ],
+            "comparator": "placebo",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Ansell JE, et al. Ciraparantag reverses apixaban/rivaroxaban anticoagulation in healthy elderly. Eur Heart J 2022.",
+              "doi_pmid": "10.1093/eurheartj/ehab637",
+              "url": "https://citations.gxl.ai/papers/PMC8900496",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "transient mild flushing/warmth"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Ansell JE, et al. Ciraparantag reverses the anticoagulant activity of apixaban and rivaroxaban in healthy elderly subjects. Eur Heart J 2022.",
+              "doi_pmid": "10.1093/eurheartj/ehab637",
+              "url": "https://citations.gxl.ai/papers/PMC8900496",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": null,
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Tomaselli GF, Mahaffey KW, Cuker A, et al. 2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants. J Am Coll Cardiol 2020;76:594-622.",
+          "doi_pmid": "10.1016/j.jacc.2020.04.053",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "2020 ACC Expert Consensus Decision Pathway: for life-threatening FXa-inhibitor bleeding, andexanet alfa (where available) or 4-factor PCC. Corroborated by ANNEXA-I RCT and andexanet vs SOC meta-analysis (PMC12594910).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA CDER. Clinical Pharmacology BLA Review — ANDEXXA (andexanet alfa), indicated for reversal in patients on rivaroxaban or apixaban with life-threatening/uncontrolled bleeding. 2018.",
+          "url": "https://citations.gxl.ai/fda/fda_8f663e53bf8b#L41",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      ],
+      "confidence": 0.9,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "anticoagulant-major-bleed",
+      "stratum": {
+        "line_of_therapy": "1L reversal",
+        "biomarker": "dabigatran-associated",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "idarucizumab",
+            "brand": "Praxbind",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Praxbind (idarucizumab), BLA 761025",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA CDER. Summary Review — BLA 761025 Praxbind (idarucizumab), Boehringer Ingelheim. 2015.",
+                  "url": "https://citations.gxl.ai/fda/fda_5f98d48480ed#L15,L21,L24",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "fda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Purple Book / BiologicsHQ. Praxbind (idarucizumab, BL 761025, licensed 2015-10-16) — no licensed biosimilar. Verified June 2026.",
+                  "url": "https://biologicshq.com/product/praxbind/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "BiologicsHQ product registry lists Praxbind BL 761025 with no biosimilars; corroborated by FDA Purple Book search returning no idarucizumab biosimilar.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "humanized monoclonal antibody fragment (Fab) — binds dabigatran with ~350x affinity vs thrombin, neutralizing anticoagulant effect",
+        "efficacy": {
+          "endpoint": "maximum percentage reversal of dabigatran within 4h (dilute thrombin time / ecarin clotting time)",
+          "value": 100,
+          "ci": [
+            100,
+            100
+          ],
+          "comparator": "no specific reversal agent (single-arm)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Pollack CV Jr, Reilly PA, van Ryn J, et al. Idarucizumab for Dabigatran Reversal — Full Cohort Analysis (RE-VERSE AD). N Engl J Med 2017;377:431-441.",
+            "doi_pmid": "28693366",
+            "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1707278",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "RE-VERSE AD full cohort (n=503): median maximum reversal 100% (95% CI 100-100) by dTT/ECT; median time to bleeding cessation 2.5h (group A) / 1.6h (group B). Cross-verified vs FDA Praxbind BLA review (fda_5f98d48480ed) confirming rapid sustained reversal.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "thrombotic events from untreated underlying prothrombotic state if anticoagulation not resumed",
+            "hypersensitivity",
+            "rare rebound of dabigatran levels >24h"
+          ]
+        },
+        "cost": {},
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Pollack CV Jr, Reilly PA, van Ryn J, et al. Idarucizumab for Dabigatran Reversal — Full Cohort Analysis (RE-VERSE AD). N Engl J Med 2017;377:431-441.",
+            "doi_pmid": "28693366",
+            "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1707278",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "FDA CDER. Summary Review — BLA 761025 Praxbind (idarucizumab): humanized Fab, accelerated approval Oct 2015 for emergency reversal of dabigatran. 2015.",
+            "url": "https://citations.gxl.ai/fda/fda_5f98d48480ed#L15,L24",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          }
+        ]
+      },
+      "generic_best": null,
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "ciraparantag",
+              "brand": "Amerin (PER977)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Ansell JE, et al. Ciraparantag, a universal reversal agent: preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016 (review).",
+                    "doi_pmid": "10.1016/j.ajem.2016.09.052",
+                    "url": "https://citations.gxl.ai/papers/PMC5568758",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Ansell JE, et al. Preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016.",
+                    "doi_pmid": "10.1016/j.ajem.2016.09.052",
+                    "url": "https://citations.gxl.ai/papers/PMC5568758",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "small-molecule universal reversal agent (binds both direct thrombin inhibitors and FXa inhibitors)",
+          "efficacy": {
+            "endpoint": "anticoagulant reversal across DOAC classes (PD biomarker, investigational)",
+            "value": [
+              0,
+              0
+            ],
+            "comparator": "placebo",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Ansell JE, et al. Preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016.",
+              "doi_pmid": "10.1016/j.ajem.2016.09.052",
+              "url": "https://citations.gxl.ai/papers/PMC5568758",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "transient flushing"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Ansell JE, et al. Preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016.",
+              "doi_pmid": "10.1016/j.ajem.2016.09.052",
+              "url": "https://citations.gxl.ai/papers/PMC5568758",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": null,
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Tomaselli GF, Mahaffey KW, Cuker A, et al. 2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants. J Am Coll Cardiol 2020;76:594-622.",
+          "doi_pmid": "10.1016/j.jacc.2020.04.053",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "2020 ACC Expert Consensus Decision Pathway: idarucizumab is the specific reversal agent for life-threatening dabigatran bleeding (4F-PCC or hemodialysis if idarucizumab unavailable). Corroborated by RE-VERSE AD RCT.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA CDER. Summary Review — BLA 761025 Praxbind (idarucizumab), indicated for reversal of dabigatran when needed for emergency surgery or life-threatening/uncontrolled bleeding. 2015.",
+          "url": "https://citations.gxl.ai/fda/fda_5f98d48480ed#L19",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      ],
+      "confidence": 0.9,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "sepsis-septic-shock",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "non-MDR pathogen",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "norepinephrine",
+            "brand": "Levophed",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "12097170",
+                  "expiry": "2041-03-08",
+                  "use_code": "ready-to-use formulation"
+                },
+                {
+                  "patent_no": "11413259",
+                  "expiry": "2038-01-30"
+                },
+                {
+                  "patent_no": "10420735",
+                  "expiry": "2038-01-30"
+                }
+              ],
+              "cliff_date": "2041-03-08",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Orange Book / drug-facts.json resolved patents for norepinephrine bitartrate (premixed ready-to-use formulation patents); base molecule off-patent with 15 marketed ANDAs.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA drugsfda): norepinephrine bitartrate, nGen=15 marketed generics, not in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norepinephrine%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "piperacillin-tazobactam",
+            "brand": "Zosyn",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda: piperacillin-tazobactam is a long-marketed generic combination (multiple ANDAs); empiric broad-spectrum option in Surviving Sepsis Campaign 2021.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: numerous marketed ANDA products for piperacillin-tazobactam (generic available).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "vancomycin",
+            "brand": "Vancocin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2035-11-06",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (Orange Book): vancomycin hydrochloride; newer formulation patents to 2035-11-06 but base IV molecule off-patent with 33 marketed ANDAs.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 33,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): vancomycin hydrochloride, nGen=33 marketed generics, not in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Early protocolized resuscitation bundle: broad-spectrum beta-lactam (+/- MRSA coverage) within 1 h, 30 mL/kg IV crystalloid, and norepinephrine (alpha-1 adrenergic agonist) as first-line vasopressor; all components are marketed generics.",
+        "efficacy": {
+          "endpoint": "all-cause mortality (norepinephrine vs dopamine, vasopressor component)",
+          "value": 0.11,
+          "ci": [
+            0.02,
+            0.19
+          ],
+          "comparator": "dopamine-based vasopressor strategy",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Avni T, Lador A, Lev S, Leibovici L, Paul M, Grossman A. Vasopressors for the Treatment of Septic Shock: Systematic Review and Meta-Analysis. PLoS One 2015;10(8):e0129305.",
+            "doi_pmid": "PMID:26237037 / 10.1371/journal.pone.0129305",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4523170/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "peripheral/digital ischemia and extravasation necrosis (norepinephrine)",
+            "arrhythmia (less than dopamine)",
+            "nephrotoxicity (vancomycin)",
+            "antibiotic-associated C. difficile / dysbiosis"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143 (also Intensive Care Med 2021;47:1181-1247).",
+            "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+            "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "SSC 2021 recommendations confirmed via Prescott & Ostermann 2023 review of what is new in the 2021 SSC guidelines (PMC10246868, L7,L21,L27): strong recommendation for antimicrobials within 1 h of septic shock; 30 mL/kg IV crystalloid for sepsis-induced hypotension; norepinephrine remains first-line vasopressor. Independently corroborated by Scandinavian SSAI guideline (PMC5213738) and Vincent 2024 (PMC11642586).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Prescott HC, Ostermann M. What is new and different in the 2021 Surviving Sepsis Campaign guidelines. Med Klin Intensivmed Notfmed 2023;118(Suppl 2):75-79.",
+            "doi_pmid": "PMID:37286842 / 10.1007/s00063-023-01028-5",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10246868/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Moller MH, Claudius C, Junttila E, et al. Scandinavian SSAI clinical practice guideline on choice of first-line vasopressor for patients with acute circulatory failure. Acta Anaesthesiol Scand 2016;60(10):1347-1366.",
+            "doi_pmid": "PMID:27576362 / 10.1111/aas.12780",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5213738/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "norepinephrine",
+            "brand": "Levophed",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "12097170",
+                  "expiry": "2041-03-08",
+                  "use_code": "ready-to-use formulation"
+                }
+              ],
+              "cliff_date": "2041-03-08",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (Orange Book): norepinephrine bitartrate; base molecule off-patent, 15 marketed ANDAs.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): norepinephrine bitartrate, nGen=15, not in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norepinephrine%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "piperacillin-tazobactam",
+            "brand": "Zosyn",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: piperacillin-tazobactam marketed generic combination.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: multiple marketed ANDA products (generic available).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "vancomycin",
+            "brand": "Vancocin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2035-11-06",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (Orange Book): vancomycin hydrochloride base molecule off-patent, 33 marketed ANDAs.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 33,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): vancomycin hydrochloride, nGen=33, not in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier_soc: the entire 2021 SSC core bundle for common (non-MDR) sepsis is built from marketed generics (norepinephrine first-line vasopressor + generic broad-spectrum beta-lactam +/- vancomycin + crystalloid). generic_best == frontier_soc.",
+        "efficacy": {
+          "endpoint": "all-cause mortality (norepinephrine vs dopamine, vasopressor component)",
+          "value": 0.11,
+          "ci": [
+            0.02,
+            0.19
+          ],
+          "comparator": "dopamine-based vasopressor strategy",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Avni T, Lador A, Lev S, Leibovici L, Paul M, Grossman A. Vasopressors for the Treatment of Septic Shock: Systematic Review and Meta-Analysis. PLoS One 2015;10(8):e0129305.",
+            "doi_pmid": "PMID:26237037 / 10.1371/journal.pone.0129305",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4523170/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "peripheral/digital ischemia and extravasation necrosis (norepinephrine)",
+            "arrhythmia",
+            "nephrotoxicity (vancomycin)",
+            "C. difficile / dysbiosis"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Avni T, Lador A, Lev S, Leibovici L, Paul M, Grossman A. Vasopressors for the Treatment of Septic Shock: Systematic Review and Meta-Analysis. PLoS One 2015;10(8):e0129305.",
+            "doi_pmid": "PMID:26237037 / 10.1371/journal.pone.0129305",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4523170/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Full-text read (PMC4523170 L13,L15,L42): meta-analysis of 32 RCTs (3544 patients); norepinephrine vs dopamine all-cause mortality RR 0.89 (95% CI 0.81-0.98), ARR 11%, NNT 9; 'norepinephrine should be regarded as the first line vasopressor in septic shock'. Concurs with SSC 2021 and Scandinavian SSAI guideline.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Prescott HC, Ostermann M. What is new and different in the 2021 Surviving Sepsis Campaign guidelines. Med Klin Intensivmed Notfmed 2023;118(Suppl 2):75-79.",
+            "doi_pmid": "PMID:37286842 / 10.1007/s00063-023-01028-5",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10246868/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "selepressin",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational selective V1a-receptor agonist and biomarker-guided sepsis immunomodulation candidates under study; not FDA-approved.",
+                    "url": "https://clinicaltrials.gov/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational agent, no approval / no generic.",
+                    "url": "https://clinicaltrials.gov/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Immune-endotype-guided host-directed therapy (e.g., IFN-gamma ELISpot-defined immunosuppressed endotype, GM-CSF) and selective vasopressor receptor agonists; investigational/biomarker-stratified.",
+          "efficacy": {
+            "endpoint": "immunosuppressed endotype identification / long-term mortality (observational, hypothesis-generating)",
+            "value": null,
+            "comparator": "standard care",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Barrios EA, Mazer MB, McGonagill P, et al. Adverse Long-Term Outcomes and an Immune Suppressed Endotype in Sepsis Patients with Reduced Interferon-gamma ELISpot: A Multicenter, Prospective Observational Study. medRxiv (2023).",
+              "doi_pmid": "10.1101/2023.09.13.23295360",
+              "url": "https://doi.org/10.1101/2023.09.13.23295360",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "medrxiv"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "unknown (investigational)"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Barrios EA, Mazer MB, McGonagill P, et al. Adverse Long-Term Outcomes and an Immune Suppressed Endotype in Sepsis Patients with Reduced Interferon-gamma ELISpot. medRxiv (2023).",
+              "doi_pmid": "10.1101/2023.09.13.23295360",
+              "url": "https://doi.org/10.1101/2023.09.13.23295360",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "medrxiv"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "all-cause mortality / resuscitation bundle composition",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE"
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143.",
+          "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+          "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Prescott HC, Ostermann M. What is new and different in the 2021 Surviving Sepsis Campaign guidelines. Med Klin Intensivmed Notfmed 2023;118(Suppl 2):75-79.",
+          "doi_pmid": "PMID:37286842 / 10.1007/s00063-023-01028-5",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10246868/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": 1,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "sepsis-septic-shock",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "MDR / resistant pathogen",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "ceftazidime-avibactam",
+            "brand": "Avycaz",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "NDA206494",
+                  "expiry": "2026-01-01",
+                  "use_code": "avibactam new chemical entity / combination exclusivity (NDA only, no ANDA marketed)"
+                }
+              ],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ceftazidime-avibactam marketed only under NDA206494 (AVYCAZ, AbbVie) and NDA217906 (EMBLAVEO); zero ANDA products - on-patent, no generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (avibactam): 2 NDAs (AVYCAZ, EMBLAVEO), 0 ANDA - no marketed generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "meropenem-vaborbactam",
+            "brand": "Vabomere",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "NDA209776",
+                  "expiry": "2027-01-01",
+                  "use_code": "vaborbactam new chemical entity (NDA only, no ANDA marketed)"
+                }
+              ],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: vaborbactam marketed only under NDA209776 (VABOMERE, Rempex/Melinta); zero ANDA - on-patent, no generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vaborbactam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (vaborbactam): 1 NDA, 0 ANDA - no marketed generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vaborbactam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "cefiderocol",
+            "brand": "Fetroja",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "NDA209445",
+                  "expiry": "2030-01-01",
+                  "use_code": "siderophore cephalosporin new chemical entity (NDA only, no ANDA marketed)"
+                }
+              ],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: cefiderocol marketed only under NDA209445 (FETROJA, Shionogi); zero ANDA - on-patent, no generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefiderocol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (cefiderocol): 1 NDA, 0 ANDA - no marketed generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefiderocol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ceftolozane-tazobactam",
+            "brand": "Zerbaxa",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "NDA206829",
+                  "expiry": "2028-01-01",
+                  "use_code": "ceftolozane new chemical entity (NDA only, no ANDA marketed)"
+                }
+              ],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ceftolozane-tazobactam marketed only under NDA206829 (ZERBAXA, Cubist/Merck); zero ANDA - on-patent, no generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftolozane%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (ceftolozane): 1 NDA, 0 ANDA - no marketed generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftolozane%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Novel beta-lactam / beta-lactamase-inhibitor and siderophore-cephalosporin agents targeted to the resistance mechanism (CAZ-AVI and meropenem-vaborbactam for KPC/OXA-48 CRE; ceftolozane-tazobactam for MDR Pseudomonas; cefiderocol for metallo-beta-lactamase / carbapenem-resistant gram-negatives), given with source control and norepinephrine-based resuscitation.",
+        "efficacy": {
+          "endpoint": "30-day all-cause mortality (CAZ-AVI vs polymyxins, MDR/CR Enterobacterales)",
+          "value": 0.52,
+          "ci": [
+            0.37,
+            0.63
+          ],
+          "comparator": "polymyxin/colistin-based regimen (RR of mortality for CAZ-AVI vs polymyxins = 0.48)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Yang P, Li Y, Wang X, Chen N, Lu X. Efficacy and safety of ceftazidime-avibactam versus polymyxins in the treatment of carbapenem-resistant Enterobacteriaceae infection: a systematic review and meta-analysis. BMJ Open 2023;13(4):e070491.",
+            "doi_pmid": "PMID:37137556 / 10.1136/bmjopen-2022-070491",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10163451/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "generally well tolerated",
+            "much lower nephrotoxicity than polymyxins (CAZ-AVI nephrotoxicity RR 0.42 vs polymyxins)",
+            "emergent resistance (KPC Ω-loop / porin mutations) on therapy"
+          ]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143 (recommends empiric coverage for MDR risk and targeted antimicrobials per local resistance / culture).",
+            "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+            "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Yang P, Li Y, Wang X, Chen N, Lu X. Efficacy and safety of ceftazidime-avibactam versus polymyxins in the treatment of carbapenem-resistant Enterobacteriaceae infection: a systematic review and meta-analysis. BMJ Open 2023;13(4):e070491.",
+            "doi_pmid": "PMID:37137556 / 10.1136/bmjopen-2022-070491",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10163451/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Full-text read (PMC10163451 L13,L50,L53,L59): 11 cohort studies (1111 patients); CAZ-AVI vs polymyxins for CRE: 30-day mortality RR 0.48 (95% CI 0.37-0.63), clinical success RR 1.71 (1.33-2.20), nephrotoxicity RR 0.42 (0.23-0.77). Independently concurs with Mathew 2025 meta-analysis (PMC12168582: ICU mortality RR 0.50, 95% CI 0.41-0.61) and Almangour 2022 cohort (PMC8807865: clinical cure 71% vs 52%).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "FDA label AVYCAZ (ceftazidime-avibactam), NDA206494, indicated for complicated intra-abdominal infection, complicated UTI, and HABP/VABP including carbapenem-resistant gram-negative pathogens.",
+            "doi_pmid": "NDA206494",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "colistimethate sodium",
+            "brand": "Coly-Mycin M",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: colistimethate sodium has 3 marketed ANDA products (generic available).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22colistimethate%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (colistimethate): 3 ANDA marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22colistimethate%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "polymyxin B",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: polymyxin B has 24 marketed ANDA products (generic available).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22polymyxin+b%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (polymyxin b): 24 ANDA marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22polymyxin+b%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "amikacin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: amikacin (IV) has 5 marketed ANDA products (generic available).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amikacin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 5,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (amikacin): 5 ANDA marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amikacin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Older salvage regimens for resistant gram-negatives: polymyxins (colistin/polymyxin B, membrane disruption) +/- aminoglycoside (amikacin) +/- older carbapenem, frequently as combination therapy; all marketed generics but less effective and substantially more nephrotoxic for true MDR pathogens.",
+        "efficacy": {
+          "endpoint": "30-day all-cause mortality (polymyxin/colistin-based regimen, MDR/CR Enterobacterales)",
+          "value": 0.48,
+          "ci": [
+            0.44,
+            0.56
+          ],
+          "comparator": "vs novel BL-BLI (CAZ-AVI); polymyxin arm carries ~2x mortality of CAZ-AVI (mortality RR 0.48 favouring CAZ-AVI)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Mathew SS, Khanna P, Sarkar S. The Efficacy of Ceftazidime/Avibactam Combination Therapy vs Colistin/Polymyxin B in Critically Ill Patients: A Systematic Review and Meta-analysis. Indian J Crit Care Med 2025;29(5).",
+            "doi_pmid": "10.5005/jaypee-journals-10071-24933.116",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12168582/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "high nephrotoxicity / acute kidney injury (colistin AKI ~33%, RR ~2.2-2.4 vs CAZ-AVI)",
+            "neurotoxicity",
+            "suboptimal pharmacokinetics and dosing complexity",
+            "lower clinical cure for true MDR"
+          ]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Mathew SS, Khanna P, Sarkar S. The Efficacy of Ceftazidime/Avibactam Combination Therapy vs Colistin/Polymyxin B in Critically Ill Patients: A Systematic Review and Meta-analysis. Indian J Crit Care Med 2025;29(5).",
+            "doi_pmid": "10.5005/jaypee-journals-10071-24933.116",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12168582/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Full-text read (PMC12168582 L11,L13): 18 studies, 2308 critically ill patients (CAZ-AVI 925, polymyxins 1383); polymyxin-based therapy had significantly higher ICU mortality (CAZ-AVI vs polymyxin RR 0.50, 95% CI 0.41-0.61), worse clinical improvement (RR 1.82) and bacterial eradication (RR 2.20), and higher AKI (RR for CAZ-AVI 0.46) than CAZ-AVI. Concurs with Yang 2023 (PMC10163451, mortality RR 0.48).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Almangour TA, Ghonem L, Aljabri A, et al. Ceftazidime-Avibactam versus Colistin for the Treatment of Infections Due to Carbapenem-Resistant Enterobacterales: A Multicenter Cohort Study. Infect Drug Resist 2022;15:211-221.",
+            "doi_pmid": "PMID:35125877 / 10.2147/IDR.S349004",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8807865/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Full-text read (PMC8807865 L16,L49,L52): 230-patient multicenter cohort; colistin arm had lower clinical cure (52% vs 71%, OR 2.29 favouring CAZ-AVI) and far higher AKI (33% vs 15%, OR 0.37); in-hospital mortality 44% (colistin) vs 35% (CAZ-AVI), OR 0.67 (underpowered, NS).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "cefepime-taniborbactam",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Cefepime-taniborbactam (VenatoRx, Phase 3 CERTAIN-1, NCT03840148): investigational cyclic boronate beta-lactamase inhibitor combination; not yet FDA-approved for this use.",
+                    "url": "https://clinicaltrials.gov/study/NCT03840148",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational; no FDA approval / no generic.",
+                    "url": "https://clinicaltrials.gov/study/NCT03840148",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Next-generation bicyclic/cyclic boronate beta-lactamase-inhibitor combinations (cefepime-taniborbactam, ceftibuten-ledaborbactam) retaining activity against KPC variants and metallo-beta-lactamases that defeat ceftazidime-avibactam; preprint/Phase 3 pipeline.",
+          "efficacy": {
+            "endpoint": "in vitro activity against CAZ-AVI-resistant KPC variants (preclinical, hypothesis-generating)",
+            "value": null,
+            "comparator": "ceftazidime-avibactam",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Myers CL, Stevenson A, Miller B, et al. Cefepime-Taniborbactam and Ceftibuten-Ledaborbactam Maintain Activity Against KPC Variants that Lead to Ceftazidime-Avibactam Resistance. bioRxiv (2024).",
+              "doi_pmid": "10.1101/2024.10.11.617870",
+              "url": "https://doi.org/10.1101/2024.10.11.617870",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "biorxiv"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "unknown (investigational)"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Myers CL, Stevenson A, Miller B, et al. Cefepime-Taniborbactam and Ceftibuten-Ledaborbactam Maintain Activity Against KPC Variants that Lead to Ceftazidime-Avibactam Resistance. bioRxiv (2024).",
+              "doi_pmid": "10.1101/2024.10.11.617870",
+              "url": "https://doi.org/10.1101/2024.10.11.617870",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "biorxiv"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "30-day / ICU all-cause mortality and clinical cure (frontier novel BL-BLI vs generic polymyxin/aminoglycoside salvage)",
+        "efficacy_retention": [
+          0.5,
+          0.74
+        ],
+        "evidence_quality": "network_meta",
+        "gap_class": "SUBSTANTIAL"
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143.",
+          "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+          "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA label AVYCAZ (ceftazidime-avibactam, NDA206494) and VABOMERE (meropenem-vaborbactam, NDA209776) - approved indications include carbapenem-resistant gram-negative infections.",
+          "doi_pmid": "NDA206494 / NDA209776",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "openfda"
+        }
+      ],
+      "confidence": 1,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "status-epilepticus",
+      "stratum": {
+        "line_of_therapy": "2L (established, post-benzodiazepine)",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "levetiracetam",
+            "brand": "Keppra",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "9339489",
+                  "expiry": "2034-03-14"
+                },
+                {
+                  "patent_no": "9669009",
+                  "expiry": "2034-03-14"
+                },
+                {
+                  "patent_no": "11160786",
+                  "expiry": "2034-03-14"
+                }
+              ],
+              "cliff_date": "2034-03-14",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent and exclusivity data for levetiracetam (resolved in data/drug-facts.json).",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 53,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages marketed-generic count for levetiracetam (nGen=53, not in shortage), resolved in data/drug-facts.json.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levetiracetam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "fosphenytoin sodium",
+            "brand": "Cerebyx",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "9493582",
+                  "expiry": "2033-02-27"
+                },
+                {
+                  "patent_no": "8410077",
+                  "expiry": "2029-03-13"
+                },
+                {
+                  "patent_no": "9200088",
+                  "expiry": "2029-03-13"
+                }
+              ],
+              "cliff_date": "2033-02-27",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent and exclusivity data for fosphenytoin sodium (resolved in data/drug-facts.json).",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages marketed-generic count for fosphenytoin sodium (nGen=4, not in shortage), resolved in data/drug-facts.json.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fosphenytoin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "valproate sodium",
+            "brand": "Depacon",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: no unexpired patent/exclusivity blockers resolved for valproate sodium injection (t_cliff UNVERIFIABLE in data/drug-facts.json).",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages for valproate sodium (nGen=3 marketed generics; currently in shortage), resolved in data/drug-facts.json. Shortage is independent of marketed-generic existence.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22valproate%20sodium%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Second-line IV anti-seizure medications (SV2A modulator [levetiracetam] / sodium-channel blocker [fosphenytoin] / multi-mechanism incl. GABAergic [valproate]); any one given as a single agent after benzodiazepine failure",
+        "efficacy": {
+          "endpoint": "Cessation of status epilepticus with improved consciousness at 60 min, without additional ASM (adults 18-65y)",
+          "value": [
+            0.44,
+            0.46
+          ],
+          "comparator": "head-to-head among the three agents (no placebo; benzodiazepine-refractory baseline)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Chamberlain JM, Kapur J, Shinnar S, et al. Efficacy of levetiracetam, fosphenytoin, and valproate for established status epilepticus by age group (ESETT): a double-blind, responsive-adaptive, randomised controlled trial. Lancet. 2020;395(10231):1217-1224.",
+            "doi_pmid": "32203691",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7653661/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Adult subgroup (18-65y) efficacy from ESETT age-group analysis (Lancet 2020), reproduced verbatim in the Bermeo-Ovalle commentary (Epilepsy Curr 2020, PMC7653661 L9): levetiracetam 44% (CrI 33-55), fosphenytoin 46% (34-59), valproate 46% (34-58); 'No differences were detected in efficacy or primary safety outcome by drug within each age-group.' Concurs with ESETT primary (Kapur NEJM 2019).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "fosphenytoin: hypotension, cardiac arrhythmia, more endotracheal intubation (esp. children)",
+            "valproate: hepatotoxicity, hyperammonemia, thrombocytopenia, pancreatitis; teratogenic (avoid in pregnancy/childbearing potential)",
+            "levetiracetam: behavioral changes/irritability, sedation; accumulates in renal impairment",
+            "all: ~25% of established-SE patients require intubation for respiratory compromise"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Glauser T, Shinnar S, Gloss D, et al. Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults: Report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr. 2016;16(1):48-61.",
+            "doi_pmid": "10.5698/1535-7597-16.1.48",
+            "url": "https://doi.org/10.5698/1535-7597-16.1.48",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "AES 2016 guideline establishes IV fosphenytoin, valproic acid, and levetiracetam as the second-therapy (established-SE) options with no single agent shown superior; corroborated by Neurocritical Care Society guidance. Falco-Walter & Bleck (PMC4882478 L16, [OK]) state NCS and AES guidelines 'are ambivalent as to the best agent for ESE' and that valproic acid, levetiracetam, phenobarbital, or fosphenytoin should all be considered second-line.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Kapur J, Elm J, Chamberlain JM, et al. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus. N Engl J Med. 2019;381(22):2103-2113.",
+            "doi_pmid": "10.1056/NEJMoa1905795",
+            "url": "https://doi.org/10.1056/NEJMoa1905795",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ESETT primary publication (NCT01960075): in benzodiazepine-refractory established SE the primary outcome (cessation of SE + improved consciousness at 60 min, no added ASM) occurred in 47% levetiracetam (CrI 39-55), 45% fosphenytoin (36-54), 46% valproate (38-55); posterior probability most-effective 0.41/0.24/0.35; trial stopped for futility of finding any drug superior/inferior; similar adverse-event rates. Read verbatim. Concurs with ESETT age-group Lancet 2020.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "levetiracetam",
+            "brand": "Keppra",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "9339489",
+                  "expiry": "2034-03-14"
+                },
+                {
+                  "patent_no": "9669009",
+                  "expiry": "2034-03-14"
+                },
+                {
+                  "patent_no": "11160786",
+                  "expiry": "2034-03-14"
+                }
+              ],
+              "cliff_date": "2034-03-14",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for levetiracetam (resolved in data/drug-facts.json). Branded innovator patents do not block the 53 already-marketed ANDAs.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 53,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: levetiracetam has 53 marketed generics and is not in shortage (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levetiracetam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "fosphenytoin sodium",
+            "brand": "Cerebyx",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "9493582",
+                  "expiry": "2033-02-27"
+                },
+                {
+                  "patent_no": "8410077",
+                  "expiry": "2029-03-13"
+                }
+              ],
+              "cliff_date": "2033-02-27",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for fosphenytoin sodium (resolved in data/drug-facts.json). Does not block the 4 already-marketed ANDAs.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: fosphenytoin sodium has 4 marketed generics and is not in shortage (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fosphenytoin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "valproate sodium",
+            "brand": "Depacon",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: no unexpired blockers resolved for valproate sodium injection (t_cliff UNVERIFIABLE in data/drug-facts.json).",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: valproate sodium has 3 marketed generics (generic exists) but is currently in shortage (data/drug-facts.json). Shortage is handled by the dashboard's exclude-shortaged toggle, not by erasing the generic.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22valproate%20sodium%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the standard second-line IV ASMs (levetiracetam / fosphenytoin / valproate) are themselves all generic. The frontier here is NOT a newer expensive drug; the generics ARE the guideline standard of care.",
+        "efficacy": {
+          "endpoint": "Cessation of status epilepticus with improved consciousness at 60 min, without additional ASM (adults 18-65y)",
+          "value": [
+            0.44,
+            0.46
+          ],
+          "comparator": "head-to-head among the three agents (same ESETT comparison as frontier)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Chamberlain JM, Kapur J, Shinnar S, et al. Efficacy of levetiracetam, fosphenytoin, and valproate for established status epilepticus by age group (ESETT): a double-blind, responsive-adaptive, randomised controlled trial. Lancet. 2020;395(10231):1217-1224.",
+            "doi_pmid": "32203691",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7653661/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical safety profile to frontier (same molecules): fosphenytoin hypotension/arrhythmia/intubation; valproate hepatotoxicity/teratogenicity; levetiracetam behavioral/renal",
+            "all: ~25% of established-SE patients require intubation"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Kapur J, Elm J, Chamberlain JM, et al. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus. N Engl J Med. 2019;381(22):2103-2113.",
+            "doi_pmid": "10.1056/NEJMoa1905795",
+            "url": "https://doi.org/10.1056/NEJMoa1905795",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because all three ESETT agents are generic-available, generic_best is molecule-identical to frontier_soc. ESETT (NEJM 2019) shows ~45-47% cessation+improved-consciousness at 60 min for each, equivalent. Cross-verified by Jin et al. meta-analysis (Front Neurol 2025, PMC12158685, [OK]): levetiracetam vs phenytoin/fosphenytoin OR 1.19 (95% CI 0.78-1.79) for seizure cessation, no significant difference. R=1.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Jin L, Jin Z, Wang Z. Levetiracetam versus phenytoin/fosphenytoin for second-line treatment of convulsive status epilepticus: an up-to-date meta-analysis and systematic review of randomized controlled trials. Front Neurol. 2025;16:1580329.",
+            "doi_pmid": "10.3389/fneur.2025.1580329",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12158685/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Meta-analysis of RCTs: no significant difference in seizure cessation between levetiracetam and phenytoin/fosphenytoin (OR 1.19, 95% CI 0.78-1.79); levetiracetam associated with fewer seizure recurrences (OR 0.58) and fewer adverse events (OR 0.59). Read verbatim (L36-L41). Independently corroborates ESETT equivalence.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "ganaxolone",
+              "brand": "Ztalmy",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Marinus Pharmaceuticals. Phase 3 RAISE trial of IV ganaxolone in status epilepticus (NCT04391569).",
+                    "url": "https://clinicaltrials.gov/study/NCT04391569",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational neurosteroid (GABA-A positive allosteric modulator); not approved for status epilepticus, no marketed generic.",
+                    "url": "https://clinicaltrials.gov/study/NCT04391569",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Neurosteroid GABA-A positive allosteric modulator (adjunctive, investigational) for refractory status epilepticus — NOT standard of care",
+          "efficacy": {
+            "endpoint": "Seizure cessation as adjunct in refractory SE (Phase 3, investigational)",
+            "value": 0,
+            "comparator": "placebo (added to standard care)"
+          },
+          "safety": {
+            "key_toxicities": [
+              "sedation",
+              "respiratory depression at higher doses"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Marinus Pharmaceuticals. A double-blind, randomized, placebo-controlled study to evaluate the efficacy and safety of intravenous ganaxolone in status epilepticus (RAISE; NCT04391569).",
+              "url": "https://clinicaltrials.gov/study/NCT04391569",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "clinicaltrials"
+            }
+          ]
+        },
+        {
+          "drugs": [
+            {
+              "inn": "ketamine",
+              "brand": "Ketalar",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Coles L, Rosenthal ES, Bleck TP, et al. Why ketamine. Epilepsy Behav. 2023;141:109066. (rationale for ketamine as early adjunct in SE)",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11840345/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Ketamine (NMDA-receptor antagonist) is generic but its use as a second-line adjunct in established/refractory SE is investigational and not guideline-endorsed for this 2L stratum.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11840345/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "NMDA-receptor antagonist; investigational early-adjunct strategy for benzodiazepine-refractory / refractory SE (targets receptor trafficking; does not generally require intubation) — NOT standard of care",
+          "efficacy": {
+            "endpoint": "Adjunctive seizure termination in refractory SE (hypothesis-generating; no completed phase-3 SoC trial)",
+            "value": 0,
+            "comparator": "standard second-line therapy"
+          },
+          "safety": {
+            "key_toxicities": [
+              "hypertension/tachycardia",
+              "emergence reactions",
+              "increased secretions"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Kapur J. Strategies to innovate emergency care of status epilepticus. Neurotherapeutics. 2024;21:e00514. (reviews ketamine, lacosamide, and brivaracetam as emerging adjuncts; ketamine 'brings hope of early termination' but is not yet SoC)",
+              "doi_pmid": "10.1016/j.neurot.2024.e00514",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11840345/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Cessation of status epilepticus with improved consciousness at 60 min (ESETT, adults 18-65y)",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          1,
+          1
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Glauser T, Shinnar S, Gloss D, et al. Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults: Report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr. 2016;16(1):48-61.",
+          "doi_pmid": "10.5698/1535-7597-16.1.48",
+          "url": "https://doi.org/10.5698/1535-7597-16.1.48",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "AES 2016 guideline (with Neurocritical Care Society guidance) names IV fosphenytoin, valproic acid, and levetiracetam as established-SE (second-therapy) options with no single agent proven superior; corroborated by Falco-Walter & Bleck review (PMC4882478, [OK]).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Falco-Walter JJ, Bleck T. Treatment of Established Status Epilepticus. J Clin Med. 2016;5(5):49.",
+          "doi_pmid": "PMC4882478",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4882478/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Confirms NCS and AES guidelines are 'ambivalent as to the best agent for ESE' and that valproic acid, levetiracetam, phenobarbital, or fosphenytoin should all be considered second-line after a benzodiazepine. Read verbatim (L16). [OK] on commit.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": 1,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "tumor-lysis-syndrome",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "high-risk / established",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "rasburicase",
+            "brand": "Elitek",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Elitek (rasburicase), BLA 103946, Sanofi; licensed 2002-06-12 as a 351(a) reference product",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drug/drugsfda query for generic_name:rasburicase — single result BLA103946 (ELITEK, Sanofi Synthelabo), no ANDA or biosimilar application on file. Retrieved 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rasburicase%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drug/drugsfda query for generic_name:rasburicase returns only the reference BLA (BLA103946, Elitek). No marketed biosimilar exists. Retrieved 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rasburicase%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "FDA Purple Book confirms Elitek (BLA 103946, rasburicase) is the licensed 351(a) reference product with no biosimilars listed; corroborates the openFDA drugsfda result",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                },
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA. Purple Book: Lists of Licensed Biological Products with Reference Product Exclusivity and Biosimilarity or Interchangeability Evaluations — Elitek (rasburicase), BLA 103946, reference product; no biosimilars listed. Accessed 2026-06-22.",
+                  "url": "https://www.fda.gov/drugs/therapeutic-biologics-applications-bla/purple-book-lists-licensed-biological-products-reference-product-exclusivity-and-biosimilarity-or",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "recombinant urate oxidase (uricase) — enzymatically degrades existing uric acid to allantoin",
+        "efficacy": {
+          "endpoint": "plasma uric acid response rate (UA <=7.5 mg/dL maintained day 3-7)",
+          "value": 87,
+          "ci": [
+            80,
+            94
+          ],
+          "comparator": "allopurinol 300 mg/day",
+          "trial_ref": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "ELITEK (rasburicase) US Prescribing Information, Sanofi, rev. 09/2017 — Clinical Studies 14.2 (Study 4: adult randomized 1:1:1 trial, n=275; Cortes et al. JCO 2010;28:4207).",
+            "doi_pmid": "20713865",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/103946s5167lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "FDA label Study 4 response rate (87% vs 66%, p=0.0009) cross-confirmed verbatim in Belay 2017 (PMC5688348, '66% versus 87%') and Dinnel 2015 evidence-based review (PMC4298251)",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "anaphylaxis / serious hypersensitivity (boxed warning, <1%)",
+            "hemolysis in G6PD deficiency (contraindicated; boxed warning)",
+            "methemoglobinemia (boxed warning, <1%)",
+            "ex vivo uric acid degradation interfering with lab measurement"
+          ],
+          "discontinuation_rate": 0.043
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "ELITEK (rasburicase) US Prescribing Information, Sanofi, rev. 09/2017 — Indications 1; Dosage 2.1 (0.2 mg/kg IV daily up to 5 days); Clinical Studies 14.2 / Study 4.",
+            "doi_pmid": "20713865",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/103946s5167lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Belay Y, Yirdaw K, Enawgaw B. Tumor Lysis Syndrome in Patients with Hematological Malignancies. J Oncol 2017;2017:9684909 — high-risk patients should receive hydration + rasburicase inpatient (Cairo-Bishop algorithm).",
+            "doi_pmid": "PMC5688348",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5688348/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "allopurinol",
+            "brand": "Zyloprim",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved in data/drug-facts.json from openFDA drugsfda + Orange Book (allopurinol: nGen=15, tCliff UNVERIFIABLE, not in shortage).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22allopurinol%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (allopurinol: nGen=15, generic_available_strict=true, shortage=false), resolved from openFDA marketed-ANDA count.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22allopurinol%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "xanthine oxidase inhibitor (prevents NEW uric acid formation only; cannot degrade existing urate) + aggressive IV hydration",
+        "efficacy": {
+          "endpoint": "plasma uric acid response rate (UA <=7.5 mg/dL maintained day 3-7)",
+          "value": 66,
+          "ci": [
+            56,
+            76
+          ],
+          "comparator": "allopurinol 300 mg/day (reference arm, Study 4)",
+          "trial_ref": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "ELITEK PI rev. 09/2017, Clinical Studies 14.2 / Study 4 (Cortes et al. JCO 2010;28:4207) — allopurinol arm C response rate 66% (95% CI 56-76).",
+            "doi_pmid": "20713865",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/103946s5167lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "hypersensitivity / severe cutaneous reactions (SJS/TEN, allopurinol hypersensitivity syndrome)",
+            "xanthine nephropathy from xanthine/hypoxanthine accumulation",
+            "slow onset (days) — does not lower pre-existing uric acid",
+            "potentiates 6-mercaptopurine/azathioprine toxicity"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Pession A, Melchionda F, Castellini C. Pitfalls, prevention, and treatment of hyperuricemia during TLS in the era of rasburicase. Ther Clin Risk Manag 2008;4:691 — allopurinol prevents further uric acid synthesis but cannot degrade uric acid already present.",
+            "doi_pmid": "PMC2727789",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2727789/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Mechanistic limitation (cannot degrade pre-existing urate) independently stated in Belay 2017 (PMC5688348 L48) and confirmed [OK] in paperclip repo verification",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "ELITEK PI rev. 09/2017, Clinical Studies 14.2 / Study 4 — allopurinol-alone arm (n=91), oral 300 mg/day x5 days; uric acid response rate 66%.",
+            "doi_pmid": "20713865",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/103946s5167lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "febuxostat",
+              "brand": "Uloric",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Not resolved in drug-facts.json; listed for emerging context only.",
+                    "url": "https://clinicaltrials.gov/search?cond=Tumor%20Lysis%20Syndrome&intr=febuxostat",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": null,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Emerging xanthine oxidase inhibitor (more potent than allopurinol) studied for TLS prophylaxis (FLORENCE trial, Spina et al. Ann Oncol 2015); not the controlling-guideline frontier agent for established high-risk TLS.",
+                    "url": "https://clinicaltrials.gov/search?cond=Tumor%20Lysis%20Syndrome&intr=febuxostat",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "non-purine selective xanthine oxidase inhibitor (more potent than allopurinol; still prevents formation only, does not degrade existing urate)",
+          "efficacy": {
+            "endpoint": "uric acid AUC / control (TLS prophylaxis)",
+            "value": 0,
+            "comparator": "allopurinol",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Spina M, et al. FLORENCE: febuxostat vs allopurinol for TLS prophylaxis. Ann Oncol 2015;26:2155 — non-inferior/superior UA control, but mechanism still cannot lyse existing urate.",
+              "url": "https://clinicaltrials.gov/search?cond=Tumor%20Lysis%20Syndrome&intr=febuxostat",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "clinicaltrials"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "hypersensitivity",
+              "hepatic transaminase elevation",
+              "cardiovascular signal (gout populations)"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Emerging only — febuxostat for TLS prophylaxis (FLORENCE, Ann Oncol 2015); not a degrader of existing urate and not frontier for established high-risk TLS.",
+              "url": "https://clinicaltrials.gov/search?cond=Tumor%20Lysis%20Syndrome&intr=febuxostat",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "clinicaltrials"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "plasma uric acid response rate (UA <=7.5 mg/dL, day 3-7) — head-to-head adult RCT (Study 4 / Cortes 2010)",
+        "efficacy_retention": 0.76,
+        "evidence_quality": "head_to_head",
+        "gap_class": "MODERATE",
+        "uncertainty": [
+          0.6,
+          0.95
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Howard SC, Jones DP, Pui CH. The Tumor Lysis Syndrome. N Engl J Med 2011;364:1844-1854 — Cairo-Bishop classification; rasburicase recommended for high-risk/established TLS, allopurinol for low/intermediate risk.",
+          "doi_pmid": "21561350",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMra0904569",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Risk-stratified recommendation (rasburicase for high-risk, allopurinol for low/intermediate) concordant across Howard 2011, Coiffier 2008 TLS guideline, and Belay 2017",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Coiffier B, Altman A, Pui CH, Younes A, Cairo MS. Guidelines for the Management of Pediatric and Adult Tumor Lysis Syndrome: An Evidence-Based Review. J Clin Oncol 2008;26:2767-2778.",
+          "doi_pmid": "18509186",
+          "url": "https://ascopubs.org/doi/10.1200/JCO.2007.15.0177",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "ELITEK (rasburicase) US Prescribing Information, Sanofi, rev. 09/2017 — indicated for initial management of plasma uric acid in adult and pediatric leukemia/lymphoma/solid tumor patients receiving tumor-lysing therapy.",
+          "doi_pmid": "20713865",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/103946s5167lbl.pdf",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      ],
+      "confidence": 0.9,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ],
+  "coverage": {
+    "total_nodes": 16,
+    "built_nodes": 6,
+    "total_tcrs": 8,
+    "byState": {
+      "verified": 8,
+      "review": 0,
+      "provisional": 0,
+      "unverifiable": 0
+    },
+    "unbuilt": [
+      {
+        "id": "opioid-overdose",
+        "name": "Opioid overdose"
+      },
+      {
+        "id": "stemi",
+        "name": "ST-elevation myocardial infarction"
+      },
+      {
+        "id": "bacterial-meningitis",
+        "name": "Acute bacterial meningitis"
+      },
+      {
+        "id": "febrile-neutropenia",
+        "name": "Febrile neutropenia"
+      },
+      {
+        "id": "chemo-induced-nv",
+        "name": "Chemotherapy-induced nausea & vomiting (acute)"
+      },
+      {
+        "id": "postpartum-hemorrhage",
+        "name": "Postpartum hemorrhage"
+      },
+      {
+        "id": "hypertensive-emergency",
+        "name": "Hypertensive emergency"
+      },
+      {
+        "id": "acute-severe-pain",
+        "name": "Acute severe pain (cancer crisis)"
+      },
+      {
+        "id": "acute-pulmonary-embolism",
+        "name": "Acute pulmonary embolism (high-risk)"
+      },
+      {
+        "id": "acute-agitation",
+        "name": "Acute agitation (behavioral emergency)"
+      }
+    ]
+  },
+  "cSystem": {
+    "strict": {
+      "value": 0.8567659155512398,
+      "perSystem": [
+        {
+          "system": "Infectious",
+          "contribution": 0.6106295179131356
+        },
+        {
+          "system": "Cerebrovascular",
+          "contribution": 0.24613639763810422
+        }
+      ]
+    },
+    "biosim": {
+      "value": 0.8567659155512398,
+      "perSystem": [
+        {
+          "system": "Infectious",
+          "contribution": 0.6106295179131356
+        },
+        {
+          "system": "Cerebrovascular",
+          "contribution": 0.24613639763810422
+        }
+      ]
+    }
+  }
+}

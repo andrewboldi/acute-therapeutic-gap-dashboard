@@ -81,7 +81,7 @@ export interface DrugComponent {
 
 export interface EfficacyProfile {
   endpoint: string; // the named primary endpoint Y
-  value: number | [number, number]; // point or range, signed so larger = better
+  value: number | [number, number] | null; // point or range (null = unknown, e.g. emerging)
   ci?: [number, number];
   comparator: string; // common comparator c_0
   trial_ref?: EvidenceRef;

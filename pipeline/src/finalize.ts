@@ -23,7 +23,7 @@ import { cConfidence, decayFor } from "./engines/confidence";
 import { bestTier } from "./engines/socState";
 import { EvidenceLog } from "./evidenceLog";
 import { ACUTE_NODES, EXCLUDED } from "./ontology/acute";
-import { type DalyDatum, attachBurden, computeWeights } from "./ontology/burden";
+import { type DalyDatum, attachBurden } from "./ontology/burden";
 import { writeTCR } from "./schema/writeTcr";
 
 const ROOT = process.cwd();
@@ -34,14 +34,6 @@ interface RawFile {
   disease_id: string;
   burden?: { dalys: number | null; mortality?: number | null; evidence?: EvidenceRef };
   tcrs: TCR[];
-}
-
-function yearFrom(refs: EvidenceRef[]): number | null {
-  for (const r of refs) {
-    const m = r.citation.match(/\b(19|20)\d{2}\b/);
-    if (m) return Number(m[0]);
-  }
-  return null;
 }
 
 /** C_cell = T · A · R_ec from a record's own evidence + verification + age. */
@@ -65,8 +57,12 @@ function computeConfidence(tcr: TCR, system: string): number {
   const nConcur = checked.length === 0 ? 0.6 : concur;
   const nSources = checked.length === 0 ? 1 : checked.length;
 
-  const year = yearFrom(tcr.frontier_soc.evidence);
-  const ageYears = year ? Math.max(0, 2026 - year) : 0;
+  // Recency tracks VERIFICATION freshness, not the landmark trial's publication
+  // age — a 2010 pivotal RCT is still the controlling source for current SoC, not
+  // "stale". Freshly verified records (last_verified = now) keep recency ≈ 1; the
+  // staleness scheduler (Phase 6) re-queues records as last_verified ages.
+  const lvYear = Number(tcr.last_verified.slice(0, 4)) || 2026;
+  const ageYears = Math.max(0, 2026 - lvYear);
 
   const c = cConfidence({
     tier_weight: tierWeight,
@@ -97,7 +93,20 @@ function main(): void {
   }
   const nodes = attachBurden(ACUTE_NODES, dalyTable);
   const nodesById = new Map(nodes.map((n) => [n.id, n]));
-  const weights = computeWeights(nodes);
+
+  // Burden weight basis: prefer ABSOLUTE annual deaths (comparable across acute
+  // conditions); fall back to DALYs. Per-capita/CFR figures (<1000) don't qualify
+  // → weight 0 (sorted last, plotted off-axis) — honest, never fabricated.
+  const basis = new Map<string, number>();
+  for (const r of raws) {
+    const d = r.burden?.dalys ?? null;
+    const m = r.burden?.mortality ?? null;
+    basis.set(r.disease_id, m != null && m > 1000 ? m : d != null && d > 1000 ? d : 0);
+  }
+  const totalBasis = [...basis.values()].reduce((s, x) => s + x, 0);
+  const weights = new Map(
+    nodes.map((n) => [n.id, totalBasis > 0 ? (basis.get(n.id) ?? 0) / totalBasis : 0] as const),
+  );
 
   // Idempotent outputs: clear prior tcrs + log.
   rmSync(join(DATA_DIR, "tcrs"), { recursive: true, force: true });

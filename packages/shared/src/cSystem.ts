@@ -39,7 +39,12 @@ export function strataRetention(tcr: TCR, opts: CSystemOpts): number | null {
   // "Allow biosimilars": a frontier biologic with a marketed biosimilar can be
   // matched by that biosimilar → retention ≈ 1 for that stratum.
   if (opts.treatBiosimilarsAsGeneric && frontierHasMarketedBiosimilar(tcr)) return 1;
-  return midpointR(tcr.gap?.efficacy_retention);
+  const r = midpointR(tcr.gap?.efficacy_retention);
+  if (r != null) return r;
+  // No gap computed AND no generic regimen assemblable → generic-only retains
+  // nothing (e.g. a frontier biologic with no biosimilar/generic substitute).
+  if (tcr.generic_best == null) return 0;
+  return null; // gap genuinely unknown for another reason → excluded from C_system
 }
 
 export function recomputeCSystem(

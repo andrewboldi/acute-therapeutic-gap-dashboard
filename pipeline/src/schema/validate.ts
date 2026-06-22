@@ -1,10 +1,26 @@
 // Fail-closed runtime validation of the §3 schema. The pipeline refuses to
 // write any TCR that violates Axioms 1, 2, 4. zod schemas mirror the shared
 // TypeScript types; validateTCR adds the cross-field invariants.
+//
+// Tolerance: research agents naturally emit `null` for "not applicable" optional
+// fields, so optionals coerce null→undefined; and `gap.endpoint` is accepted as
+// an alias for `endpoint_compared`. Required fields stay strict.
 import { z } from "zod";
 import type { EvidenceRef, TCR } from "@acute/shared";
 
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}/, "must be ISO date");
+
+/** Optional field that also accepts null (coerced to undefined). */
+const nn = <T extends z.ZodTypeAny>(s: T) =>
+  z.preprocess((v) => (v === null ? undefined : v), s.optional());
+
+const numOrRange = z.union([z.number(), z.tuple([z.number(), z.number()])]);
+
+// Lenient ISO date: keep a valid YYYY-MM-DD, drop anything else (agents sometimes
+// write "none"/"N/A" for an absent exclusivity). → null / undefined respectively.
+const isIso = (v: unknown): v is string => typeof v === "string" && /^\d{4}-\d{2}-\d{2}/.test(v);
+const isoOrNull = z.preprocess((v) => (isIso(v) ? v.slice(0, 10) : null), z.string().nullable());
+const isoOrUndef = z.preprocess((v) => (isIso(v) ? v.slice(0, 10) : undefined), z.string().optional());
 
 export const VerificationZ = z.object({
   method: z.string(),
@@ -24,29 +40,29 @@ export const EvidenceRefZ = z.object({
   ]),
   authority_tier: z.number().int().min(0).max(5),
   citation: z.string().min(1),
-  doi_pmid: z.string().optional(),
+  doi_pmid: nn(z.string()),
   url: z.string().min(1),
   retrieved: isoDate,
   corpus_tag: z.string().min(1),
-  verification: VerificationZ.optional(),
+  verification: nn(VerificationZ),
 });
 
 const OrangeBookPatentZ = z.object({
   patent_no: z.string(),
   expiry: isoDate,
-  use_code: z.string().optional(),
+  use_code: nn(z.string()),
 });
 
 const PatentStatusZ = z.object({
   orange_book_patents: z.array(OrangeBookPatentZ),
-  purple_book: z
-    .object({
+  purple_book: nn(
+    z.object({
       ref_product: z.string(),
-      exclusivity_expiry: isoDate.optional(),
+      exclusivity_expiry: isoOrUndef,
       biosimilars: z.array(z.string()),
-    })
-    .optional(),
-  cliff_date: isoDate.nullable(),
+    }),
+  ),
+  cliff_date: isoOrNull,
   sources: z.array(EvidenceRefZ),
   retrieved: isoDate,
 });
@@ -56,43 +72,41 @@ const GenericStatusZ = z.object({
   n_anda_marketed: z.number().int().nullable(),
   biosimilars_marketed: z.number().int().nullable(),
   in_shortage: z.boolean().nullable(),
-  first_generic_date: z.string().optional(),
+  first_generic_date: isoOrUndef,
   sources: z.array(EvidenceRefZ),
   retrieved: isoDate,
 });
 
 const DrugComponentZ = z.object({
   inn: z.string().min(1),
-  brand: z.string().optional(),
-  rxnorm_id: z.string().optional(),
-  unii: z.string().optional(),
+  brand: nn(z.string()),
+  rxnorm_id: nn(z.string()),
+  unii: nn(z.string()),
   modality: z.enum(["small_molecule", "biologic", "cell_gene", "device_combo"]),
   patent_status: PatentStatusZ,
   generic_status: GenericStatusZ,
 });
 
-const numOrRange = z.union([z.number(), z.tuple([z.number(), z.number()])]);
-
 const EfficacyProfileZ = z.object({
   endpoint: z.string().min(1),
-  value: numOrRange,
-  ci: z.tuple([z.number(), z.number()]).optional(),
+  value: z.preprocess((v) => (v === undefined ? null : v), numOrRange.nullable()),
+  ci: nn(z.tuple([z.number(), z.number()])),
   comparator: z.string().min(1),
-  trial_ref: EvidenceRefZ.optional(),
+  trial_ref: nn(EvidenceRefZ),
 });
 
 const SafetyProfileZ = z.object({
   key_toxicities: z.array(z.string()),
-  discontinuation_rate: z.number().optional(),
+  discontinuation_rate: nn(z.number()),
 });
 
-const CostEstimateZ = z
-  .object({
-    wac_monthly: z.number().optional(),
-    generic_price_monthly: z.number().optional(),
-    source: EvidenceRefZ.optional(),
-  })
-  .optional();
+const CostEstimateZ = nn(
+  z.object({
+    wac_monthly: nn(z.number()),
+    generic_price_monthly: nn(z.number()),
+    source: nn(EvidenceRefZ),
+  }),
+);
 
 const RegimenZ = z.object({
   drugs: z.array(DrugComponentZ),
@@ -106,18 +120,30 @@ const RegimenZ = z.object({
 
 const StratumZ = z.object({
   line_of_therapy: z.string(),
-  biomarker: z.string().optional(),
-  stage: z.string().optional(),
-  population: z.string().optional(),
+  biomarker: nn(z.string()),
+  stage: nn(z.string()),
+  population: nn(z.string()),
 });
 
-const GapMetricsZ = z.object({
-  endpoint_compared: z.string(),
-  efficacy_retention: numOrRange,
-  evidence_quality: z.enum(["head_to_head", "network_meta", "indirect_cross_trial"]),
-  gap_class: z.enum(["NEGLIGIBLE", "MODERATE", "SUBSTANTIAL", "TRANSFORMATIVE"]),
-  uncertainty: z.tuple([z.number(), z.number()]).optional(),
-});
+// Accept `endpoint` as an alias for `endpoint_compared`.
+const GapMetricsZ = z.preprocess(
+  (v) => {
+    if (v && typeof v === "object" && !Array.isArray(v)) {
+      const g = v as Record<string, unknown>;
+      if (g.endpoint_compared == null && g.endpoint != null) {
+        return { ...g, endpoint_compared: g.endpoint };
+      }
+    }
+    return v;
+  },
+  z.object({
+    endpoint_compared: z.string(),
+    efficacy_retention: numOrRange,
+    evidence_quality: z.enum(["head_to_head", "network_meta", "indirect_cross_trial"]),
+    gap_class: z.enum(["NEGLIGIBLE", "MODERATE", "SUBSTANTIAL", "TRANSFORMATIVE"]),
+    uncertainty: nn(z.tuple([z.number(), z.number()])),
+  }),
+);
 
 export const TCRZ = z.object({
   disease_id: z.string().min(1),

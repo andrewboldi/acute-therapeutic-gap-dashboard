@@ -1,0 +1,478 @@
+{
+  "disease_id": "sepsis-septic-shock",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "non-MDR pathogen",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "norepinephrine",
+        "brand": "Levophed",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "12097170",
+              "expiry": "2041-03-08",
+              "use_code": "ready-to-use formulation"
+            },
+            {
+              "patent_no": "11413259",
+              "expiry": "2038-01-30"
+            },
+            {
+              "patent_no": "10420735",
+              "expiry": "2038-01-30"
+            }
+          ],
+          "cliff_date": "2041-03-08",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA Orange Book / drug-facts.json resolved patents for norepinephrine bitartrate (premixed ready-to-use formulation patents); base molecule off-patent with 15 marketed ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 15,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "drug-facts.json (openFDA drugsfda): norepinephrine bitartrate, nGen=15 marketed generics, not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norepinephrine%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "piperacillin-tazobactam",
+        "brand": "Zosyn",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: piperacillin-tazobactam is a long-marketed generic combination (multiple ANDAs); empiric broad-spectrum option in Surviving Sepsis Campaign 2021.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: numerous marketed ANDA products for piperacillin-tazobactam (generic available).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "vancomycin",
+        "brand": "Vancocin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": "2035-11-06",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "drug-facts.json (Orange Book): vancomycin hydrochloride; newer formulation patents to 2035-11-06 but base IV molecule off-patent with 33 marketed ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 33,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "drug-facts.json (openFDA): vancomycin hydrochloride, nGen=33 marketed generics, not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Early protocolized resuscitation bundle: broad-spectrum beta-lactam (+/- MRSA coverage) within 1 h, 30 mL/kg IV crystalloid, and norepinephrine (alpha-1 adrenergic agonist) as first-line vasopressor; all components are marketed generics.",
+    "efficacy": {
+      "endpoint": "all-cause mortality (norepinephrine vs dopamine, vasopressor component)",
+      "value": 0.11,
+      "ci": [
+        0.02,
+        0.19
+      ],
+      "comparator": "dopamine-based vasopressor strategy",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Avni T, Lador A, Lev S, Leibovici L, Paul M, Grossman A. Vasopressors for the Treatment of Septic Shock: Systematic Review and Meta-Analysis. PLoS One 2015;10(8):e0129305.",
+        "doi_pmid": "PMID:26237037 / 10.1371/journal.pone.0129305",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4523170/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "peripheral/digital ischemia and extravasation necrosis (norepinephrine)",
+        "arrhythmia (less than dopamine)",
+        "nephrotoxicity (vancomycin)",
+        "antibiotic-associated C. difficile / dysbiosis"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143 (also Intensive Care Med 2021;47:1181-1247).",
+        "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+        "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "SSC 2021 recommendations confirmed via Prescott & Ostermann 2023 review of what is new in the 2021 SSC guidelines (PMC10246868, L7,L21,L27): strong recommendation for antimicrobials within 1 h of septic shock; 30 mL/kg IV crystalloid for sepsis-induced hypotension; norepinephrine remains first-line vasopressor. Independently corroborated by Scandinavian SSAI guideline (PMC5213738) and Vincent 2024 (PMC11642586).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Prescott HC, Ostermann M. What is new and different in the 2021 Surviving Sepsis Campaign guidelines. Med Klin Intensivmed Notfmed 2023;118(Suppl 2):75-79.",
+        "doi_pmid": "PMID:37286842 / 10.1007/s00063-023-01028-5",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10246868/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Moller MH, Claudius C, Junttila E, et al. Scandinavian SSAI clinical practice guideline on choice of first-line vasopressor for patients with acute circulatory failure. Acta Anaesthesiol Scand 2016;60(10):1347-1366.",
+        "doi_pmid": "PMID:27576362 / 10.1111/aas.12780",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5213738/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "norepinephrine",
+        "brand": "Levophed",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "12097170",
+              "expiry": "2041-03-08",
+              "use_code": "ready-to-use formulation"
+            }
+          ],
+          "cliff_date": "2041-03-08",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "drug-facts.json (Orange Book): norepinephrine bitartrate; base molecule off-patent, 15 marketed ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 15,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "drug-facts.json (openFDA): norepinephrine bitartrate, nGen=15, not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norepinephrine%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "piperacillin-tazobactam",
+        "brand": "Zosyn",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: piperacillin-tazobactam marketed generic combination.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: multiple marketed ANDA products (generic available).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "vancomycin",
+        "brand": "Vancocin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": "2035-11-06",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "drug-facts.json (Orange Book): vancomycin hydrochloride base molecule off-patent, 33 marketed ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 33,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "drug-facts.json (openFDA): vancomycin hydrochloride, nGen=33, not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier_soc: the entire 2021 SSC core bundle for common (non-MDR) sepsis is built from marketed generics (norepinephrine first-line vasopressor + generic broad-spectrum beta-lactam +/- vancomycin + crystalloid). generic_best == frontier_soc.",
+    "efficacy": {
+      "endpoint": "all-cause mortality (norepinephrine vs dopamine, vasopressor component)",
+      "value": 0.11,
+      "ci": [
+        0.02,
+        0.19
+      ],
+      "comparator": "dopamine-based vasopressor strategy",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Avni T, Lador A, Lev S, Leibovici L, Paul M, Grossman A. Vasopressors for the Treatment of Septic Shock: Systematic Review and Meta-Analysis. PLoS One 2015;10(8):e0129305.",
+        "doi_pmid": "PMID:26237037 / 10.1371/journal.pone.0129305",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4523170/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "peripheral/digital ischemia and extravasation necrosis (norepinephrine)",
+        "arrhythmia",
+        "nephrotoxicity (vancomycin)",
+        "C. difficile / dysbiosis"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Avni T, Lador A, Lev S, Leibovici L, Paul M, Grossman A. Vasopressors for the Treatment of Septic Shock: Systematic Review and Meta-Analysis. PLoS One 2015;10(8):e0129305.",
+        "doi_pmid": "PMID:26237037 / 10.1371/journal.pone.0129305",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4523170/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Full-text read (PMC4523170 L13,L15,L42): meta-analysis of 32 RCTs (3544 patients); norepinephrine vs dopamine all-cause mortality RR 0.89 (95% CI 0.81-0.98), ARR 11%, NNT 9; 'norepinephrine should be regarded as the first line vasopressor in septic shock'. Concurs with SSC 2021 and Scandinavian SSAI guideline.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Prescott HC, Ostermann M. What is new and different in the 2021 Surviving Sepsis Campaign guidelines. Med Klin Intensivmed Notfmed 2023;118(Suppl 2):75-79.",
+        "doi_pmid": "PMID:37286842 / 10.1007/s00063-023-01028-5",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10246868/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "selepressin",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Investigational selective V1a-receptor agonist and biomarker-guided sepsis immunomodulation candidates under study; not FDA-approved.",
+                "url": "https://clinicaltrials.gov/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Investigational agent, no approval / no generic.",
+                "url": "https://clinicaltrials.gov/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Immune-endotype-guided host-directed therapy (e.g., IFN-gamma ELISpot-defined immunosuppressed endotype, GM-CSF) and selective vasopressor receptor agonists; investigational/biomarker-stratified.",
+      "efficacy": {
+        "endpoint": "immunosuppressed endotype identification / long-term mortality (observational, hypothesis-generating)",
+        "value": null,
+        "comparator": "standard care",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Barrios EA, Mazer MB, McGonagill P, et al. Adverse Long-Term Outcomes and an Immune Suppressed Endotype in Sepsis Patients with Reduced Interferon-gamma ELISpot: A Multicenter, Prospective Observational Study. medRxiv (2023).",
+          "doi_pmid": "10.1101/2023.09.13.23295360",
+          "url": "https://doi.org/10.1101/2023.09.13.23295360",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "medrxiv"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "unknown (investigational)"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Barrios EA, Mazer MB, McGonagill P, et al. Adverse Long-Term Outcomes and an Immune Suppressed Endotype in Sepsis Patients with Reduced Interferon-gamma ELISpot. medRxiv (2023).",
+          "doi_pmid": "10.1101/2023.09.13.23295360",
+          "url": "https://doi.org/10.1101/2023.09.13.23295360",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "medrxiv"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "all-cause mortality / resuscitation bundle composition",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143.",
+      "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+      "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Prescott HC, Ostermann M. What is new and different in the 2021 Surviving Sepsis Campaign guidelines. Med Klin Intensivmed Notfmed 2023;118(Suppl 2):75-79.",
+      "doi_pmid": "PMID:37286842 / 10.1007/s00063-023-01028-5",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10246868/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

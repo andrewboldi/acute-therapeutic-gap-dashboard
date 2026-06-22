@@ -1,0 +1,351 @@
+{
+  "disease_id": "tumor-lysis-syndrome",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Belay Y, Yirdaw K, Enawgaw B. Tumor Lysis Syndrome in Patients with Hematological Malignancies. J Oncol 2017;2017:9684909.",
+      "doi_pmid": "PMC5688348",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5688348/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "cross-read against Howard NEJM 2011 review and Darmon 2013 prospective multicenter cohort (BJH 2013;162:489) cited therein",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "tumor-lysis-syndrome",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "high-risk / established",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "rasburicase",
+            "brand": "Elitek",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Elitek (rasburicase), BLA 103946, Sanofi; licensed 2002-06-12 as a 351(a) reference product",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drug/drugsfda query for generic_name:rasburicase — single result BLA103946 (ELITEK, Sanofi Synthelabo), no ANDA or biosimilar application on file. Retrieved 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rasburicase%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drug/drugsfda query for generic_name:rasburicase returns only the reference BLA (BLA103946, Elitek). No marketed biosimilar exists. Retrieved 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rasburicase%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "FDA Purple Book confirms Elitek (BLA 103946, rasburicase) is the licensed 351(a) reference product with no biosimilars listed; corroborates the openFDA drugsfda result",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                },
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA. Purple Book: Lists of Licensed Biological Products with Reference Product Exclusivity and Biosimilarity or Interchangeability Evaluations — Elitek (rasburicase), BLA 103946, reference product; no biosimilars listed. Accessed 2026-06-22.",
+                  "url": "https://www.fda.gov/drugs/therapeutic-biologics-applications-bla/purple-book-lists-licensed-biological-products-reference-product-exclusivity-and-biosimilarity-or",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "recombinant urate oxidase (uricase) — enzymatically degrades existing uric acid to allantoin",
+        "efficacy": {
+          "endpoint": "plasma uric acid response rate (UA <=7.5 mg/dL maintained day 3-7)",
+          "value": 87,
+          "ci": [80, 94],
+          "comparator": "allopurinol 300 mg/day",
+          "trial_ref": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "ELITEK (rasburicase) US Prescribing Information, Sanofi, rev. 09/2017 — Clinical Studies 14.2 (Study 4: adult randomized 1:1:1 trial, n=275; Cortes et al. JCO 2010;28:4207).",
+            "doi_pmid": "20713865",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/103946s5167lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "FDA label Study 4 response rate (87% vs 66%, p=0.0009) cross-confirmed verbatim in Belay 2017 (PMC5688348, '66% versus 87%') and Dinnel 2015 evidence-based review (PMC4298251)",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "anaphylaxis / serious hypersensitivity (boxed warning, <1%)",
+            "hemolysis in G6PD deficiency (contraindicated; boxed warning)",
+            "methemoglobinemia (boxed warning, <1%)",
+            "ex vivo uric acid degradation interfering with lab measurement"
+          ],
+          "discontinuation_rate": 0.043
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "ELITEK (rasburicase) US Prescribing Information, Sanofi, rev. 09/2017 — Indications 1; Dosage 2.1 (0.2 mg/kg IV daily up to 5 days); Clinical Studies 14.2 / Study 4.",
+            "doi_pmid": "20713865",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/103946s5167lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Belay Y, Yirdaw K, Enawgaw B. Tumor Lysis Syndrome in Patients with Hematological Malignancies. J Oncol 2017;2017:9684909 — high-risk patients should receive hydration + rasburicase inpatient (Cairo-Bishop algorithm).",
+            "doi_pmid": "PMC5688348",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5688348/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "allopurinol",
+            "brand": "Zyloprim",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved in data/drug-facts.json from openFDA drugsfda + Orange Book (allopurinol: nGen=15, tCliff UNVERIFIABLE, not in shortage).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22allopurinol%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (allopurinol: nGen=15, generic_available_strict=true, shortage=false), resolved from openFDA marketed-ANDA count.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22allopurinol%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "xanthine oxidase inhibitor (prevents NEW uric acid formation only; cannot degrade existing urate) + aggressive IV hydration",
+        "efficacy": {
+          "endpoint": "plasma uric acid response rate (UA <=7.5 mg/dL maintained day 3-7)",
+          "value": 66,
+          "ci": [56, 76],
+          "comparator": "allopurinol 300 mg/day (reference arm, Study 4)",
+          "trial_ref": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "ELITEK PI rev. 09/2017, Clinical Studies 14.2 / Study 4 (Cortes et al. JCO 2010;28:4207) — allopurinol arm C response rate 66% (95% CI 56-76).",
+            "doi_pmid": "20713865",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/103946s5167lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "hypersensitivity / severe cutaneous reactions (SJS/TEN, allopurinol hypersensitivity syndrome)",
+            "xanthine nephropathy from xanthine/hypoxanthine accumulation",
+            "slow onset (days) — does not lower pre-existing uric acid",
+            "potentiates 6-mercaptopurine/azathioprine toxicity"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Pession A, Melchionda F, Castellini C. Pitfalls, prevention, and treatment of hyperuricemia during TLS in the era of rasburicase. Ther Clin Risk Manag 2008;4:691 — allopurinol prevents further uric acid synthesis but cannot degrade uric acid already present.",
+            "doi_pmid": "PMC2727789",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2727789/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Mechanistic limitation (cannot degrade pre-existing urate) independently stated in Belay 2017 (PMC5688348 L48) and confirmed [OK] in paperclip repo verification",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "ELITEK PI rev. 09/2017, Clinical Studies 14.2 / Study 4 — allopurinol-alone arm (n=91), oral 300 mg/day x5 days; uric acid response rate 66%.",
+            "doi_pmid": "20713865",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/103946s5167lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "febuxostat",
+              "brand": "Uloric",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Not resolved in drug-facts.json; listed for emerging context only.",
+                    "url": "https://clinicaltrials.gov/search?cond=Tumor%20Lysis%20Syndrome&intr=febuxostat",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": null,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Emerging xanthine oxidase inhibitor (more potent than allopurinol) studied for TLS prophylaxis (FLORENCE trial, Spina et al. Ann Oncol 2015); not the controlling-guideline frontier agent for established high-risk TLS.",
+                    "url": "https://clinicaltrials.gov/search?cond=Tumor%20Lysis%20Syndrome&intr=febuxostat",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "non-purine selective xanthine oxidase inhibitor (more potent than allopurinol; still prevents formation only, does not degrade existing urate)",
+          "efficacy": {
+            "endpoint": "uric acid AUC / control (TLS prophylaxis)",
+            "value": 0,
+            "comparator": "allopurinol",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Spina M, et al. FLORENCE: febuxostat vs allopurinol for TLS prophylaxis. Ann Oncol 2015;26:2155 — non-inferior/superior UA control, but mechanism still cannot lyse existing urate.",
+              "url": "https://clinicaltrials.gov/search?cond=Tumor%20Lysis%20Syndrome&intr=febuxostat",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "clinicaltrials"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["hypersensitivity", "hepatic transaminase elevation", "cardiovascular signal (gout populations)"]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Emerging only — febuxostat for TLS prophylaxis (FLORENCE, Ann Oncol 2015); not a degrader of existing urate and not frontier for established high-risk TLS.",
+              "url": "https://clinicaltrials.gov/search?cond=Tumor%20Lysis%20Syndrome&intr=febuxostat",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "clinicaltrials"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "plasma uric acid response rate (UA <=7.5 mg/dL, day 3-7) — head-to-head adult RCT (Study 4 / Cortes 2010)",
+        "efficacy_retention": 0.76,
+        "evidence_quality": "head_to_head",
+        "gap_class": "MODERATE",
+        "uncertainty": [0.6, 0.95]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Howard SC, Jones DP, Pui CH. The Tumor Lysis Syndrome. N Engl J Med 2011;364:1844-1854 — Cairo-Bishop classification; rasburicase recommended for high-risk/established TLS, allopurinol for low/intermediate risk.",
+          "doi_pmid": "21561350",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMra0904569",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Risk-stratified recommendation (rasburicase for high-risk, allopurinol for low/intermediate) concordant across Howard 2011, Coiffier 2008 TLS guideline, and Belay 2017",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Coiffier B, Altman A, Pui CH, Younes A, Cairo MS. Guidelines for the Management of Pediatric and Adult Tumor Lysis Syndrome: An Evidence-Based Review. J Clin Oncol 2008;26:2767-2778.",
+          "doi_pmid": "18509186",
+          "url": "https://ascopubs.org/doi/10.1200/JCO.2007.15.0177",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "ELITEK (rasburicase) US Prescribing Information, Sanofi, rev. 09/2017 — indicated for initial management of plasma uric acid in adult and pediatric leukemia/lymphoma/solid tumor patients receiving tumor-lysing therapy.",
+          "doi_pmid": "20713865",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/103946s5167lbl.pdf",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

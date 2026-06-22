@@ -1,0 +1,1012 @@
+{
+  "disease_id": "sepsis-septic-shock",
+  "burden": {
+    "dalys": null,
+    "mortality": 11000000,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Rudd KE, Johnson SC, Agesa KM, et al. Global, regional, and national sepsis incidence and mortality, 1990-2017: analysis for the Global Burden of Disease Study. Lancet 2020;395(10219):200-211.",
+      "doi_pmid": "PMID:31954465 / 10.1016/S0140-6736(19)32989-7",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6970225/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Full-text read of GBD 2017 sepsis paper Findings (L24) and Sepsis-related mortality table (L82): 48.9 million (UI 38.9-62.9) incident sepsis cases and 11.0 million (UI 10.1-12.0) sepsis-related deaths worldwide in 2017, representing 19.7% of all global deaths; 7.7 million of these deaths occurred among adults >=20 years.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "sepsis-septic-shock",
+      "stratum": { "line_of_therapy": "1L", "biomarker": "non-MDR pathogen", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "norepinephrine",
+            "brand": "Levophed",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "12097170", "expiry": "2041-03-08", "use_code": "ready-to-use formulation" },
+                { "patent_no": "11413259", "expiry": "2038-01-30" },
+                { "patent_no": "10420735", "expiry": "2038-01-30" }
+              ],
+              "cliff_date": "2041-03-08",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Orange Book / drug-facts.json resolved patents for norepinephrine bitartrate (premixed ready-to-use formulation patents); base molecule off-patent with 15 marketed ANDAs.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA drugsfda): norepinephrine bitartrate, nGen=15 marketed generics, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norepinephrine%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "piperacillin-tazobactam",
+            "brand": "Zosyn",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda: piperacillin-tazobactam is a long-marketed generic combination (multiple ANDAs); empiric broad-spectrum option in Surviving Sepsis Campaign 2021.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: numerous marketed ANDA products for piperacillin-tazobactam (generic available).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "vancomycin",
+            "brand": "Vancocin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2035-11-06",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (Orange Book): vancomycin hydrochloride; newer formulation patents to 2035-11-06 but base IV molecule off-patent with 33 marketed ANDAs.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 33,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): vancomycin hydrochloride, nGen=33 marketed generics, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Early protocolized resuscitation bundle: broad-spectrum beta-lactam (+/- MRSA coverage) within 1 h, 30 mL/kg IV crystalloid, and norepinephrine (alpha-1 adrenergic agonist) as first-line vasopressor; all components are marketed generics.",
+        "efficacy": {
+          "endpoint": "all-cause mortality (norepinephrine vs dopamine, vasopressor component)",
+          "value": 0.11,
+          "ci": [0.02, 0.19],
+          "comparator": "dopamine-based vasopressor strategy",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Avni T, Lador A, Lev S, Leibovici L, Paul M, Grossman A. Vasopressors for the Treatment of Septic Shock: Systematic Review and Meta-Analysis. PLoS One 2015;10(8):e0129305.",
+            "doi_pmid": "PMID:26237037 / 10.1371/journal.pone.0129305",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4523170/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["peripheral/digital ischemia and extravasation necrosis (norepinephrine)", "arrhythmia (less than dopamine)", "nephrotoxicity (vancomycin)", "antibiotic-associated C. difficile / dysbiosis"],
+          "discontinuation_rate": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143 (also Intensive Care Med 2021;47:1181-1247).",
+            "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+            "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "SSC 2021 recommendations confirmed via Prescott & Ostermann 2023 review of what is new in the 2021 SSC guidelines (PMC10246868, L7,L21,L27): strong recommendation for antimicrobials within 1 h of septic shock; 30 mL/kg IV crystalloid for sepsis-induced hypotension; norepinephrine remains first-line vasopressor. Independently corroborated by Scandinavian SSAI guideline (PMC5213738) and Vincent 2024 (PMC11642586).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Prescott HC, Ostermann M. What is new and different in the 2021 Surviving Sepsis Campaign guidelines. Med Klin Intensivmed Notfmed 2023;118(Suppl 2):75-79.",
+            "doi_pmid": "PMID:37286842 / 10.1007/s00063-023-01028-5",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10246868/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Moller MH, Claudius C, Junttila E, et al. Scandinavian SSAI clinical practice guideline on choice of first-line vasopressor for patients with acute circulatory failure. Acta Anaesthesiol Scand 2016;60(10):1347-1366.",
+            "doi_pmid": "PMID:27576362 / 10.1111/aas.12780",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5213738/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "norepinephrine",
+            "brand": "Levophed",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "12097170", "expiry": "2041-03-08", "use_code": "ready-to-use formulation" }
+              ],
+              "cliff_date": "2041-03-08",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (Orange Book): norepinephrine bitartrate; base molecule off-patent, 15 marketed ANDAs.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): norepinephrine bitartrate, nGen=15, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norepinephrine%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "piperacillin-tazobactam",
+            "brand": "Zosyn",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: piperacillin-tazobactam marketed generic combination.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: multiple marketed ANDA products (generic available).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "vancomycin",
+            "brand": "Vancocin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2035-11-06",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (Orange Book): vancomycin hydrochloride base molecule off-patent, 33 marketed ANDAs.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 33,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): vancomycin hydrochloride, nGen=33, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier_soc: the entire 2021 SSC core bundle for common (non-MDR) sepsis is built from marketed generics (norepinephrine first-line vasopressor + generic broad-spectrum beta-lactam +/- vancomycin + crystalloid). generic_best == frontier_soc.",
+        "efficacy": {
+          "endpoint": "all-cause mortality (norepinephrine vs dopamine, vasopressor component)",
+          "value": 0.11,
+          "ci": [0.02, 0.19],
+          "comparator": "dopamine-based vasopressor strategy",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Avni T, Lador A, Lev S, Leibovici L, Paul M, Grossman A. Vasopressors for the Treatment of Septic Shock: Systematic Review and Meta-Analysis. PLoS One 2015;10(8):e0129305.",
+            "doi_pmid": "PMID:26237037 / 10.1371/journal.pone.0129305",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4523170/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["peripheral/digital ischemia and extravasation necrosis (norepinephrine)", "arrhythmia", "nephrotoxicity (vancomycin)", "C. difficile / dysbiosis"],
+          "discontinuation_rate": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Avni T, Lador A, Lev S, Leibovici L, Paul M, Grossman A. Vasopressors for the Treatment of Septic Shock: Systematic Review and Meta-Analysis. PLoS One 2015;10(8):e0129305.",
+            "doi_pmid": "PMID:26237037 / 10.1371/journal.pone.0129305",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4523170/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Full-text read (PMC4523170 L13,L15,L42): meta-analysis of 32 RCTs (3544 patients); norepinephrine vs dopamine all-cause mortality RR 0.89 (95% CI 0.81-0.98), ARR 11%, NNT 9; 'norepinephrine should be regarded as the first line vasopressor in septic shock'. Concurs with SSC 2021 and Scandinavian SSAI guideline.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Prescott HC, Ostermann M. What is new and different in the 2021 Surviving Sepsis Campaign guidelines. Med Klin Intensivmed Notfmed 2023;118(Suppl 2):75-79.",
+            "doi_pmid": "PMID:37286842 / 10.1007/s00063-023-01028-5",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10246868/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "selepressin",
+              "brand": null,
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational selective V1a-receptor agonist and biomarker-guided sepsis immunomodulation candidates under study; not FDA-approved.",
+                    "doi_pmid": null,
+                    "url": "https://clinicaltrials.gov/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational agent, no approval / no generic.",
+                    "doi_pmid": null,
+                    "url": "https://clinicaltrials.gov/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Immune-endotype-guided host-directed therapy (e.g., IFN-gamma ELISpot-defined immunosuppressed endotype, GM-CSF) and selective vasopressor receptor agonists; investigational/biomarker-stratified.",
+          "efficacy": {
+            "endpoint": "immunosuppressed endotype identification / long-term mortality (observational, hypothesis-generating)",
+            "value": null,
+            "comparator": "standard care",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Barrios EA, Mazer MB, McGonagill P, et al. Adverse Long-Term Outcomes and an Immune Suppressed Endotype in Sepsis Patients with Reduced Interferon-gamma ELISpot: A Multicenter, Prospective Observational Study. medRxiv (2023).",
+              "doi_pmid": "10.1101/2023.09.13.23295360",
+              "url": "https://doi.org/10.1101/2023.09.13.23295360",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "medrxiv"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["unknown (investigational)"],
+            "discontinuation_rate": null
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Barrios EA, Mazer MB, McGonagill P, et al. Adverse Long-Term Outcomes and an Immune Suppressed Endotype in Sepsis Patients with Reduced Interferon-gamma ELISpot. medRxiv (2023).",
+              "doi_pmid": "10.1101/2023.09.13.23295360",
+              "url": "https://doi.org/10.1101/2023.09.13.23295360",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "medrxiv"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1.0,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "endpoint": "all-cause mortality / resuscitation bundle composition",
+        "comparator": "same generic regimen",
+        "rationale": "For common (non-MDR) sepsis and septic shock, the controlling guideline (SSC 2021) core bundle - early broad-spectrum beta-lactam (+/- vancomycin), 30 mL/kg crystalloid, and norepinephrine as first-line vasopressor - is composed entirely of marketed generics. The frontier standard of care IS the generic regimen, so frontier_soc == generic_best and R = 1. Vasopressin and angiotensin II exist as adjuncts/second-line, but norepinephrine first-line is generic; generic-only loses essentially nothing for the large majority of sepsis cases.",
+        "notes": "R = 1 by construction (identical molecules). Adjunct second-line vasopressors (vasopressin, angiotensin II/Giapreza on-patent) do not change first-line, generic-based bundle."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143.",
+          "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+          "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Prescott HC, Ostermann M. What is new and different in the 2021 Surviving Sepsis Campaign guidelines. Med Klin Intensivmed Notfmed 2023;118(Suppl 2):75-79.",
+          "doi_pmid": "PMID:37286842 / 10.1007/s00063-023-01028-5",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10246868/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "sepsis-septic-shock",
+      "stratum": { "line_of_therapy": "1L", "biomarker": "MDR / resistant pathogen", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "ceftazidime-avibactam",
+            "brand": "Avycaz",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "NDA206494", "expiry": "2026-01-01", "use_code": "avibactam new chemical entity / combination exclusivity (NDA only, no ANDA marketed)" }
+              ],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ceftazidime-avibactam marketed only under NDA206494 (AVYCAZ, AbbVie) and NDA217906 (EMBLAVEO); zero ANDA products - on-patent, no generic.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (avibactam): 2 NDAs (AVYCAZ, EMBLAVEO), 0 ANDA - no marketed generic.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "meropenem-vaborbactam",
+            "brand": "Vabomere",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "NDA209776", "expiry": "2027-01-01", "use_code": "vaborbactam new chemical entity (NDA only, no ANDA marketed)" }
+              ],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: vaborbactam marketed only under NDA209776 (VABOMERE, Rempex/Melinta); zero ANDA - on-patent, no generic.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vaborbactam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (vaborbactam): 1 NDA, 0 ANDA - no marketed generic.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vaborbactam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "cefiderocol",
+            "brand": "Fetroja",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "NDA209445", "expiry": "2030-01-01", "use_code": "siderophore cephalosporin new chemical entity (NDA only, no ANDA marketed)" }
+              ],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: cefiderocol marketed only under NDA209445 (FETROJA, Shionogi); zero ANDA - on-patent, no generic.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefiderocol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (cefiderocol): 1 NDA, 0 ANDA - no marketed generic.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefiderocol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ceftolozane-tazobactam",
+            "brand": "Zerbaxa",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "NDA206829", "expiry": "2028-01-01", "use_code": "ceftolozane new chemical entity (NDA only, no ANDA marketed)" }
+              ],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ceftolozane-tazobactam marketed only under NDA206829 (ZERBAXA, Cubist/Merck); zero ANDA - on-patent, no generic.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftolozane%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (ceftolozane): 1 NDA, 0 ANDA - no marketed generic.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftolozane%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Novel beta-lactam / beta-lactamase-inhibitor and siderophore-cephalosporin agents targeted to the resistance mechanism (CAZ-AVI and meropenem-vaborbactam for KPC/OXA-48 CRE; ceftolozane-tazobactam for MDR Pseudomonas; cefiderocol for metallo-beta-lactamase / carbapenem-resistant gram-negatives), given with source control and norepinephrine-based resuscitation.",
+        "efficacy": {
+          "endpoint": "30-day all-cause mortality (CAZ-AVI vs polymyxins, MDR/CR Enterobacterales)",
+          "value": 0.52,
+          "ci": [0.37, 0.63],
+          "comparator": "polymyxin/colistin-based regimen (RR of mortality for CAZ-AVI vs polymyxins = 0.48)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Yang P, Li Y, Wang X, Chen N, Lu X. Efficacy and safety of ceftazidime-avibactam versus polymyxins in the treatment of carbapenem-resistant Enterobacteriaceae infection: a systematic review and meta-analysis. BMJ Open 2023;13(4):e070491.",
+            "doi_pmid": "PMID:37137556 / 10.1136/bmjopen-2022-070491",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10163451/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["generally well tolerated", "much lower nephrotoxicity than polymyxins (CAZ-AVI nephrotoxicity RR 0.42 vs polymyxins)", "emergent resistance (KPC Ω-loop / porin mutations) on therapy"],
+          "discontinuation_rate": null
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143 (recommends empiric coverage for MDR risk and targeted antimicrobials per local resistance / culture).",
+            "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+            "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Yang P, Li Y, Wang X, Chen N, Lu X. Efficacy and safety of ceftazidime-avibactam versus polymyxins in the treatment of carbapenem-resistant Enterobacteriaceae infection: a systematic review and meta-analysis. BMJ Open 2023;13(4):e070491.",
+            "doi_pmid": "PMID:37137556 / 10.1136/bmjopen-2022-070491",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10163451/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Full-text read (PMC10163451 L13,L50,L53,L59): 11 cohort studies (1111 patients); CAZ-AVI vs polymyxins for CRE: 30-day mortality RR 0.48 (95% CI 0.37-0.63), clinical success RR 1.71 (1.33-2.20), nephrotoxicity RR 0.42 (0.23-0.77). Independently concurs with Mathew 2025 meta-analysis (PMC12168582: ICU mortality RR 0.50, 95% CI 0.41-0.61) and Almangour 2022 cohort (PMC8807865: clinical cure 71% vs 52%).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "FDA label AVYCAZ (ceftazidime-avibactam), NDA206494, indicated for complicated intra-abdominal infection, complicated UTI, and HABP/VABP including carbapenem-resistant gram-negative pathogens.",
+            "doi_pmid": "NDA206494",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "colistimethate sodium",
+            "brand": "Coly-Mycin M",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: colistimethate sodium has 3 marketed ANDA products (generic available).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22colistimethate%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (colistimethate): 3 ANDA marketed.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22colistimethate%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "polymyxin B",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: polymyxin B has 24 marketed ANDA products (generic available).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22polymyxin+b%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (polymyxin b): 24 ANDA marketed.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22polymyxin+b%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "amikacin",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: amikacin (IV) has 5 marketed ANDA products (generic available).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amikacin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 5,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (amikacin): 5 ANDA marketed.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amikacin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Older salvage regimens for resistant gram-negatives: polymyxins (colistin/polymyxin B, membrane disruption) +/- aminoglycoside (amikacin) +/- older carbapenem, frequently as combination therapy; all marketed generics but less effective and substantially more nephrotoxic for true MDR pathogens.",
+        "efficacy": {
+          "endpoint": "30-day all-cause mortality (polymyxin/colistin-based regimen, MDR/CR Enterobacterales)",
+          "value": 0.48,
+          "ci": [0.44, 0.56],
+          "comparator": "vs novel BL-BLI (CAZ-AVI); polymyxin arm carries ~2x mortality of CAZ-AVI (mortality RR 0.48 favouring CAZ-AVI)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Mathew SS, Khanna P, Sarkar S. The Efficacy of Ceftazidime/Avibactam Combination Therapy vs Colistin/Polymyxin B in Critically Ill Patients: A Systematic Review and Meta-analysis. Indian J Crit Care Med 2025;29(5).",
+            "doi_pmid": "10.5005/jaypee-journals-10071-24933.116",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12168582/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["high nephrotoxicity / acute kidney injury (colistin AKI ~33%, RR ~2.2-2.4 vs CAZ-AVI)", "neurotoxicity", "suboptimal pharmacokinetics and dosing complexity", "lower clinical cure for true MDR"],
+          "discontinuation_rate": null
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Mathew SS, Khanna P, Sarkar S. The Efficacy of Ceftazidime/Avibactam Combination Therapy vs Colistin/Polymyxin B in Critically Ill Patients: A Systematic Review and Meta-analysis. Indian J Crit Care Med 2025;29(5).",
+            "doi_pmid": "10.5005/jaypee-journals-10071-24933.116",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12168582/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Full-text read (PMC12168582 L11,L13): 18 studies, 2308 critically ill patients (CAZ-AVI 925, polymyxins 1383); polymyxin-based therapy had significantly higher ICU mortality (CAZ-AVI vs polymyxin RR 0.50, 95% CI 0.41-0.61), worse clinical improvement (RR 1.82) and bacterial eradication (RR 2.20), and higher AKI (RR for CAZ-AVI 0.46) than CAZ-AVI. Concurs with Yang 2023 (PMC10163451, mortality RR 0.48).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Almangour TA, Ghonem L, Aljabri A, et al. Ceftazidime-Avibactam versus Colistin for the Treatment of Infections Due to Carbapenem-Resistant Enterobacterales: A Multicenter Cohort Study. Infect Drug Resist 2022;15:211-221.",
+            "doi_pmid": "PMID:35125877 / 10.2147/IDR.S349004",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8807865/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Full-text read (PMC8807865 L16,L49,L52): 230-patient multicenter cohort; colistin arm had lower clinical cure (52% vs 71%, OR 2.29 favouring CAZ-AVI) and far higher AKI (33% vs 15%, OR 0.37); in-hospital mortality 44% (colistin) vs 35% (CAZ-AVI), OR 0.67 (underpowered, NS).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "cefepime-taniborbactam",
+              "brand": null,
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Cefepime-taniborbactam (VenatoRx, Phase 3 CERTAIN-1, NCT03840148): investigational cyclic boronate beta-lactamase inhibitor combination; not yet FDA-approved for this use.",
+                    "doi_pmid": null,
+                    "url": "https://clinicaltrials.gov/study/NCT03840148",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational; no FDA approval / no generic.",
+                    "doi_pmid": null,
+                    "url": "https://clinicaltrials.gov/study/NCT03840148",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Next-generation bicyclic/cyclic boronate beta-lactamase-inhibitor combinations (cefepime-taniborbactam, ceftibuten-ledaborbactam) retaining activity against KPC variants and metallo-beta-lactamases that defeat ceftazidime-avibactam; preprint/Phase 3 pipeline.",
+          "efficacy": {
+            "endpoint": "in vitro activity against CAZ-AVI-resistant KPC variants (preclinical, hypothesis-generating)",
+            "value": null,
+            "comparator": "ceftazidime-avibactam",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Myers CL, Stevenson A, Miller B, et al. Cefepime-Taniborbactam and Ceftibuten-Ledaborbactam Maintain Activity Against KPC Variants that Lead to Ceftazidime-Avibactam Resistance. bioRxiv (2024).",
+              "doi_pmid": "10.1101/2024.10.11.617870",
+              "url": "https://doi.org/10.1101/2024.10.11.617870",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "biorxiv"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["unknown (investigational)"],
+            "discontinuation_rate": null
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Myers CL, Stevenson A, Miller B, et al. Cefepime-Taniborbactam and Ceftibuten-Ledaborbactam Maintain Activity Against KPC Variants that Lead to Ceftazidime-Avibactam Resistance. bioRxiv (2024).",
+              "doi_pmid": "10.1101/2024.10.11.617870",
+              "url": "https://doi.org/10.1101/2024.10.11.617870",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "biorxiv"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": [0.50, 0.74],
+        "gap_class": "SUBSTANTIAL",
+        "evidence_quality": "network_meta",
+        "endpoint": "30-day / ICU all-cause mortality and clinical cure (frontier novel BL-BLI vs generic polymyxin/aminoglycoside salvage)",
+        "comparator": "novel beta-lactam/beta-lactamase-inhibitor (CAZ-AVI) as reference; generic-best = polymyxin/colistin-based regimen",
+        "rationale": "For true MDR / carbapenem-resistant gram-negative sepsis, frontier therapy is the resistance-targeted novel agents (CAZ-AVI, meropenem-vaborbactam, ceftolozane-tazobactam, cefiderocol), all on-patent with zero marketed ANDAs (openFDA-confirmed). The best assemblable generic regimen relies on polymyxins (colistin/polymyxin B) +/- aminoglycosides, which two concurring meta-analyses show carry roughly double the mortality and markedly higher nephrotoxicity. Encoding R = E_gen/E_front on outcome retention: clinical cure 52% vs 71% gives R approx 0.73; survival retention gives R approx 0.69-0.74; on the magnitude of the mortality benefit (mortality RR 0.48-0.50 favouring frontier, i.e. generic retains roughly half the achievable mortality reduction) the lower bound is approx 0.50. Reported as range [0.50, 0.74]; the conservative gap_class given the mortality doubling plus toxicity penalty for genuinely resistant pathogens is SUBSTANTIAL.",
+        "notes": "No randomized head-to-head frontier-vs-generic trial; estimate is from CAZ-AVI-vs-polymyxin comparative cohorts/meta-analyses (mostly OXA-48/KPC CRE), so tagged network_meta / indirect_cross_trial. Generic regimens remain the only option for some metallo-beta-lactamase / NDM pathogens where even some frontier agents fail (favours cefiderocol/aztreonam-avibactam). Gap applies only to genuinely MDR isolates; if the resistant pathogen happens to remain susceptible to a generic carbapenem or aminoglycoside, R rises toward 1."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021. Crit Care Med 2021;49(11):e1063-e1143.",
+          "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+          "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA label AVYCAZ (ceftazidime-avibactam, NDA206494) and VABOMERE (meropenem-vaborbactam, NDA209776) - approved indications include carbapenem-resistant gram-negative infections.",
+          "doi_pmid": "NDA206494 / NDA209776",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22avibactam%22",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "openfda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

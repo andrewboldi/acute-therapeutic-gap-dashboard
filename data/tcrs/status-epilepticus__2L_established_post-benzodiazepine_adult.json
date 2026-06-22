@@ -1,0 +1,584 @@
+{
+  "disease_id": "status-epilepticus",
+  "stratum": {
+    "line_of_therapy": "2L (established, post-benzodiazepine)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "levetiracetam",
+        "brand": "Keppra",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "9339489",
+              "expiry": "2034-03-14"
+            },
+            {
+              "patent_no": "9669009",
+              "expiry": "2034-03-14"
+            },
+            {
+              "patent_no": "11160786",
+              "expiry": "2034-03-14"
+            }
+          ],
+          "cliff_date": "2034-03-14",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent and exclusivity data for levetiracetam (resolved in data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 53,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages marketed-generic count for levetiracetam (nGen=53, not in shortage), resolved in data/drug-facts.json.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levetiracetam%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "fosphenytoin sodium",
+        "brand": "Cerebyx",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "9493582",
+              "expiry": "2033-02-27"
+            },
+            {
+              "patent_no": "8410077",
+              "expiry": "2029-03-13"
+            },
+            {
+              "patent_no": "9200088",
+              "expiry": "2029-03-13"
+            }
+          ],
+          "cliff_date": "2033-02-27",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent and exclusivity data for fosphenytoin sodium (resolved in data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages marketed-generic count for fosphenytoin sodium (nGen=4, not in shortage), resolved in data/drug-facts.json.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fosphenytoin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "valproate sodium",
+        "brand": "Depacon",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: no unexpired patent/exclusivity blockers resolved for valproate sodium injection (t_cliff UNVERIFIABLE in data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages for valproate sodium (nGen=3 marketed generics; currently in shortage), resolved in data/drug-facts.json. Shortage is independent of marketed-generic existence.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22valproate%20sodium%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Second-line IV anti-seizure medications (SV2A modulator [levetiracetam] / sodium-channel blocker [fosphenytoin] / multi-mechanism incl. GABAergic [valproate]); any one given as a single agent after benzodiazepine failure",
+    "efficacy": {
+      "endpoint": "Cessation of status epilepticus with improved consciousness at 60 min, without additional ASM (adults 18-65y)",
+      "value": [
+        0.44,
+        0.46
+      ],
+      "comparator": "head-to-head among the three agents (no placebo; benzodiazepine-refractory baseline)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Chamberlain JM, Kapur J, Shinnar S, et al. Efficacy of levetiracetam, fosphenytoin, and valproate for established status epilepticus by age group (ESETT): a double-blind, responsive-adaptive, randomised controlled trial. Lancet. 2020;395(10231):1217-1224.",
+        "doi_pmid": "32203691",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7653661/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Adult subgroup (18-65y) efficacy from ESETT age-group analysis (Lancet 2020), reproduced verbatim in the Bermeo-Ovalle commentary (Epilepsy Curr 2020, PMC7653661 L9): levetiracetam 44% (CrI 33-55), fosphenytoin 46% (34-59), valproate 46% (34-58); 'No differences were detected in efficacy or primary safety outcome by drug within each age-group.' Concurs with ESETT primary (Kapur NEJM 2019).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "fosphenytoin: hypotension, cardiac arrhythmia, more endotracheal intubation (esp. children)",
+        "valproate: hepatotoxicity, hyperammonemia, thrombocytopenia, pancreatitis; teratogenic (avoid in pregnancy/childbearing potential)",
+        "levetiracetam: behavioral changes/irritability, sedation; accumulates in renal impairment",
+        "all: ~25% of established-SE patients require intubation for respiratory compromise"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Glauser T, Shinnar S, Gloss D, et al. Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults: Report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr. 2016;16(1):48-61.",
+        "doi_pmid": "10.5698/1535-7597-16.1.48",
+        "url": "https://doi.org/10.5698/1535-7597-16.1.48",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "AES 2016 guideline establishes IV fosphenytoin, valproic acid, and levetiracetam as the second-therapy (established-SE) options with no single agent shown superior; corroborated by Neurocritical Care Society guidance. Falco-Walter & Bleck (PMC4882478 L16, [OK]) state NCS and AES guidelines 'are ambivalent as to the best agent for ESE' and that valproic acid, levetiracetam, phenobarbital, or fosphenytoin should all be considered second-line.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Kapur J, Elm J, Chamberlain JM, et al. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus. N Engl J Med. 2019;381(22):2103-2113.",
+        "doi_pmid": "10.1056/NEJMoa1905795",
+        "url": "https://doi.org/10.1056/NEJMoa1905795",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ESETT primary publication (NCT01960075): in benzodiazepine-refractory established SE the primary outcome (cessation of SE + improved consciousness at 60 min, no added ASM) occurred in 47% levetiracetam (CrI 39-55), 45% fosphenytoin (36-54), 46% valproate (38-55); posterior probability most-effective 0.41/0.24/0.35; trial stopped for futility of finding any drug superior/inferior; similar adverse-event rates. Read verbatim. Concurs with ESETT age-group Lancet 2020.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "levetiracetam",
+        "brand": "Keppra",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "9339489",
+              "expiry": "2034-03-14"
+            },
+            {
+              "patent_no": "9669009",
+              "expiry": "2034-03-14"
+            },
+            {
+              "patent_no": "11160786",
+              "expiry": "2034-03-14"
+            }
+          ],
+          "cliff_date": "2034-03-14",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent data for levetiracetam (resolved in data/drug-facts.json). Branded innovator patents do not block the 53 already-marketed ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 53,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages: levetiracetam has 53 marketed generics and is not in shortage (data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levetiracetam%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "fosphenytoin sodium",
+        "brand": "Cerebyx",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "9493582",
+              "expiry": "2033-02-27"
+            },
+            {
+              "patent_no": "8410077",
+              "expiry": "2029-03-13"
+            }
+          ],
+          "cliff_date": "2033-02-27",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent data for fosphenytoin sodium (resolved in data/drug-facts.json). Does not block the 4 already-marketed ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages: fosphenytoin sodium has 4 marketed generics and is not in shortage (data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fosphenytoin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "valproate sodium",
+        "brand": "Depacon",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: no unexpired blockers resolved for valproate sodium injection (t_cliff UNVERIFIABLE in data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages: valproate sodium has 3 marketed generics (generic exists) but is currently in shortage (data/drug-facts.json). Shortage is handled by the dashboard's exclude-shortaged toggle, not by erasing the generic.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22valproate%20sodium%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: the standard second-line IV ASMs (levetiracetam / fosphenytoin / valproate) are themselves all generic. The frontier here is NOT a newer expensive drug; the generics ARE the guideline standard of care.",
+    "efficacy": {
+      "endpoint": "Cessation of status epilepticus with improved consciousness at 60 min, without additional ASM (adults 18-65y)",
+      "value": [
+        0.44,
+        0.46
+      ],
+      "comparator": "head-to-head among the three agents (same ESETT comparison as frontier)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Chamberlain JM, Kapur J, Shinnar S, et al. Efficacy of levetiracetam, fosphenytoin, and valproate for established status epilepticus by age group (ESETT): a double-blind, responsive-adaptive, randomised controlled trial. Lancet. 2020;395(10231):1217-1224.",
+        "doi_pmid": "32203691",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7653661/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "Identical safety profile to frontier (same molecules): fosphenytoin hypotension/arrhythmia/intubation; valproate hepatotoxicity/teratogenicity; levetiracetam behavioral/renal",
+        "all: ~25% of established-SE patients require intubation"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Kapur J, Elm J, Chamberlain JM, et al. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus. N Engl J Med. 2019;381(22):2103-2113.",
+        "doi_pmid": "10.1056/NEJMoa1905795",
+        "url": "https://doi.org/10.1056/NEJMoa1905795",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Because all three ESETT agents are generic-available, generic_best is molecule-identical to frontier_soc. ESETT (NEJM 2019) shows ~45-47% cessation+improved-consciousness at 60 min for each, equivalent. Cross-verified by Jin et al. meta-analysis (Front Neurol 2025, PMC12158685, [OK]): levetiracetam vs phenytoin/fosphenytoin OR 1.19 (95% CI 0.78-1.79) for seizure cessation, no significant difference. R=1.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Jin L, Jin Z, Wang Z. Levetiracetam versus phenytoin/fosphenytoin for second-line treatment of convulsive status epilepticus: an up-to-date meta-analysis and systematic review of randomized controlled trials. Front Neurol. 2025;16:1580329.",
+        "doi_pmid": "10.3389/fneur.2025.1580329",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12158685/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Meta-analysis of RCTs: no significant difference in seizure cessation between levetiracetam and phenytoin/fosphenytoin (OR 1.19, 95% CI 0.78-1.79); levetiracetam associated with fewer seizure recurrences (OR 0.58) and fewer adverse events (OR 0.59). Read verbatim (L36-L41). Independently corroborates ESETT equivalence.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "ganaxolone",
+          "brand": "Ztalmy",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Marinus Pharmaceuticals. Phase 3 RAISE trial of IV ganaxolone in status epilepticus (NCT04391569).",
+                "url": "https://clinicaltrials.gov/study/NCT04391569",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Investigational neurosteroid (GABA-A positive allosteric modulator); not approved for status epilepticus, no marketed generic.",
+                "url": "https://clinicaltrials.gov/study/NCT04391569",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Neurosteroid GABA-A positive allosteric modulator (adjunctive, investigational) for refractory status epilepticus — NOT standard of care",
+      "efficacy": {
+        "endpoint": "Seizure cessation as adjunct in refractory SE (Phase 3, investigational)",
+        "value": 0,
+        "comparator": "placebo (added to standard care)"
+      },
+      "safety": {
+        "key_toxicities": [
+          "sedation",
+          "respiratory depression at higher doses"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Marinus Pharmaceuticals. A double-blind, randomized, placebo-controlled study to evaluate the efficacy and safety of intravenous ganaxolone in status epilepticus (RAISE; NCT04391569).",
+          "url": "https://clinicaltrials.gov/study/NCT04391569",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "clinicaltrials"
+        }
+      ]
+    },
+    {
+      "drugs": [
+        {
+          "inn": "ketamine",
+          "brand": "Ketalar",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Coles L, Rosenthal ES, Bleck TP, et al. Why ketamine. Epilepsy Behav. 2023;141:109066. (rationale for ketamine as early adjunct in SE)",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11840345/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": true,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Ketamine (NMDA-receptor antagonist) is generic but its use as a second-line adjunct in established/refractory SE is investigational and not guideline-endorsed for this 2L stratum.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11840345/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "NMDA-receptor antagonist; investigational early-adjunct strategy for benzodiazepine-refractory / refractory SE (targets receptor trafficking; does not generally require intubation) — NOT standard of care",
+      "efficacy": {
+        "endpoint": "Adjunctive seizure termination in refractory SE (hypothesis-generating; no completed phase-3 SoC trial)",
+        "value": 0,
+        "comparator": "standard second-line therapy"
+      },
+      "safety": {
+        "key_toxicities": [
+          "hypertension/tachycardia",
+          "emergence reactions",
+          "increased secretions"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Kapur J. Strategies to innovate emergency care of status epilepticus. Neurotherapeutics. 2024;21:e00514. (reviews ketamine, lacosamide, and brivaracetam as emerging adjuncts; ketamine 'brings hope of early termination' but is not yet SoC)",
+          "doi_pmid": "10.1016/j.neurot.2024.e00514",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11840345/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Cessation of status epilepticus with improved consciousness at 60 min (ESETT, adults 18-65y)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Glauser T, Shinnar S, Gloss D, et al. Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults: Report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr. 2016;16(1):48-61.",
+      "doi_pmid": "10.5698/1535-7597-16.1.48",
+      "url": "https://doi.org/10.5698/1535-7597-16.1.48",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "AES 2016 guideline (with Neurocritical Care Society guidance) names IV fosphenytoin, valproic acid, and levetiracetam as established-SE (second-therapy) options with no single agent proven superior; corroborated by Falco-Walter & Bleck review (PMC4882478, [OK]).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Falco-Walter JJ, Bleck T. Treatment of Established Status Epilepticus. J Clin Med. 2016;5(5):49.",
+      "doi_pmid": "PMC4882478",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4882478/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Confirms NCS and AES guidelines are 'ambivalent as to the best agent for ESE' and that valproic acid, levetiracetam, phenobarbital, or fosphenytoin should all be considered second-line after a benzodiazepine. Read verbatim (L16). [OK] on commit.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

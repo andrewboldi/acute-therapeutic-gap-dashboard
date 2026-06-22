@@ -1,0 +1,515 @@
+{
+  "disease_id": "anaphylaxis",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "epinephrine",
+        "brand": "EpiPen (and other epinephrine 1 mg/mL injection / autoinjectors)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8367734",
+              "expiry": "2026-01-26"
+            },
+            {
+              "patent_no": "11590286",
+              "expiry": "2026-12-12"
+            },
+            {
+              "patent_no": "8206360",
+              "expiry": "2027-02-27"
+            },
+            {
+              "patent_no": "7947017",
+              "expiry": "2028-03-12"
+            },
+            {
+              "patent_no": "8231573",
+              "expiry": "2028-11-25"
+            },
+            {
+              "patent_no": "8226610",
+              "expiry": "2029-04-10"
+            },
+            {
+              "patent_no": "8021344",
+              "expiry": "2029-11-02"
+            },
+            {
+              "patent_no": "9119876",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "9295657",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "10130592",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "12280024",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "11141540",
+              "expiry": "2036-10-20"
+            },
+            {
+              "patent_no": "10688244",
+              "expiry": "2037-12-21"
+            },
+            {
+              "patent_no": "10842938",
+              "expiry": "2037-12-21"
+            },
+            {
+              "patent_no": "11771830",
+              "expiry": "2037-12-21"
+            },
+            {
+              "patent_no": "11173209",
+              "expiry": "2038-02-06"
+            },
+            {
+              "patent_no": "10576156",
+              "expiry": "2038-02-06"
+            },
+            {
+              "patent_no": "11918655",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11744895",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11717571",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11191838",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "10682414",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "12324838",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11083698",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "10653646",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "11207280",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "12133837",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Generic-availability and patent cliff resolved in data/drug-facts.json from FDA Orange Book + openFDA (epinephrine: tCliff 2045-01-17, nGen=27, shortage=true). Orange Book patents listed are device/formulation patents on branded epinephrine autoinjectors; the epinephrine molecule itself is unpatented and off-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27 marketed generics, shortage=true), resolved from openFDA drugsfda marketed-ANDA count and the FDA drug shortages database. Generic availability is independent of the active shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-generic count (27 ANDAs) and active shortage status both taken from FDA-resolved drug-facts.json (openFDA drugsfda + FDA shortages database); availability and shortage kept as separate fields per brief.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "non-selective adrenergic agonist (alpha-1 vasoconstriction reverses hypotension/mucosal edema; beta-1 inotropy/chronotropy; beta-2 bronchodilation and inhibition of mast-cell/basophil mediator release) given intramuscularly into the anterolateral thigh (vastus lateralis)",
+    "efficacy": {
+      "endpoint": "survival / reversal of life-threatening airway, breathing and circulatory compromise (vs no/delayed treatment)",
+      "value": 1,
+      "comparator": "no treatment / delayed epinephrine (no RCT; guideline- and registry-based standard of care)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization anaphylaxis guidance 2020. World Allergy Organ J 2020;13(10):100472. WAO states recommendations were developed in the absence of randomized controlled trials; intramuscular epinephrine continues to be the first-line treatment for anaphylaxis.",
+        "doi_pmid": "33204386",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607509/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Epinephrine-as-first-line cross-verified across two independent Tier-1 guidelines: WAO 2020 (PMC7607509 L20/L62, IM adrenaline first-line, anterolateral thigh) and the 2020 GRADE-based Clinical Practice Guideline for Emergency Management of Anaphylaxis (PMC8996305 L110: Strong recommendation, epinephrine first-line in GRADE II-IV). Both note absence of RCTs (efficacy is observational/guideline-based vs untreated). Concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "transient tachycardia, palpitations, pallor, tremor, anxiety (expected, self-limited at IM doses)",
+        "minor cardiotoxicity in ~5% of ED patients given IM epinephrine, mostly minor (Pauw 2024, PMC10771040)",
+        "serious arrhythmia / myocardial ischemia mainly with IV bolus or dosing error — IV route NOT recommended for initial treatment (WAO 2020 L63)",
+        "no absolute contraindication in anaphylaxis; benefit outweighs risk in all cases",
+        "SUPPLY CONSTRAINT: epinephrine is in active FDA shortage (drug-facts.json shortage=true) despite 27 marketed generics — dashboard 'exclude-shortaged' toggle applies; this is a supply issue, not an efficacy gap"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization anaphylaxis guidance 2020. World Allergy Organ J 2020;13(10):100472. 'Intramuscular epinephrine (adrenaline) continues to be the first-line treatment for anaphylaxis' (L20); inject into the vastus lateralis / antero-lateral thigh at 0.01 mg/kg, max 0.5 mg, repeat every 5-15 min (L62-L63); antihistamines and glucocorticoids are second/third-line (L66-L67).",
+        "doi_pmid": "33204386",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607509/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Li X, Ma Q, Yin J, et al. A Clinical Practice Guideline for the Emergency Management of Anaphylaxis (2020). Front Pharmacol 2022;13:845689. GRADE Strong recommendation: epinephrine is the first-line medicine in GRADE II to IV anaphylaxis, given intramuscularly; glucocorticoids and H1 antagonists weakly recommended only as second-line (L110, L1015).",
+        "doi_pmid": "35418863",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8996305/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "epinephrine",
+        "brand": "epinephrine injection 1 mg/mL (1:1000) and generic autoinjectors",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8367734",
+              "expiry": "2026-01-26"
+            },
+            {
+              "patent_no": "9295657",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier (epinephrine). Patent cliff (2045-01-17) reflects branded autoinjector device/formulation patents per data/drug-facts.json; generic injectable epinephrine and generic autoinjectors are already marketed (27 ANDAs).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). The first-line frontier regimen is itself entirely generic-available, so generic_best == frontier_soc (same molecule). Shortage is surfaced separately and handled by the dashboard's exclude-shortaged toggle.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "non-selective adrenergic agonist (identical to frontier) — intramuscular epinephrine into the anterolateral thigh; the first-line regimen is itself a generic small molecule, so there is no separate 'best generic' to assemble",
+    "efficacy": {
+      "endpoint": "survival / reversal of life-threatening airway, breathing and circulatory compromise (vs no/delayed treatment)",
+      "value": 1,
+      "comparator": "no treatment / delayed epinephrine (identical to frontier; same molecule, same route)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Generic IM epinephrine is the identical molecule and regimen as the frontier standard of care (WAO 2020, World Allergy Organ J 2020;13(10):100472). Efficacy retention is 1 by identity.",
+        "doi_pmid": "33204386",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607509/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic are the same molecule (IM epinephrine), so R=1 by identity; corroborated by both Tier-1 guidelines (PMC7607509, PMC8996305) naming IM epinephrine as the sole first-line therapy with no superior pharmacologic alternative.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (transient tachycardia, palpitations, tremor; IV route hazards if misused)",
+        "active FDA shortage applies equally (drug-facts.json shortage=true) — supply constraint, not an efficacy gap"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Cardona V, et al. WAO anaphylaxis guidance 2020. World Allergy Organ J 2020;13(10):100472 — IM epinephrine is the first-line treatment; no superior pharmacologic frontier exists, so the generic-available molecule IS the frontier.",
+        "doi_pmid": "33204386",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607509/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "data/drug-facts.json — epinephrine has 27 marketed generic ANDAs (generic_available true), confirming the first-line molecule is generic-available; in active shortage (handled separately).",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "epinephrine",
+          "brand": "neffy (epinephrine nasal spray, ARS Pharmaceuticals, NDA214697)",
+          "modality": "device_combo",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "neffy (epinephrine nasal spray) FDA prescribing information, NDA214697, ARS Pharmaceuticals. FDA-approved (initial approval August 2024) for emergency treatment of type I allergic reactions including anaphylaxis; 2 mg dose into one nostril; later expanded to patients >=15 kg. A needle-free DEVICE variant delivering the same molecule (epinephrine).",
+                "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214697",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "fda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "neffy is a branded 505(b)(2) product (NDA214697); no generic of the nasal-spray device exists. Listed in emerging as an FDA-approved frontier DEVICE/route variant of epinephrine, not a superior pharmacologic agent.",
+                "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214697",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "fda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "epinephrine delivered intranasally (same adrenergic agonist; needle-free device addressing autoinjector deterrents). FDA approval bridged on PK/PD comparability to IM epinephrine (efficacy trials in acute anaphylaxis deemed infeasible).",
+      "efficacy": {
+        "endpoint": "systemic epinephrine exposure (PK/PD bridge to IM injection); not survival/symptom-reversal RCT",
+        "value": 1,
+        "comparator": "intramuscular epinephrine autoinjector (PK/PD comparability)",
+        "trial_ref": {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "neffy FDA review (NDA214697): because clinical efficacy trials for anaphylaxis are infeasible, approval rested on PK/PD bridging showing systemic epinephrine exposure comparable to approved IM injection products.",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214697",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "nasal discomfort, throat irritation, headache, rhinorrhea",
+          "potentially altered absorption in patients with structural/anatomical nasal conditions (FDA Section 5.1)",
+          "EMA/CHMP initially raised major objections (not approvable as of that review) over nasal-absorption comparability in acute anaphylaxis — regulatory status differs by jurisdiction"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "neffy (epinephrine nasal spray) US Prescribing Information, NDA214697, ARS Pharmaceuticals — FDA-approved (Aug 2024) for emergency treatment of anaphylaxis; 2 mg into one nostril; PK/PD comparable to IM injection. An approved device/route variant of epinephrine, not a superior molecule.",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214697",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      ]
+    },
+    {
+      "drugs": [
+        {
+          "inn": "epinephrine",
+          "brand": "FMXIN002 (intranasal epinephrine dry-powder spray, Formulex Pharma; investigational)",
+          "modality": "device_combo",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "FMXIN002 is investigational (no FDA approval); evaluated in a phase-1 PK study (ClinicalTrials.gov NCT06205134). Listed for emerging context only.",
+                "url": "https://clinicaltrials.gov/study/NCT06205134",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": null,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Investigational intranasal epinephrine dry-powder device; not approved, no generic status.",
+                "url": "https://clinicaltrials.gov/study/NCT06205134",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "intranasal epinephrine dry-powder (same adrenergic agonist; needle-free first-in-class device); phase-1 PK/PD bridging only",
+      "efficacy": {
+        "endpoint": "epinephrine pharmacokinetics (proportion reaching 100 pg/mL threshold; AUC0-4min) vs IM autoinjector",
+        "value": 1,
+        "comparator": "intramuscular epinephrine autoinjector 0.3 mg (EpiPen)",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Lapidot T, Tal Y, Megiddo D, et al. First-in-class intranasal epinephrine spray for anaphylaxis: Dose finding clinical study. J Allergy Clin Immunol Glob 2025;4(3):100487. Open-label phase-1 PK crossover, 12 healthy adults (NCT06205134); FMXIN002 4.0 mg achieved faster/higher epinephrine absorption than 0.3 mg IM autoinjector with comparable PD and safety.",
+          "doi_pmid": "10.1016/j.jacig.2025.100487",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12151664/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "mild, self-resolved nasal/non-nasal symptoms in phase-1 (no serious adverse events)",
+          "small healthy-volunteer PK study only; no efficacy data in acute anaphylaxis"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Lapidot T, et al. First-in-class intranasal epinephrine spray for anaphylaxis: Dose finding clinical study. J Allergy Clin Immunol Glob 2025;4(3):100487 (phase-1, n=12, NCT06205134) — investigational only; emerging context.",
+          "doi_pmid": "10.1016/j.jacig.2025.100487",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12151664/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "survival / reversal of life-threatening airway, breathing and circulatory compromise — frontier and generic are the SAME molecule and regimen (IM epinephrine, anterolateral thigh)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Cardona V, Ansotegui IJ, Ebisawa M, et al. World Allergy Organization anaphylaxis guidance 2020. World Allergy Organ J 2020;13(10):100472 — intramuscular epinephrine is and remains the first-line (and only first-line) treatment for anaphylaxis; antihistamines/glucocorticoids are adjuncts only.",
+      "doi_pmid": "33204386",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607509/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Two independent Tier-1 guidelines concur that IM epinephrine is first-line and that no superior pharmacologic frontier exists: WAO 2020 (PMC7607509 L20/L62/L63) and the 2020 GRADE-based Emergency Management CPG (PMC8996305 L110, Strong recommendation). Both explicitly note the absence of RCTs. Concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Li X, Ma Q, Yin J, et al. A Clinical Practice Guideline for the Emergency Management of Anaphylaxis (2020). Front Pharmacol 2022;13:845689 — GRADE Strong recommendation that epinephrine is the first-line medicine (IM) in GRADE II to IV anaphylaxis; glucocorticoids and H1 antagonists weakly recommended as second-line only.",
+      "doi_pmid": "35418863",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8996305/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "neffy (epinephrine nasal spray) US Prescribing Information, NDA214697, ARS Pharmaceuticals — FDA confirms epinephrine is the standard agent for emergency treatment of type I allergic reactions including anaphylaxis (this newer device bridged via PK/PD to approved IM epinephrine).",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214697",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "fda"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

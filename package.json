@@ -4,16 +4,21 @@
   "type": "module",
   "workspaces": [
     "packages/shared",
-    "pipeline"
+    "pipeline",
+    "app"
   ],
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",
-    "pipeline": "tsx pipeline/src/run.ts",
+    "resolve-facts": "tsx pipeline/src/resolveFacts.ts",
+    "finalize": "tsx pipeline/src/finalize.ts",
+    "dev": "npm -w @acute/app run dev",
+    "build:app": "npm -w @acute/app run build",
     "typecheck": "tsc -p tsconfig.base.json --noEmit"
   },
   "devDependencies": {
     "@types/node": "^22.20.0",
+    "playwright": "^1.61.0",
     "tsx": "^4.19.2",
     "typescript": "^5.6.3",
     "vitest": "^2.1.8",

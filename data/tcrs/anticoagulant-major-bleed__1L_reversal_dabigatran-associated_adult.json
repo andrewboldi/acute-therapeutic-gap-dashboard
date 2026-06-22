@@ -1,0 +1,222 @@
+{
+  "disease_id": "anticoagulant-major-bleed",
+  "stratum": {
+    "line_of_therapy": "1L reversal",
+    "biomarker": "dabigatran-associated",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "idarucizumab",
+        "brand": "Praxbind",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Praxbind (idarucizumab), BLA 761025",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA CDER. Summary Review — BLA 761025 Praxbind (idarucizumab), Boehringer Ingelheim. 2015.",
+              "url": "https://citations.gxl.ai/fda/fda_5f98d48480ed#L15,L21,L24",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA Purple Book / BiologicsHQ. Praxbind (idarucizumab, BL 761025, licensed 2015-10-16) — no licensed biosimilar. Verified June 2026.",
+              "url": "https://biologicshq.com/product/praxbind/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "BiologicsHQ product registry lists Praxbind BL 761025 with no biosimilars; corroborated by FDA Purple Book search returning no idarucizumab biosimilar.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "humanized monoclonal antibody fragment (Fab) — binds dabigatran with ~350x affinity vs thrombin, neutralizing anticoagulant effect",
+    "efficacy": {
+      "endpoint": "maximum percentage reversal of dabigatran within 4h (dilute thrombin time / ecarin clotting time)",
+      "value": 100,
+      "ci": [
+        100,
+        100
+      ],
+      "comparator": "no specific reversal agent (single-arm)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Pollack CV Jr, Reilly PA, van Ryn J, et al. Idarucizumab for Dabigatran Reversal — Full Cohort Analysis (RE-VERSE AD). N Engl J Med 2017;377:431-441.",
+        "doi_pmid": "28693366",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1707278",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "RE-VERSE AD full cohort (n=503): median maximum reversal 100% (95% CI 100-100) by dTT/ECT; median time to bleeding cessation 2.5h (group A) / 1.6h (group B). Cross-verified vs FDA Praxbind BLA review (fda_5f98d48480ed) confirming rapid sustained reversal.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "thrombotic events from untreated underlying prothrombotic state if anticoagulation not resumed",
+        "hypersensitivity",
+        "rare rebound of dabigatran levels >24h"
+      ]
+    },
+    "cost": {},
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Pollack CV Jr, Reilly PA, van Ryn J, et al. Idarucizumab for Dabigatran Reversal — Full Cohort Analysis (RE-VERSE AD). N Engl J Med 2017;377:431-441.",
+        "doi_pmid": "28693366",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1707278",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "FDA CDER. Summary Review — BLA 761025 Praxbind (idarucizumab): humanized Fab, accelerated approval Oct 2015 for emergency reversal of dabigatran. 2015.",
+        "url": "https://citations.gxl.ai/fda/fda_5f98d48480ed#L15,L24",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "fda"
+      }
+    ]
+  },
+  "generic_best": null,
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "ciraparantag",
+          "brand": "Amerin (PER977)",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Ansell JE, et al. Ciraparantag, a universal reversal agent: preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016 (review).",
+                "doi_pmid": "10.1016/j.ajem.2016.09.052",
+                "url": "https://citations.gxl.ai/papers/PMC5568758",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Ansell JE, et al. Preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016.",
+                "doi_pmid": "10.1016/j.ajem.2016.09.052",
+                "url": "https://citations.gxl.ai/papers/PMC5568758",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "small-molecule universal reversal agent (binds both direct thrombin inhibitors and FXa inhibitors)",
+      "efficacy": {
+        "endpoint": "anticoagulant reversal across DOAC classes (PD biomarker, investigational)",
+        "value": [
+          0,
+          0
+        ],
+        "comparator": "placebo",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Ansell JE, et al. Preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016.",
+          "doi_pmid": "10.1016/j.ajem.2016.09.052",
+          "url": "https://citations.gxl.ai/papers/PMC5568758",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "transient flushing"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Ansell JE, et al. Preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016.",
+          "doi_pmid": "10.1016/j.ajem.2016.09.052",
+          "url": "https://citations.gxl.ai/papers/PMC5568758",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": null,
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Tomaselli GF, Mahaffey KW, Cuker A, et al. 2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants. J Am Coll Cardiol 2020;76:594-622.",
+      "doi_pmid": "10.1016/j.jacc.2020.04.053",
+      "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "2020 ACC Expert Consensus Decision Pathway: idarucizumab is the specific reversal agent for life-threatening dabigatran bleeding (4F-PCC or hemodialysis if idarucizumab unavailable). Corroborated by RE-VERSE AD RCT.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA CDER. Summary Review — BLA 761025 Praxbind (idarucizumab), indicated for reversal of dabigatran when needed for emergency surgery or life-threatening/uncontrolled bleeding. 2015.",
+      "url": "https://citations.gxl.ai/fda/fda_5f98d48480ed#L19",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "fda"
+    }
+  ],
+  "confidence": 0.9,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

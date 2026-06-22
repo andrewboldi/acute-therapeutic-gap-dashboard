@@ -1,0 +1,486 @@
+{
+  "disease_id": "anticoagulant-major-bleed",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Cohen AT, Welsh RC, Leentjens J, et al. Incidence and outcomes of major bleeding among first-time oral factor Xa inhibitor users: multinational observational cohort studies. Res Pract Thromb Haemost 2026.",
+      "doi_pmid": "10.1016/j.rpth.2026.103351",
+      "url": "https://citations.gxl.ai/papers/PMC12990360#L18,L20,L22",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Pooled multinational registry (>358,000 new oral FXa-inhibitor users, 23,418 major bleeds); cross-checked against Williams et al. Medicare oral FXa-inhibitor major-bleeding analysis (PMC10202196).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "anticoagulant-major-bleed",
+      "stratum": { "line_of_therapy": "1L reversal", "biomarker": "factor Xa inhibitor-associated", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "andexanet alfa",
+            "brand": "Andexxa",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Andexxa (coagulation factor Xa recombinant, inactivated-zhzo), BLA 125586",
+                "exclusivity_expiry": null,
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA CDER. Clinical Pharmacology BLA Review — ANDEXXA (andexanet alfa), Portola Pharmaceuticals. 2018.",
+                  "doi_pmid": null,
+                  "url": "https://citations.gxl.ai/fda/fda_8f663e53bf8b#L41",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "fda"
+                },
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Hughes S. Andexanet Alfa Pulled From US Market. TCTMD (Cardiovascular Research Foundation), Dec 22, 2025.",
+                  "doi_pmid": null,
+                  "url": "https://www.tctmd.com/news/andexanet-alfa-pulled-us-market",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Purple Book / BiologicsHQ. Andexxa (andexanet alfa) — no licensed biosimilar; on-patent recombinant biologic. Verified June 2026.",
+                  "doi_pmid": null,
+                  "url": "https://purplebooksearch.fda.gov/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "FDA Purple Book search + BiologicsHQ biologics registry: no andexanet alfa biosimilar licensed. Corroborated by AstraZeneca/FDA Dec 2025 withdrawal notice (sole U.S. source ceasing).",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "recombinant decoy factor Xa (sequesters direct/indirect FXa inhibitors, restores endogenous FXa activity)",
+        "efficacy": {
+          "endpoint": "hemostatic efficacy at 12h (ANNEXA-I composite: hematoma expansion <=35%, NIHSS rise <7, no rescue therapy)",
+          "value": 67.0,
+          "ci": [13.4, 13.4],
+          "comparator": "usual care (predominantly 4-factor PCC)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Connolly SJ, Sharma M, Cohen AT, et al. Andexanet for Factor Xa Inhibitor-Associated Acute Intracerebral Hemorrhage (ANNEXA-I). N Engl J Med 2024;390:1745-1755.",
+            "doi_pmid": "38749032",
+            "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2313040",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ANNEXA-I RCT (n=530): hemostatic efficacy 67.0% andexanet vs 53.1% usual care, adjusted difference 13.4 pp (P=.003). Cross-verified vs ANNEXA-4 single-arm (Demchuk, PMC8140631) and meta-analysis vs SOC OR 1.68 (PMC12594910).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["thromboembolic events (ANNEXA-I 14.6% vs 6.9% usual care)", "thrombosis-related death (2.5% vs 0.9% at 30d)", "ischemic stroke", "U.S. market withdrawal Dec 22, 2025 — FDA determined thromboembolic risks outweigh benefits"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Healio (Cardiology). Andexanet alfa pulled from US market due to thromboembolic risk. Dec 23, 2025.",
+            "doi_pmid": null,
+            "url": "https://www.healio.com/news/cardiology/20251223/andexanet-alfa-pulled-from-us-market-due-to-thromboembolic-risk",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Connolly SJ, Sharma M, Cohen AT, et al. Andexanet for Factor Xa Inhibitor-Associated Acute Intracerebral Hemorrhage (ANNEXA-I). N Engl J Med 2024;390:1745-1755.",
+            "doi_pmid": "38749032",
+            "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2313040",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Demchuk AM, Yue P, Zotova E, et al. Hemostatic Efficacy and Anti-FXa Reversal With Andexanet Alfa in Intracranial Hemorrhage: ANNEXA-4 substudy. Stroke 2021;52:2096-2105.",
+            "doi_pmid": "10.1161/STROKEAHA.120.030565",
+            "url": "https://citations.gxl.ai/papers/PMC8140631#L25-L43",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ANNEXA-4 (prospective, open-label, single-arm; 227 ICrH patients): anti-FXa fell 93.8% (apixaban) / 92.6% (rivaroxaban) from baseline to nadir; verbatim from content.lines L25,L34,L43.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "FDA CDER. Clinical Pharmacology BLA Review — ANDEXXA (andexanet alfa). 2018.",
+            "doi_pmid": null,
+            "url": "https://citations.gxl.ai/fda/fda_8f663e53bf8b#L41",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          }
+        ]
+      },
+      "generic_best": null,
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "ciraparantag",
+              "brand": "Amerin (PER977)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Ansell JE, et al. Ciraparantag reverses the anticoagulant activity of apixaban and rivaroxaban in healthy elderly subjects. Eur Heart J 2022.",
+                    "doi_pmid": "10.1093/eurheartj/ehab637",
+                    "url": "https://citations.gxl.ai/papers/PMC8900496",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Ansell JE, et al. Ciraparantag reverses apixaban/rivaroxaban anticoagulation in healthy elderly. Eur Heart J 2022.",
+                    "doi_pmid": "10.1093/eurheartj/ehab637",
+                    "url": "https://citations.gxl.ai/papers/PMC8900496",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "small-molecule universal anticoagulant reversal agent (binds FXa inhibitors and direct thrombin inhibitors via charge-charge interaction)",
+          "efficacy": {
+            "endpoint": "restoration of whole-blood clotting time after apixaban/rivaroxaban (PD biomarker, healthy elderly)",
+            "value": [0, 0],
+            "comparator": "placebo",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Ansell JE, et al. Ciraparantag reverses apixaban/rivaroxaban anticoagulation in healthy elderly. Eur Heart J 2022.",
+              "doi_pmid": "10.1093/eurheartj/ehab637",
+              "url": "https://citations.gxl.ai/papers/PMC8900496",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": { "key_toxicities": ["transient mild flushing/warmth"], "discontinuation_rate": null },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Ansell JE, et al. Ciraparantag reverses the anticoagulant activity of apixaban and rivaroxaban in healthy elderly subjects. Eur Heart J 2022.",
+              "doi_pmid": "10.1093/eurheartj/ehab637",
+              "url": "https://citations.gxl.ai/papers/PMC8900496",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": null,
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Tomaselli GF, Mahaffey KW, Cuker A, et al. 2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants. J Am Coll Cardiol 2020;76:594-622.",
+          "doi_pmid": "10.1016/j.jacc.2020.04.053",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "2020 ACC Expert Consensus Decision Pathway: for life-threatening FXa-inhibitor bleeding, andexanet alfa (where available) or 4-factor PCC. Corroborated by ANNEXA-I RCT and andexanet vs SOC meta-analysis (PMC12594910).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA CDER. Clinical Pharmacology BLA Review — ANDEXXA (andexanet alfa), indicated for reversal in patients on rivaroxaban or apixaban with life-threatening/uncontrolled bleeding. 2018.",
+          "doi_pmid": null,
+          "url": "https://citations.gxl.ai/fda/fda_8f663e53bf8b#L41",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "anticoagulant-major-bleed",
+      "stratum": { "line_of_therapy": "1L reversal", "biomarker": "dabigatran-associated", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "idarucizumab",
+            "brand": "Praxbind",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Praxbind (idarucizumab), BLA 761025",
+                "exclusivity_expiry": null,
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA CDER. Summary Review — BLA 761025 Praxbind (idarucizumab), Boehringer Ingelheim. 2015.",
+                  "doi_pmid": null,
+                  "url": "https://citations.gxl.ai/fda/fda_5f98d48480ed#L15,L21,L24",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "fda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Purple Book / BiologicsHQ. Praxbind (idarucizumab, BL 761025, licensed 2015-10-16) — no licensed biosimilar. Verified June 2026.",
+                  "doi_pmid": null,
+                  "url": "https://biologicshq.com/product/praxbind/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "BiologicsHQ product registry lists Praxbind BL 761025 with no biosimilars; corroborated by FDA Purple Book search returning no idarucizumab biosimilar.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "humanized monoclonal antibody fragment (Fab) — binds dabigatran with ~350x affinity vs thrombin, neutralizing anticoagulant effect",
+        "efficacy": {
+          "endpoint": "maximum percentage reversal of dabigatran within 4h (dilute thrombin time / ecarin clotting time)",
+          "value": 100,
+          "ci": [100, 100],
+          "comparator": "no specific reversal agent (single-arm)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Pollack CV Jr, Reilly PA, van Ryn J, et al. Idarucizumab for Dabigatran Reversal — Full Cohort Analysis (RE-VERSE AD). N Engl J Med 2017;377:431-441.",
+            "doi_pmid": "28693366",
+            "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1707278",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "RE-VERSE AD full cohort (n=503): median maximum reversal 100% (95% CI 100-100) by dTT/ECT; median time to bleeding cessation 2.5h (group A) / 1.6h (group B). Cross-verified vs FDA Praxbind BLA review (fda_5f98d48480ed) confirming rapid sustained reversal.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["thrombotic events from untreated underlying prothrombotic state if anticoagulation not resumed", "hypersensitivity", "rare rebound of dabigatran levels >24h"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Pollack CV Jr, Reilly PA, van Ryn J, et al. Idarucizumab for Dabigatran Reversal — Full Cohort Analysis (RE-VERSE AD). N Engl J Med 2017;377:431-441.",
+            "doi_pmid": "28693366",
+            "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1707278",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "FDA CDER. Summary Review — BLA 761025 Praxbind (idarucizumab): humanized Fab, accelerated approval Oct 2015 for emergency reversal of dabigatran. 2015.",
+            "doi_pmid": null,
+            "url": "https://citations.gxl.ai/fda/fda_5f98d48480ed#L15,L24",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          }
+        ]
+      },
+      "generic_best": null,
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "ciraparantag",
+              "brand": "Amerin (PER977)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Ansell JE, et al. Ciraparantag, a universal reversal agent: preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016 (review).",
+                    "doi_pmid": "10.1016/j.ajem.2016.09.052",
+                    "url": "https://citations.gxl.ai/papers/PMC5568758",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Ansell JE, et al. Preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016.",
+                    "doi_pmid": "10.1016/j.ajem.2016.09.052",
+                    "url": "https://citations.gxl.ai/papers/PMC5568758",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "small-molecule universal reversal agent (binds both direct thrombin inhibitors and FXa inhibitors)",
+          "efficacy": {
+            "endpoint": "anticoagulant reversal across DOAC classes (PD biomarker, investigational)",
+            "value": [0, 0],
+            "comparator": "placebo",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Ansell JE, et al. Preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016.",
+              "doi_pmid": "10.1016/j.ajem.2016.09.052",
+              "url": "https://citations.gxl.ai/papers/PMC5568758",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": { "key_toxicities": ["transient flushing"], "discontinuation_rate": null },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Ansell JE, et al. Preclinical and clinical data for factor Xa and 'universal' reversal agents. Am J Emerg Med 2016.",
+              "doi_pmid": "10.1016/j.ajem.2016.09.052",
+              "url": "https://citations.gxl.ai/papers/PMC5568758",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": null,
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Tomaselli GF, Mahaffey KW, Cuker A, et al. 2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants. J Am Coll Cardiol 2020;76:594-622.",
+          "doi_pmid": "10.1016/j.jacc.2020.04.053",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.04.053",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "2020 ACC Expert Consensus Decision Pathway: idarucizumab is the specific reversal agent for life-threatening dabigatran bleeding (4F-PCC or hemodialysis if idarucizumab unavailable). Corroborated by RE-VERSE AD RCT.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA CDER. Summary Review — BLA 761025 Praxbind (idarucizumab), indicated for reversal of dabigatran when needed for emergency surgery or life-threatening/uncontrolled bleeding. 2015.",
+          "doi_pmid": null,
+          "url": "https://citations.gxl.ai/fda/fda_5f98d48480ed#L19",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}
