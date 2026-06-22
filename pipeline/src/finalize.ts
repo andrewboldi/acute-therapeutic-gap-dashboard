@@ -1,0 +1,155 @@
+// Phase 4 finalize — turn raw agent output (data/tcrs-raw/*.json) into the
+// authoritative dashboard. For each raw TCR: compute C_cell, run the fail-closed
+// writeTCR (validates + derives state + logs), then aggregate burden weights,
+// coverage, and C_system (strict + biosimilar). Emits data/dashboard.json.
+import {
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  readdirSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
+import { join } from "node:path";
+import {
+  type Dashboard,
+  type EvidenceRef,
+  TIER_WEIGHTS,
+  type TCR,
+  recomputeCSystem,
+} from "@acute/shared";
+import { coverage } from "./aggregate";
+import { cConfidence, decayFor } from "./engines/confidence";
+import { bestTier } from "./engines/socState";
+import { EvidenceLog } from "./evidenceLog";
+import { ACUTE_NODES, EXCLUDED } from "./ontology/acute";
+import { type DalyDatum, attachBurden, computeWeights } from "./ontology/burden";
+import { writeTCR } from "./schema/writeTcr";
+
+const ROOT = process.cwd();
+const RAW_DIR = join(ROOT, "data", "tcrs-raw");
+const DATA_DIR = join(ROOT, "data");
+
+interface RawFile {
+  disease_id: string;
+  burden?: { dalys: number | null; mortality?: number | null; evidence?: EvidenceRef };
+  tcrs: TCR[];
+}
+
+function yearFrom(refs: EvidenceRef[]): number | null {
+  for (const r of refs) {
+    const m = r.citation.match(/\b(19|20)\d{2}\b/);
+    if (m) return Number(m[0]);
+  }
+  return null;
+}
+
+/** C_cell = T · A · R_ec from a record's own evidence + verification + age. */
+function computeConfidence(tcr: TCR, system: string): number {
+  const bt = bestTier(tcr.frontier_soc.evidence);
+  const tierWeight = bt ? TIER_WEIGHTS[bt] : 0.4;
+
+  const allRefs = [
+    ...tcr.frontier_soc.evidence,
+    ...(tcr.generic_best?.evidence ?? []),
+    ...tcr.guideline_anchor,
+  ];
+  const checked = allRefs.filter((r) => r.verification);
+  let concur = 0;
+  for (const r of checked) {
+    const v = r.verification!;
+    if (v.status === "concur") concur += 1;
+    else if (v.status === "single") concur += 0.5;
+  }
+  // If nothing was cross-checked, use a modest single-source agreement of 0.6.
+  const nConcur = checked.length === 0 ? 0.6 : concur;
+  const nSources = checked.length === 0 ? 1 : checked.length;
+
+  const year = yearFrom(tcr.frontier_soc.evidence);
+  const ageYears = year ? Math.max(0, 2026 - year) : 0;
+
+  const c = cConfidence({
+    tier_weight: tierWeight,
+    n_concur: nConcur,
+    n_sources: nSources,
+    source_age_years: ageYears,
+    lambda: decayFor(system),
+  });
+  return Number(c.toFixed(3));
+}
+
+function main(): void {
+  const files = existsSync(RAW_DIR)
+    ? readdirSync(RAW_DIR).filter((f) => f.endsWith(".json"))
+    : [];
+  const raws: RawFile[] = files.map((f) => JSON.parse(readFileSync(join(RAW_DIR, f), "utf8")));
+
+  // Cited burden → DALY table → weights.
+  const dalyTable: Record<string, DalyDatum> = {};
+  for (const r of raws) {
+    if (r.burden?.dalys != null && r.burden.evidence) {
+      dalyTable[r.disease_id] = {
+        dalys: r.burden.dalys,
+        mortality: r.burden.mortality ?? undefined,
+        evidence: r.burden.evidence,
+      };
+    }
+  }
+  const nodes = attachBurden(ACUTE_NODES, dalyTable);
+  const nodesById = new Map(nodes.map((n) => [n.id, n]));
+  const weights = computeWeights(nodes);
+
+  // Idempotent outputs: clear prior tcrs + log.
+  rmSync(join(DATA_DIR, "tcrs"), { recursive: true, force: true });
+  rmSync(join(DATA_DIR, "evidence-log.ndjson"), { force: true });
+  const log = new EvidenceLog(join(DATA_DIR, "evidence-log.ndjson"));
+
+  const tcrs: TCR[] = [];
+  for (const r of raws) {
+    const system = nodesById.get(r.disease_id)?.system ?? "Unknown";
+    for (const raw of r.tcrs) {
+      const withConfidence = { ...raw, confidence: computeConfidence(raw, system) };
+      try {
+        tcrs.push(writeTCR(withConfidence, { tcrDir: join(DATA_DIR, "tcrs"), log }));
+      } catch (e) {
+        console.error(`REJECTED ${r.disease_id} / ${JSON.stringify(raw.stratum)}: ${(e as Error).message}`);
+      }
+    }
+  }
+
+  const cov = coverage(nodes, tcrs);
+  const strict = recomputeCSystem(tcrs, nodesById, weights, {
+    treatBiosimilarsAsGeneric: false,
+    excludeShortaged: false,
+  });
+  const biosim = recomputeCSystem(tcrs, nodesById, weights, {
+    treatBiosimilarsAsGeneric: true,
+    excludeShortaged: false,
+  });
+
+  const driftRetrieved = existsSync(join(DATA_DIR, "drug-facts.json"))
+    ? JSON.parse(readFileSync(join(DATA_DIR, "drug-facts.json"), "utf8")).retrieved
+    : "unknown";
+
+  const dashboard: Dashboard = {
+    generated: new Date().toISOString(),
+    drug_facts_retrieved: driftRetrieved,
+    ontology: nodes,
+    weights: Object.fromEntries(weights),
+    excluded: EXCLUDED,
+    tcrs,
+    coverage: cov,
+    cSystem: { strict, biosim },
+  };
+  if (!existsSync(DATA_DIR)) mkdirSync(DATA_DIR, { recursive: true });
+  writeFileSync(join(DATA_DIR, "dashboard.json"), JSON.stringify(dashboard, null, 2));
+
+  console.log(
+    `Finalized ${tcrs.length} TCRs across ${cov.built_nodes}/${cov.total_nodes} nodes.`,
+  );
+  console.log(`  C_system  strict=${strict.value.toFixed(3)}  biosimilar=${biosim.value.toFixed(3)}`);
+  console.log(`  states:`, cov.byState);
+  if (cov.unbuilt.length) console.log(`  unbuilt (flagged): ${cov.unbuilt.map((u) => u.id).join(", ")}`);
+}
+
+if (process.argv[1]?.endsWith("finalize.ts")) main();
