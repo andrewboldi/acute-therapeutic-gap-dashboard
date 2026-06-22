@@ -1,0 +1,450 @@
+{
+  "disease_id": "acute-severe-pain",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "adult, cancer crisis / severe acute"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "morphine sulfate",
+        "brand": "(generic; Duramorph/Infumorph for preservative-free injection)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drug/drugsfda query for generic_name:\"morphine sulfate\" returns 24 marketed ANDA applications (e.g., ANDA212451 Alkem, ANDA211452 Hikma, ANDA073510 Hospira) alongside the reference NDA — molecule is long off-patent; no Orange Book patents block the injectable. Retrieved 2026-06-22.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine+sulfate%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drug/drugsfda: 24 marketed morphine-sulfate ANDAs => generic available. openFDA drug/shortages shows 8 morphine-sulfate presentations currently in shortage (2 'To Be Discontinued') => in_shortage true. Availability and shortage are tracked separately per AGENT_BRIEF. Retrieved 2026-06-22.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22morphine+sulfate%22&limit=10",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-ANDA count (24) from openFDA drugsfda cross-checked against the shortage endpoint (8 'Current' presentations); morphine's generic, multi-source status is independently affirmed by SEOM 2017 (PMC5785609 L38), which names morphine the low-price gold standard available oral/SC/IV/IM/intrathecal.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "hydromorphone hydrochloride",
+        "brand": "(generic; Dilaudid)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drug/drugsfda query for generic_name:\"hydromorphone hydrochloride\" returns 11 marketed ANDA applications; immediate-release injectable is long off-patent. Retrieved 2026-06-22.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydromorphone+hydrochloride%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drug/drugsfda: 11 marketed hydromorphone-HCl ANDAs => generic available. openFDA drug/shortages shows 10 hydromorphone presentations 'Current' in shortage => in_shortage true (handled by dashboard exclude-shortage toggle, not by erasing the generic). Retrieved 2026-06-22.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydromorphone%22&limit=10",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "fentanyl citrate",
+        "brand": "(generic injectable; Sublimaze)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drug/drugsfda query for generic_name:\"fentanyl citrate\" returns marketed ANDAs (ANDA212086, ANDA210762 Fresenius Kabi) plus reference NDAs (Hikma, Hospira); injectable fentanyl is generic. Retrieved 2026-06-22.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fentanyl+citrate%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drug/drugsfda: 2 marketed fentanyl-citrate injectable ANDAs (Fresenius Kabi) => generic available. openFDA drug/shortages shows 10 fentanyl presentations 'Current' in shortage => in_shortage true. Retrieved 2026-06-22.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22fentanyl%22&limit=10",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "parenteral mu-opioid receptor agonist titration (IV bolus dose-finding) — morphine first-line; hydromorphone or fentanyl as interchangeable potent alternatives (e.g., renal impairment, morphine intolerance)",
+    "efficacy": {
+      "endpoint": "rate of clinically meaningful pain relief at 1 h (VAS <=30/100 or NRS <=3/10, i.e. roughly >=50% reduction from severe baseline) achieved by repeated IV morphine boluses",
+      "value": 1,
+      "comparator": "no superior on-patent / non-opioid alternative exists for severe acute / cancer pain crisis; reference is the same-class opioid titration standard",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Lvovschi VE, et al. (CLIN-AEROMORPH protocol). Nebulized versus intravenous morphine titration for the initial treatment of severe acute pain in the ED. Trials 2019;20:217 — IVMT is the gold-standard/reference opioid treatment for severe acute pain (VAS>=70 or NRS>=7): 2-3 mg morphine boluses every 5 min until VAS<=30/NRS<=3; safety established, respiratory depression uncommon, minor side effects <10-15%.",
+        "doi_pmid": "10.1186/s13063-019-3326-3",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6458825/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "IVMT regimen and 'gold standard / reference treatment' status read verbatim from PMC6458825 (L9, L12, L23, L24) and independently affirmed by SEOM 2017 cancer-pain guideline (PMC5785609 L38: 'When urgent relief is required, titrate with parenteral opioids', morphine IV 5-10 mg, level II rec A) and the Leppert 2011 review (PMC3130126 L30). Concur across Tier-1 guideline sources.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "respiratory depression / sedation (dose-limiting; reversible with naloxone) — uncommon with titrated IV boluses",
+        "nausea, vomiting, constipation, pruritus, hypotension",
+        "accumulation of active metabolites (morphine-6-glucuronide) in renal impairment — switch to fentanyl or hydromorphone",
+        "tolerance / dependence with prolonged use (not the limiting concern in an acute crisis)"
+      ]
+    },
+    "cost": {
+      "source": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "SEOM 2017 (PMC5785609) names morphine the gold standard partly on price; generic injectable opioids are inexpensive (low direct + indirect cost noted in CLIN-AEROMORPH PMC6458825 L24).",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5785609/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Leppert W. Pain Management in Patients with Cancer: Focus on Opioid Analgesics. Curr Pain Headache Rep 2011;15:271-279 — for moderate-to-severe pain strong opioids are initial therapy; morphine is the standard drug for severe cancer pain and the comparator for other strong opioids; in severe pain syndromes a change from oral to parenteral (IV/SC) morphine is beneficial; hydromorphone and fentanyl are listed strong-opioid alternatives.",
+        "doi_pmid": "PMC3130126",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3130126/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Verbatim statements read at PMC3130126 L5 ('strong opioids... recommended as initial therapy'), L29 ('Morphine still is the standard drug for the treatment of severe cancer pain and is a comparator for other strong opioids'), L30 ('change from oral to parenteral or intrathecal route of morphine administration may be beneficial'), L52 ('Patients with severe pain intensity should use strong opioids... without climbing up the analgesic ladder'). Independently concurred by SEOM 2017 (PMC5785609 L38, L45).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Jara C, del Barco S, Gravalos C, et al. SEOM clinical guideline for treatment of cancer pain (2017). Clin Transl Oncol 2017;19:1450-1459 — Morphine is the gold standard (oral/rectal/SC/IV/IM/intrathecal); first choice is oral morphine, but when urgent relief is required, titrate with parenteral opioids (oral:parenteral ratio 2:1-3:1, level II rec A); oral morphine, oxycodone and hydromorphone are equivalent for moderate-to-severe pain (level I rec A); IV morphine starting dose 5-10 mg.",
+        "doi_pmid": "PMC5785609",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5785609/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "morphine sulfate",
+        "brand": "(generic injectable)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drug/drugsfda: 24 marketed morphine-sulfate ANDAs — identical molecule and regimen as frontier_soc; the frontier IS generic, so generic_best == frontier_soc. Retrieved 2026-06-22.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine+sulfate%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drug/drugsfda (24 marketed ANDAs) + drug/shortages (8 presentations 'Current' in shortage). Generic available; shortage flagged separately. Retrieved 2026-06-22.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22morphine+sulfate%22&limit=10",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "hydromorphone hydrochloride",
+        "brand": "(generic injectable; Dilaudid)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drug/drugsfda: 11 marketed hydromorphone-HCl ANDAs — generic interchangeable potent alternative for parenteral titration (preferred in renal impairment / small-volume SC). Retrieved 2026-06-22.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydromorphone+hydrochloride%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drug/drugsfda (11 marketed ANDAs) + drug/shortages (10 presentations 'Current'). Generic available; shortage separate. Retrieved 2026-06-22.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydromorphone%22&limit=10",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "parenteral mu-opioid receptor agonist titration — SAME molecules and regimen as frontier_soc (morphine first-line; hydromorphone/fentanyl alternatives, all generic)",
+    "efficacy": {
+      "endpoint": "rate of clinically meaningful pain relief at 1 h (VAS <=30/NRS <=3) — identical to frontier; frontier and generic are the same opioids",
+      "value": 1,
+      "comparator": "same opioid-titration standard (frontier == generic)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "SEOM 2017 (PMC5785609 L38) — parenteral opioid titration with generic morphine/hydromorphone/fentanyl for urgent severe-pain relief; identical regimen to frontier_soc, all molecules generic-available.",
+        "doi_pmid": "PMC5785609",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5785609/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "respiratory depression / sedation (reversible with naloxone)",
+        "nausea, vomiting, constipation, pruritus, hypotension",
+        "metabolite accumulation in renal impairment (switch within the generic opioid set)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Jara C, et al. SEOM clinical guideline for treatment of cancer pain (2017). Clin Transl Oncol 2017;19:1450-1459 — generic morphine is the gold-standard opioid; parenteral titration for urgent relief; oral morphine/oxycodone/hydromorphone equivalent (level I rec A). The guideline-preferred frontier regimen is composed entirely of generic-available molecules, so generic_best == frontier_soc.",
+        "doi_pmid": "PMC5785609",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5785609/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "SEOM 2017 L38/L45 (parenteral opioid titration; morphine/hydromorphone equivalence) concurs with Leppert 2011 (PMC3130126 L29-L30, L52) and CLIN-AEROMORPH (PMC6458825 L23). All molecules confirmed generic via openFDA. Concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "suzetrigine",
+          "brand": "Journavx (VX-548)",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drug/drugsfda: suzetrigine = NDA219209 (JOURNAVX, Vertex Pharms), marketing status Prescription; FDA-approved Jan 30 2025 for moderate-to-severe acute pain. On-patent, no ANDA/generic. Retrieved 2026-06-22.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22journavx%22&limit=10",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Single NDA (NDA219209, Vertex); no marketed generic. Newly approved 2025 on-patent non-opioid. Retrieved 2026-06-22.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22journavx%22&limit=10",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "selective peripheral voltage-gated sodium channel NaV1.8 inhibitor — non-opioid oral analgesic (no abuse potential, no CNS opioid effects); approved alternative for moderate-to-severe acute pain but NOT superior to opioids and not indicated for the severe acute / cancer pain crisis",
+      "efficacy": {
+        "endpoint": "SPID48 (time-weighted sum of pain-intensity difference, 0-48 h) vs placebo and vs hydrocodone/acetaminophen in two phase-3 acute postsurgical-pain RCTs",
+        "value": [
+          29.3,
+          48.4
+        ],
+        "ci": [
+          14,
+          63.1
+        ],
+        "comparator": "placebo (primary, met) and hydrocodone bitartrate/acetaminophen 5/325 mg (key secondary, NOT met — non-superior to opioid)",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Bertoch T, D'Aunno D, McCoun J, et al. Suzetrigine, a Nonopioid NaV1.8 Inhibitor for Treatment of Moderate-to-severe Acute Pain: Two Phase 3 Randomized Clinical Trials (NAVIGATE 1/2; abdominoplasty n=1118, bunionectomy n=1073). Anesthesiology 2025;143(?):. SPID48 vs placebo met (LSMD 48.4 [95% CI 33.6-63.1] abdominoplasty; 29.3 [14.0-44.6] bunionectomy); neither trial achieved superiority vs hydrocodone/acetaminophen (LSMD 6.6, P=0.2781; -20.2, P=0.0016).",
+          "doi_pmid": "40117446",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12061372/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Non-superiority vs hydrocodone/acetaminophen read verbatim from PMC12061372 (abstract + L23, L25, L73: 'Neither trial achieved the first key secondary endpoint of superiority of suzetrigine compared to hydrocodone bitartrate/acetaminophen'; 'Pain reduction with suzetrigine was similar to that with hydrocodone bitartrate/acetaminophen'). Independently corroborated by three 2025 reviews (PMC12580649, PMC12676188, PMC12240521) all describing efficacy 'comparable to opioids', none superior. Concur.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "generally mild-to-moderate AEs (nausea, constipation, headache, pruritus); no opioid-type CNS effects or abuse potential",
+          "CYP3A interactions; not studied in / not indicated for severe cancer-pain crisis requiring rapid parenteral titration",
+          "oral-only, fixed-dose (no rapid IV titration) — unsuited to a life-threatening acute pain crisis"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Bertoch T, et al. Suzetrigine... Two Phase 3 Randomized Clinical Trials. Anesthesiology 2025 (PMID 40117446) — first-in-class non-opioid NaV1.8 inhibitor; reduces acute pain vs placebo, comparable to (not superior to) hydrocodone/acetaminophen; an approved non-opioid ALTERNATIVE for moderate-to-severe acute pain, not a superior frontier and not for the severe acute/cancer-pain crisis.",
+          "doi_pmid": "40117446",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12061372/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "clinically meaningful pain reduction (VAS<=30/NRS<=3 at 1 h via parenteral opioid titration) — frontier_soc and generic_best are the SAME molecules and SAME regimen (IV morphine titration, with generic hydromorphone/fentanyl as alternatives). There is no superior on-patent agent for severe acute / cancer pain crisis.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Jara C, del Barco S, Gravalos C, et al. SEOM clinical guideline for treatment of cancer pain (2017). Clin Transl Oncol 2017;19:1450-1459 — WHO 3rd-step strong opioids for moderate-to-severe cancer pain; morphine the gold standard; 'When urgent relief is required, titrate with parenteral opioids' (level II rec A); morphine IV starting dose 5-10 mg.",
+      "doi_pmid": "PMC5785609",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5785609/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Two independent Tier-1 sources concur that the controlling standard for severe/cancer pain is strong-opioid (morphine) titration, parenteral when urgent, with NO superior on-patent frontier: SEOM 2017 (PMC5785609 L38, L45) and the EAPC/WHO-ladder-based Leppert 2011 review (PMC3130126 L29-L30, L52). The CLIN-AEROMORPH protocol (PMC6458825 L9, L23) independently names IV morphine titration the reference treatment for severe acute pain. Concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Lvovschi VE, Joly J, Lemaire N, et al. (CLIN-AEROMORPH). Nebulized versus intravenous morphine titration for the initial treatment of severe acute pain in the emergency department. Trials 2019;20:217 — intravenous morphine titration (IVMT) is the gold-standard/reference opioid treatment for severe acute pain (VAS>=70 or NRS>=7); 2-3 mg boluses every 5 min until VAS<=30/NRS<=3.",
+      "doi_pmid": "10.1186/s13063-019-3326-3",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6458825/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Leppert W. Pain Management in Patients with Cancer: Focus on Opioid Analgesics. Curr Pain Headache Rep 2011;15:271-279 — strong opioids (morphine standard; hydromorphone, fentanyl alternatives) are initial therapy for moderate-to-severe pain; parenteral morphine for severe pain syndromes.",
+      "doi_pmid": "PMC3130126",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3130126/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

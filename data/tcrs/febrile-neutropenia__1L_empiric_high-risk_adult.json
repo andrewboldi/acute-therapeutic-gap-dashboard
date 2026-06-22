@@ -1,0 +1,437 @@
+{
+  "disease_id": "febrile-neutropenia",
+  "stratum": {
+    "line_of_therapy": "1L empiric",
+    "population": "high-risk adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "cefepime",
+        "brand": "Maxipime",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA Orange Book / openFDA drugsfda: cefepime hydrochloride is a long-marketed generic anti-pseudomonal cephalosporin with multiple marketed ANDAs; no blocking patents (drug-facts tCliff UNVERIFIABLE -> no cliff).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefepime%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "drug-facts.json (openFDA drugsfda): cefepime hydrochloride, nGen=3 marketed generics, not in shortage; independent openFDA query returned 4 marketed ANDA products (generic available).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefepime%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "filgrastim",
+        "brand": "Neupogen",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Neupogen (filgrastim), Amgen, BLA103353",
+            "biosimilars": [
+              "filgrastim-sndz (Zarxio, BLA125553)",
+              "filgrastim-aafi (Nivestym, BLA761080)",
+              "filgrastim-txid (Nypozi, BLA761126)",
+              "Releuko (BLA761082)"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA Purple Book / openFDA drugsfda: filgrastim reference product Neupogen (BLA103353, Amgen). Reference-product BLCA exclusivity long expired (Neupogen first approved 1991); multiple biosimilars now licensed and marketed. drug-facts.json listed exclusivityExpiry UNVERIFIABLE.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22filgrastim%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "VERIFIED FDA biosimilar status (drug-facts.json had biosimilarsMarketed UNVERIFIABLE): openFDA drugsfda enumerates >=3 marketed filgrastim biosimilars with FDA proper-name suffixes - filgrastim-sndz (Zarxio, BLA125553, Sandoz; first US biosimilar, approved 2015), filgrastim-aafi (Nivestym, BLA761080, Hospira/Pfizer, approved 2018-07-20), filgrastim-txid (Nypozi, BLA761126, Tanvex); plus Releuko (BLA761082, ~4 total). All marketing_status=Prescription (actively marketed). Cross-verified via FDA Biosimilar Product Information / Purple Book. As a biologic, generic_available is false under STRICT policy (no ANDA generic), but biosimilars_marketed>=1 lets the biosimilar toggle flip availability to true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22filgrastim%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Primary: openFDA drugsfda enumeration of filgrastim BLAs returned biosimilar proper names FILGRASTIM-SNDZ, FILGRASTIM-AAFI, FILGRASTIM-TXID (each marketing_status=Prescription). Second independent source: FDA web (Biosimilar Product Information page + Purple Book Database of Licensed Biological Products) confirms Zarxio (filgrastim-sndz) approved 2015 as first US biosimilar and Nivestym (filgrastim-aafi) approved 2018-07-20, both biosimilar to Neupogen. Two concurring authoritative FDA sources.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Empiric anti-pseudomonal beta-lactam monotherapy (cefepime, OR a carbapenem [meropenem/imipenem-cilastatin], OR piperacillin-tazobactam) initiated within 1 h of presentation for high-risk febrile neutropenia per IDSA 2010/2011, PLUS myeloid growth factor support with G-CSF (filgrastim / pegfilgrastim) for primary prophylaxis when chemotherapy FN risk is >=20% per ASCO/NCCN. The antibiotic backbone is entirely generic; the G-CSF component is a biologic with marketed biosimilars.",
+    "efficacy": {
+      "endpoint": "treatment success / overall mortality with guideline-concordant empiric anti-pseudomonal beta-lactam (BISHOP cohort)",
+      "value": 0.04,
+      "comparator": "guideline-concordant empiric therapy (observational benchmark; day-7 mortality 4%, ~10% by day 30)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Zimmer AJ, Stohs E, Meza J, et al. Bloodstream Infections in Hematologic Malignancy Patients With Fever and Neutropenia: Are Empirical Antibiotic Therapies in the United States Still Effective? Open Forum Infect Dis 2022;9(7):ofac240.",
+        "doi_pmid": "PMID:35854988 / 10.1093/ofid/ofac240",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9277632/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "beta-lactam hypersensitivity / rash",
+        "Clostridioides difficile colitis and dysbiosis",
+        "cefepime neurotoxicity (encephalopathy, esp. renal impairment/high dose)",
+        "G-CSF: bone pain, rare splenic rupture / capillary leak"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Freifeld AG, Bow EJ, Sepkowitz KA, et al. Clinical Practice Guideline for the Use of Antimicrobial Agents in Neutropenic Patients with Cancer: 2010 Update by the Infectious Diseases Society of America. Clin Infect Dis 2011;52(4):e56-e93.",
+        "doi_pmid": "PMID:21248426 / 10.1093/cid/cir073",
+        "url": "https://academic.oup.com/cid/article/52/4/e56/382256",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "IDSA 2010/2011 monotherapy recommendation confirmed verbatim via the guideline full text (academic.oup.com/cid 52(4):e56): for high-risk patients, 'monotherapy with an anti-pseudomonal beta-lactam agent, such as cefepime, a carbapenem (meropenem or imipenem-cilastatin), or piperacillin-tazobactam, is recommended.' Independently corroborated by the BISHOP study (Zimmer 2022, PMC9277632 L32,L77) which cites the 2010 IDSA guideline and reports cefepime (62%) and piperacillin-tazobactam (23%) as the dominant US empiric agents with GN susceptibility 84%/88%/96% (carbapenems) and excellent outcomes (4% day-7, 10% overall mortality).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Smith TJ, Bohlke K, Lyman GH, et al. Recommendations for the Use of WBC Growth Factors: American Society of Clinical Oncology Clinical Practice Guideline Update. J Clin Oncol 2015;33(28):3199-3212.",
+        "doi_pmid": "PMID:26169616 / 10.1200/JCO.2015.62.3488",
+        "url": "https://ascopubs.org/doi/10.1200/JCO.2015.62.3488",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ASCO/NCCN/EORTC 20% FN-risk threshold for primary G-CSF prophylaxis confirmed via two directly-read full texts: Aapro 2017 consensus (PMC5610660 L30,L54): 'Current guidelines recommend G-CSF for primary prophylaxis of chemotherapy-induced FN when the overall risk of FN ... is >=20%'; and Kelly & Wheatley 2009 (PMC2752223 L25,L32): ASCO (Smith), EORTC (Aapro), NCCN (Segal) 'all broadly agree that any patient with an FN risk greater than 20% should receive primary prophylaxis with G-CSF.' Filgrastim and pegfilgrastim are the named G-CSF options.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Zimmer AJ, Stohs E, Meza J, et al. Bloodstream Infections in Hematologic Malignancy Patients With Fever and Neutropenia: Are Empirical Antibiotic Therapies in the United States Still Effective? (BISHOP study). Open Forum Infect Dis 2022;9(7):ofac240.",
+        "doi_pmid": "PMID:35854988 / 10.1093/ofid/ofac240",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9277632/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "cefepime",
+        "brand": "Maxipime",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: cefepime hydrochloride marketed generic anti-pseudomonal cephalosporin (>=3 ANDAs).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefepime%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "drug-facts.json (openFDA): cefepime hydrochloride, nGen=3, not in shortage. Interchangeable backbone options meropenem (nGen=9) and piperacillin-tazobactam (multiple ANDAs) are equally fully generic per IDSA monotherapy choices.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefepime%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "filgrastim",
+        "brand": "Zarxio (filgrastim-sndz, biosimilar)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Neupogen (filgrastim), Amgen, BLA103353",
+            "biosimilars": [
+              "filgrastim-sndz (Zarxio, BLA125553)",
+              "filgrastim-aafi (Nivestym, BLA761080)",
+              "filgrastim-txid (Nypozi, BLA761126)"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA Purple Book / openFDA: filgrastim reference Neupogen exclusivity expired; >=3 marketed biosimilars. Pegfilgrastim (long-acting alternative) likewise has >=5 marketed biosimilars (pegfilgrastim-jmdb Fulphila, -cbqv Udenyca, -bmez Ziextenzo, -apgf Nyvepria, -unne Armlupeg).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22filgrastim%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "first_generic_date": "2015-03-06",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "VERIFIED: filgrastim has >=3 marketed FDA biosimilars (Zarxio/filgrastim-sndz first US biosimilar approved 2015-03-06; Nivestym/filgrastim-aafi 2018; Nypozi/filgrastim-txid). Under STRICT policy generic_available=false (biologic, no ANDA), but biosimilars_marketed=3 (>=1) means the dashboard biosimilar toggle makes this component available - so the high-risk G-CSF support is fully assemblable from biosimilars at biosimilar pricing.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22filgrastim%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda biosimilar proper-name enumeration (FILGRASTIM-SNDZ, -AAFI, -TXID; all marketing_status=Prescription) cross-verified against FDA Biosimilar Product Information / Purple Book (Zarxio first US biosimilar 2015; Nivestym 2018). Two concurring FDA sources.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: empiric anti-pseudomonal beta-lactam monotherapy (cefepime / meropenem / piperacillin-tazobactam - all generic) + G-CSF primary prophylaxis for high-risk (filgrastim biosimilar, e.g. Zarxio/Nivestym; or pegfilgrastim biosimilar). The molecules are the same as frontier; only the manufacturing route (biosimilar vs reference) differs for the G-CSF, with no clinically meaningful efficacy difference.",
+    "efficacy": {
+      "endpoint": "treatment success / overall mortality (same generic-assemblable regimen as frontier)",
+      "value": 0.04,
+      "comparator": "same regimen (identical molecules; antibiotic generic + G-CSF biosimilar)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Zimmer AJ, et al. BISHOP study. Open Forum Infect Dis 2022;9(7):ofac240 (benchmark outcomes for the guideline-concordant generic backbone).",
+        "doi_pmid": "PMID:35854988 / 10.1093/ofid/ofac240",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9277632/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "beta-lactam hypersensitivity / rash",
+        "Clostridioides difficile colitis",
+        "cefepime neurotoxicity (renal impairment/high dose)",
+        "G-CSF biosimilar: bone pain (equivalent to reference)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Freifeld AG, Bow EJ, Sepkowitz KA, et al. IDSA 2010 Update: Use of Antimicrobial Agents in Neutropenic Patients with Cancer. Clin Infect Dis 2011;52(4):e56-e93 (anti-pseudomonal beta-lactam monotherapy - cefepime/carbapenem/pip-tazo, all generic).",
+        "doi_pmid": "PMID:21248426 / 10.1093/cid/cir073",
+        "url": "https://academic.oup.com/cid/article/52/4/e56/382256",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Andreatos N, Flokas ME, Apostolopoulou A, Alevizakos M, Mylonakis E. The Dose-Dependent Efficacy of Cefepime in the Empiric Management of Febrile Neutropenia: A Systematic Review and Meta-Analysis. Open Forum Infect Dis 2017;4(3):ofx113.",
+        "doi_pmid": "PMID:28761897 / 10.1093/ofid/ofx113",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5534219/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Directly read full text (PMC5534219 L6,L10,L33): meta-analysis of 32 RCTs / 5724 patients found cefepime clinical efficacy in FN equivalent to comparator antibiotics (RR 0.990, 95% CI 0.943-1.040, P=.698); the generic anti-pseudomonal beta-lactam backbone retains full efficacy. (Paper notes carbapenems may carry a mortality edge over LOW-DOSE cefepime monotherapy - a within-backbone dosing nuance among equally generic agents, not a frontier-vs-generic gap.)",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "G-CSF primary prophylaxis efficacy (Kuderer NM, et al. 2007 meta-analysis, as summarized in Kelly S, Wheatley D. Prevention of febrile neutropenia: use of granulocyte colony-stimulating factors. Br J Cancer 2009;101(Suppl 1):S6-S10): infection-related mortality 1.5% with G-CSF vs 2.8% control (RR ~0.55), FN incidence 22.4% vs 39.5% (RR 0.54).",
+        "doi_pmid": "PMID:19756005 / 10.1038/sj.bjc.6605269",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2752223/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Directly read full text (PMC2752223 L25,L27,L32): G-CSF primary prophylaxis (filgrastim/pegfilgrastim) reduces infection-related mortality (1.5% vs 2.8%) and FN incidence (RR 0.54); ASCO/EORTC/NCCN concordant >=20% threshold. Biosimilar filgrastim/pegfilgrastim are therapeutically equivalent to reference G-CSF, so the generic-assemblable regimen retains this benefit.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "eflapegrastim",
+          "brand": "Rolvedon",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "Rolvedon (eflapegrastim-xnst), Spectrum Pharmaceuticals, BLA761148",
+              "biosimilars": []
+            },
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: eflapegrastim-xnst (ROLVEDON, BLA761148, Spectrum Pharmaceuticals) - novel long-acting G-CSF (G-CSF analog conjugated to IgG4 Fc), FDA-approved 2022-09-09; first novel long-acting G-CSF in >20 years. On-patent biologic, no biosimilars.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eflapegrastim%22",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA: Rolvedon (eflapegrastim-xnst) marketed only under BLA761148; no biosimilars - on-patent.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eflapegrastim%22",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Novel long-acting recombinant human G-CSF (eflapegrastim, a G-CSF analog conjugated to a human IgG4 Fc fragment via a short PEG linker) for prevention of chemotherapy-induced febrile neutropenia in non-myeloid malignancies; non-inferior to pegfilgrastim. Efbemalenograstim alfa (Ryzneuta, Evive Biotech, BLA761134, FDA-approved 2023-11-22), a non-pegylated dimeric G-CSF-Fc fusion, is a second novel long-acting G-CSF in this emerging class.",
+      "efficacy": {
+        "endpoint": "duration of severe neutropenia (DSN), cycle 1 - non-inferiority vs pegfilgrastim",
+        "value": null,
+        "comparator": "pegfilgrastim",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Eflapegrastim (Rolvedon) ADVANCE (NCT02643420) and RECOVER (NCT02953340) phase 3 trials: non-inferior to pegfilgrastim in mean duration of severe neutropenia with similar safety, in breast cancer patients receiving myelosuppressive chemotherapy (FDA approval basis, 2022-09-09).",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761148Orig1s011lbl.pdf",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "bone/musculoskeletal pain",
+          "injection-site reactions",
+          "rare splenic rupture / capillary leak syndrome (G-CSF class effect)"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA approval of eflapegrastim-xnst (Rolvedon), Spectrum Pharmaceuticals, 2022-09-09, BLA761148; novel long-acting G-CSF for chemotherapy-induced febrile neutropenia in non-myeloid malignancies.",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761148Orig1s011lbl.pdf",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda",
+          "verification": {
+            "method": "Confirmed via openFDA drugsfda (BLA761148, SPECTRUM PHARMS, ROLVEDON) and FDA/ASCO Post + Targeted Oncology + Wikipedia: approved 2022-09-09, non-inferior to pegfilgrastim in DSN (ADVANCE/RECOVER). Efbemalenograstim (Ryzneuta, BLA761134, Evive) separately confirmed via openFDA, FDA-approved 2023-11-22. Both novel, on-patent -> emerging only.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "treatment success / overall mortality (empiric regimen) and FN prophylaxis efficacy",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Freifeld AG, Bow EJ, Sepkowitz KA, et al. Clinical Practice Guideline for the Use of Antimicrobial Agents in Neutropenic Patients with Cancer: 2010 Update by the IDSA. Clin Infect Dis 2011;52(4):e56-e93.",
+      "doi_pmid": "PMID:21248426 / 10.1093/cid/cir073",
+      "url": "https://academic.oup.com/cid/article/52/4/e56/382256",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Smith TJ, Bohlke K, Lyman GH, et al. Recommendations for the Use of WBC Growth Factors: ASCO Clinical Practice Guideline Update. J Clin Oncol 2015;33(28):3199-3212.",
+      "doi_pmid": "PMID:26169616 / 10.1200/JCO.2015.62.3488",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.2015.62.3488",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

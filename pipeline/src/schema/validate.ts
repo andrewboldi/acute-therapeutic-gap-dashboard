@@ -125,13 +125,14 @@ const StratumZ = z.object({
   population: nn(z.string()),
 });
 
-// Accept `endpoint` as an alias for `endpoint_compared`.
+// Accept `endpoint` / `primary_endpoint` as aliases for `endpoint_compared`.
 const GapMetricsZ = z.preprocess(
   (v) => {
     if (v && typeof v === "object" && !Array.isArray(v)) {
       const g = v as Record<string, unknown>;
-      if (g.endpoint_compared == null && g.endpoint != null) {
-        return { ...g, endpoint_compared: g.endpoint };
+      const alias = g.endpoint ?? g.primary_endpoint;
+      if (g.endpoint_compared == null && alias != null) {
+        return { ...g, endpoint_compared: alias };
       }
     }
     return v;

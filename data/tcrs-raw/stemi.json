@@ -1,0 +1,472 @@
+{
+  "disease_id": "stemi",
+  "burden": {
+    "dalys": 188360600,
+    "mortality": 8991600,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Yang L, Zheng B, Gong Y. Global, regional and national burden of ischemic heart disease and its attributable risk factors from 1990 to 2021: a systematic analysis of the Global Burden of Disease study 2021. (GBD 2021). Globally in 2021, ischemic heart disease (acute MI, chronic stable angina, chronic IHD, heart failure due to IHD) accounted for 8,991,600 deaths (95% UI 8,264,100-9,531,100; ASDR 108.7/100,000) and 188,360,600 DALYs (95% UI 177,036,900-198,154,500; ASR 2212.2/100,000); IHD remains the foremost global cause of death. STEMI is the most lethal acute presentation within this IHD cause group; GBD does not split out STEMI separately, so the IHD cause is used as the burden anchor.",
+      "doi_pmid": "PMC12372306",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12372306/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GBD 2021 IHD absolute deaths (8,991,600) and DALYs (188,360,600) read verbatim from Table 1 / Results (PMC12372306 L42-L43). Cross-verified against a second independent GBD 2021 IHD analysis (Tang S, et al. PMC12703485) which uses the same GBD 2021 source and concurs on the declining age-standardized death rate (~-1.3%/yr) and DALY rate (~-1.2%/yr) trends and the rising absolute burden driven by population growth and aging; a third GBD 2021 IHD dietary-risk analysis (PMC12527891) independently reports ~4 million IHD deaths attributable to diet alone in 2021, consistent in order of magnitude with a ~9 million total.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "stemi",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "primary PCI pathway",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "ticagrelor",
+            "brand": "Brilinta",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "10300065", "expiry": "2036-01-27", "use_code": null },
+                { "patent_no": "8425934", "expiry": "2030-04-17", "use_code": null },
+                { "patent_no": "8425934*PED", "expiry": "2030-10-17", "use_code": null },
+                { "patent_no": "10300065*PED", "expiry": "2036-07-27", "use_code": null }
+              ],
+              "cliff_date": "2036-07-27",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (ticagrelor: small_molecule, tCliff 2036-07-27, nGen 17, shortage false, generic_available_strict=true), resolved from openFDA drugsfda + Orange Book. NOTE: tCliff 2036-07-27 reflects the LAST listed Orange Book patent (a pediatric-extension), but marketed ANDAs already exist (nGen=17) — i.e. generic ticagrelor is on the US market AHEAD of the nominal last-patent cliff (generic launches/settlements; first US ticagrelor generics entered ~2024).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ticagrelor%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 17,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: ticagrelor nGen=17 marketed ANDAs (openFDA drugsfda), shortage=false, generic_available_strict=true. As a small molecule with >=1 marketed generic, ticagrelor IS generic-available. This is the pivotal fact for this stratum: the potent P2Y12 inhibitor at the efficacy frontier is itself now generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ticagrelor%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic availability copied from data/drug-facts.json (nGen=17, generic_available_strict=true), which was resolved from the openFDA drugsfda endpoint; consistent with the known US patent-settlement landscape in which multiple ticagrelor ANDAs reached the market by 2024-2025 despite a later-listed pediatric Orange Book patent.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "heparin",
+            "brand": "unfractionated heparin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (heparin: small_molecule, tCliff UNVERIFIABLE, nGen 22, shortage true, generic_available_strict=false). Heparin is an old multi-source agent with 22 marketed ANDAs (openFDA drugsfda); the strict flag is false purely because of an active shortage record, not because a generic is unavailable.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22heparin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: heparin nGen=22 marketed generics, shortage=true. Per the brief, shortage is kept SEPARATE from availability: a small molecule with nGen>=1 is generic_available=true even while in_shortage=true (handled by the dashboard's exclude-shortaged toggle, not by erasing the generic).",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22heparin%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic availability and shortage flag copied verbatim from data/drug-facts.json (nGen=22, shortage=true), resolved from openFDA drugsfda + shortages endpoints.",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Primary percutaneous coronary intervention (emergent mechanical reperfusion of the infarct-related artery, drug-eluting stent) PLUS dual antiplatelet therapy with aspirin + a potent oral P2Y12 inhibitor (ticagrelor 180 mg load then 90 mg BID, or prasugrel) PLUS procedural anticoagulation with unfractionated heparin (bivalirudin or enoxaparin as Class IIa alternatives). Ticagrelor reversibly and potently inhibits the platelet P2Y12 receptor without requiring CYP2C19 bioactivation, giving faster and more consistent inhibition than clopidogrel.",
+        "efficacy": {
+          "endpoint": "composite of vascular death, MI, or stroke at 12 months (RRR)",
+          "value": 0.16,
+          "ci": [0.08, 0.23],
+          "comparator": "clopidogrel + aspirin + PCI/anticoagulation",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Wallentin L, Becker RC, Budaj A, et al. (PLATO Investigators). Ticagrelor versus Clopidogrel in Patients with Acute Coronary Syndromes. N Engl J Med 2009;361:1045-1057 — 18,624 ACS patients; primary endpoint (vascular death, MI, or stroke) at 12 months 9.8% ticagrelor vs 11.7% clopidogrel; HR 0.84 (95% CI 0.77-0.92), P<0.001 (RRR ~16%); also reduced vascular death (4.0% vs 5.1%) and all-cause death (4.5% vs 5.9%); NNT ~54.",
+            "doi_pmid": "19717846",
+            "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa0904327",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "PLATO primary-endpoint numbers (9.8% vs 11.7%, HR 0.84, 95% CI 0.77-0.92, P<0.001) read verbatim from Husted & Boersma case-study review (PMC5102280 L14) and confirmed [OK] in paperclip repo wave-stemi verification ('claim numbers and key terms found in cited paper text', L13-L15). Independently restated in the PLATO NSTE-ACS subgroup analysis (Lindholm et al., Eur Heart J 2014, PMC4132637) and the PLATO diabetes substudy (James et al., Eur Heart J 2010, PMC3001588), both confirming ticagrelor's ischemic-event and mortality reduction vs clopidogrel.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "non-CABG major bleeding (4.5% vs 3.8% clopidogrel; HR 1.19, 95% CI 1.02-1.38) with no increase in overall major bleeding",
+            "dyspnea (~13.8% vs 7.8%; rarely treatment-limiting)",
+            "ventricular pauses in first week (rarely symptomatic)",
+            "reversible rises in serum creatinine and uric acid",
+            "BID dosing / adherence dependence (reversible inhibitor)"
+          ],
+          "discontinuation_rate": 0.07
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Circulation/JACC 2025 — for ACS (including STEMI) undergoing PCI, dual antiplatelet therapy with aspirin plus a potent P2Y12 inhibitor (ticagrelor or prasugrel) is the Class I preferred strategy over clopidogrel; primary PCI is the reperfusion strategy of choice for STEMI; P2Y12-inhibitor monotherapy after >=1 month of DAPT is a new Class IIa option.",
+            "doi_pmid": "PMC13073491",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13073491/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "The 2025 ACC/AHA/ACEP/NAEMSP/SCAI ACS guideline retaining ticagrelor and prasugrel as Class I preferred P2Y12 inhibitors (and the long-standing Class I status of 12-month DAPT with a potent P2Y12 inhibitor plus aspirin) read verbatim from He et al. contemporary review (PMC13073491 L14 and L3) and confirmed [OK] in paperclip repo wave-stemi verification (L2-L4, L13-L15). Concordant with the 2023 ESC ACS guideline (Class I, LOE A for ticagrelor/prasugrel + aspirin DAPT) as quoted in the same review (L12).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Wallentin L, Becker RC, Budaj A, et al. (PLATO Investigators). Ticagrelor versus Clopidogrel in Patients with Acute Coronary Syndromes. N Engl J Med 2009;361:1045-1057 — landmark phase-3 RCT establishing ticagrelor superiority over clopidogrel for the primary ischemic composite (9.8% vs 11.7%; HR 0.84, 95% CI 0.77-0.92) in 18,624 ACS patients, the basis for guideline preference of potent P2Y12 inhibition.",
+            "doi_pmid": "19717846",
+            "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa0904327",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Primary-endpoint numbers verified [OK] in paperclip repo wave-stemi (PMC5102280 L13-L15); see efficacy.trial_ref.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Kaufmann CC, Muthspiel M, Lunzer L, et al. Antiplatelet Therapy and Anticoagulation before, during, and after Acute Coronary Syndrome. J Clin Med 2024 (PMC11051414) — in STEMI the primary-PCI strategy is the optimal guideline-recommended reperfusion approach; unfractionated heparin is the default procedural anticoagulant, with bivalirudin (BRIGHT-4: all-cause death or major bleeding at 30d 3.06% vs 4.39%, p=0.007) and enoxaparin (ATOLL) as Class IIa alternatives, and fondaparinux contraindicated for primary PCI (Class III).",
+            "doi_pmid": "PMC11051414",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11051414/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Primary-PCI-as-optimal-strategy and heparin/bivalirudin/enoxaparin anticoagulation (with BRIGHT-4 and ATOLL trial support, Class IIa) read verbatim from PMC11051414 L21 and L25; consistent with the 2025 ACC/AHA ACS guideline framework.",
+              "concurring_sources": 1,
+              "conflicting_sources": 0,
+              "status": "single"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "ticagrelor",
+            "brand": "ticagrelor (generic ANDA)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "10300065*PED", "expiry": "2036-07-27", "use_code": null }
+              ],
+              "cliff_date": "2036-07-27",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (ticagrelor nGen=17, generic_available_strict=true). The frontier antiplatelet is itself generic-available — generic-best uses the SAME molecule as frontier.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ticagrelor%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 17,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: ticagrelor nGen=17, generic_available_strict=true, shortage=false. Prasugrel (nGen=5, generic_available_strict=true) is an equally generic potent-P2Y12 alternative. Because the potent P2Y12 inhibitor went generic, generic-best == frontier on the antiplatelet component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ticagrelor%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Copied from data/drug-facts.json (ticagrelor nGen=17 and prasugrel nGen=5, both generic_available_strict=true), resolved from openFDA drugsfda.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "heparin",
+            "brand": "unfractionated heparin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (heparin nGen=22, generic_available_strict=false due to active shortage only). Multi-source generic agent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22heparin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: heparin nGen=22 (generic_available=true), in_shortage=true. Shortage handled by the dashboard toggle, not by removing the generic.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22heparin%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Copied verbatim from data/drug-facts.json (nGen=22, shortage=true).",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: primary PCI + DAPT (aspirin + generic ticagrelor 180 mg load then 90 mg BID, or generic prasugrel) + generic unfractionated heparin. No efficacy compromise is required because the potent P2Y12 inhibitor at the frontier is itself generic. (Clopidogrel is also generic but is INFERIOR per PLATO/TRITON — it is NOT needed here precisely because ticagrelor/prasugrel are generic, so the generic-best regimen retains full frontier efficacy rather than dropping to clopidogrel.)",
+        "efficacy": {
+          "endpoint": "composite of vascular death, MI, or stroke at 12 months (RRR)",
+          "value": 0.16,
+          "ci": [0.08, 0.23],
+          "comparator": "clopidogrel + aspirin + PCI/anticoagulation",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Wallentin L, et al. (PLATO). N Engl J Med 2009;361:1045-1057 — generic-best uses the SAME ticagrelor regimen as frontier, so it carries the identical PLATO efficacy (9.8% vs 11.7% clopidogrel; HR 0.84, 95% CI 0.77-0.92). Generic ticagrelor (an A-rated ANDA) is bioequivalent to brand Brilinta, so R = E_gen/E_front = 1.",
+            "doi_pmid": "19717846",
+            "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa0904327",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Same molecule, same trial as frontier (PMC5102280 L13-L15, [OK]); generic ANDAs are therapeutically-equivalent to the brand, so efficacy is identical (R=1). This is a 'gap closed by generic entry' case, not a residual-gap case.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "non-CABG major bleeding (same as brand ticagrelor)",
+            "dyspnea",
+            "ventricular pauses (first week)",
+            "BID adherence dependence"
+          ],
+          "discontinuation_rate": 0.07
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "2025 ACC/AHA/ACEP/NAEMSP/SCAI ACS Guideline (PMC13073491 L14) — ticagrelor and prasugrel are Class I preferred P2Y12 inhibitors. Both are now generic (data/drug-facts.json: ticagrelor nGen=17, prasugrel nGen=5), so the guideline-preferred regimen is fully assemblable from generic molecules.",
+            "doi_pmid": "PMC13073491",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13073491/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Guideline Class I preference for ticagrelor/prasugrel confirmed [OK] in repo wave-stemi (PMC13073491 L13-L15); generic availability of both copied from data/drug-facts.json.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Wallentin L, et al. (PLATO). N Engl J Med 2009;361:1045-1057 — ticagrelor superiority over clopidogrel (9.8% vs 11.7%, HR 0.84). Generic ticagrelor inherits this efficacy; clopidogrel (also generic) would be inferior but is unnecessary here.",
+            "doi_pmid": "19717846",
+            "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa0904327",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "selatogrel",
+              "brand": "selatogrel (investigational)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Emerging only — selatogrel is an investigational subcutaneous, fast-onset, reversible P2Y12 antagonist for self-administration on symptom onset in suspected ACS; phase III (SOS-AMI) ongoing, no phase-3 outcome data yet (PMC13073491 L10, L21). Not approved; not a generic question yet.",
+                    "url": "https://clinicaltrials.gov/search?cond=Acute%20Coronary%20Syndrome&intr=selatogrel",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational small molecule; not FDA-approved, no generic. Listed for emerging context only.",
+                    "url": "https://clinicaltrials.gov/search?cond=Acute%20Coronary%20Syndrome&intr=selatogrel",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Next-generation antiplatelet and abbreviated-DAPT strategies on top of primary PCI: (1) selatogrel — self-administered SC P2Y12 antagonist for pre-hospital/on-demand use (SOS-AMI trial); (2) the 2025-era shift to potent-P2Y12-inhibitor (preferentially ticagrelor) MONOTHERAPY after >=1 month of DAPT to cut bleeding without raising ischemic events (ULTIMATE-DAPT, T-PASS, TWILIGHT). Investigational / evolving for this stratum.",
+          "efficacy": {
+            "endpoint": "bleeding reduction without increased ischemic events (abbreviated DAPT); functional/ischemic outcomes for selatogrel under study",
+            "value": 0,
+            "comparator": "standard 12-month DAPT (aspirin + ticagrelor/prasugrel)",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "He M, Magdy J, Aziz M, et al. Redefining Dual Antiplatelet Strategies After Acute Coronary Syndrome: Insights from Recent RCTs. J Clin Med 2026 (PMC13073491) — TWILIGHT: 3-month DAPT then ticagrelor monotherapy reduced BARC 2/3/5 bleeding ~50% (HR 0.56, 95% CI 0.45-0.68) without more death/MI/stroke; selatogrel (SOS-AMI) still phase III. Emerging only; not guideline-controlling for the 1L primary-PCI antiplatelet choice.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13073491/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "biorxiv"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "selatogrel: injection-site reactions, transient dyspnea (early-phase data)",
+              "immediate aspirin withdrawal in ACS not yet proven safe (NEO-MINDSET, STOPDAPT-3 showed excess stent thrombosis)"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "He M, et al. Redefining DAPT After ACS. J Clin Med 2026 (PMC13073491) — abbreviated-DAPT / ticagrelor-monotherapy evidence and the investigational selatogrel program; used for emerging context only, never to back a SoC cell.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13073491/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "biorxiv"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "composite of vascular death, MI, or stroke at 12 months — generic-best and frontier are the SAME ticagrelor (or prasugrel) + heparin + primary-PCI regimen. The potent P2Y12 inhibitor at the efficacy frontier (ticagrelor, nGen=17; prasugrel, nGen=5) is itself generic, so generic-best == frontier and no efficacy is sacrificed. Clopidogrel (also generic) is inferior per PLATO (9.8% vs 11.7%, HR 0.84) but is NOT needed — this is a gap CLOSED by generic entry, not an open gap.",
+        "efficacy_retention": 1.0,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1.0, 1.0]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Circulation 2025 — Class I preference for aspirin + a potent P2Y12 inhibitor (ticagrelor or prasugrel) over clopidogrel in ACS undergoing PCI; primary PCI is the reperfusion strategy of choice for STEMI; new Class IIa option of P2Y12-inhibitor monotherapy after >=1 month of DAPT.",
+          "doi_pmid": "PMC13073491",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13073491/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Controlling Tier-1 guideline. Class I preference for ticagrelor/prasugrel confirmed [OK] in paperclip repo wave-stemi (PMC13073491 L2-L4, L13-L15); concordant with 2023 ESC ACS guideline (Class I, LOE A) quoted in the same review (L12).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Kaufmann CC, et al. Antiplatelet Therapy and Anticoagulation before, during, and after Acute Coronary Syndrome. J Clin Med 2024 (PMC11051414) — confirms primary PCI as the optimal STEMI reperfusion strategy and unfractionated heparin as the standard procedural anticoagulant (bivalirudin/enoxaparin Class IIa), the antithrombotic backbone underpinning both frontier and generic-best regimens.",
+          "doi_pmid": "PMC11051414",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11051414/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

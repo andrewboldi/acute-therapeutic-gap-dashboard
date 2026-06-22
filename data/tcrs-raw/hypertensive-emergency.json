@@ -1,0 +1,315 @@
+{
+  "disease_id": "hypertensive-emergency",
+  "burden": {
+    "dalys": null,
+    "mortality": 7955,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Janke AT, McNaughton CD, Brody AM, Welch RD, Levy PD. Trends in the Incidence of Hypertensive Emergencies in US Emergency Departments From 2006 to 2013. J Am Heart Assoc 2016;5:e004511 — nationally representative NEDS data: hypertensive emergency (acute hypertension + acute target-organ damage + qualifying disposition) accounted for 176,769 US ED visits in 2013 (1,640 per million adult ED visits); 4.5% of hypertensive-emergency ED visits resulted in death in the ED or during the subsequent hospital admission in 2013 (4.8% in 2006). Absolute annual US deaths derived as 176,769 x 0.045 ≈ 7,955 (2013). No clean GBD 2021 'hypertensive emergency' cause exists (GBD codes hypertensive heart disease, not the acute syndrome), so dalys is null.",
+      "doi_pmid": "27919932",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210448/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "The 2013 incidence (176,769 visits; 1,640 per million) read verbatim at PMC5210448 L26 and L29, and the 4.5% in-hospital/ED case-fatality read verbatim at L33; the absolute death figure is the product of these two cited published quantities. Cross-consistent with Khan et al. systematic review (PMC11389756 L46) and Lagi/Cencetti (PMC4750795) describing hypertensive emergency as an acute, low-incidence-but-high-acuity syndrome; older untreated 1-year mortality cited at ~79% (Peacock CLUE, PMC3219031 L31) is a case-fatality, not an absolute count, and is not used for weighting.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "hypertensive-emergency",
+      "stratum": {
+        "line_of_therapy": "1L IV",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "clevidipine",
+            "brand": "Cleviprex",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for clevidipine returns a single application, NDA 022156 (Cleviprex, Chiesi/The Medicines Company) — NO ANDA on file, so no marketed US generic. Clevidipine is the on-patent / brand-only IV titratable agent within the otherwise-generic first-line IV antihypertensive class. cliff_date recorded null (not separately resolved in data/drug-facts.json; clevidipine is not a drug-facts entry).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clevidipine%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query for openfda.generic_name:clevidipine returns only NDA 022156 (Cleviprex); zero ANDA applications. A US generic clevidipine is NOT marketed (a generic clevidipine reached only a Chinese phase III trial as of 2025, PMC12519423). Therefore clevidipine fails generic availability; the generic-best column draws on the other, fully generic IV titratable agents instead.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clevidipine%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA returns the application list ['NDA022156'] only (no ANDA), confirming no US marketed generic; cross-checked against the literature (Han et al. 2025, PMC12519423, describes a generic clevidipine only in a Chinese phase III positive-control study vs branded Cleviprex). Status concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Ultra-short-acting third-generation dihydropyridine L-type calcium-channel blocker delivered as a continuous IV lipid-emulsion infusion (typ. 1-2 mg/h titrated, half-life ~1 min via blood/tissue esterase metabolism), giving minute-to-minute titratability for controlled BP reduction in hypertensive emergency. Represents the on-patent end of the guideline's menu of titratable IV agents (clevidipine OR nicardipine, plus labetalol, esmolol, nitroprusside, nitroglycerin, fenoldopam, hydralazine selected by the end-organ scenario). Agent choice is driven by the clinical syndrome (e.g. beta-blocker/esmolol for aortic dissection; nitroglycerin/clevidipine for pulmonary edema), not by efficacy superiority of the branded agent.",
+        "efficacy": {
+          "endpoint": "achievement of target systolic BP range / controlled BP reduction (no head-to-head mortality superiority demonstrated)",
+          "value": [0.95, 1.15],
+          "comparator": "nicardipine (generic IV dihydropyridine)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Widiastuti M, Bisri DY, Rachman IA. The safety and efficacy of clevidipine for blood pressure management in neurocritical patients: a systematic review and meta-analysis. Sci Rep 2024;14:5933 (5 studies, n=443, nicardipine as comparator) — achieved SBP target showed no significant difference between clevidipine and nicardipine (RR 1.15, p=0.81); time to target SBP no difference (SMD -1.09, p=0.33); clevidipine only marginally better on percentage of time within target SBP range (SMD 0.33, p=0.04); ICU stay, hypotension and tachycardia all comparable. No mortality difference. Value encoded as the RR for achieving target SBP (clevidipine vs nicardipine); CI overlaps 1.",
+            "doi_pmid": "38491009",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10942977/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "RR 1.15 (p=0.81) for achieved SBP target and SMD 0.33 (p=0.04) for percent-time-in-range read verbatim at PMC10942977 L7 and L25; concurs with Seifi et al. meta-analysis (Clin Neurol Neurosurg 2023, cited at PMC10942977 L55) and the ECLIPSE trials (clevidipine non-inferior to nicardipine/nitroglycerin/nitroprusside, PMC10942977 L34). Status concur: clevidipine and nicardipine are therapeutically equivalent for BP control.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "hypotension / overshoot BP reduction (end-organ hypoperfusion if too fast)",
+            "reflex tachycardia",
+            "atrial fibrillation, nausea (clevidipine, ECLIPSE)",
+            "lipid load / contraindicated in soy or egg allergy, defective lipid metabolism (lipid-emulsion vehicle)",
+            "rebound hypertension on abrupt discontinuation"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Whelton PK, Carey RM, Aronow WS, et al. 2017 ACC/AHA/AAPA/ABC/ACPM/AGS/APhA/ASH/ASPC/NMA/PCNA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults. Hypertension 2018;71:e13-e115 — hypertensive emergency (SBP/DBP >180/120 mmHg with new/worsening target-organ damage) requires admission to ICU and immediate IV-titratable antihypertensive therapy; recommended first-line agents are the rapidly titratable IV drugs (nicardipine, clevidipine, labetalol, esmolol, nitroglycerin, sodium nitroprusside, fenoldopam, hydralazine, phentolamine) chosen by the specific end-organ scenario, with goal SBP reduction by ≤25% in the first hour (faster, to SBP <120 mmHg, for aortic dissection). No single agent is designated efficacy-superior.",
+            "doi_pmid": "10.1161/HYP.0000000000000065",
+            "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000065",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "The ACC/AHA 2017 hypertensive-emergency menu (nicardipine, clevidipine, labetalol, esmolol, nitroglycerin, nitroprusside, fenoldopam, hydralazine; ≤25% first-hour SBP reduction; aortic dissection target SBP <120 via esmolol) is restated in two independent secondary sources read verbatim: Khan et al. systematic review (PMC11389756 L48-L55, L61) and the ED hypertension review by Miller/Levy (PMC7577644). Status concur; agent selection is scenario-driven, not based on superiority of the branded agent.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Widiastuti M, Bisri DY, Rachman IA. Safety and efficacy of clevidipine for BP management in neurocritical patients: systematic review and meta-analysis. Sci Rep 2024;14:5933 — clevidipine equivalent to nicardipine for achieving target SBP (RR 1.15, p=0.81), supporting interchangeability of the on-patent (clevidipine) and generic (nicardipine) IV dihydropyridines.",
+            "doi_pmid": "38491009",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10942977/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "nicardipine",
+            "brand": "Cardene IV",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for nicardipine: 18 marketed ANDA applications (plus 2 NDAs); first ANDA approved 1996-10-28. Long off-patent multi-source generic IV dihydropyridine. Not a data/drug-facts.json entry; generic status resolved directly from openFDA.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 18,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": "1996-10-28",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 18 ANDA applications for nicardipine (earliest approval 1996-10-28); no current FDA shortage record (drug/shortages.json returns none). Generic available = true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA returns 18 ANDA + 2 NDA applications (min ANDA approval date 1996-10-28); shortages.json query for nicardipine returns no active shortage. Cross-confirmed by CLUE trial (PMC3219031) which used a premixed generic nicardipine infusion in 13 US EDs. Status concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "labetalol",
+            "brand": "Trandate (IV)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for labetalol: 17 marketed ANDA applications (plus 1 NDA); first ANDA approved 1998-08-03. Off-patent generic IV alpha/beta-blocker.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 17,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": "1998-08-03",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 17 ANDA applications for labetalol (earliest approval 1998-08-03); no active FDA shortage. Generic available = true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA returns 17 ANDA + 1 NDA (min ANDA approval 1998-08-03); shortages.json returns no active labetalol shortage. Cross-confirmed by CLUE trial (PMC3219031) using IV bolus labetalol in US EDs. Status concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Generic rapidly-titratable IV antihypertensives — first-line nicardipine (generic IV dihydropyridine CCB infusion) and/or labetalol (generic IV combined alpha/beta-blocker bolus or infusion), supplemented as the end-organ scenario requires by other fully generic agents: esmolol (9 ANDAs, generic; preferred for aortic dissection), sodium nitroprusside (10 ANDAs, generic), nitroglycerin, hydralazine, phentolamine. This generic menu reproduces the controlling-guideline first-line regimen essentially in full — clevidipine is the ONLY non-generic member of the class, and it is therapeutically equivalent to generic nicardipine (RR 1.15 for target-SBP achievement, p=0.81).",
+        "efficacy": {
+          "endpoint": "achievement of target systolic BP range within 30 min / controlled BP reduction",
+          "value": 0.917,
+          "ci": [0.85, 0.96],
+          "comparator": "labetalol (generic IV alpha/beta-blocker); physician-specified SBP target +/- 20 mmHg",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Peacock WF, Varon J, Baumann BM, et al. CLUE: a randomized comparative effectiveness trial of IV nicardipine versus labetalol use in the emergency department. Crit Care 2011;15:R157 (226 patients, 13 US EDs, 63% with end-organ damage) — within 30 min, generic IV nicardipine reached the physician-specified target SBP range in 91.7% vs 82.5% for generic IV labetalol (95% CI of difference -18.0 to -0.6; OR 2.73, p=0.028 adjusted); rescue-medication need, BP overshoot below target, and adverse events did not differ. Both generic agents controlled BP; value encoded as the nicardipine target-attainment proportion (0.917).",
+            "doi_pmid": "21707983",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3219031/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Nicardipine 91.7% vs labetalol 82.5% target-range attainment within 30 min read verbatim at PMC3219031 L24 and L57 (and abstract L26); adverse events rare (L60). Head-to-head among two generics. Concurs with Khan et al. systematic review (PMC11389756 L50: 92% nicardipine vs 78% labetalol target SBP within 30 min). Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "hypotension / overshoot BP reduction (end-organ hypoperfusion if too fast)",
+            "reflex tachycardia, headache, flushing (nicardipine)",
+            "bradycardia / bronchospasm; contraindicated in asthma, decompensated heart failure, high-grade AV block (labetalol)",
+            "cyanide/thiocyanate toxicity with prolonged high-dose nitroprusside (alternative generic agent)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Whelton PK, Carey RM, Aronow WS, et al. 2017 ACC/AHA Guideline for the Management of High Blood Pressure in Adults. Hypertension 2018;71:e13-e115 — nicardipine, labetalol, esmolol, sodium nitroprusside and nitroglycerin (all marketed as generics) are recommended first-line IV agents for hypertensive emergency, selected by end-organ scenario. The generic regimen is guideline-equivalent first-line, not a downgraded alternative.",
+            "doi_pmid": "10.1161/HYP.0000000000000065",
+            "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000065",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Peacock WF, Varon J, Baumann BM, et al. CLUE trial. Crit Care 2011;15:R157 — generic IV nicardipine and labetalol both effectively achieve target SBP in the ED (91.7% vs 82.5% within 30 min); demonstrates the generic IV agents are fully effective for controlled BP reduction in hypertensive emergency.",
+            "doi_pmid": "21707983",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3219031/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "achievement of target systolic BP / controlled BP reduction — on-patent clevidipine vs generic nicardipine are therapeutically equivalent (Widiastuti meta-analysis: RR 1.15 for target-SBP achievement, p=0.81, no significant difference; CLUE confirms generic nicardipine/labetalol both achieve target SBP). No agent in the IV-titratable class has demonstrated head-to-head mortality superiority; choice is driven by the end-organ scenario, not efficacy of the branded agent. Generic-best ≈ frontier.",
+        "efficacy_retention": 1.0,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [0.95, 1.0]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Whelton PK, Carey RM, Aronow WS, Casey DE Jr, Collins KJ, Dennison Himmelfarb C, et al. 2017 ACC/AHA/AAPA/ABC/ACPM/AGS/APhA/ASH/ASPC/NMA/PCNA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. Hypertension 2018;71:e13-e115 (hypertensive emergency section).",
+          "doi_pmid": "10.1161/HYP.0000000000000065",
+          "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000065",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Controlling Tier-1 guideline. Hypertensive-emergency recommendation (immediate IV-titratable therapy; first-line nicardipine/clevidipine/labetalol/esmolol/nitroglycerin/nitroprusside/fenoldopam selected by end-organ scenario; ≤25% first-hour SBP reduction; aortic dissection SBP <120 mmHg) confirmed verbatim via two independent secondary sources, Khan et al. systematic review (PMC11389756 L48-L55, L61) and Miller/Levy ED hypertension review (PMC7577644). DOI/URL on ahajournals.org. Status concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Khan NN, Zurayyir EJ, Alghamdi AM, et al. Management Strategies for Hypertensive Crisis: A Systematic Review. Cureus 2024;16:e66694 — synthesizes the ACC/AHA hypertensive-emergency approach: first-line IV agents nicardipine, labetalol, esmolol, clevidipine, nitroglycerin and sodium nitroprusside selected by the end-organ scenario; reports 92% target-SBP attainment with nicardipine vs 78% with labetalol within 30 min.",
+          "doi_pmid": "PMC11389756",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11389756/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

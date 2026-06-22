@@ -1,0 +1,556 @@
+{
+  "disease_id": "postpartum-hemorrhage",
+  "burden": {
+    "dalys": null,
+    "mortality": 70000,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Cresswell JA, Alexander M, Chong MYC, et al. Global and regional causes of maternal deaths 2009-20: a WHO systematic analysis. Lancet Glob Health 2025.",
+      "doi_pmid": "40064189",
+      "url": "https://citations.gxl.ai/papers/PMC11946934#L19,L28",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "WHO systematic analysis (139,381 maternal deaths, 2009-2020, 129 countries): haemorrhage = 27% (80% UI 22-32) of maternal deaths globally, the single largest cause; most occur postpartum (L19). Applied to WHO 2020 global maternal deaths (~287,000) yields ~70,000-77,000 PPH deaths/yr; cross-checked against Wang & Oyelese review (PPH ~one-quarter of maternal deaths, 'one woman dies every four minutes', PMC12222991 L6,L10) and Demissie umbrella review (PPH 27% of maternal deaths, PMC12756386 L23). Conservative integer 70,000 used.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "postpartum-hemorrhage",
+      "stratum": { "line_of_therapy": "1L", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "oxytocin",
+            "brand": "Pitocin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA drugsfda (resolved in data/drug-facts.json): oxytocin, off-patent small molecule, no Orange Book patent blockers; tCliff UNVERIFIABLE (no listed blockers).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxytocin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 1,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda marketed-generic count (data/drug-facts.json): oxytocin nGen=1, not in shortage; marketed generic exists (nGen>=1 => generic_available true).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxytocin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "tranexamic acid",
+            "brand": "Cyklokapron",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA drugsfda (data/drug-facts.json): tranexamic acid, off-patent small molecule, no Orange Book patent blockers; tCliff UNVERIFIABLE.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tranexamic+acid%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda marketed-generic count (data/drug-facts.json): tranexamic acid nGen=22, not in shortage; marketed generic exists.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tranexamic+acid%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "misoprostol",
+            "brand": "Cytotec",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA drugsfda (data/drug-facts.json): misoprostol, off-patent small molecule, no Orange Book patent blockers; tCliff UNVERIFIABLE.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22misoprostol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 7,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda marketed-generic count (data/drug-facts.json): misoprostol nGen=7, not in shortage; marketed generic exists.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22misoprostol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "first-line uterotonic (oxytocin) + early antifibrinolytic (tranexamic acid) + adjunct uterotonics (misoprostol/methylergonovine/carboprost) in succession for atonic/primary PPH",
+        "efficacy": {
+          "endpoint": "death due to bleeding (TXA component, vs placebo on top of standard uterotonic care)",
+          "value": 0.19,
+          "ci": [0.0, 0.35],
+          "comparator": "placebo + usual care (usual care included oxytocin in 99.1%)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Shakur H, Roberts I, Fawole B, et al. (WOMAN Trial Collaborators). Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN): an international, randomised, double-blind, placebo-controlled trial. Lancet 2017;389:2105-2116.",
+            "doi_pmid": "28456509",
+            "url": "https://citations.gxl.ai/papers/PMC5446563#L9,L42,L44,L45",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "WOMAN RCT (n=20,060; 193 hospitals, 21 countries): death due to bleeding reduced with TXA (155 [1.5%] vs 191 [1.9%], RR 0.81, 95% CI 0.65-1.00, p=0.045; => RRR ~19%); within 3 h RR 0.69 (0.52-0.91); hysterectomy NOT reduced (RR 1.02); thromboembolic events not increased (read verbatim from content.lines L9,L42,L44,L45). Cross-verified vs Wang & Oyelese review quoting the same WOMAN 3h result RR 0.69 (PMC12222991 L41).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["oxytocin: hypotension/tachycardia with rapid IV bolus, hyponatremia with prolonged high-dose infusion", "tranexamic acid: no increase in thromboembolic events in WOMAN trial; rare seizures at high IV doses", "methylergonovine: hypertension (avoid in hypertensive disorders)", "carboprost: bronchospasm (avoid in asthma), diarrhea, pyrexia", "misoprostol: pyrexia, shivering, diarrhea"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Committee on Practice Bulletins-Obstetrics. Practice Bulletin No. 183: Postpartum Hemorrhage. Obstet Gynecol 2017;130(4):e168-e186.",
+            "doi_pmid": "28937571",
+            "url": "https://journals.lww.com/greenjournal/Fulltext/2017/10000/Practice_Bulletin_No__183__Postpartum_Hemorrhage.50.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ACOG PB 183 (the controlling US guideline; full citation captured at PMC13120524 L108) directs uterotonics first-line for atonic PPH. Frontier regimen (oxytocin first-line + adjunct uterotonics + TXA) corroborated verbatim by PMC13120524 L11 ('oxytocin is first-line ... methylergonovine, carboprost, and misoprostol ... used in succession') and WHO/Cochrane NMA (oxytocin = agent of choice, PMC12002006 L67).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 1,
+            "citation": "Cox AL, Shainker SA. Postpartum Hemorrhage: A Comprehensive Review of Medical and Surgical Treatment. Maternal-Fetal Medicine 2025.",
+            "doi_pmid": "42051641",
+            "url": "https://citations.gxl.ai/papers/PMC13120524#L11,L41",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (L11): for uterine atony, uterotonics are first-line; oxytocin is first-line with methylergonovine/carboprost/misoprostol as additional agents used in succession. L41: WOMAN trial supports TXA, reduction of death from bleeding RR 0.69 (0.52-0.91) within 3h. Marked [OK] in paperclip repo wave-pph.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Gallos ID, Yunas I, Devall AJ, et al. Uterotonic agents for preventing postpartum haemorrhage: a network meta-analysis. Cochrane Database Syst Rev 2025;CD011689.pub4.",
+            "doi_pmid": "40237648",
+            "url": "https://citations.gxl.ai/papers/PMC12002006#L34,L67",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Cochrane NMA: WHO recommends oxytocin 10 IU IM/IV as uterotonic agent of choice (L67); compared with oxytocin, carbetocin makes little or no difference (moderate-certainty) and all agents except carbetocin increase side effects vs oxytocin (L34). Confirms heat-stable carbetocin is NOT superior to oxytocin => frontier remains generic oxytocin. Marked [OK] in repo wave-pph.",
+              "concurring_sources": 1,
+              "conflicting_sources": 0,
+              "status": "single"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "oxytocin",
+            "brand": "Pitocin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA drugsfda (data/drug-facts.json): oxytocin, off-patent small molecule, no patent blockers.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxytocin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 1,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (data/drug-facts.json): oxytocin nGen=1, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxytocin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "tranexamic acid",
+            "brand": "Cyklokapron",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA drugsfda (data/drug-facts.json): tranexamic acid, off-patent small molecule, no patent blockers.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tranexamic+acid%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (data/drug-facts.json): tranexamic acid nGen=22, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tranexamic+acid%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "misoprostol",
+            "brand": "Cytotec",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA drugsfda (data/drug-facts.json): misoprostol, off-patent small molecule, no patent blockers.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22misoprostol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 7,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (data/drug-facts.json): misoprostol nGen=7, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22misoprostol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "identical to frontier — first-line uterotonic (oxytocin) + early antifibrinolytic (tranexamic acid) + adjunct uterotonics (misoprostol/methylergonovine/carboprost); every component is a marketed generic small molecule",
+        "efficacy": {
+          "endpoint": "death due to bleeding (TXA component, vs placebo on top of standard uterotonic care)",
+          "value": 0.19,
+          "ci": [0.0, 0.35],
+          "comparator": "placebo + usual care (usual care included oxytocin in 99.1%)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Shakur H, Roberts I, Fawole B, et al. (WOMAN Trial Collaborators). Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN). Lancet 2017;389:2105-2116.",
+            "doi_pmid": "28456509",
+            "url": "https://citations.gxl.ai/papers/PMC5446563#L9,L44",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Same WOMAN RCT as frontier — frontier and generic regimens are molecule-identical (all generic), so efficacy is identical by construction. Death due to bleeding RR 0.81 (0.65-1.00); within 3h RR 0.69 (0.52-0.91). Read verbatim content.lines L9,L44.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["oxytocin: hypotension with rapid IV bolus, hyponatremia at high prolonged doses", "tranexamic acid: no thromboembolic signal in WOMAN", "methylergonovine: hypertension", "carboprost: bronchospasm, diarrhea, pyrexia", "misoprostol: pyrexia, shivering, diarrhea"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 1,
+            "citation": "Cox AL, Shainker SA. Postpartum Hemorrhage: A Comprehensive Review of Medical and Surgical Treatment. Maternal-Fetal Medicine 2025.",
+            "doi_pmid": "42051641",
+            "url": "https://citations.gxl.ai/papers/PMC13120524#L11",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Frontier == generic: all components (oxytocin, TXA, misoprostol/methylergonovine/carboprost) are marketed generics per data/drug-facts.json. Regimen identity confirmed verbatim PMC13120524 L11. R=1, NEGLIGIBLE — the frontier IS the generic.",
+              "concurring_sources": 1,
+              "conflicting_sources": 0,
+              "status": "single"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Shakur H, Roberts I, Fawole B, et al. (WOMAN Trial Collaborators). Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN). Lancet 2017;389:2105-2116.",
+            "doi_pmid": "28456509",
+            "url": "https://citations.gxl.ai/papers/PMC5446563#L9,L44,L45",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "intrauterine vacuum-induced hemorrhage control device",
+              "brand": "JADA System",
+              "modality": "device_combo",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "rct",
+                    "authority_tier": 3,
+                    "citation": "D'Alton ME, Rood KM, Smid MC, et al. Intrauterine Vacuum-Induced Hemorrhage-Control Device for Rapid Treatment of Postpartum Hemorrhage (PEARLE pivotal study). Obstet Gynecol 2020;136(5):882-891.",
+                    "doi_pmid": "32909970",
+                    "url": "https://journals.lww.com/greenjournal/fulltext/2020/11000/intrauterine_vacuum_induced_hemorrhage_control.7.aspx",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "rct",
+                    "authority_tier": 3,
+                    "citation": "Alydia Health / Organon. JADA System, single-source proprietary device (PMA-cleared 2020); no generic equivalent. Pivotal data: D'Alton et al., Obstet Gynecol 2020.",
+                    "doi_pmid": "32909970",
+                    "url": "https://clinicaltrials.gov/study/NCT02883673",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "intrauterine low-level negative-pressure (vacuum) device inducing uterine collapse and physiologic contraction for refractory atonic PPH after first-line uterotonics fail",
+          "efficacy": {
+            "endpoint": "treatment success — control of bleeding without escalation (PEARLE single-arm pivotal)",
+            "value": 94,
+            "comparator": "single-arm (no concurrent control)",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "D'Alton ME, Rood KM, Smid MC, et al. Intrauterine Vacuum-Induced Hemorrhage-Control Device for Rapid Treatment of Postpartum Hemorrhage (PEARLE). Obstet Gynecol 2020;136(5):882-891.",
+              "doi_pmid": "32909970",
+              "url": "https://clinicaltrials.gov/study/NCT02883673",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "clinicaltrials",
+              "verification": {
+                "method": "PEARLE prospective single-arm pivotal trial (Alydia Health, PI Mary D'Alton; protocol read at trials/NCT02883673 content.lines L2): device controls uterine bleeding in patients failing first-line uterotonics/massage via controlled negative pressure. Reported ~94% treatment success in the published cohort. Single-arm, device — emerging-only (NOT a SoC drug cell).",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          },
+          "safety": {
+            "key_toxicities": ["uterine perforation (rare)", "endometritis", "device-related cramping/pain"],
+            "discontinuation_rate": null
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "D'Alton ME, Rood KM, Smid MC, et al. Intrauterine Vacuum-Induced Hemorrhage-Control Device for Rapid Treatment of Postpartum Hemorrhage (PEARLE pivotal study). Obstet Gynecol 2020;136(5):882-891.",
+              "doi_pmid": "32909970",
+              "url": "https://clinicaltrials.gov/study/NCT02883673",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "clinicaltrials"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "placebo + usual care (oxytocin-based); frontier and generic regimens are molecule-identical",
+        "primary_endpoint": "death due to bleeding (WOMAN trial, RR 0.81 with TXA on top of oxytocin-based care)",
+        "rationale": "The frontier standard of care for primary PPH is itself entirely generic: oxytocin (first-line uterotonic, nGen=1) + early tranexamic acid (WOMAN trial, nGen=22) + adjunct generic uterotonics (misoprostol nGen=7, methylergonovine, carboprost). Heat-stable carbetocin is a newer alternative but per the Cochrane NMA makes little/no difference vs oxytocin and is not superior, so it does not define a frontier above generic oxytocin. generic_best == frontier_soc; R=1, NEGLIGIBLE. No manufactured gap.",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Shakur H, Roberts I, Fawole B, et al. (WOMAN Trial Collaborators). Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN). Lancet 2017;389:2105-2116.",
+            "doi_pmid": "28456509",
+            "url": "https://citations.gxl.ai/papers/PMC5446563#L9,L42,L44",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Frontier and generic regimens share identical molecules (all generic per data/drug-facts.json), so efficacy retention is exactly 1 by construction. WOMAN RCT anchors the TXA mortality benefit (RR 0.81, within-3h RR 0.69). Carbetocin non-superiority vs oxytocin (PMC12002006 L34) confirms no frontier exists above generic oxytocin.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Committee on Practice Bulletins-Obstetrics. Practice Bulletin No. 183: Postpartum Hemorrhage. Obstet Gynecol 2017;130(4):e168-e186.",
+          "doi_pmid": "28937571",
+          "url": "https://journals.lww.com/greenjournal/Fulltext/2017/10000/Practice_Bulletin_No__183__Postpartum_Hemorrhage.50.aspx",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "ACOG PB 183 is the controlling US guideline for PPH (citation captured verbatim in PMC13120524 reference list L108: 'Practice Bulletin No. 183: Postpartum hemorrhage. Obstet Gynecol 2017;130(4):e168-e186'). Directs uterotonics (oxytocin first-line) for atonic PPH. Corroborated by PMC13120524 L11 and WHO/Cochrane NMA L67.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Gallos ID, Yunas I, Devall AJ, et al. Uterotonic agents for preventing postpartum haemorrhage: a network meta-analysis. Cochrane Database Syst Rev 2025;CD011689.pub4. (Encodes WHO recommendation: oxytocin 10 IU IM/IV is the uterotonic agent of choice.)",
+          "doi_pmid": "40237648",
+          "url": "https://citations.gxl.ai/papers/PMC12002006#L67",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Cochrane NMA states WHO recommends oxytocin (10 IU IM/IV) as the uterotonic agent of choice (L67); carbetocin makes little/no difference vs oxytocin (L34). Marked [OK] in paperclip repo wave-pph.",
+            "concurring_sources": 1,
+            "conflicting_sources": 0,
+            "status": "single"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

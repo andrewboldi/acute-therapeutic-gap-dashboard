@@ -1,0 +1,598 @@
+{
+  "disease_id": "chemo-induced-nv",
+  "stratum": {
+    "line_of_therapy": "1L prophylaxis",
+    "stage": "highly emetogenic",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "fosaprepitant dimeglumine",
+        "brand": "Emend IV",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "12042504",
+              "expiry": "2039-01-11"
+            },
+            {
+              "patent_no": "11065265",
+              "expiry": "2039-01-11"
+            }
+          ],
+          "cliff_date": "2039-01-11",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Generic-availability resolved in data/drug-facts.json from openFDA drugsfda + Orange Book (fosaprepitant dimeglumine: nGen=4, tCliff 2039-01-11 reflects later-listed formulation patents on branded Emend IV; multiple ANDAs already marketed).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fosaprepitant%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (fosaprepitant dimeglumine: nGen=4, generic_available_strict=true, shortage=false). The NK1 antagonist class is itself generic: aprepitant also confirmed generic via openFDA (>=3 marketed ANDAs: Torrent ANDA211835, Sandoz ANDA090999, Glenmark ANDA207777).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aprepitant%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Independent openFDA drugsfda query for generic_name:aprepitant returned 7 applications including 3 active ANDAs (Torrent, Sandoz, Glenmark), corroborating drug-facts.json fosaprepitant nGen=4 — the NK1 component is generic-available regardless of which NK1 agent is chosen",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "palonosetron hydrochloride",
+        "brand": "Aloxi",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (palonosetron hydrochloride: nGen=9, tCliff UNVERIFIABLE/no blocking patents, shortage=false), resolved from openFDA marketed-ANDA count.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22palonosetron%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (palonosetron hydrochloride: nGen=9, generic_available_strict=true, shortage=false).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22palonosetron%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dexamethasone",
+        "brand": "Decadron",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: nGen=49, shortage=true). The tCliff 2041 and listed patents pertain to a single novel branded delivery formulation, NOT to the ubiquitous generic injectable/oral dexamethasone used as an antiemetic (49 marketed ANDAs). Generic availability is independent of the intermittent injectable shortage (handled by the dashboard's exclude-shortaged toggle).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 49,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: nGen=49, generic_available_strict reflects a single novel-formulation patent thicket but 49 ANDAs are marketed; shortage=true is an intermittent injectable supply issue, not loss of generic status).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "olanzapine",
+        "brand": "Zyprexa",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (olanzapine: nGen=29, tCliff UNVERIFIABLE/no blocking patents, shortage=false), resolved from openFDA marketed-ANDA count.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22olanzapine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 29,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (olanzapine: nGen=29, generic_available_strict=true, shortage=false).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22olanzapine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Four-drug prophylaxis: NK1 receptor antagonist (substance-P/neurokinin-1 blockade) + second-generation 5-HT3 receptor antagonist (palonosetron) + corticosteroid (dexamethasone) + multi-receptor antipsychotic (olanzapine; D2/5-HT2/5-HT3/H1/muscarinic blockade). Given before highly emetogenic chemotherapy (e.g. cisplatin >=70 mg/m2, or AC).",
+    "efficacy": {
+      "endpoint": "complete response (no emesis + no rescue medication) over the overall phase, 0-120 h",
+      "value": 64,
+      "ci": [
+        59,
+        69
+      ],
+      "comparator": "5-HT3 receptor antagonist + dexamethasone (2-drug standard, no NK1, no olanzapine)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Navari RM, Qin R, Ruddy KJ, et al. Olanzapine for the Prevention of Chemotherapy-Induced Nausea and Vomiting. N Engl J Med 2016;375:134-142 (n=380, cisplatin >=70 mg/m2 or AC; 5-HT3 + DEX + NK1 + olanzapine 10 mg vs same 3-drug + placebo). Overall-phase (0-120 h) complete response 64% with olanzapine vs 41% without; acute 86% vs 65%, delayed 67% vs 52%. Primary endpoint 'no nausea' (0 mm VAS) overall 37% vs 22% (p=0.002). Numbers reported verbatim in the MASCC/ESMO 2023 guideline.",
+        "doi_pmid": "27410922",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10739516/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Navari 2016 trial results read verbatim from MASCC/ESMO 2023 guideline full text (PMC10739516 L42: 'CR ... 86% versus 65%, 67% versus 52%, and 64% versus 41% in the acute, delayed, and overall phases; no nausea 74% vs 45% (0-24h), 42% vs 25% (24-120h), 37% vs 22% (0-120h)'); the NK1 increment over 5-HT3+DEX is independently corroborated by the Saito fosaprepitant phase-3 cisplatin RCT (PMC3603438 L16,L42: overall CR 64% vs 47%, p=0.0015)",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "olanzapine-related sedation/somnolence (dose-dependent; more frequent at 10 mg and in older patients)",
+        "dexamethasone short-course effects (insomnia, hyperglycemia, increased appetite; immunosuppression relevant with checkpoint inhibitors)",
+        "constipation (NK1/5-HT3 class effect)",
+        "headache (5-HT3 class)",
+        "QTc prolongation (5-HT3, esp. higher-dose ondansetron)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Hesketh PJ, Kris MG, Basch E, et al. Antiemetics: ASCO Guideline Update. J Clin Oncol 2020;38(24):2782-2797 — for high-emetic-risk (e.g. cisplatin) chemotherapy, a four-drug combination of an NK1 receptor antagonist + a 5-HT3 receptor antagonist + dexamethasone + olanzapine is recommended.",
+        "doi_pmid": "32658626",
+        "url": "https://ascopubs.org/doi/10.1200/JCO.20.01296",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ASCO 2020 four-drug HEC recommendation cross-confirmed by the MASCC/ESMO 2023 update (PMC10739516 L21, L59 Table 2: 'A four-drug regimen including single doses of a 5-HT3 RA, dexamethasone, an NK1 RA ... and olanzapine ... is recommended', level I, grade A; L61 explicitly 'in line with the ASCO recommendations') and by NCCN Antiemesis",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Herrstedt J, Celio L, Hesketh PJ, et al. 2023 updated MASCC/ESMO consensus recommendations: prevention of nausea and vomiting following high-emetic-risk antineoplastic agents. Support Care Cancer 2023;31:765 — olanzapine is now a fixed part of the four-drug HEC regimen (5-HT3 RA + DEX + NK1 RA + olanzapine) for both non-AC and AC HEC (level I, grade A).",
+        "doi_pmid": "PMC10739516",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10739516/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Saito H, Yoshizawa H, Yoshimori K, et al. Efficacy and safety of single-dose fosaprepitant in the prevention of CINV in patients receiving high-dose cisplatin: a phase 3 trial. Ann Oncol 2013;24:1067-1073 — adding the NK1 fosaprepitant to granisetron+DEX raised overall-phase complete response from 47% to 64% (p=0.0015).",
+        "doi_pmid": "PMC3603438",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603438/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "fosaprepitant dimeglumine",
+        "brand": "fosaprepitant (generic) — or generic aprepitant",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "12042504",
+              "expiry": "2039-01-11"
+            },
+            {
+              "patent_no": "11065265",
+              "expiry": "2039-01-11"
+            }
+          ],
+          "cliff_date": "2039-01-11",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (fosaprepitant dimeglumine: nGen=4, generic_available_strict=true). Generic NK1 is assemblable: generic fosaprepitant (4 ANDAs) or generic aprepitant capsules (>=3 ANDAs confirmed via openFDA).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aprepitant%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (fosaprepitant dimeglumine: nGen=4, generic_available_strict=true, shortage=false); aprepitant generic also confirmed via openFDA (Torrent/Sandoz/Glenmark ANDAs).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aprepitant%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "palonosetron hydrochloride",
+        "brand": "palonosetron (generic) — or generic ondansetron",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (palonosetron hydrochloride: nGen=9, generic_available_strict=true). Alternative generic 5-HT3 ondansetron hydrochloride: nGen=10, generic_available_strict=true — both fully generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22palonosetron%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (palonosetron nGen=9; ondansetron nGen=10 as a fully-generic alternative 5-HT3; both generic_available_strict=true, neither in shortage).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ondansetron%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dexamethasone",
+        "brand": "dexamethasone (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: nGen=49). 49 marketed ANDAs; the 2041 tCliff is a single novel branded formulation, not the generic antiemetic dexamethasone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 49,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: nGen=49, shortage=true). Generic-available regardless of intermittent injectable shortage (dashboard exclude-shortaged toggle handles supply).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "olanzapine",
+        "brand": "olanzapine (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (olanzapine: nGen=29, generic_available_strict=true, shortage=false).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22olanzapine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 29,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (olanzapine: nGen=29, generic_available_strict=true, shortage=false).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22olanzapine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical four-drug prophylaxis assembled entirely from generic molecules: generic NK1 (fosaprepitant or aprepitant) + generic second-gen 5-HT3 (palonosetron; or generic ondansetron) + generic dexamethasone + generic olanzapine. This is the rare case where the frontier standard of care is itself fully generic.",
+    "efficacy": {
+      "endpoint": "complete response (no emesis + no rescue medication) over the overall phase, 0-120 h",
+      "value": 64,
+      "ci": [
+        59,
+        69
+      ],
+      "comparator": "5-HT3 receptor antagonist + dexamethasone (2-drug standard, no NK1, no olanzapine)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Same molecules as frontier, so same efficacy. Navari RM, et al. N Engl J Med 2016;375:134 — 4-drug overall-phase CR 64%. Where palonosetron is swapped for generic ondansetron, NEPA/aprepitant non-inferiority data (MASCC/ESMO 2023, PMC10739516 L50,L54) show no material loss in HEC when an NK1 is present; second-gen palonosetron offers only a small delayed-phase edge over first-gen 5-HT3 when an NK1 is NOT used.",
+        "doi_pmid": "27410922",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10739516/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "All four component molecules verified generic-available in data/drug-facts.json (fosaprepitant nGen=4, palonosetron nGen=9, ondansetron nGen=10, dexamethasone nGen=49, olanzapine nGen=29) plus independent openFDA confirmation of aprepitant ANDAs; therefore generic_best == frontier_soc and efficacy is identical (per AGENT_BRIEF rule 5)",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "olanzapine-related sedation/somnolence (dose-dependent)",
+        "dexamethasone short-course effects (insomnia, hyperglycemia)",
+        "constipation, headache (NK1/5-HT3 class)",
+        "QTc prolongation with higher-dose ondansetron if substituted for palonosetron"
+      ]
+    },
+    "cost": {
+      "source": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Wang XF, Feng Y, Chen Y, et al. A meta-analysis of olanzapine for the prevention of CINV. (PMC5381218 L27) — olanzapine is 'a highly cost-effective drug compared with 5-HT3-serotonin antagonists and NK1-antagonists'; all four components are now generic, making the full four-drug regimen low-cost.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5381218/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Herrstedt J, Celio L, Hesketh PJ, et al. 2023 updated MASCC/ESMO consensus recommendations for HEC. Support Care Cancer 2023;31:765 (PMC10739516 L42) — Navari and Hashimoto phase-3 trials: olanzapine added to 5-HT3+DEX+NK1 raised overall CR to 64% (Navari) and delayed CR to 79% (Hashimoto, palonosetron-based); all four agents are individually generic.",
+        "doi_pmid": "PMC10739516",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10739516/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Wang XF, et al. A meta-analysis of olanzapine for the prevention of CINV (6 RCTs, 726 patients) — olanzapine-containing regimens significantly increase complete response vs non-olanzapine regimens, especially in the delayed phase, and olanzapine is highly cost-effective.",
+        "doi_pmid": "PMC5381218",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5381218/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Olanzapine CR benefit (overall-phase complete-response relative risk favoring olanzapine, p=0.003) read from PMC5381218 L16; concordant with the two large phase-3 trials summarized in MASCC/ESMO 2023 (PMC10739516 L42)",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "fosnetupitant",
+          "brand": "Aponvie / NEPA (intravenous)",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Not resolved in drug-facts.json; listed for emerging context only (newer IV NK1 / fixed-combination formulations).",
+                "url": "https://clinicaltrials.gov/search?cond=Chemotherapy-Induced%20Nausea%20and%20Vomiting&intr=fosnetupitant",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": null,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Newer NK1 agents/formulations (IV fosnetupitant, IV aprepitant emulsion HTX-019) and investigational add-ons (amisulpride, mirtazapine, thalidomide) studied for HEC; per MASCC/ESMO 2023 (PMC10739516 L19,L63) NO new antiemetic agent qualified for inclusion in the 2023 guideline update.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10739516/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Next-generation/IV NK1 antagonists (fosnetupitant, IV aprepitant emulsion) and novel multi-receptor add-ons (D3 antagonist amisulpride; mirtazapine) — incremental safety/convenience, not a new efficacy frontier.",
+      "efficacy": {
+        "endpoint": "complete response / no nausea (overall phase) — no superiority over current four-drug standard",
+        "value": 0,
+        "comparator": "current four-drug HEC standard",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "MASCC/ESMO 2023 (PMC10739516 L53,L54,L56,L63): IV fosnetupitant and IV/oral NEPA show no antiemetic-efficacy difference vs existing NK1 regimens; amisulpride and mirtazapine show signals but were not tested with guideline regimens; no new agent qualified for the update.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10739516/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "injection-site reactions (lower with fosnetupitant and IV aprepitant emulsion than fosaprepitant)",
+          "sedation (mirtazapine)",
+          "QTc (amisulpride)"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Emerging only — newer NK1 formulations and add-on agents per MASCC/ESMO 2023 narrative review (PMC10739516); none changed the guideline-preferred frontier and none qualified as a new antiemetic in 2023.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10739516/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "complete response (no emesis + no rescue) over 0-120 h, vs common comparator 5-HT3+dexamethasone. Frontier 4-drug == generic 4-drug (all four molecules generic-available): NK1 (fosaprepitant nGen=4 / aprepitant ANDAs), palonosetron nGen=9 (or ondansetron nGen=10), dexamethasone nGen=49, olanzapine nGen=29. Per AGENT_BRIEF rule 5, identical molecules -> efficacy_retention = 1.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      0.85,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Hesketh PJ, Kris MG, Basch E, et al. Antiemetics: ASCO Guideline Update. J Clin Oncol 2020;38(24):2782-2797 — four-drug NK1 + 5-HT3 + dexamethasone + olanzapine recommended for high-emetic-risk (e.g. cisplatin) chemotherapy.",
+      "doi_pmid": "32658626",
+      "url": "https://ascopubs.org/doi/10.1200/JCO.20.01296",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "ASCO 2020 four-drug HEC recommendation independently confirmed by MASCC/ESMO 2023 (PMC10739516 L59 Table 2, level I grade A; L61 'in line with the ASCO recommendations') and by NCCN Antiemesis four-drug HEC option",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Herrstedt J, Celio L, Hesketh PJ, et al. 2023 updated MASCC/ESMO consensus recommendations: prevention of nausea and vomiting following high-emetic-risk antineoplastic agents. Support Care Cancer 2023;31:765 — four-drug regimen (5-HT3 RA + DEX + NK1 RA + olanzapine) recommended for non-AC and AC HEC, level I, grade A.",
+      "doi_pmid": "PMC10739516",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10739516/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "NCCN Clinical Practice Guidelines in Oncology (NCCN Guidelines) — Antiemesis. National Comprehensive Cancer Network — for high-emetic-risk IV chemotherapy, options include an NK1 antagonist + 5-HT3 antagonist + dexamethasone + olanzapine (four-drug), concordant with ASCO and MASCC/ESMO.",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?category=3&id=1415",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

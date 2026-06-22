@@ -1,0 +1,482 @@
+{
+  "disease_id": "acute-pulmonary-embolism",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "high-risk / massive",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "alteplase",
+        "brand": "Activase",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Activase (alteplase), recombinant tissue plasminogen activator, BLA 103172, Genentech — 351(a) reference biologic. Approved PE regimen: 100 mg IV over 2 hours (or 0.6 mg/kg / 50 mg accelerated/half-dose in selected cases). No licensed US biosimilar.",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (alteplase: modality biologic, tCliff UNVERIFIABLE, nGen UNVERIFIABLE, generic_available_strict=false, biosimilarsMarketed UNVERIFIABLE), resolved from openFDA drugsfda + Purple Book.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alteplase%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Live openFDA drugsfda query for alteplase returns total=1 record (GENENTECH only; original NDA/BLA + supplements, no ANDA and no 351(k) biosimilar). Alteplase is therefore a biologic with NO marketed US generic or biosimilar — fails generic availability. Consistent with data/drug-facts.json generic_available_strict=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alteplase%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda returned exactly one sponsor (Genentech) with no ANDA submission for alteplase (total=1), confirming no marketed generic/biosimilar; concurs with data/drug-facts.json (generic_available_strict=false) and with the known regulatory status of Activase as a sole-source biologic.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "rivaroxaban",
+        "brand": "Xarelto",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Long-term oral anticoagulation component of frontier SoC. rivaroxaban is not in data/drug-facts.json; generic status resolved by own cited openFDA query (below). Frontier long-term agent is a DOAC (apixaban or rivaroxaban) per ESC 2019 (NOAC preferred over VKA, I,A).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rivaroxaban%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Live openFDA drugsfda query for rivaroxaban returns 16 records, of which 14 ANDAs carry marketed (Prescription) products (Apotex, Dr Reddys, Aurobindo, MSN, Lupin, Taro, Alembic, Macleods, Ascent, Aiping, Alkem, Sciegen, Regcon + others). Rivaroxaban therefore HAS marketed US generics → generic_available=true. (apixaban by contrast: its two true ANDAs, Macleods ANDA210067 and Impax ANDA209810, are both marketing_status=Discontinued, leaving only an authorized-generic distributor — so rivaroxaban is the cleanly-genericized DOAC.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rivaroxaban%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Parsed openFDA drugsfda JSON: 14 distinct ANDA applications for rivaroxaban with at least one Prescription (actively-marketed) product. Cross-checked apixaban in the same query: ANDA210067/ANDA209810 Discontinued. Both DOACs confirmed independently against warfarin fallback (warfarin by active-ingredient: 21 records, 6 marketed ANDAs → also generic). status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Primary reperfusion for hemodynamically unstable (high-risk/massive) PE: systemic IV thrombolysis with alteplase (recombinant tPA, 100 mg over 2 h, or accelerated/reduced dose) to lyse the obstructing clot and unload the right ventricle, PLUS immediate anticoagulation with IV unfractionated heparin; catheter-directed therapy or surgical pulmonary embolectomy as alternatives when thrombolysis is contraindicated/failed. Long-term (>=3 months) anticoagulation transitions to a DOAC (rivaroxaban or apixaban), preferred over a vitamin-K antagonist (ESC 2019 I,A).",
+    "efficacy": {
+      "endpoint": "all-cause mortality / hemodynamic outcome vs anticoagulation alone",
+      "value": [
+        0.1,
+        0.3
+      ],
+      "comparator": "anticoagulation (heparin) alone, no reperfusion",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhang Z, et al. Tenecteplase in Pulmonary Embolism Patients: A Meta-Analysis and Systematic Review. Front Med 2022 — for HIGH-RISK PE, thrombolysis increased 30-day survival 16% vs 6% (p=0.005) without increased bleeding; high-risk PE carries >20% 24-hour mortality and is a clear thrombolysis indication per 2019 ESC/ERS + ACCP. (Note: the landmark PEITHO RCT anchor was conducted in INTERMEDIATE-high-risk PE — see emerging/anchor; direct placebo-controlled RCT data in shock/massive PE are scarce for ethical reasons, so the high-risk reperfusion benefit is supported by meta-analyses and registries; R range reflects this indirectness.)",
+        "doi_pmid": "PMC9008780",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9008780/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "High-risk 30-day survival 16% vs 6% (p=0.005) and >20% 24-h mortality with thrombolysis as guideline-indicated read verbatim at PMC9008780 L17,L60; cross-verified by Käberich/Konstantinides (PMC4222429 L38: thrombolysis lowers in-hospital mortality in unstable high-risk PE, first-line) and the ESC-2019 illustrated review (PMC7873787 L31: systemic thrombolysis reserved to high-risk, I,B).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "intracranial / hemorrhagic stroke (~2% with full-dose systemic thrombolysis)",
+        "major extracranial bleeding (markedly increased vs anticoagulation alone)",
+        "reperfusion / recurrent embolization",
+        "heparin-induced thrombocytopenia (HIT) from UFH",
+        "DOAC: GI and other major bleeding (long-term phase)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Konstantinides SV, Meyer G, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism (developed with ERS). Eur Heart J 2020;41:543-603 — systemic thrombolysis is recommended for high-risk PE (Class I, LOE B); surgical pulmonary embolectomy (I,C) or percutaneous catheter-directed treatment (IIa,C) recommended if thrombolysis is contraindicated or has failed; immediate IV unfractionated heparin recommended in high-risk patients (I,B); for long-term anticoagulation a NOAC (apixaban or rivaroxaban) is preferred over a VKA (I,A).",
+        "doi_pmid": "10.1093/eurheartj/ehz405",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7873787/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "The ESC-2019 recommendations (thrombolysis I,B for high-risk; embolectomy I,C / catheter IIa,C if thrombolysis fails; UFH I,B high-risk; NOAC>VKA I,A) read verbatim from the ESC-2019 illustrated case review (PMC7873787 L31,L32,L33). Independently corroborated by Zhang et al. meta-analysis citing 2019 ESC/ERS + ACCP high-risk thrombolysis indication (PMC9008780 L60) and Käberich/Konstantinides (PMC4222429 L38).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhang Z, et al. Tenecteplase in Pulmonary Embolism Patients: A Meta-Analysis and Systematic Review. Front Med 2022;9:860565 — high-risk PE: thrombolysis 30-day survival 16% vs 6% (p=0.005), no increased bleeding; supports thrombolysis (alteplase or tenecteplase) as the reperfusion standard in high-risk PE per 2019 ESC/ERS and ACCP.",
+        "doi_pmid": "PMC9008780",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9008780/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Activase (alteplase) US Prescribing Information, Genentech (BLA 103172) — indicated for acute massive pulmonary embolism in adults to lyse the obstruction of pulmonary arteries; 100 mg IV over 2 hours with heparin to be (re)instituted near the end of/after the infusion. Confirms alteplase as the FDA-labeled thrombolytic for massive PE.",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2015/103172s5203lbl.pdf",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "fda"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "heparin",
+        "brand": "Heparin Sodium Injection (multi-source generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (heparin: modality small_molecule, tCliff UNVERIFIABLE, nGen 22, shortage true). Per the brief's small-molecule rule (nGen>=1 => generic_available true), and confirmed by own openFDA query (22 ANDAs with marketed products), heparin is generic-available; shortage is tracked separately.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22heparin+sodium%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 22,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Live openFDA drugsfda for 'heparin sodium' returns 31 records with 22 ANDAs carrying marketed (Prescription) products => generic_available=true (matches data/drug-facts.json nGen=22). openFDA shortages API lists Heparin Sodium Injection as Current/active shortage (8 entries) => in_shortage=true. Per the dashboard rule, shortage does NOT erase the generic; it is handled by the 'exclude shortaged' toggle. (Same pattern as epinephrine: many generics + in shortage = generic_available true, in_shortage true.)",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22heparin%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 22 marketed heparin-sodium ANDAs parsed (concurs with data/drug-facts.json nGen=22); openFDA shortages: Heparin Sodium Injection status 'Current'. Generic existence and active shortage independently confirmed from two openFDA endpoints. status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "rivaroxaban",
+        "brand": "rivaroxaban (multi-source generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Long-term oral anticoagulation, generic-available DOAC (own openFDA query; see frontier rivaroxaban cell). Warfarin (generic-available: openFDA active-ingredient query = 21 records, 6 marketed ANDAs) is an equally generic VKA alternative for the long-term phase.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rivaroxaban%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 14 marketed (Prescription) rivaroxaban ANDAs => generic_available=true. Generic warfarin is an alternative generic long-term agent (6 marketed ANDAs by active-ingredient query). Both fully assemblable as generics for the >=3-month anticoagulation phase.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rivaroxaban%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "14 marketed rivaroxaban ANDAs parsed from openFDA; warfarin fallback (6 marketed ANDAs) independently confirms a generic long-term anticoagulant exists regardless. status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "surgical pulmonary embolectomy",
+        "brand": "surgical embolectomy / catheter-directed mechanical thrombectomy (non-drug reperfusion)",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Mechanical/surgical reperfusion is the non-pharmacologic substitute for thrombolysis when NO generic thrombolytic exists (alteplase and tenecteplase are both non-genericized biologics). Surgical embolectomy is a procedure (no drug patent/biosimilar gate); catheter mechanical thrombectomy is multi-vendor and FDA-cleared. This is the reperfusion arm of the generic-only path.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12565528/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Procedure-based reperfusion (surgical embolectomy / mechanical thrombectomy) is intrinsically available without any branded biologic. CRITICAL GAP: because NO generic or biosimilar systemic thrombolytic exists (alteplase total=1 in openFDA, biologic; tenecteplase likewise non-genericized), the generic-only path CANNOT deliver pharmacologic systemic thrombolysis. For the subset of unstable patients where thrombolysis would be the fastest reperfusion and surgery/catheter are unavailable in time, an acute reperfusion gap is real.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12565528/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "Confirmed both thrombolytics are non-genericized biologics (alteplase openFDA total=1; data/drug-facts.json alteplase & tenecteplase generic_available_strict=false). Surgical embolectomy comparable-mortality-to-thrombolysis data verified verbatim (PMC12565528 L38: 16.6% vs 25.0%, p=0.765). status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Fully-generic high-risk PE regimen: immediate IV unfractionated HEPARIN (generic; ESC 2019 I,B for high-risk) for anticoagulation; reperfusion delivered by SURGICAL pulmonary embolectomy or catheter mechanical thrombectomy (non-drug, no patent gate) BECAUSE no generic/biosimilar systemic thrombolytic exists; transition to a generic DOAC (rivaroxaban) or generic warfarin for >=3-month anticoagulation. The lone irreplaceable-by-generic element is pharmacologic systemic thrombolysis (alteplase/tenecteplase are sole-source biologics).",
+    "efficacy": {
+      "endpoint": "in-hospital all-cause mortality, surgical embolectomy vs systemic thrombolysis (high-risk PE)",
+      "value": 0.166,
+      "comparator": "systemic thrombolysis (alteplase/tenecteplase)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Motekallemi A, et al. Surgical Pulmonary Embolectomy Versus Systemic Thrombolysis in High-Risk PE: a 1:1 matched single-center analysis (n=96), 2025 — in-hospital mortality 16.6% (surgical embolectomy) vs 25.0% (systemic thrombolysis), p=0.765 (no significant difference; numerically lower with surgery despite sicker surgical cohort/more ECMO), with FEWER neurological complications (2.1% vs 12.5%, p=0.05) and less non-life-threatening bleeding. Supports the generic non-lytic reperfusion arm as retaining (and possibly exceeding) thrombolysis mortality benefit, with surgery typically reserved for thrombolysis contraindication/failure (ESC I,C).",
+        "doi_pmid": "PMC12565528",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12565528/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Mortality 16.6% vs 25.0% (p=0.765) and neuro complications 2.1% vs 12.5% (p=0.05) read verbatim at PMC12565528 L38-L39; concordant with the ESC-2019 illustrated review listing surgical embolectomy I,C and catheter therapy IIa,C as the reperfusion alternatives to thrombolysis (PMC7873787 L31).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "surgical/operative bleeding and perioperative mortality (embolectomy)",
+        "need for cardiopulmonary bypass / ECMO; prolonged hospitalization",
+        "catheter thrombectomy: vessel injury, embolization to new territory",
+        "heparin-induced thrombocytopenia (HIT)",
+        "AVOIDS systemic-lytic intracranial hemorrhage (lower neurologic complication rate vs thrombolysis)"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Konstantinides SV, et al. 2019 ESC Guidelines for acute pulmonary embolism. Eur Heart J 2020;41:543-603 — immediate IV unfractionated heparin in high-risk PE (I,B); surgical pulmonary embolectomy (I,C) and catheter-directed/percutaneous treatment (IIa,C) recommended when thrombolysis is contraindicated or has failed; NOAC preferred over VKA for long-term anticoagulation (I,A). These are exactly the generic-available components (heparin, embolectomy/thrombectomy procedure, generic rivaroxaban/warfarin).",
+        "doi_pmid": "10.1093/eurheartj/ehz405",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7873787/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "UFH I,B / embolectomy I,C / catheter IIa,C / NOAC>VKA I,A all read verbatim at PMC7873787 L31-L33; consistent with Käberich/Konstantinides (PMC4222429 L38) stating surgical and interventional treatment are alternatives to thrombolysis especially when bleeding risk is high.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Motekallemi A, et al. Surgical Pulmonary Embolectomy Versus Systemic Thrombolysis in High-Risk PE (n=96 matched), 2025 — comparable in-hospital mortality (16.6% vs 25.0%, p=0.765), fewer neurological complications and less bleeding with surgical embolectomy; supports non-lytic reperfusion as a viable frontline option in critically ill PE.",
+        "doi_pmid": "PMC12565528",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12565528/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "tenecteplase",
+          "brand": "reduced-dose systemic thrombolysis (PEITHO-3) / catheter-directed devices",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Emerging-only: reduced-dose systemic thrombolysis (PEITHO-3 RCT, ongoing) and newer large-bore catheter thrombectomy / ultrasound-facilitated CDT devices (FLARE/FlowTriever, EXTRACT-PE/Indigo, FLASH, FLAME, PEERLESS, HI-PEITHO). Not yet controlling-guideline 1L for high-risk/massive PE.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197594/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "tenecteplase is a biologic with no marketed US biosimilar (data/drug-facts.json generic_available_strict=false). Listed for emerging context only.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197594/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Reduced-dose systemic thrombolysis to preserve efficacy while cutting major bleeding (PEITHO-3 RCT, half-dose tenecteplase in intermediate-high-risk PE), and next-generation catheter-directed/large-bore mechanical thrombectomy devices (FlowTriever, Indigo, ultrasound-facilitated CDT) for non-lytic or low-dose reperfusion. Investigational for this high-risk stratum.",
+      "efficacy": {
+        "endpoint": "composite death/decompensation with reduced bleeding (under study)",
+        "value": 0,
+        "comparator": "standard full-dose thrombolysis / anticoagulation",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Sanchez O, et al. Reduced-Dose Intravenous Thrombolysis for Acute Intermediate-High-risk PE: Rationale and Design of the PEITHO-3 trial. Thromb Haemost 2022 (PMC9197594) — reduced-dose thrombolysis vs standard treatment, aiming to improve safety without losing efficacy; results pending. Emerging only.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197594/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "bleeding (anticipated lower with reduced-dose lysis; under study)",
+          "device-related vascular injury (catheter thrombectomy)"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Sanchez O, et al. PEITHO-3 trial design (reduced-dose thrombolysis), Thromb Haemost 2022, PMC9197594; plus contemporary device trials (FLARE, EXTRACT-PE, FLASH, FLAME, PEERLESS, HI-PEITHO) summarized in Motekallemi et al. (PMC12565528 L55). Not used to back any SoC cell.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197594/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Mortality/hemodynamic reperfusion outcome in high-risk PE. Common comparator c_0 = anticoagulation alone. FRONTIER = systemic thrombolysis (alteplase) + heparin: high-risk 30-day survival 16% vs 6% (Zhang meta-analysis), the largest reperfusion mortality signal. GENERIC-BEST = heparin + surgical/catheter embolectomy (no generic thrombolytic exists) + generic DOAC/warfarin: in the only matched comparison, surgical embolectomy gave in-hospital mortality 16.6% vs 25.0% for systemic thrombolysis (p=0.765, non-inferior, numerically better). R computed on mortality: the generic non-lytic reperfusion arm retains essentially the full mortality benefit of thrombolysis (point ~1.0), but evidence is INDIRECT (no head-to-head RCT in shock; embolectomy is observational/Tier-5 and patient-selected; thrombolysis high-risk data are meta-analytic). The residual gap is operational, not efficacy: a generic SYSTEMIC thrombolytic does not exist (alteplase/tenecteplase are sole-source biologics), so the fastest pharmacologic reperfusion is unavailable generically — where embolectomy/catheter access is not timely, an acute reperfusion gap is real. R range reflects this indirectness and the lytic-availability gap.",
+    "efficacy_retention": [
+      0.7,
+      1
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.7,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism developed in collaboration with the European Respiratory Society (ERS). Eur Heart J 2020;41(4):543-603 — systemic thrombolysis Class I (high-risk PE); UFH I,B (high-risk); surgical embolectomy I,C and catheter-directed therapy IIa,C if thrombolysis contraindicated/failed; NOAC preferred over VKA I,A.",
+      "doi_pmid": "10.1093/eurheartj/ehz405",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7873787/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Controlling Tier-1 guideline. Recommendations (thrombolysis I,B high-risk; UFH I,B; embolectomy I,C; catheter IIa,C; NOAC>VKA I,A) confirmed verbatim from the ESC-2019 illustrated review PMC7873787 L31-L33, and concur with the ACCP/CHEST high-risk thrombolysis indication restated in Zhang et al. (PMC9008780 L60).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Meyer G, Vicaut E, Danays T, et al. (PEITHO Investigators). Fibrinolysis for Patients with Intermediate-Risk Pulmonary Embolism. N Engl J Med 2014;370:1402-1411 — ANCHOR landmark RCT: 1006 normotensive intermediate-high-risk PE patients, tenecteplase + heparin vs placebo + heparin; primary composite of all-cause death or hemodynamic decompensation within 7 days 2.6% vs 5.6% (OR 0.44, 95% CI 0.23-0.88), driven by reduced hemodynamic collapse (1.6% vs 5.0%, p=0.002); all-cause mortality 1.2% vs 1.8% (NS); offset by 2.0% hemorrhagic stroke and major extracranial bleeding 6.3% vs 1.5%. Establishes thrombolysis efficacy (decompensation) and bleeding cost; in true high-risk/massive PE thrombolysis is first-line, while routine use is NOT recommended in intermediate-risk because of bleeding.",
+      "doi_pmid": "24716681",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4222429/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "PEITHO primary results (2.6% vs 5.6%, OR 0.44 [0.23-0.88]; collapse 1.6% vs 5.0% p=0.002; mortality 1.2% vs 1.8% NS; 2% hemorrhagic stroke; major bleeding 6.3% vs 1.5%) read verbatim from Käberich/Konstantinides review of PEITHO (PMC4222429 L39, written by a PEITHO co-author) and independently restated in Zhang et al. meta-analysis (PMC9008780 L25, L61). status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

@@ -102,6 +102,15 @@ export function FormularySimulator({ dashboard }: { dashboard: Dashboard }) {
 
       <h3 className="text-xs uppercase tracking-wide text-muted mb-2">Contribution by organ system</h3>
       <SystemBars current={current} baseMap={baseMap} max={maxContrib} />
+
+      <p className="text-xs text-muted mt-5 leading-relaxed border-t border-line pt-3">
+        In acute care, <span className="text-text">drug shortages</span> dominate: excluding generics
+        in live FDA shortage (heparin, dexamethasone, epinephrine…) sharply lowers C<sub>system</sub>.
+        The <span className="text-text">biosimilar</span> toggle is near-flat here by design — the
+        frontier biologics in this seed (rasburicase, andexanet, tenecteplase) have no marketed
+        biosimilar, so none is recoverable; biosimilars chiefly close <em>chronic</em> oncology /
+        immunology gaps, which are out of scope.
+      </p>
     </div>
   );
 }

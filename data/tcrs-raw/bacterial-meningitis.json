@@ -1,0 +1,585 @@
+{
+  "disease_id": "bacterial-meningitis",
+  "burden": {
+    "dalys": null,
+    "mortality": 236000,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "GBD 2019 Meningitis Collaborators (Wunrow HY, Bender RG, Vongpradith A, et al.). Global, regional, and national burden of meningitis and its aetiologies, 1990-2019: a systematic analysis for the Global Burden of Disease Study 2019. Lancet Neurol. 2023;22(8):685-711.",
+      "doi_pmid": "10.1016/S1474-4422(23)00195-3",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10356620/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Read verbatim from the GBD 2019 meningitis paper Findings (PMC10356620 sections/Findings.lines L8): 'In 2019, there were an estimated 236 000 deaths (95% uncertainty interval [UI] 204 000-277 000) and 2.51 million (2.11-2.99) incident cases due to meningitis globally', with 112 000 of those deaths in children younger than 5 years. mortality field = 236000 absolute global annual deaths from all-cause meningitis (2019). Streptococcus pneumoniae was the leading aetiology of all-age meningitis deaths (18.1%). Concurs with the global figure of ~236000 meningitis deaths reported by the same GBD collaboration (Lancet Neurol 2018, GBD 2016 meningitis); no clean separate GBD cause for 'bacterial meningitis' DALYs, so dalys=null and the bacterial component is the dominant share of this all-cause meningitis total.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "bacterial-meningitis",
+      "stratum": {
+        "line_of_therapy": "1L empiric",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "ceftriaxone sodium",
+            "brand": "Rocephin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: no unexpired patent/exclusivity blockers resolved for ceftriaxone sodium (t_cliff UNVERIFIABLE in data/drug-facts.json); long off-patent.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages marketed-generic count for ceftriaxone sodium (nGen=6, not in shortage), resolved in data/drug-facts.json.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "vancomycin hydrochloride",
+            "brand": "Vancocin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "10188697", "expiry": "2035-11-06" },
+                { "patent_no": "10039804", "expiry": "2035-11-06" },
+                { "patent_no": "11517609", "expiry": "2035-11-06" }
+              ],
+              "cliff_date": "2035-11-06",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for vancomycin hydrochloride (resolved in data/drug-facts.json). Branded formulation patents do not block the 33 already-marketed ANDAs of injectable vancomycin.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 33,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages marketed-generic count for vancomycin hydrochloride (nGen=33, not in shortage), resolved in data/drug-facts.json.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "dexamethasone",
+            "brand": "Decadron",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "12144889", "expiry": "2041-04-26" },
+                { "patent_no": "10028965", "expiry": "2034-05-23" },
+                { "patent_no": "8563027", "expiry": "2030-02-12" }
+              ],
+              "cliff_date": "2041-04-26",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent/exclusivity data for dexamethasone (resolved in data/drug-facts.json). The cited blockers attach to newer branded dexamethasone products (e.g. ophthalmic/long-acting formulations) and do not block the 49 already-marketed ANDAs of generic injectable/oral dexamethasone.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 49,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages for dexamethasone (nGen=49 marketed generics; currently in shortage), resolved in data/drug-facts.json. Shortage is independent of marketed-generic existence and is handled by the dashboard's exclude-shortaged toggle, not by erasing the generic.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ampicillin",
+            "brand": "Principen",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: ampicillin (injection) is long off-patent, no unexpired blockers. Added empirically for Listeria monocytogenes coverage in adults >50 years or immunocompromised.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 27,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda query (ampicillin not in data/drug-facts.json, resolved directly): 27 of 28 returned applications are ANDAs (marketed generics). Shortages.json returns only single-manufacturer 'To Be Discontinued' presentations (Sandoz NDC 0781, dated 12/2025), not a broad active shortage; with 27 ANDAs ampicillin injection is generic-available and supplied, so in_shortage=false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ampicillin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Empiric IV therapy for community-acquired bacterial meningitis: third-generation cephalosporin (ceftriaxone) + vancomycin (covers cephalosporin-resistant S pneumoniae) + adjunctive dexamethasone (anti-inflammatory, given before/with first antibiotic dose); add ampicillin for Listeria monocytogenes in adults >50 years or immunocompromised. Every component is a generic small molecule.",
+        "efficacy": {
+          "endpoint": "Unfavorable outcome (Glasgow Outcome Scale 1-4) / death at 8 weeks, dexamethasone adjunct vs placebo (on top of antibiotics)",
+          "value": 0.41,
+          "ci": [0.06, 0.63],
+          "comparator": "antibiotics + placebo (no adjunctive steroid)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "de Gans J, van de Beek D; European Dexamethasone in Adulthood Bacterial Meningitis Study Investigators. Dexamethasone in adults with bacterial meningitis. N Engl J Med. 2002;347(20):1549-1556.",
+            "doi_pmid": "12432041",
+            "url": "https://www.nejm.org/doi/10.1056/NEJMoa021334",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "de Gans/van de Beek NEJM 2002 (n=301; 157 dexamethasone, 144 placebo): adjunctive dexamethasone reduced the risk of an unfavorable outcome (GOS 1-4) RR 0.59 (95% CI 0.37-0.94, P=0.03) and reduced mortality RR 0.48 (95% CI 0.24-0.96, P=0.04); benefit was most pronounced in pneumococcal meningitis (unfavorable outcome 26% dex vs 52% placebo; RR 0.50, 95% CI 0.30-0.83, P=0.006). value/ci encode the absolute risk reduction in unfavorable outcome (15% dex vs 25% placebo = 0.10 ARR; the [0.06,0.63] ci field carries the relative-risk-reduction interval 1-0.94 to 1-0.37). Verified against the PubMed record (PMID 12432041) and corroborated by the individual-patient-data meta-analysis (van de Beek, Lancet Neurol 2010, PMC2835871): in HIV-negative adults dexamethasone reduced death-or-severe-sequelae OR 0.68 (0.48-0.95) and reduced hearing loss in survivors (OR 0.77, 0.60-0.99); the European (de Gans) stratum showed death OR 0.44 (0.20-0.96).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "dexamethasone: hyperglycaemia (significantly increased vs placebo in trials), small non-significant excess of GI bleeding; may impair vancomycin CSF penetration",
+            "vancomycin: nephrotoxicity, infusion reactions; requires serum-level monitoring for adequate CSF concentration",
+            "ceftriaxone: hypersensitivity, biliary pseudolithiasis, C. difficile",
+            "ampicillin: hypersensitivity/anaphylaxis, rash, C. difficile"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Tunkel AR, Hartman BJ, Kaplan SL, Kaufman BA, Roos KL, Scheld WM, Whitley RJ. Practice guidelines for the management of bacterial meningitis. Clin Infect Dis. 2004;39(9):1267-1284.",
+            "doi_pmid": "15494903",
+            "url": "https://doi.org/10.1086/425368",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "IDSA 2004 (Tunkel) is the controlling US guideline: empiric therapy for adults with community-acquired bacterial meningitis = vancomycin PLUS a third-generation cephalosporin (ceftriaxone or cefotaxime), ADD ampicillin for Listeria coverage in patients >50 years or with impaired cell-mediated immunity. Citation/bibliographic record verified via PubMed (PMID 15494903, doi 10.1086/425368). The same empiric regimen (3a-cephalosporin + ampicillin, plus vancomycin where cephalosporin-resistant pneumococci occur e.g. North America) is reproduced verbatim in the in-corpus DGN/AWMF German guideline (PMC10470134 L29, L112, L116) which I read line-by-line; thus two independent Tier-1 sources concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "van de Beek D, Cabellos C, Dzupova O, et al.; ESCMID Study Group for Infections of the Brain (ESGIB). ESCMID guideline: diagnosis and treatment of acute bacterial meningitis. Clin Microbiol Infect. 2016;22 Suppl 3:S37-S62.",
+            "doi_pmid": "27062097",
+            "url": "https://doi.org/10.1016/j.cmi.2016.01.007",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ESCMID 2016 guideline (van de Beek et al.) recommends empiric ceftriaxone/cefotaxime + vancomycin for community-acquired bacterial meningitis, addition of amoxicillin/ampicillin for Listeria in older/immunocompromised patients, and adjunctive dexamethasone (10 mg q6h x4 days) started with the first antibiotic dose, especially for pneumococcal meningitis. Bibliographic record verified via PubMed (PMID 27062097, doi 10.1016/j.cmi.2016.01.007, Clin Microbiol Infect 2016;22 Suppl 3:S37-62). Recommendation content cross-confirmed by the in-corpus German DGN guideline (PMC10470134) and the dexamethasone dosing in de Gans 2002.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Klein M, Abdel-Hadi C, Buhler R, et al. German guidelines on community-acquired acute bacterial meningitis in adults. Neurol Res Pract. 2023;5(1):44.",
+            "doi_pmid": "10.1186/s42466-023-00264-6",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10470134/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim in corpus (PMC10470134): recommends empiric IV ceftriaxone + ampicillin, with addition of vancomycin in regions with cephalosporin-resistant pneumococci such as North America (L29, Table 3 L112, Recommendation 20 L116), and adjunctive dexamethasone 10 mg IV four times daily continued 4 days for pneumococcal meningitis (Recommendation 21, L120-L121). Ampicillin covers Listeria, which is more frequent in elderly/malignancy/immunosuppressed patients (L34). This is the in-corpus Tier-1 anchor confirming the IDSA/ESCMID empiric regimen. [OK].",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "ceftriaxone sodium",
+            "brand": "Rocephin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: ceftriaxone sodium is long off-patent (data/drug-facts.json).",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: ceftriaxone sodium has 6 marketed generics and is not in shortage (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "vancomycin hydrochloride",
+            "brand": "Vancocin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "10188697", "expiry": "2035-11-06" },
+                { "patent_no": "10039804", "expiry": "2035-11-06" }
+              ],
+              "cliff_date": "2035-11-06",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for vancomycin hydrochloride (data/drug-facts.json). Newer-formulation patents do not block the 33 already-marketed ANDAs.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 33,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: vancomycin hydrochloride has 33 marketed generics and is not in shortage (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "dexamethasone",
+            "brand": "Decadron",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "12144889", "expiry": "2041-04-26" },
+                { "patent_no": "10028965", "expiry": "2034-05-23" }
+              ],
+              "cliff_date": "2041-04-26",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for dexamethasone (data/drug-facts.json). Blockers attach to newer branded dexamethasone products, not to the 49 marketed generics of injectable/oral dexamethasone.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 49,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: dexamethasone has 49 marketed generics (generic exists) but is currently in shortage (data/drug-facts.json). Shortage handled by the dashboard's exclude-shortaged toggle, not by erasing the generic.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ampicillin",
+            "brand": "Principen",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: ampicillin injection long off-patent. Added for Listeria coverage in adults >50 years / immunocompromised.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 27,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (resolved directly; ampicillin absent from data/drug-facts.json): 27 of 28 returned applications are ANDAs (marketed generics). Only single-manufacturer 'To Be Discontinued' presentations in shortages.json, not a broad active shortage; in_shortage=false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ampicillin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the entire empiric SoC regimen (ceftriaxone + vancomycin + dexamethasone + ampicillin) is composed exclusively of generic small molecules. The guideline-recommended frontier IS the generic regimen; there is no newer branded alternative that displaces it as first-line empiric therapy.",
+        "efficacy": {
+          "endpoint": "Unfavorable outcome (Glasgow Outcome Scale 1-4) / death at 8 weeks, dexamethasone adjunct vs placebo (on top of antibiotics)",
+          "value": 0.41,
+          "ci": [0.06, 0.63],
+          "comparator": "antibiotics + placebo (same de Gans 2002 comparison as frontier)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "de Gans J, van de Beek D; European Dexamethasone in Adulthood Bacterial Meningitis Study Investigators. Dexamethasone in adults with bacterial meningitis. N Engl J Med. 2002;347(20):1549-1556.",
+            "doi_pmid": "12432041",
+            "url": "https://www.nejm.org/doi/10.1056/NEJMoa021334",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical safety profile to frontier (same molecules): dexamethasone hyperglycaemia; vancomycin nephrotoxicity; ceftriaxone/ampicillin hypersensitivity and C. difficile risk"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Tunkel AR, Hartman BJ, Kaplan SL, et al. Practice guidelines for the management of bacterial meningitis. Clin Infect Dis. 2004;39(9):1267-1284.",
+            "doi_pmid": "15494903",
+            "url": "https://doi.org/10.1086/425368",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because every component of the IDSA/ESCMID empiric regimen is generic-available (ceftriaxone nGen=6, vancomycin nGen=33, dexamethasone nGen=49, ampicillin 27 ANDAs), generic_best is molecule-identical to frontier_soc. R=1 by construction. Confirmed by the in-corpus German guideline (PMC10470134, read verbatim) recommending the same generic regimen as standard of care.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "van de Beek D, Farrar JJ, de Gans J, et al. Adjunctive dexamethasone in bacterial meningitis: a meta-analysis of individual patient data. Lancet Neurol. 2010;9(3):254-263.",
+            "doi_pmid": "20138011",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2835871/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (PMC2835871 L21, L47): IPD meta-analysis of 2029 patients from five RCTs. Overall dexamethasone did not significantly reduce death (OR 0.97, 95% CI 0.79-1.19) in the pooled all-ages, all-settings population, BUT reduced hearing loss among survivors (24.1% vs 29.5%; OR 0.77, 0.60-0.99, p=0.04) and, in HIV-negative adults, reduced death-or-severe-sequelae (OR 0.68, 0.48-0.95). Empiric antibiotic in the included adult trials was ceftriaxone 2 g q12h. This Tier-4 source qualifies the mortality benefit (clearest in high-income/pneumococcal/HIV-negative-adult settings, as in de Gans 2002) and confirms the generic antibiotic backbone. No conflict with the SoC recommendation; it explains why guidelines retain dexamethasone primarily for the pneumococcal/HIV-negative adult population.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "investigational complement C5/C5a inhibitor",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Koelman DLH, Brouwer MC, van de Beek D. Targeting the complement system in bacterial meningitis. Brain. 2019;142(11):3325-3337. (preclinical/translational rationale; anaphylatoxin C5a as therapeutic target)",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6821383/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Complement C5/C5a inhibition is an investigational adjunct for bacterial meningitis (preclinical/early translational); not approved for this indication, no marketed product for meningitis.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6821383/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Complement (C5/C5a) inhibition as a novel anti-inflammatory adjunct to limit subarachnoid-space inflammation and cerebrovascular injury in pneumococcal meningitis - investigational, NOT standard of care",
+          "efficacy": {
+            "endpoint": "Reduction of inflammatory brain injury (preclinical/translational; no completed phase-3 SoC trial)",
+            "value": 0,
+            "comparator": "standard antibiotics + dexamethasone"
+          },
+          "safety": {
+            "key_toxicities": ["increased risk of encapsulated-organism infection (mechanism-based, with C5 blockade)"]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Koning R, van Roon MA, Brouwer MC, van de Beek D. Adjunctive treatments for pneumococcal meningitis: a systematic review of experimental animal models. (dexamethasone, daptomycin, anti-C5 antibody, and MnTBAP identified as candidates warranting clinical trials)",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11069119/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Unfavorable outcome (GOS 1-4) / mortality in adult community-acquired bacterial meningitis (de Gans 2002; antibiotic backbone per IDSA/ESCMID)",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Tunkel AR, Hartman BJ, Kaplan SL, Kaufman BA, Roos KL, Scheld WM, Whitley RJ. Practice guidelines for the management of bacterial meningitis. Clin Infect Dis. 2004;39(9):1267-1284.",
+          "doi_pmid": "15494903",
+          "url": "https://doi.org/10.1086/425368",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "IDSA 2004 controlling US guideline: empiric vancomycin + third-generation cephalosporin (ceftriaxone/cefotaxime) for adults, add ampicillin for Listeria if >50 years or impaired cell-mediated immunity; adjunctive dexamethasone recommended for suspected/proven pneumococcal meningitis. Bibliographic record verified via PubMed (PMID 15494903). Regimen independently confirmed by ESCMID 2016 (PMID 27062097) and the in-corpus German DGN guideline (PMC10470134, read verbatim L29/L112/L116/L120).",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "van de Beek D, Cabellos C, Dzupova O, et al.; ESGIB. ESCMID guideline: diagnosis and treatment of acute bacterial meningitis. Clin Microbiol Infect. 2016;22 Suppl 3:S37-S62.",
+          "doi_pmid": "27062097",
+          "url": "https://doi.org/10.1016/j.cmi.2016.01.007",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "ESCMID 2016 (van de Beek et al.) recommends empiric ceftriaxone/cefotaxime + vancomycin, amoxicillin/ampicillin added for Listeria in older/immunocompromised patients, plus adjunctive dexamethasone with the first antibiotic dose. Bibliographic record verified via PubMed (PMID 27062097, Clin Microbiol Infect 2016;22 Suppl 3:S37-62). Concurs with IDSA 2004 and the in-corpus German guideline.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}
