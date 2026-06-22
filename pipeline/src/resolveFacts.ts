@@ -1,0 +1,162 @@
+// Phase 4a — resolve REAL patent/generic facts for the seed drug union, once.
+// Loads Orange Book + Purple Book a single time, queries openFDA per drug, runs
+// G(d) under both toggle states, and writes data/cache/drug-facts.json. The
+// Phase-4 research agents consume this so they never re-fetch or guess §4 facts.
+import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import type { Modality } from "@acute/shared";
+import { CACHE_DIR, UNVERIFIABLE, type Unverifiable, isUnverifiable } from "./connectors/cache";
+import { countMarketedGenerics, inShortage } from "./connectors/openFda";
+import { type OrangeBookData, loadOrangeBook, tCliff } from "./connectors/orangeBook";
+import { type PurpleBookData, biologicStatus, loadPurpleBook } from "./connectors/purpleBook";
+import { type DrugFacts, G } from "./engines/genericAvailability";
+
+interface DrugSpec {
+  inn: string;
+  modality: Modality;
+  purpleName?: string; // Purple Book proper name if different from inn
+}
+
+// Union of drugs across the 12-stratum seed (frontier + candidate generics).
+const SEED_DRUGS: DrugSpec[] = [
+  // anaphylaxis / opioid OD
+  { inn: "epinephrine", modality: "small_molecule" },
+  { inn: "naloxone", modality: "small_molecule" },
+  { inn: "nalmefene", modality: "small_molecule" },
+  // stroke / STEMI / PE thrombolytics + antiplatelets
+  { inn: "alteplase", modality: "biologic" },
+  { inn: "tenecteplase", modality: "biologic" },
+  { inn: "ticagrelor", modality: "small_molecule" },
+  { inn: "prasugrel", modality: "small_molecule" },
+  { inn: "clopidogrel", modality: "small_molecule" },
+  { inn: "heparin", modality: "small_molecule" },
+  // status epilepticus
+  { inn: "levetiracetam", modality: "small_molecule" },
+  { inn: "valproate sodium", modality: "small_molecule" },
+  { inn: "fosphenytoin sodium", modality: "small_molecule" },
+  { inn: "lorazepam", modality: "small_molecule" },
+  // meningitis / sepsis / febrile neutropenia
+  { inn: "ceftriaxone sodium", modality: "small_molecule" },
+  { inn: "vancomycin hydrochloride", modality: "small_molecule" },
+  { inn: "dexamethasone", modality: "small_molecule" },
+  { inn: "cefepime hydrochloride", modality: "small_molecule" },
+  { inn: "meropenem", modality: "small_molecule" },
+  { inn: "norepinephrine bitartrate", modality: "small_molecule" },
+  { inn: "filgrastim", modality: "biologic" },
+  { inn: "pegfilgrastim", modality: "biologic" },
+  // anticoagulant reversal
+  { inn: "andexanet alfa", modality: "biologic" },
+  { inn: "idarucizumab", modality: "biologic" },
+  // tumor lysis syndrome
+  { inn: "rasburicase", modality: "biologic" },
+  { inn: "allopurinol", modality: "small_molecule" },
+  // chemo-induced N/V
+  { inn: "ondansetron hydrochloride", modality: "small_molecule" },
+  { inn: "palonosetron hydrochloride", modality: "small_molecule" },
+  { inn: "fosaprepitant dimeglumine", modality: "small_molecule" },
+  { inn: "olanzapine", modality: "small_molecule" },
+  // postpartum hemorrhage
+  { inn: "oxytocin", modality: "small_molecule" },
+  { inn: "tranexamic acid", modality: "small_molecule" },
+  { inn: "misoprostol", modality: "small_molecule" },
+];
+
+export interface ResolvedFacts {
+  inn: string;
+  modality: Modality;
+  tCliff: string | Unverifiable;
+  tCliffBlockers?: { type: string; no: string; expiry: string }[];
+  nGen: number | Unverifiable;
+  exclusivityExpiry?: string | Unverifiable;
+  biosimilarsMarketed?: number | Unverifiable;
+  shortage: boolean | Unverifiable;
+  generic_available_strict: boolean | null;
+  generic_available_biosim: boolean | null;
+  source: { openfda: string; patent: string };
+}
+
+async function resolveDrug(
+  spec: DrugSpec,
+  ob: OrangeBookData | Unverifiable,
+  pb: PurpleBookData | Unverifiable,
+  now: Date,
+): Promise<ResolvedFacts> {
+  const shortageR = await inShortage(spec.inn);
+  const shortage = isUnverifiable(shortageR) ? UNVERIFIABLE : shortageR.shortage;
+  const isBio = spec.modality === "biologic";
+
+  let facts: DrugFacts;
+  let extra: Partial<ResolvedFacts> = {};
+
+  if (isBio) {
+    const bs = isUnverifiable(pb) ? UNVERIFIABLE : biologicStatus(pb, spec.purpleName ?? spec.inn);
+    const exclusivityExpiry = isUnverifiable(bs)
+      ? UNVERIFIABLE
+      : (bs.exclusivity_expiry ?? UNVERIFIABLE);
+    const biosimilarsMarketed = isUnverifiable(bs) ? UNVERIFIABLE : bs.biosimilars_marketed;
+    extra = { exclusivityExpiry, biosimilarsMarketed };
+    facts = { inn: spec.inn, modality: spec.modality, exclusivityExpiry, biosimilarsMarketed, shortage };
+  } else {
+    const tc = isUnverifiable(ob) ? UNVERIFIABLE : tCliff(ob, spec.inn);
+    const ngR = await countMarketedGenerics(spec.inn);
+    const tCliffVal = isUnverifiable(tc) ? UNVERIFIABLE : tc.date;
+    const nGen = isUnverifiable(ngR) ? UNVERIFIABLE : ngR.n;
+    extra = {
+      tCliffBlockers: isUnverifiable(tc)
+        ? []
+        : tc.blockers.map((b) => ({ type: b.type, no: b.no, expiry: b.expiry })),
+    };
+    facts = { inn: spec.inn, modality: spec.modality, tCliff: tCliffVal, nGen, shortage };
+  }
+
+  const strict = G(facts, { treatBiosimilarsAsGeneric: false, now });
+  const biosim = G(facts, { treatBiosimilarsAsGeneric: true, now });
+
+  return {
+    inn: spec.inn,
+    modality: spec.modality,
+    tCliff: facts.tCliff ?? UNVERIFIABLE,
+    nGen: facts.nGen ?? UNVERIFIABLE,
+    shortage,
+    generic_available_strict: strict.available,
+    generic_available_biosim: biosim.available,
+    source: {
+      openfda: "https://api.fda.gov/drug/{shortages,drugsfda}",
+      patent: isBio ? "purple_book" : "orange_book",
+    },
+    ...extra,
+  };
+}
+
+async function main(): Promise<void> {
+  const retrieved = new Date().toISOString().slice(0, 10);
+  const now = new Date();
+  console.log("Loading Orange Book + Purple Book (once)…");
+  const [ob, pb] = await Promise.all([loadOrangeBook(retrieved), loadPurpleBook(retrieved)]);
+  console.log(`  Orange Book: ${isUnverifiable(ob) ? "UNVERIFIABLE" : `${ob.byIngredient.size} ingredients`}`);
+  console.log(`  Purple Book: ${isUnverifiable(pb) ? "UNVERIFIABLE" : `${pb.rows.length} rows`}`);
+
+  const out: Record<string, ResolvedFacts> = {};
+  for (const spec of SEED_DRUGS) {
+    const r = await resolveDrug(spec, ob, pb, now);
+    out[spec.inn] = r;
+    const cliff = isUnverifiable(r.tCliff) ? "—" : r.tCliff;
+    const excl = r.exclusivityExpiry ? (isUnverifiable(r.exclusivityExpiry) ? "—" : r.exclusivityExpiry) : "";
+    const gen = r.generic_available_strict === null ? "?" : r.generic_available_strict ? "GENERIC" : "no";
+    const bio = r.modality === "biologic" ? ` biosim=${r.biosimilarsMarketed ?? "?"} strict=${gen} toggle=${r.generic_available_biosim}` : ` nGen=${r.nGen} cliff=${cliff} ${gen}`;
+    console.log(`  ${spec.inn.padEnd(28)} ${r.modality.padEnd(15)}${bio}${excl ? ` excl=${excl}` : ""}${r.shortage === true ? " [SHORTAGE]" : ""}`);
+  }
+
+  const dataDir = join(process.cwd(), "data");
+  if (!existsSync(dataDir)) mkdirSync(dataDir, { recursive: true });
+  const file = join(dataDir, "drug-facts.json");
+  writeFileSync(file, JSON.stringify({ retrieved, drugs: out }, null, 2));
+  console.log(`\nWrote ${Object.keys(out).length} drugs → ${file}`);
+}
+
+if (process.argv[1]?.endsWith("resolveFacts.ts")) {
+  main().catch((e) => {
+    console.error(e);
+    process.exit(1);
+  });
+}

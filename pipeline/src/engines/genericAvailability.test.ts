@@ -28,15 +28,25 @@ test("(ii) rejects generic-approved-but-in-shortage", () => {
   expect(r.terms.notShortage).toBe(false);
 });
 
-test("(iii) rejects still-on-patent", () => {
-  const r = G(drug({ tCliff: "2031-01-01", nGen: 5, shortage: false }), opts);
+test("(iii) rejects still-on-patent (no generic yet, cliff in future)", () => {
+  const r = G(drug({ tCliff: "2031-01-01", nGen: 0, shortage: false }), opts);
   expect(r.available).toBe(false);
-  expect(r.terms.tCliffPassed).toBe(false);
+  expect(r.terms.tCliffPassed).toBe(false); // 2026 < 2031
+  expect(r.terms.hasMarketed).toBe(false);
 });
 
 test("accepts old, marketed, non-shortage generic", () => {
   const r = G(drug({ tCliff: "2005-01-01", nGen: 8, shortage: false }), opts);
   expect(r.available).toBe(true);
+  expect(r.cell_state).toBe("verified");
+});
+
+test("marketed generics entail cliff-passed even if t_cliff date is unverifiable", () => {
+  // openFDA shows 42 marketed naloxone generics but Orange Book lookup missed →
+  // availability is still TRUE (the generics prove the cliff fell).
+  const r = G(drug({ tCliff: UNVERIFIABLE, nGen: 42, shortage: false }), opts);
+  expect(r.available).toBe(true);
+  expect(r.terms.tCliffPassed).toBe(true);
   expect(r.cell_state).toBe("verified");
 });
 
@@ -51,11 +61,13 @@ test("biosimilar-only biologic: fails strict, passes when toggle on", () => {
   expect(G(bio, { ...opts, treatBiosimilarsAsGeneric: true }).available).toBe(true);
 });
 
-test("unverifiable t_cliff propagates → available null, cell unverifiable", () => {
-  const r = G(drug({ tCliff: UNVERIFIABLE }), opts);
+test("unverifiable marketed-count → available null, cell unverifiable", () => {
+  // The gating fact is the marketed-generic count. If openFDA can't be reached
+  // to count generics, availability is genuinely undeterminable (never guessed).
+  const r = G(drug({ nGen: UNVERIFIABLE, tCliff: UNVERIFIABLE }), opts);
   expect(r.available).toBeNull();
   expect(r.cell_state).toBe("unverifiable");
-  expect(r.terms.tCliffPassed).toBeNull();
+  expect(r.terms.hasMarketed).toBeNull();
 });
 
 test("status block reflects modality (ANDA count for small molecule)", () => {

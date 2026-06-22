@@ -3,7 +3,7 @@
 // fall — encodes patent thickets). The parser is pure and unit-tested; the
 // loader is best-effort IO that returns UNVERIFIABLE on any failure (D4).
 import { execFile } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { promisify } from "node:util";
 import { CACHE_DIR, UNVERIFIABLE, type Unverifiable } from "./cache";
@@ -106,6 +106,7 @@ export function tCliff(
 /** Best-effort live load: download EOBZIP, unzip, parse. UNVERIFIABLE on failure. */
 export async function loadOrangeBook(retrieved: string): Promise<OrangeBookData | Unverifiable> {
   try {
+    if (!existsSync(CACHE_DIR)) mkdirSync(CACHE_DIR, { recursive: true });
     const zipPath = join(CACHE_DIR, "orange-book.zip");
     const outDir = join(CACHE_DIR, "orange-book");
     const res = await fetch(OB_URL, { signal: AbortSignal.timeout(60_000) });

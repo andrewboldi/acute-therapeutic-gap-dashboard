@@ -80,19 +80,29 @@ export function G(d: DrugFacts, opts: GOpts): GResult {
 
   const cliff = isBio(d.modality) ? val(d.exclusivityExpiry) : val(d.tCliff);
   const marketed = isBio(d.modality) ? val(d.biosimilarsMarketed) : val(d.nGen);
-
-  const tCliffPassed = cliff === null ? null : nowISO > cliff;
   const hasMarketed = marketed === null ? null : marketed >= 1;
+
+  // A marketed generic/biosimilar cannot exist before the cliff falls, so its
+  // existence ENTAILS t_now > t_cliff. The Orange/Purple Book cliff date is then
+  // explanatory (the date, and the narrative when N_gen = 0) rather than a
+  // separate gate — availability turns on marketed count + shortage.
+  let tCliffPassed: boolean | null;
+  if (hasMarketed === true) tCliffPassed = true;
+  else if (cliff !== null) tCliffPassed = nowISO > cliff;
+  else tCliffPassed = null;
+
   const terms: GTerms = { tCliffPassed, hasMarketed, notShortage };
 
-  const anyNull = tCliffPassed === null || hasMarketed === null || notShortage === null;
-  const available = anyNull ? null : tCliffPassed && hasMarketed && notShortage;
+  // Undeterminable only when the gating facts (marketed count, shortage) are
+  // unverifiable — NOT merely because a cliff date is missing.
+  const undeterminable = hasMarketed === null || notShortage === null;
+  const available = undeterminable ? null : hasMarketed && notShortage;
 
   return {
     available,
     terms,
     status: buildStatus(d, available, nowISO, evidence),
     evidence,
-    cell_state: anyNull ? "unverifiable" : "verified",
+    cell_state: undeterminable ? "unverifiable" : "verified",
   };
 }
