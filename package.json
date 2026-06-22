@@ -1,0 +1,21 @@
+{
+  "name": "acute-gap-dashboard",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/shared",
+    "pipeline"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "pipeline": "tsx pipeline/src/run.ts",
+    "typecheck": "tsc -p tsconfig.base.json --noEmit"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8",
+    "zod": "^3.23.8"
+  }
+}
