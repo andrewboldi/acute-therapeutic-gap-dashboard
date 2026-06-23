@@ -242,7 +242,7 @@
                 "retrieved": "2026-06-22"
               },
               "generic_status": {
-                "generic_available": false,
+                "generic_available": true,
                 "n_anda_marketed": 0,
                 "biosimilars_marketed": null,
                 "in_shortage": false,
@@ -250,7 +250,7 @@
                   {
                     "source_type": "observational",
                     "authority_tier": 5,
-                    "citation": "openFDA drugsfda: nifurtimox has 0 marketed US ANDA (1 NDA, NDA213464 Bayer/Lampit, approved 2020) -> US strict generic_available=false (single-source); globally generic. Recorded as the alternative antitrypanosomal with a US access gap, not a superior frontier (it is comparably effective but with a more severe adverse-event profile than benznidazole).",
+                    "citation": "openFDA drugsfda: nifurtimox has 0 marketed US ANDA (1 NDA, NDA213464 Bayer/Lampit, approved 2020) -> US single-source; globally a generic, off-patent molecule. generic_available=true reflects the globally generic reality; n_anda_marketed=0 records the US single-source access gap. Recorded as the alternative antitrypanosomal with a US access gap, not a superior frontier (comparably effective but with a more severe adverse-event profile than benznidazole).",
                     "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nifurtimox%22&limit=20",
                     "retrieved": "2026-06-22",
                     "corpus_tag": "openfda"

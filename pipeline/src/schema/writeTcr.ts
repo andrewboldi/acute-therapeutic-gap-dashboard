@@ -45,7 +45,12 @@ export function writeTCR(input: unknown, opts: WriteOpts): TCR {
   const tcr: TCR = { ...validated, state: deriveState(validated) };
 
   if (!existsSync(opts.tcrDir)) mkdirSync(opts.tcrDir, { recursive: true });
-  const safeName = `${tcr.disease_id}__${stratumKey(tcr)}`.replace(/[^\w.-]+/g, "_");
+  const raw = `${tcr.disease_id}__${stratumKey(tcr)}`.replace(/[^\w.-]+/g, "_");
+  // Cap filename length (some agents use paragraph-length stratum fields); append
+  // a short stable hash so distinct long strata don't collide.
+  let hash = 0;
+  for (let i = 0; i < raw.length; i++) hash = (hash * 31 + raw.charCodeAt(i)) >>> 0;
+  const safeName = raw.length > 150 ? `${raw.slice(0, 140)}_${hash.toString(36)}` : raw;
   writeFileSync(join(opts.tcrDir, `${safeName}.json`), JSON.stringify(tcr, null, 2));
 
   const sections: Array<[string, TCR["frontier_soc"]["evidence"]]> = [
