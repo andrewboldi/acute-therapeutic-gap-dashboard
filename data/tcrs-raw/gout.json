@@ -169,7 +169,7 @@
         "mechanism_class": "ACR 2020 treat-to-target gout management: start urate-lowering therapy (ULT) with a xanthine oxidase inhibitor — allopurinol FIRST-LINE (febuxostat alternative) — titrated to serum urate <6 mg/dL, with anti-inflammatory flare prophylaxis (colchicine, NSAID, or low-dose glucocorticoid) during initiation; acute flares treated with colchicine, NSAID (naproxen/indomethacin), or glucocorticoid (prednisone). Every component of this guideline-standard regimen is a multi-source generic. There is no on-patent agent that improves on guideline-directed treat-to-target ULT for the typical patient (pegloticase is reserved for refractory tophaceous gout only).",
         "efficacy": {
           "endpoint": "Achievement of serum urate <6.0 mg/dL (treat-to-target; proportion reaching target)",
-          "value": 1.0,
+          "value": 1,
           "comparator": "no urate-lowering therapy",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -188,7 +188,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["allopurinol hypersensitivity (rare SCAR/SJS, HLA-B*5801-associated)", "febuxostat CV signal (CARES; benzbromarone/allopurinol comparison)", "colchicine GI toxicity / interactions", "NSAID GI/renal", "glucocorticoid metabolic effects"],
+          "key_toxicities": [
+            "allopurinol hypersensitivity (rare SCAR/SJS, HLA-B*5801-associated)",
+            "febuxostat CV signal (CARES; benzbromarone/allopurinol comparison)",
+            "colchicine GI toxicity / interactions",
+            "NSAID GI/renal",
+            "glucocorticoid metabolic effects"
+          ],
           "discontinuation_rate": 0.05
         },
         "status": "guideline_preferred",
@@ -208,7 +214,11 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Treat-to-target allopurinol urate-lowering (SUA<6 mg/dL) dissolves urate burden and prevents flares/tophi/erosions, altering gout disease course."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -302,7 +312,7 @@
         "mechanism_class": "Generic treat-to-target ULT (allopurinol first-line, titrated to SUA <6 mg/dL; febuxostat 12 ANDAs as generic alternative) plus generic anti-inflammatory flare cover (colchicine, naproxen/indomethacin, prednisone). This is IDENTICAL to the frontier — every ACR-recommended gout drug is a multi-source generic. generic_best == frontier_soc.",
         "efficacy": {
           "endpoint": "Serum urate <6.0 mg/dL — identical to frontier (same molecules)",
-          "value": 1.0,
+          "value": 1,
           "comparator": "no urate-lowering therapy",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -321,7 +331,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["allopurinol hypersensitivity (rare)", "colchicine GI/interactions", "NSAID GI/renal", "glucocorticoid metabolic effects"],
+          "key_toxicities": [
+            "allopurinol hypersensitivity (rare)",
+            "colchicine GI/interactions",
+            "NSAID GI/renal",
+            "glucocorticoid metabolic effects"
+          ],
           "discontinuation_rate": 0.05
         },
         "status": "guideline_preferred",
@@ -341,15 +356,22 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Same generic ULT (allopurinol/febuxostat) to SUA<6 with generic flare cover; identical disease-modifying urate control."
+        }
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "Achievement of serum urate <6.0 mg/dL (treat-to-target), common comparator c_0 = no ULT. Every ACR-recommended gout therapeutic — allopurinol (first-line ULT), febuxostat (alternative ULT), colchicine, NSAIDs (naproxen/indomethacin), and prednisone (flare therapy) — is a multi-source generic. The generic regimen IS the frontier: generic_best == frontier_soc. Febuxostat's modestly higher target-achievement vs allopurinol (RR 1.66 at standard doses) is itself captured generically since febuxostat went generic. R = 1, NEGLIGIBLE. The only on-patent agent (pegloticase) is reserved for refractory tophaceous gout and is not first-line. Clean case: optimal therapy is entirely generic.",
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [0.97, 1.0]
+        "uncertainty": [
+          0.97,
+          1
+        ]
       },
       "guideline_anchor": [
         {

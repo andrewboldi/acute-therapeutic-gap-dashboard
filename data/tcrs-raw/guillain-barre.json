@@ -22,7 +22,10 @@
   "tcrs": [
     {
       "disease_id": "guillain-barre",
-      "stratum": { "line_of_therapy": "1L", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -99,7 +102,14 @@
           }
         },
         "safety": {
-          "key_toxicities": ["thromboembolism (arterial/venous)", "aseptic meningitis", "acute kidney injury", "hemolysis", "infusion reactions / headache", "rare anaphylaxis in IgA-deficient patients"],
+          "key_toxicities": [
+            "thromboembolism (arterial/venous)",
+            "aseptic meningitis",
+            "acute kidney injury",
+            "hemolysis",
+            "infusion reactions / headache",
+            "rare anaphylaxis in IgA-deficient patients"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -142,7 +152,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "IVIG immunomodulation improves recovery in acute GBS (>=1 Hughes-grade improvement at 4 wk; 53%), altering the disease course vs supportive care."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -215,7 +229,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["hemodynamic instability / hypotension", "central venous catheter complications (infection, pneumothorax, thrombosis)", "hypocalcemia from citrate anticoagulation", "coagulopathy / bleeding", "more procedural adverse events than IVIG in Cochrane-reviewed trials"],
+          "key_toxicities": [
+            "hemodynamic instability / hypotension",
+            "central venous catheter complications (infection, pneumothorax, thrombosis)",
+            "hypocalcemia from citrate anticoagulation",
+            "coagulopathy / bleeding",
+            "more procedural adverse events than IVIG in Cochrane-reviewed trials"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -264,7 +284,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Plasma exchange (procedure) is equivalent first-line disease-modifying immunotherapy (>=1 Hughes-grade improvement; head-to-head with IVIG)."
+        }
       },
       "emerging": [
         {
@@ -312,7 +336,10 @@
           "mechanism_class": "terminal complement (C5) inhibition to limit complement-mediated nerve injury — investigational add-on to standard immunotherapy in GBS",
           "efficacy": {
             "endpoint": "ability to run / disability improvement at 4 weeks (investigational; not established for GBS)",
-            "value": [0, 0],
+            "value": [
+              0,
+              0
+            ],
             "comparator": "IVIG + placebo",
             "trial_ref": {
               "source_type": "preprint",
@@ -324,7 +351,13 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": { "key_toxicities": ["meningococcal infection risk", "other encapsulated-organism infection"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "meningococcal infection risk",
+              "other encapsulated-organism infection"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "investigational",
           "evidence": [
             {
@@ -383,7 +416,10 @@
           "mechanism_class": "anti-CD20 B-cell depletion for the panneurofascin-antibody (nodopathy) subgroup that is refractory to IVIG — investigational, small case series only",
           "efficacy": {
             "endpoint": "clinical response in panneurofascin-antibody GBS (uncontrolled small series)",
-            "value": [0, 0],
+            "value": [
+              0,
+              0
+            ],
             "comparator": "none (uncontrolled)",
             "trial_ref": {
               "source_type": "preprint",
@@ -395,7 +431,14 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": { "key_toxicities": ["infusion reactions", "infection / hypogammaglobulinemia", "reactivation of latent infection"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "infusion reactions",
+              "infection / hypogammaglobulinemia",
+              "reactivation of latent infection"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "investigational",
           "evidence": [
             {
@@ -415,7 +458,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

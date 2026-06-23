@@ -34,9 +34,18 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "10188697", "expiry": "2035-11-06" },
-                { "patent_no": "10039804", "expiry": "2035-11-06" },
-                { "patent_no": "11517609", "expiry": "2035-11-06" }
+                {
+                  "patent_no": "10188697",
+                  "expiry": "2035-11-06"
+                },
+                {
+                  "patent_no": "10039804",
+                  "expiry": "2035-11-06"
+                },
+                {
+                  "patent_no": "11517609",
+                  "expiry": "2035-11-06"
+                }
               ],
               "cliff_date": "2035-11-06",
               "sources": [
@@ -296,7 +305,10 @@
         "efficacy": {
           "endpoint": "Composite of all-cause mortality, unplanned cardiac surgery, embolic events, or relapse of bacteraemia at 6 months (partial oral step-down vs continued IV, both on the generic antibiotic backbone)",
           "value": 0.25,
-          "ci": [0.37, 1.36],
+          "ci": [
+            0.37,
+            1.36
+          ],
           "comparator": "continued full-course IV antibiotics (POET control arm)",
           "trial_ref": {
             "source_type": "rct",
@@ -356,7 +368,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Vancomycin + ceftriaxone empiric (then organism-directed) antibiotics cure infective endocarditis (composite mortality/surgery/relapse endpoint, POET)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -366,8 +382,14 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "10188697", "expiry": "2035-11-06" },
-                { "patent_no": "10039804", "expiry": "2035-11-06" }
+                {
+                  "patent_no": "10188697",
+                  "expiry": "2035-11-06"
+                },
+                {
+                  "patent_no": "10039804",
+                  "expiry": "2035-11-06"
+                }
               ],
               "cliff_date": "2035-11-06",
               "sources": [
@@ -590,7 +612,10 @@
         "efficacy": {
           "endpoint": "Composite of all-cause mortality, unplanned cardiac surgery, embolic events, or relapse of bacteraemia at 6 months (same POET comparison as frontier)",
           "value": 0.25,
-          "ci": [0.37, 1.36],
+          "ci": [
+            0.37,
+            1.36
+          ],
           "comparator": "continued full-course IV antibiotics (POET control arm)",
           "trial_ref": {
             "source_type": "rct",
@@ -639,7 +664,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "The entire empiric/directed IE regimen is generic small molecules; same curative antibiotic treatment (POET comparison)."
+        }
       },
       "emerging": [],
       "gap": {
@@ -647,7 +676,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

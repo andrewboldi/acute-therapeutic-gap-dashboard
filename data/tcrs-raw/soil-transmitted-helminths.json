@@ -113,8 +113,14 @@
         "mechanism_class": "WHO preventive chemotherapy (periodic deworming / mass drug administration) for soil-transmitted helminthiases. WHO recommends a single oral dose of ALBENDAZOLE 400 mg OR MEBENDAZOLE 500 mg, given once or twice yearly to at-risk groups (preschool- and school-age children, women of reproductive age) depending on local prevalence (annually at >=20-<50% prevalence, twice yearly at >=50%). Both are benzimidazoles that bind parasite beta-tubulin to clear adult worms. Albendazole and mebendazole are old, off-patent generic small molecules, donated free for deworming (GSK and J&J programmes via WHO). There is NO newer on-patent drug that displaces them as first-line; albendazole is preferred where a fully-generic US option matters (5 US ANDAs) and is the more efficacious single agent against hookworm.",
         "efficacy": {
           "endpoint": "Faecal egg count reduction (FECR) rate after a single oral dose of albendazole 400 mg, by worm species (multi-country WHO-standardized trials)",
-          "value": [0.645, 0.999],
-          "ci": [0.444, 1.0],
+          "value": [
+            0.645,
+            0.999
+          ],
+          "ci": [
+            0.444,
+            1
+          ],
           "comparator": "pre-treatment egg burden (within-subject reduction; no separate untreated comparator arm in these MDA-context trials)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -171,7 +177,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Single-dose albendazole/mebendazole clears STH infection (faecal egg-count reduction 64.5-99.9% by species), i.e. parasitological cure."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -253,8 +263,14 @@
         "mechanism_class": "Identical to frontier: WHO deworming uses single-dose albendazole 400 mg or mebendazole 500 mg, both old, off-patent generic benzimidazoles. Albendazole has 5 US ANDAs (fully generic and US-available) and is the preferred drug of choice; mebendazole is globally generic and WHO-donated though branded-only in the US (0 US ANDAs). generic_best == frontier_soc - the entire WHO regimen is generic-assemblable, and the fully-generic albendazole alone covers the indication. The honest caveat is ACCESS (delivering periodic deworming to the ~1.5 billion infected; and mebendazole's US branded-only status) rather than any efficacy gap.",
         "efficacy": {
           "endpoint": "Faecal egg count reduction (FECR) rate after a single oral dose of albendazole 400 mg, by worm species (multi-country WHO-standardized trials)",
-          "value": [0.645, 0.999],
-          "ci": [0.444, 1.0],
+          "value": [
+            0.645,
+            0.999
+          ],
+          "ci": [
+            0.444,
+            1
+          ],
           "comparator": "pre-treatment egg burden (same Levecke multi-country FECR data as frontier)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -288,7 +304,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Same generic benzimidazole single-dose deworming achieves identical FECR-based cure (R=1)."
+        }
       },
       "emerging": [
         {
@@ -337,7 +357,9 @@
             "comparator": "single-dose albendazole 400 mg"
           },
           "safety": {
-            "key_toxicities": ["ivermectin: generally well tolerated, Loa loa encephalopathy risk in heavy loiasis; oxantel: GI upset"]
+            "key_toxicities": [
+              "ivermectin: generally well tolerated, Loa loa encephalopathy risk in heavy loiasis; oxantel: GI upset"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -357,7 +379,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "rationale": "The WHO-recommended deworming drugs - single-dose albendazole 400 mg and mebendazole 500 mg - are both old, off-patent generic benzimidazoles. Albendazole has 5 US ANDAs (fully generic and US-available) and is donated free (GSK via WHO); mebendazole is globally generic and WHO-prequalified and donated free (J&J via WHO), though branded-only in the US (0 US ANDAs). The fully-generic albendazole alone covers the indication with high efficacy (FECR ~99.9% Ascaris, ~96.2% hookworm; partial ~64.5% Trichuris). generic_best == frontier_soc, so R=1 (NEGLIGIBLE). There is no newer on-patent drug to retreat from, hence no efficacy gap. The honest barriers are (a) ACCESS - delivering periodic preventive chemotherapy / deworming to the ~1.5 billion infected, (b) rapid reinfection in endemic settings requiring repeated annual/biannual rounds, (c) the intrinsic partial single-dose efficacy of benzimidazoles against Trichuris (a drug-class property, addressed by generic combinations), and (d) the US-specific mebendazole branded-only access gap - none of which is a patent or frontier-vs-generic efficacy gap.",
         "verification": {
           "method": "Axiom 7: frontier == generic confirmed by the WHO 2017 STH guideline (Tier 1) and the WHO STH fact sheet (albendazole 400 mg / mebendazole 500 mg, donated free), which concur; the Levecke multi-country WHO-standardized efficacy study (PMC4191962, Tier 4, read verbatim L24/L52/L55) independently confirms albendazole/mebendazole single-dose FECR rates and references the foundational Keiser & Utzinger JAMA 2008 meta-analysis. openFDA confirms generic availability (albendazole 5 ANDAs, not in shortage) and the US mebendazole branded-only access gap (0 ANDAs). No conflicting source. R=1 by rule 5.",

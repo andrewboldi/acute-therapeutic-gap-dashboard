@@ -22,7 +22,10 @@
   "tcrs": [
     {
       "disease_id": "ttp",
-      "stratum": { "line_of_therapy": "1L", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -165,7 +168,11 @@
               "purple_book": {
                 "ref_product": "Rituxan (rituximab), BLA 103705 (Genentech)",
                 "exclusivity_expiry": null,
-                "biosimilars": ["Truxima (rituximab-abbs, BLA761088)", "Ruxience (rituximab-pvvr, BLA761103)", "Riabni (rituximab-arrx, BLA761140)"]
+                "biosimilars": [
+                  "Truxima (rituximab-abbs, BLA761088)",
+                  "Ruxience (rituximab-pvvr, BLA761103)",
+                  "Riabni (rituximab-arrx, BLA761140)"
+                ]
               },
               "cliff_date": null,
               "sources": [
@@ -212,7 +219,10 @@
         "efficacy": {
           "endpoint": "composite of TTP-related death, recurrence of TTP, or >=1 major thromboembolic event during treatment (caplacizumab added to TPE + immunosuppression)",
           "value": 74,
-          "ci": [55, 87],
+          "ci": [
+            55,
+            87
+          ],
           "comparator": "placebo + TPE + immunosuppression (corticosteroids +/- rituximab)",
           "trial_ref": {
             "source_type": "rct",
@@ -231,7 +241,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["mucocutaneous bleeding (epistaxis, gingival/catheter-site bleeding) — overall bleeding 58% caplacizumab vs 43% placebo", "rare serious hemorrhage incl. intracranial (caplacizumab)", "corticosteroid effects (hyperglycemia, infection)", "rituximab: infusion reactions, hypogammaglobulinemia, infection; TPE: line/catheter complications"],
+          "key_toxicities": [
+            "mucocutaneous bleeding (epistaxis, gingival/catheter-site bleeding) — overall bleeding 58% caplacizumab vs 43% placebo",
+            "rare serious hemorrhage incl. intracranial (caplacizumab)",
+            "corticosteroid effects (hyperglycemia, infection)",
+            "rituximab: infusion reactions, hypogammaglobulinemia, infection; TPE: line/catheter complications"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -276,7 +291,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "TPE + immunosuppression + caplacizumab + rituximab transforms untreated iTTP (>90% fatal) into a survivable disease, lowering the composite of TTP-death/recurrence/major thromboembolism."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -369,7 +388,11 @@
               "purple_book": {
                 "ref_product": "Rituxan (rituximab), BLA 103705 (Genentech)",
                 "exclusivity_expiry": null,
-                "biosimilars": ["Truxima (rituximab-abbs, BLA761088)", "Ruxience (rituximab-pvvr, BLA761103)", "Riabni (rituximab-arrx, BLA761140)"]
+                "biosimilars": [
+                  "Truxima (rituximab-abbs, BLA761088)",
+                  "Ruxience (rituximab-pvvr, BLA761103)",
+                  "Riabni (rituximab-arrx, BLA761140)"
+                ]
               },
               "cliff_date": null,
               "sources": [
@@ -416,7 +439,10 @@
         "efficacy": {
           "endpoint": "3-month survival on TPE + corticosteroids +/- rituximab (acute iTTP); the survival backbone retained without caplacizumab",
           "value": 94,
-          "ci": [90, 96],
+          "ci": [
+            90,
+            96
+          ],
           "comparator": "placebo + TPE + immunosuppression (same control arm c_0 as HERCULES/Capla 1000+)",
           "trial_ref": {
             "source_type": "observational",
@@ -435,7 +461,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["corticosteroid effects (hyperglycemia, infection, psychiatric)", "rituximab infusion reactions, hypogammaglobulinemia, late infection, rare PML", "TPE: catheter/line complications, citrate reactions, plasma-related allergy", "without caplacizumab: higher exacerbation rate and slower platelet recovery (prolonged TPE/hospitalization)"],
+          "key_toxicities": [
+            "corticosteroid effects (hyperglycemia, infection, psychiatric)",
+            "rituximab infusion reactions, hypogammaglobulinemia, late infection, rare PML",
+            "TPE: catheter/line complications, citrate reactions, plasma-related allergy",
+            "without caplacizumab: higher exacerbation rate and slower platelet recovery (prolonged TPE/hospitalization)"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -472,7 +503,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic TPE + corticosteroids +/- rituximab retains the survival backbone (3-month survival ~94%) without the caplacizumab add-on, still survival-transforming."
+        }
       },
       "emerging": [
         {
@@ -526,7 +561,10 @@
           "mechanism_class": "recombinant ADAMTS13 enzyme replacement (cleaves ultra-large vWF multimers); approved for congenital TTP, under investigation as adjunct in immune TTP",
           "efficacy": {
             "endpoint": "ADAMTS13 activity restoration / microthrombi resolution (investigational in iTTP)",
-            "value": [0, 0],
+            "value": [
+              0,
+              0
+            ],
             "comparator": "standard care",
             "trial_ref": {
               "source_type": "preprint",
@@ -538,7 +576,12 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": { "key_toxicities": ["under investigation in iTTP; well tolerated in congenital TTP"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "under investigation in iTTP; well tolerated in congenital TTP"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "investigational",
           "evidence": [
             {
@@ -555,7 +598,10 @@
       ],
       "gap": {
         "efficacy_retention": 0.8,
-        "efficacy_retention_range": [0.7, 0.88],
+        "efficacy_retention_range": [
+          0.7,
+          0.88
+        ],
         "gap_class": "MODERATE",
         "evidence_quality": "network_meta",
         "common_comparator": "placebo + TPE + immunosuppression (corticosteroids +/- rituximab) — the shared control arm c_0 in HERCULES and Capla 1000+",

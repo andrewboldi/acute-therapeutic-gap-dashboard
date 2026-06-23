@@ -145,7 +145,10 @@
         "efficacy": {
           "endpoint": "All-cause mortality in severe (ICU) community-acquired pneumonia (guideline-standard empiric antibiotics + adjunctive hydrocortisone vs antibiotics + placebo)",
           "value": 0.52,
-          "ci": [0.28, 0.71],
+          "ci": [
+            0.28,
+            0.71
+          ],
           "comparator": "Standard empiric antibiotics with placebo corticosteroid",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -198,7 +201,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Generic empiric beta-lactam + macrolide + adjunctive hydrocortisone treats severe CAP, reducing all-cause mortality (hydrocortisone RR ~0.48), i.e. cures the acute pneumonia."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -429,7 +436,10 @@
         "efficacy": {
           "endpoint": "All-cause mortality in severe (ICU) CAP (generic antibiotics + adjunctive hydrocortisone vs antibiotics + placebo)",
           "value": 0.52,
-          "ci": [0.28, 0.71],
+          "ci": [
+            0.28,
+            0.71
+          ],
           "comparator": "Standard empiric antibiotics with placebo corticosteroid",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -467,7 +477,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Identical all-generic ATS/IDSA 2019 empiric regimen cures severe CAP with the same mortality benefit (R=1)."
+        }
       },
       "emerging": [],
       "gap": {
@@ -476,7 +490,10 @@
         "evidence_quality": "head_to_head",
         "endpoint": "All-cause mortality in severe (ICU) community-acquired pneumonia",
         "comparator": "Same generic regimen (frontier_soc == generic_best)",
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "rationale": "For 1L empiric ICU (severe) CAP in adults, the controlling guideline (ATS/IDSA 2019, PMC6812437) recommends a beta-lactam (ceftriaxone or ampicillin-sulbactam) plus either a macrolide (azithromycin) or a respiratory fluoroquinolone (levofloxacin/moxifloxacin), with anti-MRSA (vancomycin/linezolid) and antipseudomonal (piperacillin-tazobactam/cefepime/meropenem) coverage added only when locally-validated risk factors are present, and adjunctive corticosteroid (hydrocortisone per CAPE COD/Dequin NEJM 2023; dexamethasone an interchangeable generic) for severe CAP. Every one of these molecules is a marketed generic. The frontier standard of care IS the generic regimen, so frontier_soc == generic_best and R = 1 (NEGLIGIBLE). No on-patent agent is guideline-preferred or shown superior on mortality for this stratum.",
         "notes": "R = 1 by construction (identical molecules). The adjunctive corticosteroid is generic (hydrocortisone, dexamethasone both off-patent); the dexamethasone active shortage is handled by the dashboard's exclude-shortaged toggle and does not erase the generic, and hydrocortisone (no active shortage) is the CAPE COD-supported choice."
       },

@@ -29,7 +29,10 @@
   "tcrs": [
     {
       "disease_id": "trigeminal-neuralgia",
-      "stratum": { "line_of_therapy": "1L (classical/idiopathic trigeminal neuralgia)", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L (classical/idiopathic trigeminal neuralgia)",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -101,7 +104,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["dose-related CNS depression / sedation / ataxia", "hyponatremia (more with oxcarbazepine)", "drug interactions (carbamazepine is an enzyme inducer)", "Stevens-Johnson syndrome / TEN (test HLA-B*1502 in Han Chinese before carbamazepine)", "withdrawal due to adverse effects in up to 40%"],
+          "key_toxicities": [
+            "dose-related CNS depression / sedation / ataxia",
+            "hyponatremia (more with oxcarbazepine)",
+            "drug interactions (carbamazepine is an enzyme inducer)",
+            "Stevens-Johnson syndrome / TEN (test HLA-B*1502 in Han Chinese before carbamazepine)",
+            "withdrawal due to adverse effects in up to 40%"
+          ],
           "discontinuation_rate": 0.4
         },
         "cost": {
@@ -126,7 +135,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Carbamazepine/oxcarbazepine give meaningful initial pain control in ~90% of classical TN patients, controlling the neuralgic pain symptom without disease modification."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -199,7 +212,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["CNS depression / sedation / ataxia", "hyponatremia", "drug interactions", "Stevens-Johnson syndrome / TEN (HLA-B*1502)", "withdrawal due to AEs up to 40%"],
+          "key_toxicities": [
+            "CNS depression / sedation / ataxia",
+            "hyponatremia",
+            "drug interactions",
+            "Stevens-Johnson syndrome / TEN (HLA-B*1502)",
+            "withdrawal due to AEs up to 40%"
+          ],
           "discontinuation_rate": 0.4
         },
         "cost": {
@@ -224,7 +243,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Same generic carbamazepine/oxcarbazepine first-line achieves ~90% initial pain control (R=1)."
+        }
       },
       "emerging": [],
       "gap": {
@@ -232,7 +255,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

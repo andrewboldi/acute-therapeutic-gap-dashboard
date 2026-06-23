@@ -89,7 +89,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["retinopathy (cumulative dose)", "QT prolongation", "cardiomyopathy (rare)"]
+          "key_toxicities": [
+            "retinopathy (cumulative dose)",
+            "QT prolongation",
+            "cardiomyopathy (rare)"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -108,7 +112,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Foundational hydroxychloroquine reduces SLE flares, organ damage, and mortality across all patients, altering the disease course."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -166,7 +174,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["retinopathy (cumulative dose)", "QT prolongation"]
+          "key_toxicities": [
+            "retinopathy (cumulative dose)",
+            "QT prolongation"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -179,7 +190,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Same generic hydroxychloroquine (HCQ) foundational disease modification (flares/organ damage/mortality reduction)."
+        }
       },
       "emerging": [],
       "gap": {
@@ -294,7 +309,10 @@
         "efficacy": {
           "endpoint": "BICLA response at week 52 (anifrolumab vs placebo, on background SoC)",
           "value": 2.25,
-          "ci": [1.72, 2.95],
+          "ci": [
+            1.72,
+            2.95
+          ],
           "comparator": "standard of care + placebo (BICLA)",
           "trial_ref": {
             "source_type": "rct",
@@ -307,7 +325,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["herpes zoster (VZV) reactivation", "upper respiratory infection", "infusion reactions"]
+          "key_toxicities": [
+            "herpes zoster (VZV) reactivation",
+            "upper respiratory infection",
+            "infusion reactions"
+          ]
         },
         "cost": {
           "wac_monthly": 4000,
@@ -337,7 +359,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "HCQ anchor + anifrolumab (type-1 IFN-receptor inhibitor) improves BICLA response at week 52 (OR 2.25) in refractory SLE, controlling active disease."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -432,7 +458,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["myelosuppression", "infection", "teratogenicity (MMF/CYC)", "gonadotoxicity (CYC)", "GI intolerance"]
+          "key_toxicities": [
+            "myelosuppression",
+            "infection",
+            "teratogenicity (MMF/CYC)",
+            "gonadotoxicity (CYC)",
+            "GI intolerance"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -445,7 +477,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "HCQ + generic immunosuppressant (mycophenolate/azathioprine/cyclophosphamide) controls active lupus nephritis/extrarenal disease, modifying course."
+        }
       },
       "emerging": [
         {
@@ -505,7 +541,11 @@
             }
           },
           "safety": {
-            "key_toxicities": ["infusion reactions", "infection", "hypogammaglobulinemia"]
+            "key_toxicities": [
+              "infusion reactions",
+              "infection",
+              "hypogammaglobulinemia"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -522,7 +562,10 @@
         }
       ],
       "gap": {
-        "efficacy_retention": [0.7, 0.85],
+        "efficacy_retention": [
+          0.7,
+          0.85
+        ],
         "gap_class": "MODERATE",
         "evidence_quality": "indirect_cross_trial",
         "rationale": "Generic-best (HCQ + generic MMF/azathioprine/cyclophosphamide) IS the conventional immunosuppressive backbone and controls the majority of SLE. On-patent biologics (anifrolumab BICLA OR 2.25; belimumab SRI-4 53.8% vs 40.1%; BLISS-LN PERR 43% vs 32%) add incremental benefit for refractory/organ-threatening disease ON TOP of that generic backbone and have NO biosimilars (verified: belimumab/anifrolumab on-patent). So the generic backbone retains most efficacy for typical disease but cannot replicate the add-on biologic gain in refractory cases. R high-MODERATE."

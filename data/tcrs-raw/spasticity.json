@@ -29,7 +29,10 @@
   "tcrs": [
     {
       "disease_id": "spasticity",
-      "stratum": { "line_of_therapy": "1L (generalized chronic spasticity, mild-to-moderate)", "population": "adult (post-stroke / multiple sclerosis)" },
+      "stratum": {
+        "line_of_therapy": "1L (generalized chronic spasticity, mild-to-moderate)",
+        "population": "adult (post-stroke / multiple sclerosis)"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -101,7 +104,14 @@
           }
         },
         "safety": {
-          "key_toxicities": ["sedation / drowsiness", "muscle weakness (can worsen function if tone is supporting posture)", "dizziness", "hepatotoxicity (tizanidine, dantrolene - LFT monitoring)", "abrupt-withdrawal syndrome (oral and intrathecal baclofen - can be life-threatening)", "for intrathecal baclofen: pump/catheter complications, infection"],
+          "key_toxicities": [
+            "sedation / drowsiness",
+            "muscle weakness (can worsen function if tone is supporting posture)",
+            "dizziness",
+            "hepatotoxicity (tizanidine, dantrolene - LFT monitoring)",
+            "abrupt-withdrawal syndrome (oral and intrathecal baclofen - can be life-threatening)",
+            "for intrathecal baclofen: pump/catheter complications, infection"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -126,7 +136,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Generic oral baclofen/tizanidine/dantrolene reduce muscle tone (Modified Ashworth Scale) in generalized spasticity, controlling the symptom without modifying the underlying CNS lesion."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -199,7 +213,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["sedation", "muscle weakness", "dizziness", "hepatotoxicity (tizanidine, dantrolene)", "abrupt-withdrawal syndrome (baclofen)"],
+          "key_toxicities": [
+            "sedation",
+            "muscle weakness",
+            "dizziness",
+            "hepatotoxicity (tizanidine, dantrolene)",
+            "abrupt-withdrawal syndrome (baclofen)"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -224,15 +244,25 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Identical generic antispastics reduce muscle tone (MAS) for generalized spasticity, symptom control only."
+        }
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "Reduction in muscle tone / Modified Ashworth Scale and spastic hypertonia in chronic spasticity. For GENERALIZED spasticity the frontier (oral baclofen/tizanidine first-line; intrathecal baclofen for severe refractory, SISTERS) is entirely generic (baclofen 21 ANDA, tizanidine 14 ANDA) -> frontier_soc == generic_best, no gap. The single non-generic frontier element is botulinum toxin A (Botox/Dysport, biologics with NO biosimilar), which is the GRADE-A preferred agent for FOCAL/multifocal spasticity; the generic regimen substitutes oral antispastics or phenol-alcohol neurolysis there, retaining useful but lower focal efficacy. Net: efficacy retention is HIGH (NEGLIGIBLE gap for the generalized-spasticity majority; a modest gap only for focal spasticity where botulinum toxin is preferred). efficacy_retention bracketed [0.85, 1] to reflect the focal-vs-generalized mix.",
-        "efficacy_retention": [0.85, 1],
+        "efficacy_retention": [
+          0.85,
+          1
+        ],
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [0.75, 1]
+        "uncertainty": [
+          0.75,
+          1
+        ]
       },
       "guideline_anchor": [
         {

@@ -187,7 +187,10 @@
         "mechanism_class": "Acute termination of hemodynamically STABLE, regular narrow-complex (re-entrant) SVT, in a stepwise generic-only algorithm from the controlling guidelines (2015 ACC/AHA/HRS; 2019 ESC). STEP 1 — vagal maneuvers, preferably the modified Valsalva (supine with passive leg raise) (Class I, LOE B). STEP 2 — IV adenosine 6 mg rapid push, repeat 12 mg if needed (Class IIa), provided no pre-excitation. STEP 3 — if vagal maneuvers and adenosine fail: IV non-dihydropyridine calcium-channel blocker (verapamil OR diltiazem; Class IIa, LOE B) OR an IV beta-blocker (esmolol or metoprolol; Class IIa). Non-DHP CCBs and beta-blockers are avoided in hemodynamic instability, HFrEF, or pre-excited/wide-complex tachycardia. HEMODYNAMICALLY UNSTABLE SVT (out of this stable stratum) is treated with immediate synchronized electrical cardioversion (a procedure). Every pharmacologic component of this frontier — adenosine, diltiazem, verapamil, metoprolol/esmolol — is a marketed generic small molecule; there is NO on-patent agent that is superior for in-hospital acute termination.",
         "efficacy": {
           "endpoint": "return to sinus rhythm (cardioversion) at ~1 min after a vagal (modified Valsalva) maneuver, before any drug; modified vs standard Valsalva",
-          "value": [0.30, 0.43],
+          "value": [
+            0.3,
+            0.43
+          ],
           "comparator": "standard (semirecumbent) Valsalva maneuver",
           "trial_ref": {
             "source_type": "rct",
@@ -254,7 +257,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Generic stepwise pathway (vagal/adenosine/non-DHP CCB, cardioversion) terminates the re-entrant SVT and restores sinus rhythm, fully resolving the acute episode."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -410,7 +417,10 @@
         "mechanism_class": "Identical to the frontier — the entire controlling-guideline acute pathway for stable regular narrow-complex SVT is generic. Modified Valsalva (drug-free) first, then IV adenosine, then IV diltiazem/verapamil (non-DHP CCB) or IV metoprolol/esmolol (beta-blocker); synchronized cardioversion (a procedure) for the unstable case outside this stratum. generic_best == frontier_soc: there is no on-patent acute-termination agent to retain efficacy against, so R = 1.0. (The only on-patent agent, intranasal etripamil/CARDAMYST, is a self-administered OUT-of-hospital convenience option that reduces ED visits — it is not superior in efficacy for in-hospital acute termination and is captured under emerging.)",
         "efficacy": {
           "endpoint": "return to sinus rhythm (cardioversion) at ~1 min after a vagal (modified Valsalva) maneuver; modified vs standard Valsalva",
-          "value": [0.30, 0.43],
+          "value": [
+            0.3,
+            0.43
+          ],
           "comparator": "standard (semirecumbent) Valsalva maneuver — both arms generic/drug-free",
           "trial_ref": {
             "source_type": "rct",
@@ -453,7 +463,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Identical all-generic/drug-free pathway terminates SVT to sinus rhythm (R=1)."
+        }
       },
       "emerging": [
         {
@@ -534,10 +548,13 @@
       ],
       "gap": {
         "endpoint_compared": "acute termination of hemodynamically stable, regular narrow-complex SVT (return to sinus rhythm). The frontier standard of care from the controlling guidelines (2015 ACC/AHA/HRS; 2019 ESC) is itself composed entirely of generic interventions: modified Valsalva (drug-free), then IV adenosine, then IV diltiazem/verapamil or IV metoprolol/esmolol, with synchronized cardioversion (a procedure) for the unstable case outside this stratum. There is NO on-patent agent that is superior for in-hospital acute termination — the only on-patent drug, intranasal etripamil (CARDAMYST), is an out-of-hospital self-administered convenience option that reduces ED visits, not an efficacy advance over the generic pathway. generic_best == frontier_soc, so efficacy retention is exactly 1.0 by construction.",
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1.0, 1.0]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

@@ -22,7 +22,11 @@
   "tcrs": [
     {
       "disease_id": "sepsis-septic-shock",
-      "stratum": { "line_of_therapy": "1L", "biomarker": "non-MDR pathogen", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "non-MDR pathogen",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -31,9 +35,19 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "12097170", "expiry": "2041-03-08", "use_code": "ready-to-use formulation" },
-                { "patent_no": "11413259", "expiry": "2038-01-30" },
-                { "patent_no": "10420735", "expiry": "2038-01-30" }
+                {
+                  "patent_no": "12097170",
+                  "expiry": "2041-03-08",
+                  "use_code": "ready-to-use formulation"
+                },
+                {
+                  "patent_no": "11413259",
+                  "expiry": "2038-01-30"
+                },
+                {
+                  "patent_no": "10420735",
+                  "expiry": "2038-01-30"
+                }
               ],
               "cliff_date": "2041-03-08",
               "sources": [
@@ -154,7 +168,10 @@
         "efficacy": {
           "endpoint": "all-cause mortality (norepinephrine vs dopamine, vasopressor component)",
           "value": 0.11,
-          "ci": [0.02, 0.19],
+          "ci": [
+            0.02,
+            0.19
+          ],
           "comparator": "dopamine-based vasopressor strategy",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -167,7 +184,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["peripheral/digital ischemia and extravasation necrosis (norepinephrine)", "arrhythmia (less than dopamine)", "nephrotoxicity (vancomycin)", "antibiotic-associated C. difficile / dysbiosis"],
+          "key_toxicities": [
+            "peripheral/digital ischemia and extravasation necrosis (norepinephrine)",
+            "arrhythmia (less than dopamine)",
+            "nephrotoxicity (vancomycin)",
+            "antibiotic-associated C. difficile / dysbiosis"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -205,7 +227,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Generic early antibiotic + crystalloid + norepinephrine bundle treats the acute bacterial infection driving septic shock (norepinephrine vs dopamine all-cause mortality ARR 11%)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -215,7 +241,11 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "12097170", "expiry": "2041-03-08", "use_code": "ready-to-use formulation" }
+                {
+                  "patent_no": "12097170",
+                  "expiry": "2041-03-08",
+                  "use_code": "ready-to-use formulation"
+                }
               ],
               "cliff_date": "2041-03-08",
               "sources": [
@@ -336,7 +366,10 @@
         "efficacy": {
           "endpoint": "all-cause mortality (norepinephrine vs dopamine, vasopressor component)",
           "value": 0.11,
-          "ci": [0.02, 0.19],
+          "ci": [
+            0.02,
+            0.19
+          ],
           "comparator": "dopamine-based vasopressor strategy",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -349,7 +382,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["peripheral/digital ischemia and extravasation necrosis (norepinephrine)", "arrhythmia", "nephrotoxicity (vancomycin)", "C. difficile / dysbiosis"],
+          "key_toxicities": [
+            "peripheral/digital ischemia and extravasation necrosis (norepinephrine)",
+            "arrhythmia",
+            "nephrotoxicity (vancomycin)",
+            "C. difficile / dysbiosis"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -378,7 +416,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Identical all-generic SSC 2021 bundle cures the acute (non-MDR) infection; norepinephrine first-line mortality benefit retained (R=1)."
+        }
       },
       "emerging": [
         {
@@ -440,7 +482,9 @@
             }
           },
           "safety": {
-            "key_toxicities": ["unknown (investigational)"],
+            "key_toxicities": [
+              "unknown (investigational)"
+            ],
             "discontinuation_rate": null
           },
           "status": "investigational",
@@ -458,7 +502,7 @@
         }
       ],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "endpoint": "all-cause mortality / resuscitation bundle composition",
@@ -492,7 +536,11 @@
     },
     {
       "disease_id": "sepsis-septic-shock",
-      "stratum": { "line_of_therapy": "1L", "biomarker": "MDR / resistant pathogen", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "MDR / resistant pathogen",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -501,7 +549,11 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "NDA206494", "expiry": "2026-01-01", "use_code": "avibactam new chemical entity / combination exclusivity (NDA only, no ANDA marketed)" }
+                {
+                  "patent_no": "NDA206494",
+                  "expiry": "2026-01-01",
+                  "use_code": "avibactam new chemical entity / combination exclusivity (NDA only, no ANDA marketed)"
+                }
               ],
               "cliff_date": null,
               "sources": [
@@ -543,7 +595,11 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "NDA209776", "expiry": "2027-01-01", "use_code": "vaborbactam new chemical entity (NDA only, no ANDA marketed)" }
+                {
+                  "patent_no": "NDA209776",
+                  "expiry": "2027-01-01",
+                  "use_code": "vaborbactam new chemical entity (NDA only, no ANDA marketed)"
+                }
               ],
               "cliff_date": null,
               "sources": [
@@ -585,7 +641,11 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "NDA209445", "expiry": "2030-01-01", "use_code": "siderophore cephalosporin new chemical entity (NDA only, no ANDA marketed)" }
+                {
+                  "patent_no": "NDA209445",
+                  "expiry": "2030-01-01",
+                  "use_code": "siderophore cephalosporin new chemical entity (NDA only, no ANDA marketed)"
+                }
               ],
               "cliff_date": null,
               "sources": [
@@ -627,7 +687,11 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "NDA206829", "expiry": "2028-01-01", "use_code": "ceftolozane new chemical entity (NDA only, no ANDA marketed)" }
+                {
+                  "patent_no": "NDA206829",
+                  "expiry": "2028-01-01",
+                  "use_code": "ceftolozane new chemical entity (NDA only, no ANDA marketed)"
+                }
               ],
               "cliff_date": null,
               "sources": [
@@ -668,7 +732,10 @@
         "efficacy": {
           "endpoint": "30-day all-cause mortality (CAZ-AVI vs polymyxins, MDR/CR Enterobacterales)",
           "value": 0.52,
-          "ci": [0.37, 0.63],
+          "ci": [
+            0.37,
+            0.63
+          ],
           "comparator": "polymyxin/colistin-based regimen (RR of mortality for CAZ-AVI vs polymyxins = 0.48)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -681,7 +748,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["generally well tolerated", "much lower nephrotoxicity than polymyxins (CAZ-AVI nephrotoxicity RR 0.42 vs polymyxins)", "emergent resistance (KPC Ω-loop / porin mutations) on therapy"],
+          "key_toxicities": [
+            "generally well tolerated",
+            "much lower nephrotoxicity than polymyxins (CAZ-AVI nephrotoxicity RR 0.42 vs polymyxins)",
+            "emergent resistance (KPC Ω-loop / porin mutations) on therapy"
+          ],
           "discontinuation_rate": null
         },
         "status": "approved",
@@ -719,7 +790,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "openfda"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Resistance-targeted novel BL-BLIs (CAZ-AVI etc.) treat true MDR/CR gram-negative infection with 30-day mortality RR 0.48 vs polymyxins (clinical cure ~71%)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -848,7 +923,10 @@
         "efficacy": {
           "endpoint": "30-day all-cause mortality (polymyxin/colistin-based regimen, MDR/CR Enterobacterales)",
           "value": 0.48,
-          "ci": [0.44, 0.56],
+          "ci": [
+            0.44,
+            0.56
+          ],
           "comparator": "vs novel BL-BLI (CAZ-AVI); polymyxin arm carries ~2x mortality of CAZ-AVI (mortality RR 0.48 favouring CAZ-AVI)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -861,7 +939,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["high nephrotoxicity / acute kidney injury (colistin AKI ~33%, RR ~2.2-2.4 vs CAZ-AVI)", "neurotoxicity", "suboptimal pharmacokinetics and dosing complexity", "lower clinical cure for true MDR"],
+          "key_toxicities": [
+            "high nephrotoxicity / acute kidney injury (colistin AKI ~33%, RR ~2.2-2.4 vs CAZ-AVI)",
+            "neurotoxicity",
+            "suboptimal pharmacokinetics and dosing complexity",
+            "lower clinical cure for true MDR"
+          ],
           "discontinuation_rate": null
         },
         "status": "approved",
@@ -896,7 +979,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic polymyxin/aminoglycoside salvage still treats resistant infection but with substantially lower clinical cure (~52%) and ~2x mortality vs frontier, so it modifies rather than reliably cures MDR sepsis."
+        }
       },
       "emerging": [
         {
@@ -958,7 +1045,9 @@
             }
           },
           "safety": {
-            "key_toxicities": ["unknown (investigational)"],
+            "key_toxicities": [
+              "unknown (investigational)"
+            ],
             "discontinuation_rate": null
           },
           "status": "investigational",
@@ -976,7 +1065,10 @@
         }
       ],
       "gap": {
-        "efficacy_retention": [0.50, 0.74],
+        "efficacy_retention": [
+          0.5,
+          0.74
+        ],
         "gap_class": "SUBSTANTIAL",
         "evidence_quality": "network_meta",
         "endpoint": "30-day / ICU all-cause mortality and clinical cure (frontier novel BL-BLI vs generic polymyxin/aminoglycoside salvage)",

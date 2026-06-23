@@ -83,7 +83,7 @@
         "mechanism_class": "Oral levothyroxine (synthetic T4) monotherapy, titrated to normalize TSH — the universal standard of care for hypothyroidism. T4 is converted peripherally to active T3, reproducing physiologic thyroid hormone status. This IS the frontier; there is no superior on-patent alternative. Combination LT4/LT3 and desiccated thyroid extract have been studied but show no consistent benefit over LT4 monotherapy and carry cardiac/bone risks.",
         "efficacy": {
           "endpoint": "Normalization of TSH and resolution of hypothyroid symptoms (the vast majority normalize on LT4)",
-          "value": 1.0,
+          "value": 1,
           "comparator": "untreated hypothyroidism",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -102,7 +102,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["over-replacement: iatrogenic thyrotoxicosis (atrial fibrillation, bone loss) if dose too high", "under-replacement: persistent hypothyroid symptoms", "absorption variability with food/drugs"],
+          "key_toxicities": [
+            "over-replacement: iatrogenic thyrotoxicosis (atrial fibrillation, bone loss) if dose too high",
+            "under-replacement: persistent hypothyroid symptoms",
+            "absorption variability with food/drugs"
+          ],
           "discontinuation_rate": 0.01
         },
         "status": "guideline_preferred",
@@ -122,7 +126,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Levothyroxine (T4) replacement normalizes TSH and restores euthyroid physiology and normal life expectancy — lifelong disease-modifying hormone replacement."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -173,7 +181,7 @@
         "mechanism_class": "Generic oral levothyroxine (T4) monotherapy titrated to TSH — IDENTICAL to the frontier standard. The single first-line drug is itself a ubiquitous generic, so generic_best == frontier_soc and there is no gap. (Brand-vs-generic levothyroxine bioequivalence and the narrow therapeutic index are managed by keeping a patient on a consistent product; this does not create an efficacy gap at the molecule level.)",
         "efficacy": {
           "endpoint": "Normalization of TSH and symptom resolution — identical to frontier (same molecule)",
-          "value": 1.0,
+          "value": 1,
           "comparator": "untreated hypothyroidism",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -192,7 +200,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["over/under-replacement (dose-dependent, identical to brand)", "keep consistent product for narrow therapeutic index"],
+          "key_toxicities": [
+            "over/under-replacement (dose-dependent, identical to brand)",
+            "keep consistent product for narrow therapeutic index"
+          ],
           "discontinuation_rate": 0.01
         },
         "status": "guideline_preferred",
@@ -212,15 +223,22 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic levothyroxine is the identical molecule; same TSH normalization and restored thyroid status — disease-modifying replacement."
+        }
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "TSH normalization / symptom resolution, common comparator c_0 = untreated hypothyroidism. The first-line frontier IS generic levothyroxine — the same molecule fills both columns, so generic_best == frontier_soc and there is NO gap. Combination LT4/LT3 and desiccated thyroid extract (some on-patent/branded formulations) show no consistent benefit over LT4 monotherapy and are not a superior frontier. R = 1, NEGLIGIBLE. This is a clean case where the optimal therapy is already a cheap, ubiquitous generic.",
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [0.98, 1.0]
+        "uncertainty": [
+          0.98,
+          1
+        ]
       },
       "guideline_anchor": [
         {

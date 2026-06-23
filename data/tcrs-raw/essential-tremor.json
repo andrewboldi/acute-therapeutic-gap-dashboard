@@ -29,7 +29,10 @@
   "tcrs": [
     {
       "disease_id": "essential-tremor",
-      "stratum": { "line_of_therapy": "1L (symptomatic essential tremor requiring treatment)", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L (symptomatic essential tremor requiring treatment)",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -38,7 +41,11 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "n/a (long off-patent)", "expiry": "2028-10-16", "use_code": "extended-release formulation patent only; immediate-release propranolol off-patent" }
+                {
+                  "patent_no": "n/a (long off-patent)",
+                  "expiry": "2028-10-16",
+                  "use_code": "extended-release formulation patent only; immediate-release propranolol off-patent"
+                }
               ],
               "cliff_date": null,
               "sources": [
@@ -103,7 +110,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["bradycardia", "bronchospasm (caution in asthma/COPD)", "hypotension / fatigue (propranolol)", "for primidone: sedation, fatigue, nausea, imbalance (discontinuation up to 42%)"],
+          "key_toxicities": [
+            "bradycardia",
+            "bronchospasm (caution in asthma/COPD)",
+            "hypotension / fatigue (propranolol)",
+            "for primidone: sedation, fatigue, nausea, imbalance (discontinuation up to 42%)"
+          ],
           "discontinuation_rate": 0.1
         },
         "cost": {
@@ -137,7 +149,11 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Propranolol/primidone reduce limb-tremor severity (~50% of patients with significant reduction vs placebo) without modifying the underlying tremor disorder."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -210,7 +226,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["bradycardia", "bronchospasm", "fatigue (propranolol)", "sedation, ataxia (primidone)"],
+          "key_toxicities": [
+            "bradycardia",
+            "bronchospasm",
+            "fatigue (propranolol)",
+            "sedation, ataxia (primidone)"
+          ],
           "discontinuation_rate": 0.1
         },
         "cost": {
@@ -235,7 +256,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Same generic propranolol/primidone provide ~50% tremor-severity reduction; symptom control only."
+        }
       },
       "emerging": [],
       "gap": {
@@ -243,7 +268,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

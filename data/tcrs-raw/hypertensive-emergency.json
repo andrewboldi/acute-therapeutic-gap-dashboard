@@ -75,7 +75,10 @@
         "mechanism_class": "Ultra-short-acting third-generation dihydropyridine L-type calcium-channel blocker delivered as a continuous IV lipid-emulsion infusion (typ. 1-2 mg/h titrated, half-life ~1 min via blood/tissue esterase metabolism), giving minute-to-minute titratability for controlled BP reduction in hypertensive emergency. Represents the on-patent end of the guideline's menu of titratable IV agents (clevidipine OR nicardipine, plus labetalol, esmolol, nitroprusside, nitroglycerin, fenoldopam, hydralazine selected by the end-organ scenario). Agent choice is driven by the clinical syndrome (e.g. beta-blocker/esmolol for aortic dissection; nitroglycerin/clevidipine for pulmonary edema), not by efficacy superiority of the branded agent.",
         "efficacy": {
           "endpoint": "achievement of target systolic BP range / controlled BP reduction (no head-to-head mortality superiority demonstrated)",
-          "value": [0.95, 1.15],
+          "value": [
+            0.95,
+            1.15
+          ],
           "comparator": "nicardipine (generic IV dihydropyridine)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -128,7 +131,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "IV clevidipine achieves rapid titratable BP control to target (comparable to nicardipine, no mortality superiority) — acute sign control, not cure of hypertension."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -225,7 +232,10 @@
         "efficacy": {
           "endpoint": "achievement of target systolic BP range within 30 min / controlled BP reduction",
           "value": 0.917,
-          "ci": [0.85, 0.96],
+          "ci": [
+            0.85,
+            0.96
+          ],
           "comparator": "labetalol (generic IV alpha/beta-blocker); physician-specified SBP target +/- 20 mmHg",
           "trial_ref": {
             "source_type": "rct",
@@ -271,15 +281,22 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Generic IV nicardipine/labetalol achieve the same controlled BP reduction to target; acute symptomatic control of the crisis."
+        }
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "achievement of target systolic BP / controlled BP reduction — on-patent clevidipine vs generic nicardipine are therapeutically equivalent (Widiastuti meta-analysis: RR 1.15 for target-SBP achievement, p=0.81, no significant difference; CLUE confirms generic nicardipine/labetalol both achieve target SBP). No agent in the IV-titratable class has demonstrated head-to-head mortality superiority; choice is driven by the end-organ scenario, not efficacy of the branded agent. Generic-best ≈ frontier.",
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [0.95, 1.0]
+        "uncertainty": [
+          0.95,
+          1
+        ]
       },
       "guideline_anchor": [
         {

@@ -132,7 +132,7 @@
         "mechanism_class": "Anti-CD20 immunochemotherapy: obinutuzumab (glycoengineered type II anti-CD20 monoclonal antibody with greater antibody-dependent cellular cytotoxicity/phagocytosis and direct B-cell killing than rituximab) given with chemotherapy — most commonly bendamustine (O-benda), alternatively CHOP (cyclophosphamide, doxorubicin, vincristine, prednisolone) — for 6 induction cycles, followed by up to 2 years of obinutuzumab maintenance. This is the GALLIUM-trial regimen that demonstrated superior PFS versus rituximab-chemotherapy and is a controlling standard-of-care for first-line advanced-stage, high-tumor-burden FL.",
         "efficacy": {
           "endpoint": "3-year progression-free survival (PFS)",
-          "value": 80.0,
+          "value": 80,
           "comparator": "rituximab + chemotherapy (GALLIUM control arm)",
           "trial_ref": {
             "source_type": "rct",
@@ -202,7 +202,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Obinutuzumab-chemotherapy produces durable remission in advanced indolent FL (3-yr PFS 80%, 7-yr OS 88.5%) but is not curative for this incurable lymphoma."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -361,7 +365,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Biosimilar rituximab + generic chemo (GALLIUM control arm) gives durable disease control with equivalent OS (7-yr 87.2%); disease-modifying, not curative."
+        }
       },
       "emerging": [
         {
@@ -444,7 +452,10 @@
         "efficacy_retention": 0.97,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [0.90, 1.0]
+        "uncertainty": [
+          0.9,
+          1
+        ]
       },
       "guideline_anchor": [
         {

@@ -46,7 +46,13 @@
               "purple_book": {
                 "ref_product": "Herceptin (trastuzumab)",
                 "exclusivity_expiry": "2019-06-30",
-                "biosimilars": ["trastuzumab-dkst (Ogivri)", "trastuzumab-pkrb (Herzuma)", "trastuzumab-dttb (Ontruzant)", "trastuzumab-qyyp (Trazimera)", "trastuzumab-anns (Kanjinti)"]
+                "biosimilars": [
+                  "trastuzumab-dkst (Ogivri)",
+                  "trastuzumab-pkrb (Herzuma)",
+                  "trastuzumab-dttb (Ontruzant)",
+                  "trastuzumab-qyyp (Trazimera)",
+                  "trastuzumab-anns (Kanjinti)"
+                ]
               },
               "cliff_date": "2019-06-30",
               "sources": [
@@ -165,7 +171,10 @@
         "efficacy": {
           "endpoint": "overall survival (median, ToGA: trastuzumab+chemo vs chemo)",
           "value": 13.8,
-          "ci": [12, 16],
+          "ci": [
+            12,
+            16
+          ],
           "comparator": "platinum/fluoropyrimidine chemotherapy alone",
           "trial_ref": {
             "source_type": "rct",
@@ -178,7 +187,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["trastuzumab: cardiotoxicity (LVEF decline), infusion reactions", "chemotherapy: neutropenia, nausea, nephrotoxicity (cisplatin), hand-foot syndrome (capecitabine)"]
+          "key_toxicities": [
+            "trastuzumab: cardiotoxicity (LVEF decline), infusion reactions",
+            "chemotherapy: neutropenia, nausea, nephrotoxicity (cisplatin), hand-foot syndrome (capecitabine)"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -197,7 +209,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Trastuzumab + platinum/fluoropyrimidine extends survival in advanced HER2+ gastric cancer (median OS 13.8 vs 11.1 mo, ToGA) without cure."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -210,7 +226,13 @@
               "purple_book": {
                 "ref_product": "Herceptin (trastuzumab)",
                 "exclusivity_expiry": "2019-06-30",
-                "biosimilars": ["Ogivri", "Herzuma", "Ontruzant", "Trazimera", "Kanjinti"]
+                "biosimilars": [
+                  "Ogivri",
+                  "Herzuma",
+                  "Ontruzant",
+                  "Trazimera",
+                  "Kanjinti"
+                ]
               },
               "cliff_date": "2019-06-30",
               "sources": [
@@ -322,7 +344,10 @@
         "efficacy": {
           "endpoint": "overall survival (median, ToGA regimen reproduced with biosimilar)",
           "value": 13.8,
-          "ci": [12, 16],
+          "ci": [
+            12,
+            16
+          ],
           "comparator": "platinum/fluoropyrimidine chemotherapy alone",
           "trial_ref": {
             "source_type": "rct",
@@ -335,7 +360,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["trastuzumab biosimilar: cardiotoxicity, infusion reactions", "chemotherapy: neutropenia, nephrotoxicity, nausea"]
+          "key_toxicities": [
+            "trastuzumab biosimilar: cardiotoxicity, infusion reactions",
+            "chemotherapy: neutropenia, nephrotoxicity, nausea"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -348,7 +376,11 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Trastuzumab biosimilar + generic chemo reproduces the ToGA regimen with the same survival extension (median OS 13.8 mo); disease-modifying, not curative."
+        }
       },
       "emerging": [
         {
@@ -359,7 +391,11 @@
               "modality": "biologic",
               "patent_status": {
                 "orange_book_patents": [],
-                "purple_book": {"ref_product": "Opdivo (nivolumab)", "exclusivity_expiry": "2028-12-01", "biosimilars": []},
+                "purple_book": {
+                  "ref_product": "Opdivo (nivolumab)",
+                  "exclusivity_expiry": "2028-12-01",
+                  "biosimilars": []
+                },
                 "cliff_date": "2028-12-01",
                 "sources": [
                   {
@@ -396,7 +432,10 @@
           "efficacy": {
             "endpoint": "overall survival (median, CheckMate-649 CPS>=5)",
             "value": 14.4,
-            "ci": [13.1, 16.2],
+            "ci": [
+              13.1,
+              16.2
+            ],
             "comparator": "chemotherapy alone",
             "trial_ref": {
               "source_type": "rct",
@@ -408,7 +447,12 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": {"key_toxicities": ["immune-related adverse events", "chemotherapy toxicities"]},
+          "safety": {
+            "key_toxicities": [
+              "immune-related adverse events",
+              "chemotherapy toxicities"
+            ]
+          },
           "status": "approved",
           "evidence": [
             {
@@ -424,7 +468,7 @@
         }
       ],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "common_comparator": "platinum/fluoropyrimidine chemotherapy alone (ToGA control arm)",

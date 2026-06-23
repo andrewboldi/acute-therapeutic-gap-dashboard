@@ -71,9 +71,18 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "11020361", "expiry": "2029-12-22" },
-                { "patent_no": "8334281", "expiry": "2030-05-16" },
-                { "patent_no": "12377064", "expiry": "2038-11-17" }
+                {
+                  "patent_no": "11020361",
+                  "expiry": "2029-12-22"
+                },
+                {
+                  "patent_no": "8334281",
+                  "expiry": "2030-05-16"
+                },
+                {
+                  "patent_no": "12377064",
+                  "expiry": "2038-11-17"
+                }
               ],
               "cliff_date": "2038-11-17",
               "sources": [
@@ -156,7 +165,10 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "CGT-exclusivity", "expiry": "2026-02-01" }
+                {
+                  "patent_no": "CGT-exclusivity",
+                  "expiry": "2026-02-01"
+                }
               ],
               "cliff_date": "2026-02-01",
               "sources": [
@@ -238,8 +250,14 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "10028965", "expiry": "2034-05-23" },
-                { "patent_no": "8563027", "expiry": "2030-02-12" }
+                {
+                  "patent_no": "10028965",
+                  "expiry": "2034-05-23"
+                },
+                {
+                  "patent_no": "8563027",
+                  "expiry": "2030-02-12"
+                }
               ],
               "cliff_date": "2041-04-26",
               "sources": [
@@ -276,7 +294,10 @@
         "mechanism_class": "Parenteral multimodal ED migraine protocol (American Headache Society 2016): IV antidopaminergic (prochlorperazine OR metoclopramide, D2 antagonist) + IV ketorolac (NSAID) + IV magnesium sulfate + IV fluids, with diphenhydramine co-administered to prevent akathisia/dystonia, optional IV dihydroergotamine (ergot 5-HT1B/1D agonist) for refractory attacks, and a single dose of dexamethasone to reduce 24-72h recurrence. Opioids deliberately avoided. Every component is a generic small molecule.",
         "efficacy": {
           "endpoint": "Change in migraine pain (numeric rating scale) at 30-60 min in the ED; sustained relief / freedom from recurrence at 24-72h",
-          "value": [3, 4.5],
+          "value": [
+            3,
+            4.5
+          ],
           "comparator": "head-to-head among the generic antidopaminergics (prochlorperazine vs metoclopramide vs magnesium); no superior on-patent ED comparator",
           "trial_ref": {
             "source_type": "rct",
@@ -350,7 +371,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Parenteral antidopaminergic + ketorolac + magnesium protocol reduces ED migraine pain by 3-4.5 NRS points, providing acute symptom relief without disease modification."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -397,7 +422,10 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "8334281", "expiry": "2030-05-16" }
+                {
+                  "patent_no": "8334281",
+                  "expiry": "2030-05-16"
+                }
               ],
               "cliff_date": "2038-11-17",
               "sources": [
@@ -473,7 +501,10 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "CGT-exclusivity", "expiry": "2026-02-01" }
+                {
+                  "patent_no": "CGT-exclusivity",
+                  "expiry": "2026-02-01"
+                }
               ],
               "cliff_date": "2026-02-01",
               "sources": [
@@ -584,7 +615,10 @@
         "mechanism_class": "Identical to frontier: the AHS 2016 first-line parenteral ED migraine regimen (antidopaminergic + ketorolac + magnesium + fluids ± DHE + dexamethasone, with diphenhydramine prophylaxis) is composed ENTIRELY of generic small molecules. The frontier here is NOT a newer on-patent drug; the generics ARE the standard of care. On-patent CGRP gepants (e.g. ubrogepant/rimegepant) and lasmiditan are outpatient/abortive agents, not the ED status-migrainosus frontier.",
         "efficacy": {
           "endpoint": "Change in migraine pain (numeric rating scale) at 30-60 min in the ED; sustained relief / freedom from recurrence at 24-72h",
-          "value": [3, 4.5],
+          "value": [
+            3,
+            4.5
+          ],
           "comparator": "head-to-head among the generic antidopaminergics (same MAGraine comparison as frontier)",
           "trial_ref": {
             "source_type": "rct",
@@ -633,7 +667,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Identical all-generic AHS parenteral regimen delivers the same acute migraine pain relief (R=1)."
+        }
       },
       "emerging": [
         {
@@ -683,7 +721,10 @@
             "comparator": "placebo (outpatient single-attack)"
           },
           "safety": {
-            "key_toxicities": ["nausea", "somnolence"]
+            "key_toxicities": [
+              "nausea",
+              "somnolence"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -744,7 +785,10 @@
             "comparator": "placebo (outpatient single-attack)"
           },
           "safety": {
-            "key_toxicities": ["dizziness", "driving impairment / CNS depression"]
+            "key_toxicities": [
+              "dizziness",
+              "driving impairment / CNS depression"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -764,7 +808,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

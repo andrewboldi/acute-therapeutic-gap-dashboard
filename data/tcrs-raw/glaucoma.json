@@ -23,7 +23,10 @@
   "tcrs": [
     {
       "disease_id": "glaucoma",
-      "stratum": { "line_of_therapy": "first-line IOP-lowering for newly diagnosed open-angle glaucoma / ocular hypertension", "population": "treatment-naive adults" },
+      "stratum": {
+        "line_of_therapy": "first-line IOP-lowering for newly diagnosed open-angle glaucoma / ocular hypertension",
+        "population": "treatment-naive adults"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -67,7 +70,7 @@
         "mechanism_class": "Topical prostaglandin analogue (first-line); selective laser trabeculoplasty (SLT) is an equivalent first-line procedural alternative",
         "efficacy": {
           "endpoint": "Health-related quality of life (EQ-5D) at 36 months; IOP control at target",
-          "value": 0.90,
+          "value": 0.9,
           "comparator": "selective laser trabeculoplasty (first-line)",
           "trial_ref": {
             "source_type": "rct",
@@ -85,8 +88,19 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["conjunctival hyperemia", "iris/periocular pigmentation", "eyelash growth", "punctate keratitis"], "discontinuation_rate": null },
-        "cost": { "wac_monthly": null, "generic_price_monthly": null },
+        "safety": {
+          "key_toxicities": [
+            "conjunctival hyperemia",
+            "iris/periocular pigmentation",
+            "eyelash growth",
+            "punctate keratitis"
+          ],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -98,7 +112,11 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "First-line prostaglandin analogue / SLT lowers IOP to target, durably slowing glaucomatous optic-nerve progression and preserving vision (EQ-5D at 36 mo)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -254,7 +272,7 @@
         "mechanism_class": "Generic topical IOP-lowering ladder (prostaglandin -> beta-blocker -> CAI/alpha-agonist) +/- selective laser trabeculoplasty",
         "efficacy": {
           "endpoint": "Health-related quality of life (EQ-5D) at 36 months; IOP control at target",
-          "value": 0.90,
+          "value": 0.9,
           "comparator": "selective laser trabeculoplasty / same generic regimen",
           "trial_ref": {
             "source_type": "rct",
@@ -272,8 +290,20 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["conjunctival hyperemia", "iris pigmentation (PGA)", "bradycardia/bronchospasm (timolol)", "ocular allergy (brimonidine)", "bitter taste/stinging (dorzolamide)"], "discontinuation_rate": null },
-        "cost": { "wac_monthly": null, "generic_price_monthly": null },
+        "safety": {
+          "key_toxicities": [
+            "conjunctival hyperemia",
+            "iris pigmentation (PGA)",
+            "bradycardia/bronchospasm (timolol)",
+            "ocular allergy (brimonidine)",
+            "bitter taste/stinging (dorzolamide)"
+          ],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -285,20 +315,89 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Same generic IOP-lowering ladder +/- SLT achieves identical IOP control and progression prevention; disease-modifying for the optic neuropathy."
+        }
       },
       "emerging": [
         {
-          "drugs": [ { "inn": "netarsudil", "brand": "Rhopressa / Rocklatan", "modality": "small_molecule", "patent_status": { "orange_book_patents": [], "cliff_date": "UNVERIFIABLE", "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugs@FDA: netarsudil — 2 records (RHOPRESSA, ROCKLATAN [+latanoprost]), 0 ANDAs. On-patent Rho-kinase inhibitor.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }, "generic_status": { "generic_available": false, "n_anda_marketed": 0, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — netarsudil 0 ANDAs (on-patent).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" } } ],
+          "drugs": [
+            {
+              "inn": "netarsudil",
+              "brand": "Rhopressa / Rocklatan",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": "UNVERIFIABLE",
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugs@FDA: netarsudil — 2 records (RHOPRESSA, ROCKLATAN [+latanoprost]), 0 ANDAs. On-patent Rho-kinase inhibitor.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA — netarsudil 0 ANDAs (on-patent).",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
           "mechanism_class": "Topical Rho-kinase inhibitor (on-patent adjunct/alternative); sustained-release implants (bimatoprost, travoprost) also on-patent",
-          "efficacy": { "endpoint": "Additional IOP lowering as adjunct", "value": 0, "comparator": "prostaglandin analogue", "trial_ref": { "source_type": "fda_label", "authority_tier": 2, "citation": "Netarsudil (Rhopressa) and fixed-combo Rocklatan are on-patent topical options; they do not exceed the efficacy ceiling of the generic ladder + SLT for first-line use.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100", "retrieved": "2026-06-23", "corpus_tag": "openfda" } },
-          "safety": { "key_toxicities": ["conjunctival hyperemia", "corneal verticillata", "conjunctival hemorrhage"] },
+          "efficacy": {
+            "endpoint": "Additional IOP lowering as adjunct",
+            "value": 0,
+            "comparator": "prostaglandin analogue",
+            "trial_ref": {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Netarsudil (Rhopressa) and fixed-combo Rocklatan are on-patent topical options; they do not exceed the efficacy ceiling of the generic ladder + SLT for first-line use.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "conjunctival hyperemia",
+              "corneal verticillata",
+              "conjunctival hemorrhage"
+            ]
+          },
           "status": "approved",
-          "evidence": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — RHOPRESSA/ROCKLATAN (netarsudil), on-patent.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ]
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — RHOPRESSA/ROCKLATAN (netarsudil), on-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ]
         }
       ],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "common_comparator": "selective laser trabeculoplasty (first-line procedural standard)",
@@ -313,7 +412,12 @@
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6495367/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
-            "verification": { "method": "LiGHT verbatim read (L16, L40); generic and frontier are identical molecules/procedure.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+            "verification": {
+              "method": "LiGHT verbatim read (L16, L40); generic and frontier are identical molecules/procedure.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
           }
         ]
       },

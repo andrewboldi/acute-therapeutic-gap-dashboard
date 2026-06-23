@@ -199,7 +199,7 @@
           {
             "source_type": "systematic_review",
             "authority_tier": 4,
-            "citation": "Rodrigo C, Fernando D, Rajapakse S. Pharmacological management of tetanus: an evidence-based review. Crit Care 2014;18(2):217 (PMC4057067) \u2014 spasm control (benzodiazepines, magnesium), toxin neutralization (TIG), wound debridement, metronidazole (preferred antibiotic).",
+            "citation": "Rodrigo C, Fernando D, Rajapakse S. Pharmacological management of tetanus: an evidence-based review. Crit Care 2014;18(2):217 (PMC4057067) — spasm control (benzodiazepines, magnesium), toxin neutralization (TIG), wound debridement, metronidazole (preferred antibiotic).",
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057067/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
@@ -208,13 +208,17 @@
           {
             "source_type": "systematic_review",
             "authority_tier": 4,
-            "citation": "Sudarshan R, Sayo AR, Renner DR, et al. Tetanus: Recognition and Management. 2025 (PMC7617864) \u2014 vaccine-preventable; management requires prompt toxin neutralization, antibiotics, spasm control, and supportive care.",
+            "citation": "Sudarshan R, Sayo AR, Renner DR, et al. Tetanus: Recognition and Management. 2025 (PMC7617864) — vaccine-preventable; management requires prompt toxin neutralization, antibiotics, spasm control, and supportive care.",
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7617864/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
             "doi_pmid": "40552640"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Human TIG (neutralizes unbound toxin) + metronidazole source control + benzodiazepine spasm control transforms historically high case-fatality to survival, though bound toxin is not reversed."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -353,7 +357,7 @@
           "endpoint": "spasm control / survival",
           "value": [
             0.85,
-            1.0
+            1
           ],
           "comparator": "full frontier multimodal regimen including TIG",
           "trial_ref": {
@@ -387,7 +391,11 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "openfda"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic metronidazole + diazepam +/- magnesium backbone (without TIG) still markedly improves spasm control/survival (relative value ~0.85-1)."
+        }
       },
       "emerging": [
         {
@@ -430,7 +438,7 @@
               }
             }
           ],
-          "mechanism_class": "vaccination (tetanus toxoid: DTaP/Td/Tdap + maternal Tdap) is the dominant intervention against tetanus burden \u2014 maternal/neonatal immunization has driven >90% declines and regional elimination of neonatal tetanus. Acute therapy is supportive + antitoxin + antibiotic + spasm control.",
+          "mechanism_class": "vaccination (tetanus toxoid: DTaP/Td/Tdap + maternal Tdap) is the dominant intervention against tetanus burden — maternal/neonatal immunization has driven >90% declines and regional elimination of neonatal tetanus. Acute therapy is supportive + antitoxin + antibiotic + spasm control.",
           "efficacy": {
             "endpoint": "prevention of tetanus / neonatal tetanus (toxoid immunization)",
             "value": 1,
@@ -465,23 +473,23 @@
         }
       ],
       "gap": {
-        "endpoint_compared": "spasm control / survival \u2014 generic backbone (metronidazole + benzodiazepine + magnesium + supportive care) retains most benefit; only human TIG (toxin neutralization) is a non-generic-confirmed plasma biologic (status null). High retention.",
+        "endpoint_compared": "spasm control / survival — generic backbone (metronidazole + benzodiazepine + magnesium + supportive care) retains most benefit; only human TIG (toxin neutralization) is a non-generic-confirmed plasma biologic (status null). High retention.",
         "efficacy_retention": [
           0.85,
-          1.0
+          1
         ],
         "evidence_quality": "indirect_cross_trial",
         "gap_class": "NEGLIGIBLE",
         "uncertainty": [
           0.85,
-          1.0
+          1
         ]
       },
       "guideline_anchor": [
         {
           "source_type": "systematic_review",
           "authority_tier": 4,
-          "citation": "Rodrigo C, Fernando D, Rajapakse S. Pharmacological management of tetanus: an evidence-based review. Crit Care 2014;18(2):217 (PMC4057067) \u2014 toxin neutralization (TIG), metronidazole (preferred antibiotic) + wound debridement, benzodiazepine/magnesium spasm control, supportive ICU care; tetanus toxoid for prevention. Core backbone is generic.",
+          "citation": "Rodrigo C, Fernando D, Rajapakse S. Pharmacological management of tetanus: an evidence-based review. Crit Care 2014;18(2):217 (PMC4057067) — toxin neutralization (TIG), metronidazole (preferred antibiotic) + wound debridement, benzodiazepine/magnesium spasm control, supportive ICU care; tetanus toxoid for prevention. Core backbone is generic.",
           "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057067/",
           "retrieved": "2026-06-23",
           "corpus_tag": "pmc",

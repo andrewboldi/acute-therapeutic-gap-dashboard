@@ -29,7 +29,11 @@
   "tcrs": [
     {
       "disease_id": "immune-thrombocytopenia",
-      "stratum": { "line_of_therapy": "2L", "biomarker": "chronic/persistent ITP", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "2L",
+        "biomarker": "chronic/persistent ITP",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -134,7 +138,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["thrombosis (2-3x observational signal)", "hepatotoxicity (eltrombopag)", "headache", "rebound thrombocytopenia on discontinuation"],
+          "key_toxicities": [
+            "thrombosis (2-3x observational signal)",
+            "hepatotoxicity (eltrombopag)",
+            "headache",
+            "rebound thrombocytopenia on discontinuation"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -163,7 +172,11 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "TPO-receptor agonist (eltrombopag) achieves durable platelet responses in chronic ITP (failure 21% vs 47% control), durably controlling the disease."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -216,7 +229,11 @@
               "purple_book": {
                 "ref_product": "Rituxan (rituximab)",
                 "exclusivity_expiry": null,
-                "biosimilars": ["Truxima (rituximab-abbs)", "Ruxience (rituximab-pvvr)", "Riabni (rituximab-arrx)"]
+                "biosimilars": [
+                  "Truxima (rituximab-abbs)",
+                  "Ruxience (rituximab-pvvr)",
+                  "Riabni (rituximab-arrx)"
+                ]
               },
               "cliff_date": null,
               "sources": [
@@ -309,7 +326,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["corticosteroid toxicity (first-line)", "thrombosis/hepatotoxicity (eltrombopag)", "infection/B-cell depletion (rituximab)", "IVIG infusion reactions"],
+          "key_toxicities": [
+            "corticosteroid toxicity (first-line)",
+            "thrombosis/hepatotoxicity (eltrombopag)",
+            "infection/B-cell depletion (rituximab)",
+            "IVIG infusion reactions"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -329,7 +351,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic eltrombopag + biosimilar rituximab + generic steroids reproduce the full ASH algorithm with durable platelet response — disease-modifying."
+        }
       },
       "emerging": [
         {
@@ -391,7 +417,12 @@
             }
           },
           "safety": {
-            "key_toxicities": ["hypertension", "diarrhea", "transaminase elevation", "neutropenia"],
+            "key_toxicities": [
+              "hypertension",
+              "diarrhea",
+              "transaminase elevation",
+              "neutropenia"
+            ],
             "discontinuation_rate": null
           },
           "status": "approved",

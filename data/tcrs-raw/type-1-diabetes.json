@@ -45,7 +45,11 @@
               "purple_book": {
                 "ref_product": "Lantus (insulin glargine, Sanofi, BLA021081)",
                 "exclusivity_expiry": "UNVERIFIABLE",
-                "biosimilars": ["Semglee (Mylan, BLA761201, interchangeable)", "Rezvoglar (Lilly, BLA761215, interchangeable)", "Basaglar (Lilly, BLA205692, follow-on)"]
+                "biosimilars": [
+                  "Semglee (Mylan, BLA761201, interchangeable)",
+                  "Rezvoglar (Lilly, BLA761215, interchangeable)",
+                  "Basaglar (Lilly, BLA205692, follow-on)"
+                ]
               },
               "cliff_date": null,
               "sources": [
@@ -93,7 +97,10 @@
               "purple_book": {
                 "ref_product": "Humalog (insulin lispro, Lilly, BLA020563)",
                 "exclusivity_expiry": "UNVERIFIABLE",
-                "biosimilars": ["Admelog (Sanofi, BLA209196, follow-on)", "insulin lispro-aabc / Lyumjev (Lilly, BLA761109)"]
+                "biosimilars": [
+                  "Admelog (Sanofi, BLA209196, follow-on)",
+                  "insulin lispro-aabc / Lyumjev (Lilly, BLA761109)"
+                ]
               },
               "cliff_date": null,
               "sources": [
@@ -136,7 +143,7 @@
         "mechanism_class": "Basal-bolus physiologic insulin replacement using INSULIN ANALOGS: a long-acting basal analog (glargine, degludec, or detemir) plus a rapid-acting prandial analog (lispro, aspart, glulisine), typically with CGM and frequently automated insulin delivery (pump). Analogs reproduce near-physiologic insulin profiles (flat peakless basal; fast-on/fast-off prandial), achieving equivalent HbA1c to human insulin while REDUCING hypoglycemia — the central clinical advantage over older regimens. (Devices CGM/AID are the other frontier layer but are device_combo, not drug.)",
         "efficacy": {
           "endpoint": "HbA1c control with reduced hypoglycemia rate vs human insulin (treat-to-target; analogs achieve equal HbA1c with lower hypoglycemia)",
-          "value": 1.0,
+          "value": 1,
           "comparator": "human insulin (NPH basal + regular prandial)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -155,7 +162,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["hypoglycemia (reduced vs human insulin but not eliminated)", "weight gain", "injection-site reactions", "DKA if insulin omitted"],
+          "key_toxicities": [
+            "hypoglycemia (reduced vs human insulin but not eliminated)",
+            "weight gain",
+            "injection-site reactions",
+            "DKA if insulin omitted"
+          ],
           "discontinuation_rate": 0.02
         },
         "status": "guideline_preferred",
@@ -175,7 +187,11 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Basal-bolus insulin-analog replacement is life-sustaining in insulin-deficient T1DM, achieving HbA1c control with lower hypoglycemia than human insulin (value=1)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -188,7 +204,11 @@
               "purple_book": {
                 "ref_product": "Lantus (Sanofi)",
                 "exclusivity_expiry": "UNVERIFIABLE",
-                "biosimilars": ["Semglee (interchangeable)", "Rezvoglar (interchangeable)", "Basaglar"]
+                "biosimilars": [
+                  "Semglee (interchangeable)",
+                  "Rezvoglar (interchangeable)",
+                  "Basaglar"
+                ]
               },
               "cliff_date": null,
               "sources": [
@@ -236,7 +256,10 @@
               "purple_book": {
                 "ref_product": "Humalog (Lilly)",
                 "exclusivity_expiry": "UNVERIFIABLE",
-                "biosimilars": ["Admelog (Sanofi follow-on)", "authorized generic insulin lispro (Lilly)"]
+                "biosimilars": [
+                  "Admelog (Sanofi follow-on)",
+                  "authorized generic insulin lispro (Lilly)"
+                ]
               },
               "cliff_date": null,
               "sources": [
@@ -279,7 +302,7 @@
         "mechanism_class": "Basal-bolus replacement using MULTI-SOURCE (biosimilar / follow-on / authorized-generic) insulin ANALOGS — interchangeable glargine (Semglee/Rezvoglar) basal + follow-on lispro (Admelog) or aspart (Merilog) prandial. Because the analog molecules themselves now have biosimilars/follow-ons, the generic-best regimen captures essentially the FULL analog benefit (equal HbA1c, reduced hypoglycemia) at lower cost. The deepest-generic fallback is human insulin (Humulin R/N, multi-source), which is cheapest but carries MORE hypoglycemia and less physiologic flexibility — the residual gap. R is high because biosimilar analogs reproduce the frontier; the MODERATE framing applies only if availability is restricted to human insulin.",
         "efficacy": {
           "endpoint": "HbA1c with hypoglycemia rate — biosimilar analogs reproduce reference-analog effect; human-insulin fallback retains HbA1c but with more hypoglycemia",
-          "value": 1.0,
+          "value": 1,
           "comparator": "human insulin (NPH/regular)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -298,7 +321,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["hypoglycemia (low with biosimilar analogs; HIGHER if reduced to human insulin)", "weight gain", "DKA if insulin omitted"],
+          "key_toxicities": [
+            "hypoglycemia (low with biosimilar analogs; HIGHER if reduced to human insulin)",
+            "weight gain",
+            "DKA if insulin omitted"
+          ],
           "discontinuation_rate": 0.02
         },
         "status": "approved",
@@ -318,7 +345,11 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Biosimilar/follow-on insulin analogs reproduce the reference-analog effect (life-sustaining HbA1c control), R=1."
+        }
       },
       "emerging": [],
       "gap": {
@@ -326,7 +357,10 @@
         "efficacy_retention": 0.88,
         "evidence_quality": "indirect_cross_trial",
         "gap_class": "MODERATE",
-        "uncertainty": [0.8, 0.95]
+        "uncertainty": [
+          0.8,
+          0.95
+        ]
       },
       "guideline_anchor": [
         {

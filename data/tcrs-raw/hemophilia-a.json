@@ -29,7 +29,11 @@
   "tcrs": [
     {
       "disease_id": "hemophilia-a",
-      "stratum": { "line_of_therapy": "prophylaxis", "biomarker": "severe (FVIII <1%), without inhibitors", "population": "adult/adolescent" },
+      "stratum": {
+        "line_of_therapy": "prophylaxis",
+        "biomarker": "severe (FVIII <1%), without inhibitors",
+        "population": "adult/adolescent"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -82,7 +86,10 @@
         "efficacy": {
           "endpoint": "Annualized bleed rate (ABR) for treated bleeds, long-term",
           "value": 1.4,
-          "ci": [1.10, 1.74],
+          "ci": [
+            1.1,
+            1.74
+          ],
           "comparator": "prior factor VIII regimen / no prophylaxis (baseline model-based ABR ~4.8-8 bleeds/yr)",
           "trial_ref": {
             "source_type": "rct",
@@ -95,7 +102,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["injection-site reactions", "thromboembolic events (rare; risk with concurrent aPCC)", "thrombotic microangiopathy (rare, with aPCC)"],
+          "key_toxicities": [
+            "injection-site reactions",
+            "thromboembolic events (rare; risk with concurrent aPCC)",
+            "thrombotic microangiopathy (rare, with aPCC)"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -115,7 +126,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Emicizumab prophylaxis durably reduces bleeding (ABR 1.4) and prevents arthropathy in severe hemophilia A, modifying disease course (not curative)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -168,7 +183,10 @@
         "mechanism_class": "Intravenous factor VIII replacement prophylaxis (recombinant or plasma-derived FVIII concentrate, 2-3 infusions/week or per PK); factor VIII is a multi-source BLA biologic but has NO interchangeable biosimilar/ANDA generic",
         "efficacy": {
           "endpoint": "Annualized bleed rate (ABR) on factor VIII prophylaxis",
-          "value": [2, 4],
+          "value": [
+            2,
+            4
+          ],
           "comparator": "no prophylaxis / on-demand factor (regular FVIII prophylaxis historically achieves median ABR ~2-4, but with high IV treatment burden and breakthrough bleeds; inhibitor development in ~25-30% with severe HbA)",
           "trial_ref": {
             "source_type": "rct",
@@ -181,7 +199,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["FVIII inhibitor development (~25-30% in severe HbA, previously untreated)", "IV access complications", "breakthrough bleeds", "frequent infusions (treatment burden)"],
+          "key_toxicities": [
+            "FVIII inhibitor development (~25-30% in severe HbA, previously untreated)",
+            "IV access complications",
+            "breakthrough bleeds",
+            "frequent infusions (treatment burden)"
+          ],
           "discontinuation_rate": null
         },
         "status": "approved",
@@ -201,7 +224,11 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "IV factor VIII prophylaxis durably reduces bleeding (ABR ~2-4), disease-modifying replacement therapy though with higher treatment burden."
+        }
       },
       "emerging": [
         {
@@ -263,7 +290,11 @@
             }
           },
           "safety": {
-            "key_toxicities": ["transaminase elevation requiring immunosuppression", "waning FVIII expression", "no redosing possible"],
+            "key_toxicities": [
+              "transaminase elevation requiring immunosuppression",
+              "waning FVIII expression",
+              "no redosing possible"
+            ],
             "discontinuation_rate": null
           },
           "status": "investigational",
@@ -281,7 +312,10 @@
         }
       ],
       "gap": {
-        "efficacy_retention": [0.6, 0.85],
+        "efficacy_retention": [
+          0.6,
+          0.85
+        ],
         "gap_class": "SUBSTANTIAL",
         "common_comparator": "no prophylaxis / on-demand factor (bleed reduction)",
         "endpoint": "Annualized bleed rate (treated bleeds)",

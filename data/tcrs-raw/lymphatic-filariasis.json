@@ -151,7 +151,10 @@
         "efficacy": {
           "endpoint": "Complete clearance of blood microfilariae (Mf) at 24 months after a single dose, IDA (IVM/DEC/ALB) vs single-dose DEC/ALB (Wuchereria bancrofti)",
           "value": 0.92,
-          "ci": [0.66, 0.98],
+          "ci": [
+            0.66,
+            0.98
+          ],
           "comparator": "single-dose DEC + albendazole (standard two-drug MDA)",
           "trial_ref": {
             "source_type": "rct",
@@ -209,7 +212,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Single-dose IDA (ivermectin+DEC+albendazole) clears blood microfilariae (~92% at 24 months), clearing the filarial infection."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -329,7 +336,10 @@
         "efficacy": {
           "endpoint": "Complete clearance of blood microfilariae at 24 months, IDA (IVM/DEC/ALB) vs single-dose DEC/ALB",
           "value": 0.92,
-          "ci": [0.66, 0.98],
+          "ci": [
+            0.66,
+            0.98
+          ],
           "comparator": "single-dose DEC + albendazole (same King 2018 comparison as frontier)",
           "trial_ref": {
             "source_type": "rct",
@@ -363,7 +373,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "The entire WHO MDA toolkit is off-patent generics; same ~92% microfilarial clearance (King 2018) — curative."
+        }
       },
       "emerging": [
         {
@@ -412,7 +426,9 @@
             "comparator": "IDA (ivermectin+DEC+albendazole) MDA"
           },
           "safety": {
-            "key_toxicities": ["doxycycline: photosensitivity, GI upset, not for pregnancy/young children; investigational agents: under evaluation"]
+            "key_toxicities": [
+              "doxycycline: photosensitivity, GI upset, not for pregnancy/young children; investigational agents: under evaluation"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -432,7 +448,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "rationale": "Every WHO-recommended LF mass-drug-administration regimen - IDA (ivermectin+DEC+albendazole), DEC+albendazole, and ivermectin+albendazole - is composed exclusively of old, off-patent generic molecules. Ivermectin (9 US ANDAs) and albendazole (5 US ANDAs) are generic and donated free (Mectizan / GSK programmes); DEC is globally generic and WHO-prequalified (US supply is CDC-access-only, 0 US ANDAs). The most effective accelerator regimen, IDA, is itself entirely generic and clears blood microfilariae in ~96% at 24 months (King NEJM 2018). generic_best == frontier_soc, so R=1 (NEGLIGIBLE). There is no newer on-patent regimen to retreat from, hence no efficacy gap. The honest barriers are (a) ACCESS - delivering MDA to the 657 million people who require preventive chemotherapy, (b) the need for many annual rounds to interrupt transmission, (c) the US-specific DEC access gap (CDC-only), and (d) co-endemicity constraints (DEC contraindicated where onchocerciasis/loiasis present, requiring the generic ivermectin+albendazole / albendazole substitute) - none of which is a patent or efficacy gap.",
         "verification": {
           "method": "Axiom 7: frontier == generic confirmed by the WHO LF fact sheet (Tier 1, the three MDA regimens) and the King NEJM 2018 RCT (Tier 3, IDA superiority and component drugs), which concur; the PNG cluster-randomised MDA trial (PMC9300473, Laman et al., Lancet Infect Dis 2022) independently corroborates IDA > DEC/ALB. openFDA confirms generic availability (ivermectin 9 ANDAs, albendazole 5 ANDAs, neither in shortage) and the US DEC access gap (0 applications). No conflicting source. R=1 by rule 5.",

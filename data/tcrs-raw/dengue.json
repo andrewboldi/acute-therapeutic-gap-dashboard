@@ -34,6 +34,10 @@
         "population": "all dengue patients (probable dengue, dengue with warning signs, severe dengue); supportive care with antipyresis and fluid management"
       },
       "frontier_soc": {
+        "absolute_efficacy": {
+          "tier": "supportive_only",
+          "note": "No licensed antiviral exists; care is supportive (paracetamol + titrated IV crystalloids), reducing case fatality to <1% without disease-specific antiviral efficacy."
+        },
         "drugs": [
           {
             "inn": "paracetamol",
@@ -173,6 +177,10 @@
         ]
       },
       "generic_best": {
+        "absolute_efficacy": {
+          "tier": "supportive_only",
+          "note": "Identical supportive care (paracetamol + IV crystalloids); no antiviral standard of care exists (frontier == generic)."
+        },
         "drugs": [
           {
             "inn": "paracetamol",

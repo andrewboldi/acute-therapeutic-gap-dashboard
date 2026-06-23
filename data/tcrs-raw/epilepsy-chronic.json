@@ -29,7 +29,10 @@
   "tcrs": [
     {
       "disease_id": "epilepsy-chronic",
-      "stratum": { "line_of_therapy": "1L (newly diagnosed focal epilepsy)", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L (newly diagnosed focal epilepsy)",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -101,7 +104,14 @@
           }
         },
         "safety": {
-          "key_toxicities": ["serious rash / Stevens-Johnson syndrome and toxic epidermal necrolysis (requires slow dose titration)", "benign maculopapular rash", "hypersensitivity / DRESS (rare)", "dizziness", "diplopia / blurred vision", "headache"],
+          "key_toxicities": [
+            "serious rash / Stevens-Johnson syndrome and toxic epidermal necrolysis (requires slow dose titration)",
+            "benign maculopapular rash",
+            "hypersensitivity / DRESS (rare)",
+            "dizziness",
+            "diplopia / blurred vision",
+            "headache"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -135,7 +145,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Lamotrigine first-line monotherapy controls seizures (time to 12-month remission, SANAD II) but does not cure or modify the underlying epilepsy."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -208,7 +222,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["serious rash / Stevens-Johnson syndrome and toxic epidermal necrolysis (requires slow dose titration)", "benign maculopapular rash", "dizziness", "diplopia / blurred vision", "headache"],
+          "key_toxicities": [
+            "serious rash / Stevens-Johnson syndrome and toxic epidermal necrolysis (requires slow dose titration)",
+            "benign maculopapular rash",
+            "dizziness",
+            "diplopia / blurred vision",
+            "headache"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -242,7 +262,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Same generic lamotrigine; provides seizure control (12-month remission) without altering the underlying epilepsy."
+        }
       },
       "emerging": [],
       "gap": {
@@ -250,7 +274,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {
@@ -284,7 +311,10 @@
     },
     {
       "disease_id": "epilepsy-chronic",
-      "stratum": { "line_of_therapy": "3L+ (drug-resistant / refractory focal epilepsy after >=2 adequate ASM trials)", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "3L+ (drug-resistant / refractory focal epilepsy after >=2 adequate ASM trials)",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -356,7 +386,15 @@
           }
         },
         "safety": {
-          "key_toxicities": ["DRESS (drug reaction with eosinophilia and systemic symptoms) if titration is too rapid - mandates slow start (12.5 mg) and gradual 2-weekly up-titration", "somnolence", "dizziness", "diplopia", "fatigue", "QT shortening", "drug-drug interactions requiring reduction of concomitant ASMs (e.g. clobazam, phenytoin)"],
+          "key_toxicities": [
+            "DRESS (drug reaction with eosinophilia and systemic symptoms) if titration is too rapid - mandates slow start (12.5 mg) and gradual 2-weekly up-titration",
+            "somnolence",
+            "dizziness",
+            "diplopia",
+            "fatigue",
+            "QT shortening",
+            "drug-drug interactions requiring reduction of concomitant ASMs (e.g. clobazam, phenytoin)"
+          ],
           "discontinuation_rate": 0.097
         },
         "cost": {
@@ -390,7 +428,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Adjunctive cenobamate gives meaningful seizure control in refractory focal epilepsy (28.3% seizure-free, ~50% responder vs placebo) but does not cure."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -444,7 +486,10 @@
         "mechanism_class": "selective enhancement of slow inactivation of voltage-gated sodium channels - generic adjunctive therapy for drug-resistant focal seizures (representative of the generic third-generation adjunct class: lacosamide, brivaracetam, perampanel)",
         "efficacy": {
           "endpoint": "100% seizure freedom and >=50% responder rate, adjunctive, in refractory focal epilepsy (indirect / network comparison vs cenobamate)",
-          "value": [3, 9],
+          "value": [
+            3,
+            9
+          ],
           "comparator": "placebo (added to background ASMs); cross-trial vs cenobamate via network meta-analysis",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -463,7 +508,14 @@
           }
         },
         "safety": {
-          "key_toxicities": ["dizziness", "PR-interval prolongation / atrioventricular block (dose-related)", "diplopia", "nausea", "ataxia", "headache - generally better tolerated than cenobamate (best-tolerated class member alongside brivaracetam)"],
+          "key_toxicities": [
+            "dizziness",
+            "PR-interval prolongation / atrioventricular block (dose-related)",
+            "diplopia",
+            "nausea",
+            "ataxia",
+            "headache - generally better tolerated than cenobamate (best-tolerated class member alongside brivaracetam)"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -497,7 +549,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Generic lacosamide adjunct provides seizure control (~48% responder, 3-9% seizure-free) in refractory focal epilepsy without curing or modifying disease."
+        }
       },
       "emerging": [
         {
@@ -546,7 +602,10 @@
           "mechanism_class": "Kv7.2/7.3 (KCNQ) voltage-gated potassium-channel opener - investigational adjunctive therapy for drug-resistant focal-onset seizures (phase 3 X-TOLE programme)",
           "efficacy": {
             "endpoint": "median percent reduction in focal seizure frequency / responder rate (investigational; phase 2b reported, phase 3 ongoing)",
-            "value": [0, 0],
+            "value": [
+              0,
+              0
+            ],
             "comparator": "placebo (phase 2b X-TOLE)",
             "trial_ref": {
               "source_type": "preprint",
@@ -558,7 +617,14 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": { "key_toxicities": ["dizziness", "somnolence", "investigational - full safety not yet established"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "dizziness",
+              "somnolence",
+              "investigational - full safety not yet established"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "investigational",
           "evidence": [
             {
@@ -575,10 +641,16 @@
       ],
       "gap": {
         "endpoint_compared": "Seizure freedom (100% reduction) and >=50% responder rate in drug-resistant focal epilepsy, cenobamate vs generic adjunct (lacosamide/brivaracetam/perampanel). NO head-to-head RCT exists; comparison is indirect via network meta-analysis. On seizure freedom cenobamate (~21-28%) markedly exceeds generic adjuncts (~3-9%), but on the >=50% responder endpoint the gap is much smaller (NMA OR ~1.86-2.07 favouring cenobamate vs lacosamide/brivaracetam/perampanel) and generic adjuncts retain substantial efficacy.",
-        "efficacy_retention": [0.55, 0.85],
+        "efficacy_retention": [
+          0.55,
+          0.85
+        ],
         "evidence_quality": "network_meta",
         "gap_class": "MODERATE",
-        "uncertainty": [0.4, 0.9]
+        "uncertainty": [
+          0.4,
+          0.9
+        ]
       },
       "guideline_anchor": [
         {

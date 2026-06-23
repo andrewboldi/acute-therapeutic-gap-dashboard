@@ -37,7 +37,14 @@
               "orange_book_patents": [],
               "cliff_date": null,
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — cabergoline; reference Dostinex plus multiple marketed ANDA generics. Base patents long expired.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — cabergoline; reference Dostinex plus multiple marketed ANDA generics. Base patents long expired.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
               ],
               "retrieved": "2026-06-23"
             },
@@ -47,7 +54,14 @@
               "biosimilars_marketed": null,
               "in_shortage": false,
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — cabergoline: 5 marketed ANDA generics (Prescription).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — cabergoline: 5 marketed ANDA generics (Prescription).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
               ],
               "retrieved": "2026-06-23"
             }
@@ -60,7 +74,14 @@
               "orange_book_patents": [],
               "cliff_date": null,
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — bromocriptine; multiple marketed ANDA generics.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — bromocriptine; multiple marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
               ],
               "retrieved": "2026-06-23"
             },
@@ -70,7 +91,14 @@
               "biosimilars_marketed": null,
               "in_shortage": false,
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — bromocriptine: 4 marketed ANDA generics.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — bromocriptine: 4 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
               ],
               "retrieved": "2026-06-23"
             }
@@ -80,7 +108,10 @@
         "efficacy": {
           "endpoint": "Normalization of prolactin / freedom from persistent hyperprolactinemia (cabergoline vs bromocriptine)",
           "value": 2.88,
-          "ci": [2.20, 3.74],
+          "ci": [
+            2.2,
+            3.74
+          ],
           "comparator": "bromocriptine (relative risk of persistent hyperprolactinemia, bromocriptine vs cabergoline)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -93,7 +124,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea, dizziness, postural hypotension, headache (both; milder with cabergoline)", "rare valvular/fibrotic effects at high cumulative dose"]
+          "key_toxicities": [
+            "nausea, dizziness, postural hypotension, headache (both; milder with cabergoline)",
+            "rare valvular/fibrotic effects at high cumulative dose"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -105,7 +139,12 @@
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3483691/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
-            "verification": { "method": "Wang meta-analysis and the Italian Guidelines for the Management of Prolactinomas (Cozzi et al. 2023) concur that cabergoline is first-line and preferred over bromocriptine.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+            "verification": {
+              "method": "Wang meta-analysis and the Italian Guidelines for the Management of Prolactinomas (Cozzi et al. 2023) concur that cabergoline is first-line and preferred over bromocriptine.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
           },
           {
             "source_type": "guideline",
@@ -116,7 +155,11 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Cabergoline (dopamine agonist) normalizes prolactin and shrinks prolactinoma, durably altering disease course (superior to bromocriptine, RR 2.88)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -124,8 +167,38 @@
             "inn": "cabergoline",
             "brand": "Cabergoline (generic)",
             "modality": "small_molecule",
-            "patent_status": { "orange_book_patents": [], "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — cabergoline generic.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" } ], "retrieved": "2026-06-23" },
-            "generic_status": { "generic_available": true, "n_anda_marketed": 5, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — 5 marketed ANDA generics.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — cabergoline generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 5,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — 5 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
           }
         ],
         "mechanism_class": "Dopamine D2-receptor agonism — generic cabergoline is itself the single most effective agent",
@@ -143,7 +216,11 @@
             "corpus_tag": "pmc"
           }
         },
-        "safety": { "key_toxicities": ["identical to frontier — same molecule"] },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier — same molecule"
+          ]
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -154,9 +231,18 @@
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3483691/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
-            "verification": { "method": "openFDA confirms cabergoline generic (5 ANDA); Wang meta-analysis confirms it is the preferred first-line molecule.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+            "verification": {
+              "method": "openFDA confirms cabergoline generic (5 ANDA); Wang meta-analysis confirms it is the preferred first-line molecule.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic cabergoline is itself the most effective agent; same prolactin normalization and adenoma control — disease-modifying."
+        }
       },
       "emerging": [],
       "gap": {
@@ -164,7 +250,12 @@
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "rationale": "The single most effective therapy for hyperprolactinemia — cabergoline — is generic. Bromocriptine (also generic) is the inferior comparator. There is no on-patent agent that beats generic cabergoline, so generic_best is identical to frontier and R = 1.",
-        "verification": { "method": "openFDA generic counts plus Wang meta-analysis (cabergoline superior to bromocriptine, both generic) establish frontier = generic.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+        "verification": {
+          "method": "openFDA generic counts plus Wang meta-analysis (cabergoline superior to bromocriptine, both generic) establish frontier = generic.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
       },
       "guideline_anchor": [
         {

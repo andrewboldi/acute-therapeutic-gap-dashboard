@@ -22,7 +22,10 @@
   "tcrs": [
     {
       "disease_id": "hepatic-encephalopathy",
-      "stratum": { "line_of_therapy": "1L", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -71,11 +74,26 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "8642573", "expiry": "2029-10-02" },
-                { "patent_no": "8969398", "expiry": "2029-10-02" },
-                { "patent_no": "7928115", "expiry": "2029-07-24" },
-                { "patent_no": "8193196", "expiry": "2027-09-02" },
-                { "patent_no": "8741904", "expiry": "2026-02-27" }
+                {
+                  "patent_no": "8642573",
+                  "expiry": "2029-10-02"
+                },
+                {
+                  "patent_no": "8969398",
+                  "expiry": "2029-10-02"
+                },
+                {
+                  "patent_no": "7928115",
+                  "expiry": "2029-07-24"
+                },
+                {
+                  "patent_no": "8193196",
+                  "expiry": "2027-09-02"
+                },
+                {
+                  "patent_no": "8741904",
+                  "expiry": "2026-02-27"
+                }
               ],
               "cliff_date": "2029-10-02",
               "sources": [
@@ -121,7 +139,7 @@
         "mechanism_class": "nonabsorbable disaccharide (lactulose: colonic acidification, ammonia->ammonium trapping, cathartic ammonia clearance) PLUS minimally-absorbed luminal antibiotic (rifaximin: suppression of ammoniagenic enteric flora) as add-on for recurrence reduction",
         "efficacy": {
           "endpoint": "complete reversal of overt hepatic encephalopathy (acute episode)",
-          "value": 76.0,
+          "value": 76,
           "comparator": "lactulose alone",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -140,7 +158,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["lactulose: diarrhea, bloating, dehydration/electrolyte loss (can itself precipitate HE if excessive), flatulence", "rifaximin: rare Clostridioides difficile-associated diarrhea, potential for drug-resistant bacteria with long-term use, caution in severe hepatic impairment (increased systemic exposure)"],
+          "key_toxicities": [
+            "lactulose: diarrhea, bloating, dehydration/electrolyte loss (can itself precipitate HE if excessive), flatulence",
+            "rifaximin: rare Clostridioides difficile-associated diarrhea, potential for drug-resistant bacteria with long-term use, caution in severe hepatic impairment (increased systemic exposure)"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -189,7 +210,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Lactulose + rifaximin reverses overt HE episodes (76% complete reversal) and lowers ammonia, but does not modify the underlying cirrhosis."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -256,7 +281,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["diarrhea, bloating, flatulence", "dehydration / electrolyte loss with excessive dosing (can itself precipitate HE)", "poor palatability / adherence"],
+          "key_toxicities": [
+            "diarrhea, bloating, flatulence",
+            "dehydration / electrolyte loss with excessive dosing (can itself precipitate HE)",
+            "poor palatability / adherence"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -290,11 +319,18 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Generic lactulose alone reverses overt HE (50.8%) via ammonia trapping/catharsis; symptom control without altering liver disease."
+        }
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.67, 0.90],
+        "efficacy_retention": [
+          0.67,
+          0.9
+        ],
         "gap_class": "MODERATE",
         "endpoint": "complete reversal of overt hepatic encephalopathy (acute episode)",
         "evidence_quality": "network_meta",

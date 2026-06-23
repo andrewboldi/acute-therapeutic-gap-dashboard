@@ -116,7 +116,7 @@
         "mechanism_class": "Resistance-directed antibiotic therapy: 3rd-generation cephalosporin ceftriaxone (IV, beta-lactam) for hospitalized/MDR disease, or oral azithromycin (macrolide) for uncomplicated/outpatient disease; a fluoroquinolone (e.g. ciprofloxacin) where the isolate is still susceptible. These ARE the standard-of-care agents and are all generic.",
         "efficacy": {
           "endpoint": "clinical cure / fever clearance (uncomplicated typhoid)",
-          "value": 95.0,
+          "value": 95,
           "comparator": "fluoroquinolone (gatifloxacin) - equivalent efficacy in RCT",
           "trial_ref": {
             "source_type": "rct",
@@ -161,7 +161,11 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Resistance-directed generic ceftriaxone/azithromycin achieves clinical cure / fever clearance (~95%) in uncomplicated-to-MDR typhoid."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -245,7 +249,7 @@
         "mechanism_class": "Generic ceftriaxone (IV cephalosporin) or generic azithromycin (oral macrolide), resistance-directed - identical to the frontier agents. These ARE the guideline-recommended drugs and are fully generic; the generic-best regimen equals the frontier.",
         "efficacy": {
           "endpoint": "clinical cure / fever clearance (uncomplicated typhoid)",
-          "value": 95.0,
+          "value": 95,
           "comparator": "fluoroquinolone (gatifloxacin)",
           "trial_ref": {
             "source_type": "rct",
@@ -280,11 +284,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Same generic ceftriaxone/azithromycin agents cure typhoid (~95% clinical cure, R=1)."
+        }
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "common_comparator": "fluoroquinolone / cross-agent fever clearance (susceptible isolate)",
         "primary_endpoint": "clinical cure / fever clearance",
@@ -409,7 +417,7 @@
         "mechanism_class": "For XDR S. Typhi (resistant to ampicillin, chloramphenicol, co-trimoxazole, fluoroquinolones AND third-generation cephalosporins): a carbapenem (meropenem, IV beta-lactam) and/or azithromycin (oral macrolide) - the two classes that retain reliable susceptibility. Both are generic.",
         "efficacy": {
           "endpoint": "clinical cure / fever defervescence in XDR typhoid (susceptibility-driven)",
-          "value": 90.0,
+          "value": 90,
           "comparator": "failed first-line/cephalosporin therapy (XDR isolates)",
           "trial_ref": {
             "source_type": "observational",
@@ -453,7 +461,11 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Generic meropenem and/or azithromycin (the classes retaining XDR susceptibility) achieve clinical cure / defervescence (~90%) in XDR typhoid."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -537,7 +549,7 @@
         "mechanism_class": "Generic meropenem (carbapenem) and/or generic azithromycin (macrolide) - the same agents that retain XDR susceptibility, fully generic. The generic-best XDR regimen equals the frontier XDR regimen.",
         "efficacy": {
           "endpoint": "clinical cure / fever defervescence in XDR typhoid",
-          "value": 90.0,
+          "value": 90,
           "comparator": "failed first-line/cephalosporin therapy",
           "trial_ref": {
             "source_type": "observational",
@@ -572,11 +584,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Same generic meropenem/azithromycin cure XDR typhoid (~90%, R=1)."
+        }
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "common_comparator": "XDR isolate clinical cure (carbapenem/azithromycin-susceptible)",
         "primary_endpoint": "clinical cure / fever defervescence",

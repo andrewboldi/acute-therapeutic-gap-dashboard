@@ -29,7 +29,10 @@
   "tcrs": [
     {
       "disease_id": "generalized-anxiety-disorder",
-      "stratum": { "line_of_therapy": "1L", "population": "adult, generalized anxiety disorder" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, generalized anxiety disorder"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -110,7 +113,10 @@
         "mechanism_class": "SSRI/SNRI antidepressant (first-line for GAD); buspirone and pregabalin as alternatives",
         "efficacy": {
           "endpoint": "Remission (HAM-A <=7), odds ratio vs placebo",
-          "value": [1.74, 2.28],
+          "value": [
+            1.74,
+            2.28
+          ],
           "comparator": "placebo",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -123,7 +129,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia/somnolence", "discontinuation syndrome (esp. venlafaxine/paroxetine)"]
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "insomnia/somnolence",
+            "discontinuation syndrome (esp. venlafaxine/paroxetine)"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -142,7 +153,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "First-line SSRI/SNRI achieve GAD remission (HAM-A<=7; OR 1.74-2.28 vs placebo) — symptom control without modifying the underlying disorder."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -224,7 +239,10 @@
         "mechanism_class": "SSRI/SNRI antidepressant (+ buspirone/pregabalin alternatives); identical to frontier",
         "efficacy": {
           "endpoint": "Remission (HAM-A <=7); identical to frontier (same molecules)",
-          "value": [1.74, 2.28],
+          "value": [
+            1.74,
+            2.28
+          ],
           "comparator": "placebo",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -237,7 +255,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia", "discontinuation syndrome", "buspirone: dizziness, low abuse potential"]
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "insomnia",
+            "discontinuation syndrome",
+            "buspirone: dizziness, low abuse potential"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -250,13 +274,20 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Same generic SSRI/SNRI give equivalent GAD remission (OR 1.74-2.28); symptomatic control only."
+        }
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "Remission (HAM-A <=7) - frontier and generic are the identical first-line SSRI/SNRI molecules plus generic buspirone/pregabalin",
         "efficacy_retention": 1,
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "rationale": "Generalized anxiety disorder pharmacotherapy is entirely generic. First-line SSRIs (escitalopram, paroxetine, sertraline) and SNRIs (venlafaxine, duloxetine), plus the generic alternatives buspirone and pregabalin, all carry guideline/RCT support. Frontier == generic, so efficacy retention R = 1. Generics fully cover GAD care."

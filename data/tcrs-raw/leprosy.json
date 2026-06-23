@@ -151,7 +151,10 @@
         "efficacy": {
           "endpoint": "Cure with low relapse: pooled prevalence of leprosy relapse after completing WHO MDT",
           "value": 0.04,
-          "ci": [0.02, 0.05],
+          "ci": [
+            0.02,
+            0.05
+          ],
           "comparator": "no standardized pre-MDT comparator (MDT replaced dapsone monotherapy, which had high secondary resistance); value is the absolute relapse proportion after regular MDT (very high cure / low relapse)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -209,7 +212,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "WHO multidrug therapy (rifampicin + dapsone + clofazimine) cures leprosy with low relapse (~4%)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -329,7 +336,10 @@
         "efficacy": {
           "endpoint": "Cure with low relapse: pooled relapse proportion after WHO MDT",
           "value": 0.04,
-          "ci": [0.02, 0.05],
+          "ci": [
+            0.02,
+            0.05
+          ],
           "comparator": "same as frontier (MDT is the standard; no superior comparator)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -363,7 +373,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "WHO MDT is entirely off-patent generics; same curative regimen (~4% relapse)."
+        }
       },
       "emerging": [
         {
@@ -412,7 +426,9 @@
             "comparator": "WHO MDT"
           },
           "safety": {
-            "key_toxicities": ["fluoroquinolone tendinopathy/QT; minocycline pigmentation/vestibular effects; macrolide GI/QT"]
+            "key_toxicities": [
+              "fluoroquinolone tendinopathy/QT; minocycline pigmentation/vestibular effects; macrolide GI/QT"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -432,7 +448,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "rationale": "WHO multidrug therapy is composed exclusively of old, off-patent generic molecules (dapsone 20 US ANDAs, rifampin 6 US ANDAs, clofazimine globally generic and WHO-prequalified). It is the sole curative standard of care, achieves >=96% durable cure (pooled relapse ~2-4%), and is DONATED FREE worldwide as WHO/Novartis MDT blister packs since 2000. generic_best == frontier_soc, so R=1 (NEGLIGIBLE). There is no newer on-patent regimen to retreat from, hence no efficacy gap. The honest barriers are (a) program delivery, case-finding and adherence over the 6-12 month course, and (b) a US-specific access gap in which clofazimine is supplied only through the Novartis/FDA IND access program (0 US ANDAs) - neither is a patent or efficacy gap.",
         "verification": {
           "method": "Axiom 7: frontier == generic confirmed by the WHO 2018 leprosy guideline (Tier 1) and the WHO leprosy fact sheet (donated free, Novartis since 2000), which concur that the 3-drug MDT is the curative standard and is off-patent/donated; the PLOS NTD relapse meta-analysis (PMC12578349, Tier 4, read verbatim) independently confirms the regimen and quantifies durable cure (relapse ~2-4%). openFDA confirms generic availability (dapsone 20 ANDAs, rifampin 6 ANDAs) and the US clofazimine access-program gap (0 applications). No conflicting source. R=1 by rule 5.",

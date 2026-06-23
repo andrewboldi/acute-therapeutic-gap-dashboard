@@ -217,8 +217,11 @@
         "mechanism_class": "Immune-checkpoint-inhibitor-anchored frontline chemoimmunotherapy: nivolumab (anti-PD-1 IgG4 monoclonal antibody, exploiting the near-universal 9p24.1/PD-L1 amplification of Hodgkin/Reed-Sternberg cells) combined with the AVD chemotherapy backbone (doxorubicin + vinblastine + dacarbazine), 6 cycles, bleomycin omitted. In the SWOG S1826 head-to-head trial nivolumab-AVD was superior to the prior frontier brentuximab-vedotin-AVD (A+AVD, the anti-CD30 antibody-drug conjugate regimen from ECHELON-1). A+AVD remains an FDA/guideline-endorsed frontier alternative. The single on-patent biologic (nivolumab, or alternatively brentuximab vedotin) is layered onto a fully generic AVD chemo spine.",
         "efficacy": {
           "endpoint": "progression-free survival (2-year) vs the prior frontier comparator BV-AVD; head-to-head SWOG S1826",
-          "value": 92.0,
-          "ci": [88, 95],
+          "value": 92,
+          "ci": [
+            88,
+            95
+          ],
           "comparator": "brentuximab vedotin + AVD (A+AVD, prior frontier standard)",
           "trial_ref": {
             "source_type": "rct",
@@ -305,7 +308,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Nivolumab-AVD frontline chemoimmunotherapy is curative-intent for advanced classical Hodgkin lymphoma (2-yr PFS 92%, SWOG S1826)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -486,7 +493,10 @@
         "efficacy": {
           "endpoint": "progression-free survival (6-year) and overall survival (6-year) as the ECHELON-1 control arm",
           "value": 74.5,
-          "ci": [70, 79],
+          "ci": [
+            70,
+            79
+          ],
           "comparator": "A+AVD (brentuximab vedotin + AVD, frontier)",
           "trial_ref": {
             "source_type": "rct",
@@ -559,7 +569,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Generic ABVD is the classical curative-intent backbone curing the majority of advanced HL (6-yr PFS 74.5%, ECHELON-1 control arm)."
+        }
       },
       "emerging": [
         {
@@ -643,10 +657,16 @@
       ],
       "gap": {
         "endpoint_compared": "Head-to-head ECHELON-1 (A+AVD frontier vs ABVD generic, same trial, advanced-stage cHL): 6-year PFS 82.3% (A+AVD) vs 74.5% (ABVD) and 6-year OS 93.9% vs 89.4%. R is computed on the relapse/PFS-driven endpoint the frontier was designed to improve: generic ABVD retains 74.5/82.3 = 0.905 of frontier PFS (lower bound on a 1-HR/relapse framing pushes lower, since the A+AVD PFS HR vs ABVD is ~0.68), and 89.4/93.9 = 0.952 of frontier OS (upper bound). The newer frontier nivolumab-AVD (S1826) widens the relapse gap further vs the ABVD-equivalent comparator (2-yr PFS 92% vs the BV-AVD 83%). ABVD nonetheless cures the majority and its OS retention is near-negligible.",
-        "efficacy_retention": [0.85, 0.95],
+        "efficacy_retention": [
+          0.85,
+          0.95
+        ],
         "evidence_quality": "head_to_head",
         "gap_class": "MODERATE",
-        "uncertainty": [0.85, 0.95]
+        "uncertainty": [
+          0.85,
+          0.95
+        ]
       },
       "guideline_anchor": [
         {

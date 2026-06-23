@@ -29,7 +29,10 @@
   "tcrs": [
     {
       "disease_id": "major-depressive-disorder",
-      "stratum": { "line_of_therapy": "1L", "population": "adult, moderate-to-severe MDD" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, moderate-to-severe MDD"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -86,7 +89,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia", "QTc prolongation (citalopram/escitalopram, dose-dependent)", "discontinuation syndrome"]
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "insomnia",
+            "QTc prolongation (citalopram/escitalopram, dose-dependent)",
+            "discontinuation syndrome"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -105,7 +114,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "First-line SSRI/SNRI achieve MDD response/remission (HAM-D/MADRS) — symptom control without modifying the underlying disorder."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -163,7 +176,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia", "discontinuation syndrome"]
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "insomnia",
+            "discontinuation syndrome"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -176,13 +194,20 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Same generic SSRI/SNRI give equivalent response/remission; symptomatic control only."
+        }
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "Remission/response on standard depression scales (HAM-D/MADRS) - frontier and generic are the identical first-line SSRI/SNRI molecules",
         "efficacy_retention": 1,
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "rationale": "First-line MDD pharmacotherapy is entirely generic (SSRIs/SNRIs). The frontier standard of care and the best generic regimen are the same molecules, so efficacy retention R = 1. Generics fully cover first-line depression care."
@@ -204,7 +229,10 @@
     },
     {
       "disease_id": "major-depressive-disorder",
-      "stratum": { "line_of_therapy": "3L+", "population": "adult, treatment-resistant depression (TRD; inadequate response to >=2 adequate antidepressant trials)" },
+      "stratum": {
+        "line_of_therapy": "3L+",
+        "population": "adult, treatment-resistant depression (TRD; inadequate response to >=2 adequate antidepressant trials)"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -286,7 +314,10 @@
         "efficacy": {
           "endpoint": "Response rate (>=50% MADRS reduction) for esketamine+oral AD vs oral AD+placebo",
           "value": 1.99,
-          "ci": [1.28, 3.10],
+          "ci": [
+            1.28,
+            3.1
+          ],
           "comparator": "oral antidepressant + placebo nasal spray",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -299,7 +330,14 @@
           }
         },
         "safety": {
-          "key_toxicities": ["dissociation", "sedation", "dizziness", "nausea", "transient blood-pressure elevation", "REMS-mandated post-dose monitoring (potential for abuse)"]
+          "key_toxicities": [
+            "dissociation",
+            "sedation",
+            "dizziness",
+            "nausea",
+            "transient blood-pressure elevation",
+            "REMS-mandated post-dose monitoring (potential for abuse)"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -318,7 +356,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Intranasal esketamine added to oral antidepressant improves treatment-resistant depression (response OR 1.99 vs placebo) — symptom control, not disease cure."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -400,7 +442,10 @@
         "mechanism_class": "Antidepressant + atypical-antipsychotic augmentation (or switch/combination); all generic small molecules",
         "efficacy": {
           "endpoint": "Response/remission in TRD via guideline-endorsed generic adjunctive strategies",
-          "value": [0.7, 0.9],
+          "value": [
+            0.7,
+            0.9
+          ],
           "comparator": "oral antidepressant + placebo (same common comparator as the esketamine trials)",
           "trial_ref": {
             "source_type": "guideline",
@@ -413,7 +458,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["akathisia, weight gain, metabolic effects (aripiprazole/quetiapine)", "tremor, thyroid/renal monitoring (lithium augmentation)"]
+          "key_toxicities": [
+            "akathisia, weight gain, metabolic effects (aripiprazole/quetiapine)",
+            "tremor, thyroid/renal monitoring (lithium augmentation)"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -432,13 +480,23 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Generic antidepressant + atypical-antipsychotic augmentation gives TRD response/remission (R~0.7-0.9 of esketamine); symptomatic control."
+        }
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "Response rate (>=50% MADRS reduction) for esketamine+oral antidepressant vs the same oral antidepressant + placebo (shared common comparator c_0 = newly-initiated generic oral antidepressant)",
-        "efficacy_retention": [0.7, 0.9],
-        "uncertainty": [0.7, 0.9],
+        "efficacy_retention": [
+          0.7,
+          0.9
+        ],
+        "uncertainty": [
+          0.7,
+          0.9
+        ],
         "gap_class": "MODERATE",
         "evidence_quality": "network_meta",
         "rationale": "For treatment-resistant depression, the on-patent frontier is intranasal esketamine added to a (generic) oral antidepressant, which nearly doubles response vs the oral antidepressant + placebo (RR 1.99, 95% CI 1.28-3.10). The best generic regimen - guideline-recommended adjunctive atypical antipsychotic (aripiprazole/quetiapine), lithium augmentation, or antidepressant switch/combination - is fully assemblable from generics and retains a large but incomplete fraction of efficacy. R estimated 0.70-0.90 (MODERATE) because no single head-to-head trial compares esketamine to generic augmentation on a common endpoint; esketamine's incremental response benefit over the shared oral-AD comparator defines the gap."

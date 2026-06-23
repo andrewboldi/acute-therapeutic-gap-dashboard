@@ -29,7 +29,10 @@
   "tcrs": [
     {
       "disease_id": "schizophrenia",
-      "stratum": { "line_of_therapy": "1L", "population": "adult, acute multi-episode schizophrenia" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, acute multi-episode schizophrenia"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -110,7 +113,10 @@
         "mechanism_class": "Second-generation (atypical) antipsychotic - D2/5-HT2A antagonist",
         "efficacy": {
           "endpoint": "Change in overall symptoms (PANSS/BPRS), SMD vs placebo",
-          "value": [-0.89, -0.26],
+          "value": [
+            -0.89,
+            -0.26
+          ],
           "comparator": "placebo",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -123,7 +129,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["metabolic syndrome / weight gain (esp. olanzapine, clozapine)", "extrapyramidal symptoms (esp. high-potency agents)", "hyperprolactinemia (risperidone/paliperidone)", "sedation", "QTc prolongation"]
+          "key_toxicities": [
+            "metabolic syndrome / weight gain (esp. olanzapine, clozapine)",
+            "extrapyramidal symptoms (esp. high-potency agents)",
+            "hyperprolactinemia (risperidone/paliperidone)",
+            "sedation",
+            "QTc prolongation"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -142,7 +154,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Generic antipsychotics reduce overall PANSS/BPRS symptoms vs placebo (SMD -0.89 to -0.26) but control symptoms of a chronic relapsing illness rather than modify its course."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -224,7 +240,10 @@
         "mechanism_class": "Second-generation antipsychotic; clozapine for treatment-resistant disease - identical to frontier",
         "efficacy": {
           "endpoint": "Change in overall symptoms (PANSS/BPRS); identical to frontier (same molecules)",
-          "value": [-0.89, -0.26],
+          "value": [
+            -0.89,
+            -0.26
+          ],
           "comparator": "placebo",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -237,7 +256,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["clozapine: agranulocytosis (REMS/ANC monitoring), myocarditis, seizures, metabolic effects", "risperidone: hyperprolactinemia, EPS"]
+          "key_toxicities": [
+            "clozapine: agranulocytosis (REMS/ANC monitoring), myocarditis, seizures, metabolic effects",
+            "risperidone: hyperprolactinemia, EPS"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -265,7 +287,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic regimen includes clozapine, the only treatment-resistant-schizophrenia agent, which the record cites as reducing all-cause mortality (MRR 0.56, 95% CI 0.36-0.85), beyond symptom control."
+        }
       },
       "emerging": [
         {
@@ -312,7 +338,10 @@
           "efficacy": {
             "endpoint": "Change in PANSS total at week 5 (LS mean difference vs placebo)",
             "value": -9.9,
-            "ci": [-12.4, -7.3],
+            "ci": [
+              -12.4,
+              -7.3
+            ],
             "comparator": "placebo",
             "trial_ref": {
               "source_type": "rct",
@@ -325,7 +354,13 @@
             }
           },
           "safety": {
-            "key_toxicities": ["nausea", "vomiting", "constipation", "dyspepsia (muscarinic, GI-predominant, transient)", "notably free of weight gain/EPS/prolactin effects"]
+            "key_toxicities": [
+              "nausea",
+              "vomiting",
+              "constipation",
+              "dyspepsia (muscarinic, GI-predominant, transient)",
+              "notably free of weight gain/EPS/prolactin effects"
+            ]
           },
           "status": "approved",
           "evidence": [
@@ -350,7 +385,10 @@
       "gap": {
         "endpoint_compared": "Change in overall symptoms (PANSS/BPRS, SMD vs placebo) - the most efficacious first-line agents (olanzapine, risperidone) and the only treatment-resistant agent (clozapine) are all generic; on-patent KarXT is comparable, not superior",
         "efficacy_retention": 1,
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "rationale": "Schizophrenia pharmacotherapy is fully generic. The most efficacious first-line agents (olanzapine, risperidone, amisulpride) and the only agent for treatment-resistant disease (clozapine, which also reduces mortality) are all generic. The novel on-patent agent xanomeline-trospium (KarXT/Cobenfy, 2024) introduces a non-dopaminergic mechanism with a better metabolic/EPS profile, but its efficacy (Cohen's d 0.65) is comparable to generic antipsychotics, not superior - so it does not create an efficacy gap. R = 1; the differentiation is tolerability, not effectiveness."

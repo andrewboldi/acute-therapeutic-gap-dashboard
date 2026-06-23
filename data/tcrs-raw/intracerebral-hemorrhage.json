@@ -22,7 +22,11 @@
   "tcrs": [
     {
       "disease_id": "intracerebral-hemorrhage",
-      "stratum": { "line_of_therapy": "1L", "stage": "BP control + anticoagulation reversal", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "BP control + anticoagulation reversal",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -31,10 +35,26 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "9364564", "expiry": "2027-12-26", "use_code": null },
-                { "patent_no": "7612102", "expiry": "2027-12-26", "use_code": null },
-                { "patent_no": "8455524", "expiry": "2027-04-18", "use_code": null },
-                { "patent_no": "7659291", "expiry": "2027-04-18", "use_code": null }
+                {
+                  "patent_no": "9364564",
+                  "expiry": "2027-12-26",
+                  "use_code": null
+                },
+                {
+                  "patent_no": "7612102",
+                  "expiry": "2027-12-26",
+                  "use_code": null
+                },
+                {
+                  "patent_no": "8455524",
+                  "expiry": "2027-04-18",
+                  "use_code": null
+                },
+                {
+                  "patent_no": "7659291",
+                  "expiry": "2027-04-18",
+                  "use_code": null
+                }
               ],
               "cliff_date": "2027-12-26",
               "sources": [
@@ -242,7 +262,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Anticoagulation reversal (4F-PCC/andexanet) limits hematoma expansion in anticoagulant-associated ICH, altering outcome; intensive BP lowering showed no added mRS benefit (value 0)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -252,8 +276,16 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "9364564", "expiry": "2027-12-26", "use_code": null },
-                { "patent_no": "7612102", "expiry": "2027-12-26", "use_code": null }
+                {
+                  "patent_no": "9364564",
+                  "expiry": "2027-12-26",
+                  "use_code": null
+                },
+                {
+                  "patent_no": "7612102",
+                  "expiry": "2027-12-26",
+                  "use_code": null
+                }
               ],
               "cliff_date": "2027-12-26",
               "sources": [
@@ -432,7 +464,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic IV BP control + warfarin/VKA reversal (vitamin K + FFP) limits hematoma expansion (no generic FXa-specific reversal); outcome-altering for the reversible-bleeding component."
+        }
       },
       "emerging": [],
       "gap": {

@@ -22,7 +22,10 @@
   "tcrs": [
     {
       "disease_id": "febrile-neutropenia",
-      "stratum": { "line_of_therapy": "1L empiric", "population": "high-risk adult" },
+      "stratum": {
+        "line_of_therapy": "1L empiric",
+        "population": "high-risk adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -74,7 +77,12 @@
               "purple_book": {
                 "ref_product": "Neupogen (filgrastim), Amgen, BLA103353",
                 "exclusivity_expiry": null,
-                "biosimilars": ["filgrastim-sndz (Zarxio, BLA125553)", "filgrastim-aafi (Nivestym, BLA761080)", "filgrastim-txid (Nypozi, BLA761126)", "Releuko (BLA761082)"]
+                "biosimilars": [
+                  "filgrastim-sndz (Zarxio, BLA125553)",
+                  "filgrastim-aafi (Nivestym, BLA761080)",
+                  "filgrastim-txid (Nypozi, BLA761126)",
+                  "Releuko (BLA761082)"
+                ]
               },
               "cliff_date": null,
               "sources": [
@@ -133,7 +141,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["beta-lactam hypersensitivity / rash", "Clostridioides difficile colitis and dysbiosis", "cefepime neurotoxicity (encephalopathy, esp. renal impairment/high dose)", "G-CSF: bone pain, rare splenic rupture / capillary leak"],
+          "key_toxicities": [
+            "beta-lactam hypersensitivity / rash",
+            "Clostridioides difficile colitis and dysbiosis",
+            "cefepime neurotoxicity (encephalopathy, esp. renal impairment/high dose)",
+            "G-CSF: bone pain, rare splenic rupture / capillary leak"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -177,7 +190,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Empiric anti-pseudomonal beta-lactam (cefepime/carbapenem/pip-tazo) plus G-CSF treats the acute high-risk febrile-neutropenic infection, with day-7 mortality ~4%."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -230,7 +247,11 @@
               "purple_book": {
                 "ref_product": "Neupogen (filgrastim), Amgen, BLA103353",
                 "exclusivity_expiry": null,
-                "biosimilars": ["filgrastim-sndz (Zarxio, BLA125553)", "filgrastim-aafi (Nivestym, BLA761080)", "filgrastim-txid (Nypozi, BLA761126)"]
+                "biosimilars": [
+                  "filgrastim-sndz (Zarxio, BLA125553)",
+                  "filgrastim-aafi (Nivestym, BLA761080)",
+                  "filgrastim-txid (Nypozi, BLA761126)"
+                ]
               },
               "cliff_date": null,
               "sources": [
@@ -289,7 +310,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["beta-lactam hypersensitivity / rash", "Clostridioides difficile colitis", "cefepime neurotoxicity (renal impairment/high dose)", "G-CSF biosimilar: bone pain (equivalent to reference)"],
+          "key_toxicities": [
+            "beta-lactam hypersensitivity / rash",
+            "Clostridioides difficile colitis",
+            "cefepime neurotoxicity (renal impairment/high dose)",
+            "G-CSF biosimilar: bone pain (equivalent to reference)"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -333,7 +359,11 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Identical generic antibiotic backbone + G-CSF biosimilar achieves the same curative-intent treatment of the acute infection (day-7 mortality ~4%)."
+        }
       },
       "emerging": [
         {
@@ -400,7 +430,11 @@
             }
           },
           "safety": {
-            "key_toxicities": ["bone/musculoskeletal pain", "injection-site reactions", "rare splenic rupture / capillary leak syndrome (G-CSF class effect)"],
+            "key_toxicities": [
+              "bone/musculoskeletal pain",
+              "injection-site reactions",
+              "rare splenic rupture / capillary leak syndrome (G-CSF class effect)"
+            ],
             "discontinuation_rate": null
           },
           "status": "investigational",
@@ -424,7 +458,7 @@
         }
       ],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "endpoint": "treatment success / overall mortality (empiric regimen) and FN prophylaxis efficacy",

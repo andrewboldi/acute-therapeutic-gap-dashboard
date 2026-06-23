@@ -126,7 +126,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["diarrhea (linaclotide)", "nausea", "rifaximin generally well tolerated"]
+          "key_toxicities": [
+            "diarrhea (linaclotide)",
+            "nausea",
+            "rifaximin generally well tolerated"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -145,7 +149,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Linaclotide (IBS-C) / rifaximin (IBS-D) give global IBS symptom relief (NNT 6 / 9 vs placebo) without modifying the underlying disorder."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -240,7 +248,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["anticholinergic effects (TCA, dicyclomine)", "constipation/sedation", "loperamide QT (high dose)"]
+          "key_toxicities": [
+            "anticholinergic effects (TCA, dicyclomine)",
+            "constipation/sedation",
+            "loperamide QT (high dose)"
+          ]
         },
         "cost": {
           "generic_price_monthly": 10,
@@ -270,11 +282,18 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "symptomatic",
+          "note": "Generic TCA/antispasmodic/fiber/peppermint achieve comparable global symptom control (TCA NNT 4.5); symptomatic only."
+        }
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.85, 1.0],
+        "efficacy_retention": [
+          0.85,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "indirect_cross_trial",
         "rationale": "IBS therapy is symptom-directed, not disease-modifying. The frontier on-patent agents are modestly effective over placebo (linaclotide ~34% response, NNT 6; rifaximin >40%, NNT 9). The best generic regimen — a TCA (amitriptyline, NNT 4.5, strongly recommended) plus antispasmodic/peppermint oil (NNT 3), soluble fiber (NNT 10), PEG and loperamide, tailored to subtype — delivers comparable or better global-symptom NNTs. No head-to-head trials of generic-vs-frontier classes exist, so R is given as an indirect range [0.85, 1.0]; the gut-brain neuromodulator + diet + OTC backbone retains essentially all of the achievable symptom benefit, with the on-patent secretagogues/rifaximin reserved for refractory subtype-specific cases. Diet (low-FODMAP, soluble fiber) is a recommended adjunct but pharmacologic symptom control is genuinely on-label first/second line, so lifestyle_modifiable=false."

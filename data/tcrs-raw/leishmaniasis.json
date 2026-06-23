@@ -79,7 +79,10 @@
         "efficacy": {
           "endpoint": "Definitive parasitological/clinical cure of visceral leishmaniasis at 6 months (single 10 mg/kg dose, India)",
           "value": 0.95,
-          "ci": [0.93, 0.97],
+          "ci": [
+            0.93,
+            0.97
+          ],
           "comparator": "no standardized active comparator in the pivotal single-dose trial (historical conventional amphotericin B deoxycholate multi-dose / pentavalent antimonial; value is the absolute cure proportion of single-dose L-AmB)",
           "trial_ref": {
             "source_type": "rct",
@@ -136,7 +139,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Liposomal amphotericin B achieves definitive parasitological/clinical cure of visceral leishmaniasis (~95% at 6 mo, single 10 mg/kg dose)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -183,7 +190,10 @@
         "efficacy": {
           "endpoint": "Definitive cure of visceral leishmaniasis at 6 months (single 10 mg/kg dose, India)",
           "value": 0.95,
-          "ci": [0.93, 0.97],
+          "ci": [
+            0.93,
+            0.97
+          ],
           "comparator": "same as frontier (the generic molecule IS the frontier molecule; no superior comparator)",
           "trial_ref": {
             "source_type": "rct",
@@ -217,7 +227,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Liposomal amphotericin B is itself generic; same ~95% definitive cure — curative."
+        }
       },
       "emerging": [
         {
@@ -267,7 +281,12 @@
             "comparator": "liposomal amphotericin B"
           },
           "safety": {
-            "key_toxicities": ["gastrointestinal intolerance (nausea, vomiting, diarrhea)", "teratogenicity (contraindicated in pregnancy; contraception required)", "nephrotoxicity/hepatotoxicity", "long half-life with resistance concern"]
+            "key_toxicities": [
+              "gastrointestinal intolerance (nausea, vomiting, diarrhea)",
+              "teratogenicity (contraindicated in pregnancy; contraception required)",
+              "nephrotoxicity/hepatotoxicity",
+              "long half-life with resistance concern"
+            ]
           },
           "status": "approved",
           "evidence": [
@@ -288,7 +307,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "rationale": "The IDSA/ASTMH 2017 first-line agent for immunocompetent visceral leishmaniasis - liposomal amphotericin B - is now off-patent with >=4 marketed US ANDA generics (Mylan ANDA212967, Eugia ANDA214010, SPIL ANDA212514, Avet ANDA215354; ref AmBisome NDA050740). It is the only FDA-approved VL drug, achieves ~95% cure (single 10 mg/kg dose, Sundar 2010), and generic_best == frontier_soc, so R=1 (NEGLIGIBLE). There is no newer on-patent regimen to retreat from, hence no efficacy gap. The honest barriers are ACCESS, not patents: (a) cost/cold-chain of L-AmB in endemic settings, mitigated by the WHO-negotiated price scheme and donation programme; (b) the oral alternative miltefosine (Impavido) is US single-source/branded (0 ANDA, 1 NDA); (c) pentavalent antimonials (sodium stibogluconate / meglumine antimoniate) are generic ex-US but NOT FDA-approved (CDC-IND only). None of these is a patent or efficacy gap.",
         "verification": {
           "method": "Axiom 7: frontier == generic confirmed by the IDSA/ASTMH 2017 guideline (PMC5239701 L66, Tier 1, read verbatim: L-AmB first-line for immunocompetent VL, Strong/high) plus the FDA-approved AmBisome label (L-AmB FDA-approved for VL, Tier 2) and the Sundar 2010 single-dose RCT (Tier 3, ~95% cure, corroborated verbatim in PMC3518293 L51). openFDA drugsfda confirms generic availability of liposomal amphotericin B by application number (4 ANDAs verified) and the US access gaps for miltefosine (0 ANDA, 1 NDA) and pentavalent antimonials (not FDA-approved). No conflicting source. R=1 by rule 5.",

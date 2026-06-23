@@ -29,7 +29,11 @@
   "tcrs": [
     {
       "disease_id": "iron-deficiency-anemia",
-      "stratum": { "line_of_therapy": "1L", "biomarker": "absolute iron deficiency", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "absolute iron deficiency",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -117,7 +121,10 @@
         "efficacy": {
           "endpoint": "Hemoglobin rise / correction of anemia (IV iron vs oral iron, SMD)",
           "value": 0.397,
-          "ci": [0.218, 0.576],
+          "ci": [
+            0.218,
+            0.576
+          ],
           "comparator": "oral iron (both correct anemia; IV is faster and modestly superior in mean Hb rise)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -130,7 +137,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["GI intolerance (constipation, nausea) with oral iron", "rare hypophosphatemia (ferric carboxymaltose)", "infusion/hypersensitivity reactions (IV iron)"],
+          "key_toxicities": [
+            "GI intolerance (constipation, nausea) with oral iron",
+            "rare hypophosphatemia (ferric carboxymaltose)",
+            "infusion/hypersensitivity reactions (IV iron)"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -150,7 +161,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Iron repletion (oral or IV) corrects iron-deficiency anemia, restoring hemoglobin (IV modestly faster, SMD 0.397 vs oral) — corrects the deficiency state."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -251,7 +266,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["GI intolerance (oral iron)", "infusion/hypersensitivity reactions (IV iron)"],
+          "key_toxicities": [
+            "GI intolerance (oral iron)",
+            "infusion/hypersensitivity reactions (IV iron)"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -271,7 +289,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic oral + generic IV iron achieve the same correction of anemia and hemoglobin restoration."
+        }
       },
       "emerging": [],
       "gap": {

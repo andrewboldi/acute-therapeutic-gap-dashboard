@@ -227,7 +227,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Generic 6-month RIPE short-course chemotherapy durably cures drug-susceptible pulmonary TB (treatment success ~95%)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -421,7 +425,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Identical generic RIPE regimen achieves the same ~95% durable cure (R=1)."
+        }
       },
       "emerging": [
         {
@@ -506,7 +514,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {
@@ -684,7 +695,10 @@
         "mechanism_class": "6-month all-oral BPaLM regimen: bedaquiline (diarylquinoline ATP-synthase inhibitor) + pretomanid (nitroimidazooxazine) + linezolid (oxazolidinone) + moxifloxacin (fluoroquinolone). WHO regimen of choice for MDR/RR-TB since 2022. Two of four components (bedaquiline, pretomanid) are on-patent with no US generic.",
         "efficacy": {
           "endpoint": "Treatment success (favorable outcome) in MDR/RR-TB / pre-XDR-TB",
-          "value": [0.89, 0.98],
+          "value": [
+            0.89,
+            0.98
+          ],
           "comparator": "Older 9-20 month injectable-based second-line regimens (historical programmatic success)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -736,7 +750,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "6-month all-oral BPaLM (bedaquiline/pretomanid/linezolid/moxifloxacin) cures MDR/RR-TB with treatment success ~89-98%."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -855,7 +873,10 @@
         "mechanism_class": "Generic-only second-line MDR-TB chemotherapy: a longer (9-20 month) all-oral regimen built around generic later-generation fluoroquinolone (levofloxacin or moxifloxacin) + linezolid + companion generics (e.g., clofazimine, cycloserine, ethionamide). Excludes the on-patent core agents bedaquiline and pretomanid, so it cannot reproduce the 6-month BPaLM regimen; it reverts to the pre-2022 longer-regimen efficacy/toxicity profile.",
         "efficacy": {
           "endpoint": "Treatment success (favorable outcome) in MDR/RR-TB with generic-only longer regimen (no bedaquiline/pretomanid)",
-          "value": [0.5, 0.7],
+          "value": [
+            0.5,
+            0.7
+          ],
           "comparator": "Older 9-20 month injectable-based / fluoroquinolone-based second-line regimens",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -892,15 +913,25 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic-only longer regimen (excluding bedaquiline/pretomanid) achieves treatment success of only ~50-70%, substantially inferior to the BPaLM cure."
+        }
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "Treatment success (favorable outcome) in MDR/RR-TB: 6-month BPaLM (frontier) vs generic-only longer second-line regimen",
-        "efficacy_retention": [0.55, 0.75],
+        "efficacy_retention": [
+          0.55,
+          0.75
+        ],
         "evidence_quality": "indirect_cross_trial",
         "gap_class": "SUBSTANTIAL",
-        "uncertainty": [0.5, 0.8]
+        "uncertainty": [
+          0.5,
+          0.8
+        ]
       },
       "guideline_anchor": [
         {

@@ -35,12 +35,30 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "11413277", "expiry": "2038-04-16" },
-                { "patent_no": "12186308", "expiry": "2038-04-16" },
-                { "patent_no": "10342787", "expiry": "2038-04-16" },
-                { "patent_no": "10576070", "expiry": "2038-04-16" },
-                { "patent_no": "11207306", "expiry": "2038-04-16" },
-                { "patent_no": "11806338", "expiry": "2038-04-16" }
+                {
+                  "patent_no": "11413277",
+                  "expiry": "2038-04-16"
+                },
+                {
+                  "patent_no": "12186308",
+                  "expiry": "2038-04-16"
+                },
+                {
+                  "patent_no": "10342787",
+                  "expiry": "2038-04-16"
+                },
+                {
+                  "patent_no": "10576070",
+                  "expiry": "2038-04-16"
+                },
+                {
+                  "patent_no": "11207306",
+                  "expiry": "2038-04-16"
+                },
+                {
+                  "patent_no": "11806338",
+                  "expiry": "2038-04-16"
+                }
               ],
               "cliff_date": "2038-04-16",
               "sources": [
@@ -79,8 +97,14 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "9364564", "expiry": "2027-12-26" },
-                { "patent_no": "7612102", "expiry": "2027-12-26" }
+                {
+                  "patent_no": "9364564",
+                  "expiry": "2027-12-26"
+                },
+                {
+                  "patent_no": "7612102",
+                  "expiry": "2027-12-26"
+                }
               ],
               "cliff_date": "2027-12-26",
               "sources": [
@@ -192,7 +216,10 @@
         "efficacy": {
           "endpoint": "poor outcome (severe disability or death; mRS 4-6 / GOS 1-3) vs control",
           "value": 0.31,
-          "ci": [0.22, 0.40],
+          "ci": [
+            0.22,
+            0.4
+          ],
           "comparator": "placebo / control (no nimodipine)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -278,7 +305,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Oral nimodipine (the only outcome-improving drug in aSAH) plus aneurysm securing reduces poor outcome (death/severe disability) with RR 0.31, altering the disease course."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -398,7 +429,10 @@
         "efficacy": {
           "endpoint": "poor outcome (severe disability or death; mRS 4-6 / GOS 1-3) vs control",
           "value": 0.31,
-          "ci": [0.22, 0.40],
+          "ci": [
+            0.22,
+            0.4
+          ],
           "comparator": "placebo / control (no nimodipine)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -454,7 +488,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic nimodipine + securing is identical to frontier and delivers the same poor-outcome reduction (RR 0.31, R=1)."
+        }
       },
       "emerging": [
         {
@@ -513,7 +551,10 @@
             }
           },
           "safety": {
-            "key_toxicities": ["intraventricular catheter-related infection/hemorrhage (IVT route)", "uncertain functional benefit beyond standard oral nimodipine"]
+            "key_toxicities": [
+              "intraventricular catheter-related infection/hemorrhage (IVT route)",
+              "uncertain functional benefit beyond standard oral nimodipine"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -530,10 +571,13 @@
       ],
       "gap": {
         "endpoint_compared": "poor outcome (mRS 4-6 / GOS 1-3) vs control — frontier_soc and generic_best are the IDENTICAL regimen (oral nimodipine 60 mg q4h + generic IV BP control + coiling/clipping). Nimodipine, the only outcome-improving aSAH drug, is itself generic; no on-patent agent is superior.",
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1.0, 1.0]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

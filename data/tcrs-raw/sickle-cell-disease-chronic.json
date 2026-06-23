@@ -29,7 +29,11 @@
   "tcrs": [
     {
       "disease_id": "sickle-cell-disease-chronic",
-      "stratum": { "line_of_therapy": "1L", "biomarker": "HbSS / chronic disease-modifying therapy", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "HbSS / chronic disease-modifying therapy",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -77,7 +81,10 @@
         "efficacy": {
           "endpoint": "Survival (Cox HR, hydroxyurea use vs no hydroxyurea in adults with HbSS)",
           "value": 0.58,
-          "ci": [0.34, 0.97],
+          "ci": [
+            0.34,
+            0.97
+          ],
           "comparator": "no hydroxyurea (improved survival HR 0.58; HR 0.36 [0.17-0.73] at the recommended 15-35 mg/kg/day dose)",
           "trial_ref": {
             "source_type": "observational",
@@ -90,7 +97,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["myelosuppression (dose-limiting)", "cytopenias", "teratogenicity", "GI effects", "skin/nail hyperpigmentation"],
+          "key_toxicities": [
+            "myelosuppression (dose-limiting)",
+            "cytopenias",
+            "teratogenicity",
+            "GI effects",
+            "skin/nail hyperpigmentation"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -119,7 +132,11 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic hydroxyurea (HbF induction) improves survival in HbSS adults (Cox HR 0.58; HR 0.36 at 15-35 mg/kg/day), substantially altering disease course without cure."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -180,7 +197,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["myelosuppression", "cytopenias", "teratogenicity", "transfusional iron overload (with chronic transfusion)"],
+          "key_toxicities": [
+            "myelosuppression",
+            "cytopenias",
+            "teratogenicity",
+            "transfusional iron overload (with chronic transfusion)"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -200,7 +222,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Same generic hydroxyurea disease-modifying anchor (survival benefit, R=1 by identity to the SoC frontier)."
+        }
       },
       "emerging": [
         {
@@ -262,7 +288,11 @@
             }
           },
           "safety": {
-            "key_toxicities": ["voxelotor: VOC/mortality safety signal (withdrawn)", "crizanlizumab: infusion reactions", "L-glutamine: GI effects"],
+            "key_toxicities": [
+              "voxelotor: VOC/mortality safety signal (withdrawn)",
+              "crizanlizumab: infusion reactions",
+              "L-glutamine: GI effects"
+            ],
             "discontinuation_rate": null
           },
           "status": "investigational",
@@ -313,7 +343,11 @@
     },
     {
       "disease_id": "sickle-cell-disease-chronic",
-      "stratum": { "line_of_therapy": "curative", "biomarker": "severe SCD eligible for curative therapy", "population": "adolescent/adult" },
+      "stratum": {
+        "line_of_therapy": "curative",
+        "biomarker": "severe SCD eligible for curative therapy",
+        "population": "adolescent/adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -373,7 +407,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["myeloablative busulfan conditioning toxicity (infertility, infection, cytopenias)", "no redosing possible", "long-term/off-target risks (surveillance ongoing)"],
+          "key_toxicities": [
+            "myeloablative busulfan conditioning toxicity (infertility, infection, cytopenias)",
+            "no redosing possible",
+            "long-term/off-target risks (surveillance ongoing)"
+          ],
           "discontinuation_rate": null
         },
         "status": "approved",
@@ -393,7 +431,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "One-time gene therapy (exa-cel) renders 97% of patients free of severe VOCs for >=12 months (VF12) and 100% free of VOC-related hospitalization, a large durable curative-intent transformation."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -454,7 +496,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["myelosuppression", "cytopenias", "teratogenicity", "transfusional iron overload (with chronic transfusion)"],
+          "key_toxicities": [
+            "myelosuppression",
+            "cytopenias",
+            "teratogenicity",
+            "transfusional iron overload (with chronic transfusion)"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -474,7 +521,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Best generic option (hydroxyurea) reduces VOC frequency and improves survival (HR 0.58) but is non-curative versus the gene-therapy frontier (relative value ~0.35)."
+        }
       },
       "emerging": [],
       "gap": {

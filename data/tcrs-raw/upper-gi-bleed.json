@@ -22,7 +22,11 @@
   "tcrs": [
     {
       "disease_id": "upper-gi-bleed",
-      "stratum": { "line_of_therapy": "1L", "biomarker": "non-variceal (peptic ulcer)", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "non-variceal (peptic ulcer)",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -76,7 +80,10 @@
         "efficacy": {
           "endpoint": "30-day recurrent peptic-ulcer bleeding after endoscopic hemostasis (PPI vs comparator PPI route)",
           "value": 0.96,
-          "ci": [0.65, 1.44],
+          "ci": [
+            0.65,
+            1.44
+          ],
           "comparator": "intravenous PPI (route comparison; high-dose PPI is the common standard after endoscopy)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -95,7 +102,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["hypomagnesemia with prolonged use", "Clostridioides difficile infection risk", "pneumonia risk (acid suppression)", "infusion-site reactions"],
+          "key_toxicities": [
+            "hypomagnesemia with prolonged use",
+            "Clostridioides difficile infection risk",
+            "pneumonia risk (acid suppression)",
+            "infusion-site reactions"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -123,7 +135,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "IV proton-pump inhibitor plus endoscopic hemostasis controls non-variceal peptic-ulcer hemorrhage and reduces recurrent bleeding, an outcome-altering treatment of acute GI bleeding."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -177,7 +193,7 @@
         "mechanism_class": "IV proton-pump inhibitor (generic pantoprazole) PLUS endoscopic hemostasis — identical to frontier_soc; the controlling regimen is already entirely generic",
         "efficacy": {
           "endpoint": "30-day recurrent peptic-ulcer bleeding after endoscopic hemostasis",
-          "value": 1.0,
+          "value": 1,
           "comparator": "frontier IV PPI + endoscopy (same molecules)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -196,7 +212,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["hypomagnesemia with prolonged use", "C. difficile infection risk", "pneumonia risk"],
+          "key_toxicities": [
+            "hypomagnesemia with prolonged use",
+            "C. difficile infection risk",
+            "pneumonia risk"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -224,7 +244,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic IV pantoprazole + endoscopic hemostasis is the identical regimen controlling the bleed (R=1)."
+        }
       },
       "emerging": [
         {
@@ -272,7 +296,10 @@
           "mechanism_class": "potassium-competitive acid blocker (P-CAB) — faster, more sustained acid suppression than PPIs; investigational for peptic-ulcer-bleed rebleeding prophylaxis",
           "efficacy": {
             "endpoint": "rebleeding of high-risk peptic ulcers (pilot RCT, biomarker/surrogate)",
-            "value": [0, 0],
+            "value": [
+              0,
+              0
+            ],
             "comparator": "intravenous PPI",
             "trial_ref": {
               "source_type": "preprint",
@@ -284,7 +311,14 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": { "key_toxicities": ["hypergastrinemia", "headache", "limited long-term acute-bleed safety data"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "hypergastrinemia",
+              "headache",
+              "limited long-term acute-bleed safety data"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "investigational",
           "evidence": [
             {
@@ -300,7 +334,7 @@
         }
       ],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "endpoint": "30-day recurrent peptic-ulcer bleeding after endoscopic hemostasis",
         "evidence_quality": "head_to_head",
@@ -330,7 +364,11 @@
     },
     {
       "disease_id": "upper-gi-bleed",
-      "stratum": { "line_of_therapy": "1L", "biomarker": "variceal", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "variceal",
+        "population": "adult"
+      },
       "frontier_soc": {
         "drugs": [
           {
@@ -448,7 +486,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["terlipressin: ischemic events / dysrhythmias, hyponatremia, respiratory failure (ID/respiratory boxed concerns)", "ceftriaxone: hypersensitivity, biliary sludge", "band ligation: post-ligation ulcer bleeding"],
+          "key_toxicities": [
+            "terlipressin: ischemic events / dysrhythmias, hyponatremia, respiratory failure (ID/respiratory boxed concerns)",
+            "ceftriaxone: hypersensitivity, biliary sludge",
+            "band ligation: post-ligation ulcer bleeding"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -485,7 +527,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Terlipressin (splanchnic vasoconstrictor) + prophylactic ceftriaxone + band ligation controls acute variceal bleeding and improves 6-week mortality (~89% control)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -586,7 +632,10 @@
         "efficacy": {
           "endpoint": "control of acute variceal bleeding after endoscopy / all-cause mortality vs terlipressin (vasoactive adjuvant to band ligation)",
           "value": 0.96,
-          "ci": [0.81, 1.14],
+          "ci": [
+            0.81,
+            1.14
+          ],
           "comparator": "terlipressin (frontier on-patent vasoactive agent) as adjuvant to band ligation",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -605,7 +654,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["octreotide: hyperglycemia/hypoglycemia, bradycardia, generally fewer ischemic events than terlipressin", "ceftriaxone: hypersensitivity, biliary sludge", "band ligation: post-ligation ulcer bleeding"],
+          "key_toxicities": [
+            "octreotide: hyperglycemia/hypoglycemia, bradycardia, generally fewer ischemic events than terlipressin",
+            "ceftriaxone: hypersensitivity, biliary sludge",
+            "band ligation: post-ligation ulcer bleeding"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -648,7 +701,11 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "disease_modifying",
+          "note": "Generic octreotide + ceftriaxone + band ligation controls variceal bleeding with outcomes equivalent to terlipressin (value ~0.96)."
+        }
       },
       "emerging": [],
       "gap": {

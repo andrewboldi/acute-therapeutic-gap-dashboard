@@ -78,7 +78,7 @@
         "mechanism_class": "Artemisinin-based combination therapy (ACT): artemether (artemisinin derivative, rapid parasite killing) + lumefantrine (longer-acting partner, prevents recrudescence), 6-dose oral 3-day regimen. WHO-recommended first-line for uncomplicated P. falciparum malaria worldwide; superior cure rates vs older monotherapies in chloroquine-resistant regions. The frontier IS a generic-class ACT.",
         "efficacy": {
           "endpoint": "parasitological/clinical cure (PCR-corrected adequate clinical and parasitological response) for uncomplicated falciparum malaria",
-          "value": 95.0,
+          "value": 95,
           "comparator": "chloroquine-resistant-region historical cure rates / individual components",
           "trial_ref": {
             "source_type": "fda_label",
@@ -123,7 +123,11 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Artemether-lumefantrine ACT achieves parasitological/clinical cure of uncomplicated falciparum malaria (~95% PCR-corrected ACPR)."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -169,7 +173,7 @@
         "mechanism_class": "Generic artemisinin-based combination therapy (artemether-lumefantrine), 6-dose oral 3-day regimen - identical molecules to the frontier ACT, supplied as WHO-prequalified generics. Same artemisinin-derivative + partner-drug mechanism; >95% PCR-corrected cure for uncomplicated falciparum malaria.",
         "efficacy": {
           "endpoint": "parasitological/clinical cure (PCR-corrected ACPR) for uncomplicated falciparum malaria",
-          "value": 95.0,
+          "value": 95,
           "comparator": "same ACT (generic = branded artemether-lumefantrine)",
           "trial_ref": {
             "source_type": "observational",
@@ -204,11 +208,15 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Generic WHO-prequalified artemether-lumefantrine is the identical ACT; same ~95% cure."
+        }
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "common_comparator": "branded vs generic artemether-lumefantrine ACT, PCR-corrected cure (same molecules)",
         "primary_endpoint": "PCR-corrected adequate clinical and parasitological response (cure)",
@@ -288,7 +296,10 @@
         "efficacy": {
           "endpoint": "in-hospital mortality (severe falciparum malaria)",
           "value": 8.5,
-          "ci": [7.5, 9.6],
+          "ci": [
+            7.5,
+            9.6
+          ],
           "comparator": "intravenous quinine",
           "trial_ref": {
             "source_type": "rct",
@@ -333,7 +344,11 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "IV artesunate treats severe falciparum malaria with markedly lower mortality than quinine (in-hospital mortality 8.5%) — parasiticidal, curative-intent."
+        }
       },
       "generic_best": {
         "drugs": [
@@ -380,7 +395,10 @@
         "efficacy": {
           "endpoint": "in-hospital mortality (severe falciparum malaria)",
           "value": 8.5,
-          "ci": [7.5, 9.6],
+          "ci": [
+            7.5,
+            9.6
+          ],
           "comparator": "intravenous quinine",
           "trial_ref": {
             "source_type": "rct",
@@ -415,11 +433,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "absolute_efficacy": {
+          "tier": "curative",
+          "note": "Generic WHO-prequalified IV artesunate is the identical molecule used in AQUAMAT/SEAQUAMAT; same mortality benefit (8.5%) — curative."
+        }
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "common_comparator": "IV quinine (shared comparator in AQUAMAT/SEAQUAMAT)",
         "primary_endpoint": "in-hospital mortality (severe falciparum malaria)",
