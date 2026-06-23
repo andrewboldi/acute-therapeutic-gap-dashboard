@@ -1,5 +1,5 @@
 {
-  "generated": "2026-06-23T03:34:06.819Z",
+  "generated": "2026-06-23T04:38:12.073Z",
   "drug_facts_retrieved": "2026-06-23",
   "ontology": [
     {
@@ -14225,7 +14225,7 @@
               "retrieved": "2026-06-22"
             },
             "generic_status": {
-              "generic_available": null,
+              "generic_available": true,
               "n_anda_marketed": null,
               "biosimilars_marketed": 0,
               "in_shortage": false,
@@ -14236,6 +14236,14 @@
                   "citation": "HONEST NUANCE: drug-facts.json lists insulin human as biologic with biosimilarsMarketed UNVERIFIABLE -> per the brief's biologic rule generic_available is set null. Verified directly via FDA Purple Book / openFDA: the FDA-approved INTERCHANGEABLE insulin biosimilars (Semglee, Rezvoglar) are for insulin GLARGINE (long-acting), NOT for the short-acting REGULAR insulin used as the IV DKA infusion; as of 2026-06-22 there is no licensed biosimilar/interchangeable to regular human insulin (biosimilars_marketed=0). HOWEVER regular insulin is decades-old, off-patent, multi-sourced (Lilly Humulin R, Novo Novolin R, Baxter Myxredlin) and low-cost (e.g. OTC Walmart/ReliOn Novolin R ~USD 25/vial), so the molecule is widely available and cheap even though formal biosimilar interchangeability does not apply. openFDA lists no active shortage for insulin human (in_shortage=false). Access caveat: U.S. insulin list prices roughly tripled 2002-2013 and insulin rationing is itself a leading precipitant of DKA (Benoit 2020, PMC7171947 L48) -> the cost barrier is to OUTPATIENT chronic insulin, not to the inexpensive inpatient IV regular insulin used to treat the acute crisis.",
                   "url": "https://purplebooksearch.fda.gov/",
                   "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                },
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Drugs@FDA: 3 independent marketed manufacturers — multi-source off-patent biologic",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22insulin%20human%22&limit=100",
+                  "retrieved": "2026-06-23",
                   "corpus_tag": "openfda"
                 }
               ],
@@ -14453,7 +14461,7 @@
               "retrieved": "2026-06-22"
             },
             "generic_status": {
-              "generic_available": null,
+              "generic_available": true,
               "n_anda_marketed": null,
               "biosimilars_marketed": 0,
               "in_shortage": false,
@@ -14464,6 +14472,14 @@
                   "citation": "generic_available=null per the brief's biologic rule (drug-facts.json biosimilarsMarketed UNVERIFIABLE). Verified: FDA interchangeable insulins (Semglee, Rezvoglar) are GLARGINE only; no biosimilar/interchangeable to short-acting REGULAR insulin exists as of 2026-06-22 (biosimilars_marketed=0). But regular insulin is decades-old, off-patent, multi-sourced and low-cost (e.g. OTC Novolin R ~USD 25/vial), i.e. the long-available molecule that defines this generic/frontier regimen -- there is NO superior on-patent IV insulin. The honest insulin cost barrier is to outpatient chronic insulin (a DKA precipitant via rationing), not to the inexpensive inpatient IV regular insulin that resolves the acute crisis.",
                   "url": "https://purplebooksearch.fda.gov/",
                   "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                },
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Drugs@FDA: 3 independent marketed manufacturers — multi-source off-patent biologic",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22insulin%20human%22&limit=100",
+                  "retrieved": "2026-06-23",
                   "corpus_tag": "openfda"
                 }
               ],
@@ -14618,7 +14634,7 @@
       ],
       "confidence": 1,
       "last_verified": "2026-06-22",
-      "state": "unverifiable"
+      "state": "verified"
     },
     {
       "disease_id": "digoxin-toxicity",
@@ -16872,7 +16888,7 @@
               "retrieved": "2026-06-22"
             },
             "generic_status": {
-              "generic_available": null,
+              "generic_available": true,
               "n_anda_marketed": null,
               "biosimilars_marketed": null,
               "in_shortage": false,
@@ -16883,6 +16899,14 @@
                   "citation": "Biosimilar/interchangeable count for regular human insulin is UNVERIFIABLE in data/drug-facts.json and could not be confirmed via openFDA (returns reference BLAs only); per brief, generic_available set null. Note: regular human insulin is universally stocked and inexpensive and is NOT the constraint on assembling the generic regimen (the calcium + albuterol + dialysis backbone is confirmed generic).",
                   "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=100",
                   "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                },
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Drugs@FDA: 3 independent marketed manufacturers — multi-source off-patent biologic",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22insulin%20human%22&limit=100",
+                  "retrieved": "2026-06-23",
                   "corpus_tag": "openfda"
                 }
               ],
@@ -17067,7 +17091,7 @@
               "retrieved": "2026-06-22"
             },
             "generic_status": {
-              "generic_available": null,
+              "generic_available": true,
               "n_anda_marketed": null,
               "biosimilars_marketed": null,
               "in_shortage": false,
@@ -17078,6 +17102,14 @@
                   "citation": "Biosimilar/interchangeable count for regular human insulin UNVERIFIABLE per data/drug-facts.json and not confirmable via openFDA; generic_available set null per brief. Clinically off-patent and ubiquitously available; does not gate the generic regimen.",
                   "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=100",
                   "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                },
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Drugs@FDA: 3 independent marketed manufacturers — multi-source off-patent biologic",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22insulin%20human%22&limit=100",
+                  "retrieved": "2026-06-23",
                   "corpus_tag": "openfda"
                 }
               ],
@@ -17323,7 +17355,7 @@
       ],
       "confidence": 1,
       "last_verified": "2026-06-22",
-      "state": "unverifiable"
+      "state": "verified"
     },
     {
       "disease_id": "hyperosmolar-hyperglycemic-state",
@@ -17394,7 +17426,7 @@
               "retrieved": "2026-06-22"
             },
             "generic_status": {
-              "generic_available": null,
+              "generic_available": true,
               "n_anda_marketed": null,
               "biosimilars_marketed": 0,
               "in_shortage": false,
@@ -17405,6 +17437,14 @@
                   "citation": "HONEST NUANCE (biologic rule): data/drug-facts.json lists insulin human as a biologic with biosimilarsMarketed UNVERIFIABLE, so per the brief generic_available is set null (cell becomes UNVERIFIABLE, which is correct). Verified directly via FDA Purple Book / openFDA: the FDA-approved INTERCHANGEABLE insulin biosimilars (Semglee, Rezvoglar) are for insulin GLARGINE (long-acting), NOT for the short-acting REGULAR insulin used as the IV HHS/DKA infusion; as of 2026-06-22 there is no licensed biosimilar/interchangeable to regular human insulin (biosimilars_marketed=0). HOWEVER regular insulin is decades-old, off-patent, UBIQUITOUS and MULTI-SOURCE (Lilly Humulin R, Novo Novolin R, Baxter Myxredlin ready-to-use) and low-cost (e.g. OTC Walmart/ReliOn Novolin R ~USD 25/vial), so the molecule is widely available and cheap even though formal biosimilar interchangeability does not apply. openFDA lists no active shortage for insulin human (in_shortage=false). The fluids+potassium backbone of this regimen is fully generic; insulin is the only non-strictly-generic component and there is NO superior on-patent IV insulin.",
                   "url": "https://purplebooksearch.fda.gov/",
                   "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                },
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Drugs@FDA: 3 independent marketed manufacturers — multi-source off-patent biologic",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22insulin%20human%22&limit=100",
+                  "retrieved": "2026-06-23",
                   "corpus_tag": "openfda"
                 }
               ],
@@ -17580,7 +17620,7 @@
               "retrieved": "2026-06-22"
             },
             "generic_status": {
-              "generic_available": null,
+              "generic_available": true,
               "n_anda_marketed": null,
               "biosimilars_marketed": 0,
               "in_shortage": false,
@@ -17591,6 +17631,14 @@
                   "citation": "generic_available=null per the brief's biologic rule (drug-facts.json biosimilarsMarketed UNVERIFIABLE). Verified: FDA interchangeable insulins (Semglee, Rezvoglar) are GLARGINE only; no biosimilar/interchangeable to short-acting REGULAR insulin exists as of 2026-06-22 (biosimilars_marketed=0). But regular insulin is decades-old, off-patent, ubiquitous/multi-sourced and low-cost (e.g. OTC Novolin R ~USD 25/vial), i.e. the long-available molecule that defines this generic/frontier regimen -- there is NO superior on-patent IV insulin for HHS. The fluids+potassium backbone is fully generic.",
                   "url": "https://purplebooksearch.fda.gov/",
                   "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                },
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Drugs@FDA: 3 independent marketed manufacturers — multi-source off-patent biologic",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22insulin%20human%22&limit=100",
+                  "retrieved": "2026-06-23",
                   "corpus_tag": "openfda"
                 }
               ],
@@ -17745,7 +17793,7 @@
       ],
       "confidence": 1,
       "last_verified": "2026-06-22",
-      "state": "unverifiable"
+      "state": "verified"
     },
     {
       "disease_id": "hypertensive-emergency",
@@ -34000,10 +34048,10 @@
     "built_nodes": 61,
     "total_tcrs": 67,
     "byState": {
-      "verified": 62,
+      "verified": 65,
       "review": 0,
       "provisional": 2,
-      "unverifiable": 3
+      "unverifiable": 0
     },
     "unbuilt": []
   },

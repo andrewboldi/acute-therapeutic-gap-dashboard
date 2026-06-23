@@ -1,4 +1,28 @@
-import type { Dashboard, DiseaseNode, GapClass, Stratum, TCR } from "@acute/shared";
+import type { CellState, Coverage, Dashboard, DiseaseNode, GapClass, Stratum, TCR } from "@acute/shared";
+
+/** Hide lifestyle-modifiable conditions unless `show` (recomputes coverage). */
+export function filterLifestyle(d: Dashboard, show: boolean): Dashboard {
+  if (show) return d;
+  const lifestyleIds = new Set(d.ontology.filter((n) => n.lifestyle_modifiable).map((n) => n.id));
+  if (lifestyleIds.size === 0) return d;
+  const ontology = d.ontology.filter((n) => !lifestyleIds.has(n.id));
+  const tcrs = d.tcrs.filter((t) => !lifestyleIds.has(t.disease_id));
+  const builtIds = new Set(tcrs.map((t) => t.disease_id));
+  const byState: Record<CellState, number> = { verified: 0, review: 0, provisional: 0, unverifiable: 0 };
+  for (const t of tcrs) byState[t.state] += 1;
+  const coverage: Coverage = {
+    total_nodes: ontology.length,
+    built_nodes: builtIds.size,
+    total_tcrs: tcrs.length,
+    byState,
+    unbuilt: ontology.filter((n) => !builtIds.has(n.id)).map((n) => ({ id: n.id, name: n.name })),
+  };
+  return { ...d, ontology, tcrs, coverage };
+}
+
+export function lifestyleCount(d: Dashboard): number {
+  return new Set(d.ontology.filter((n) => n.lifestyle_modifiable).map((n) => n.id)).size;
+}
 
 export interface GridRow {
   key: string;

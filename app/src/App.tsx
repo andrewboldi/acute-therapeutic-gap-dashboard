@@ -1,9 +1,9 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import clsx from "clsx";
 import type { TCR } from "@acute/shared";
 import { CoverageBanner } from "./components/CoverageBanner";
 import { dashboard } from "./lib/data";
-import { nodesById } from "./lib/selectors";
+import { filterLifestyle, lifestyleCount, nodesById } from "./lib/selectors";
 import { DeepDive } from "./views/DeepDive";
 import { FormularySimulator } from "./views/FormularySimulator";
 import { GapLandscape } from "./views/GapLandscape";
@@ -20,8 +20,11 @@ const TABS: { id: View; label: string }[] = [
 export function App() {
   const [view, setView] = useState<View>("grid");
   const [selected, setSelected] = useState<TCR | null>(null);
-  const byId = nodesById(dashboard);
-  const empty = dashboard.tcrs.length === 0;
+  const [showLifestyle, setShowLifestyle] = useState(false);
+  const lifestyleN = lifestyleCount(dashboard);
+  const dash = useMemo(() => filterLifestyle(dashboard, showLifestyle), [showLifestyle]);
+  const byId = nodesById(dash);
+  const empty = dash.tcrs.length === 0;
 
   return (
     <div className="min-h-full flex flex-col">
@@ -54,8 +57,29 @@ export function App() {
             ))}
           </nav>
         </div>
-        <div className="mt-2">
-          <CoverageBanner coverage={dashboard.coverage} />
+        <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
+          <CoverageBanner coverage={dash.coverage} />
+          {lifestyleN > 0 && (
+            <button
+              type="button"
+              role="switch"
+              aria-checked={showLifestyle}
+              onClick={() => setShowLifestyle((v) => !v)}
+              className="flex items-center gap-2 text-xs text-muted hover:text-text"
+              title="Conditions whose real frontier is lifestyle/behavior (e.g. early T2DM → diet/fasting), not a drug"
+            >
+              <span
+                className="w-8 h-4 rounded-full relative transition-colors flex-shrink-0"
+                style={{ background: showLifestyle ? "var(--gap-mid)" : "var(--line)" }}
+              >
+                <span
+                  className="absolute top-0.5 w-3 h-3 rounded-full bg-ink transition-all"
+                  style={{ left: showLifestyle ? 18 : 2 }}
+                />
+              </span>
+              {showLifestyle ? "Showing" : "Hiding"} {lifestyleN} lifestyle-managed
+            </button>
+          )}
         </div>
       </header>
 
@@ -63,11 +87,11 @@ export function App() {
         {empty ? (
           <EmptyState />
         ) : view === "grid" ? (
-          <MasterGrid dashboard={dashboard} onSelect={setSelected} />
+          <MasterGrid dashboard={dash} onSelect={setSelected} />
         ) : view === "landscape" ? (
-          <GapLandscape dashboard={dashboard} onSelect={setSelected} />
+          <GapLandscape dashboard={dash} onSelect={setSelected} />
         ) : (
-          <FormularySimulator dashboard={dashboard} />
+          <FormularySimulator dashboard={dash} />
         )}
       </main>
 

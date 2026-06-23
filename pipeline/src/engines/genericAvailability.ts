@@ -15,6 +15,8 @@ export interface DrugFacts {
   // biologic path
   exclusivityExpiry?: string | Unverifiable;
   biosimilarsMarketed?: number | Unverifiable;
+  /** ≥2 independent marketed manufacturers of an off-patent biologic (multi-source). */
+  multiSource?: boolean | Unverifiable;
   // shared
   shortage?: boolean | Unverifiable;
   evidence?: EvidenceRef[];
@@ -65,6 +67,21 @@ export function G(d: DrugFacts, opts: GOpts): GResult {
   const evidence = d.evidence ?? [];
   const shortage = val(d.shortage);
   const notShortage = shortage === null ? null : !shortage;
+
+  // Multi-source exception: an off-patent biologic with ≥2 independent marketed
+  // manufacturers (e.g. regular insulin: Lilly/Baxter/MannKind) is generically
+  // available regardless of the biosimilar toggle — competition without a formal
+  // 351(k) biosimilar. Availability then turns only on shortage.
+  if (isBio(d.modality) && val(d.multiSource) === true) {
+    const available = notShortage === null ? null : notShortage;
+    return {
+      available,
+      terms: { tCliffPassed: true, hasMarketed: true, notShortage },
+      status: buildStatus(d, available, nowISO, evidence),
+      evidence,
+      cell_state: notShortage === null ? "unverifiable" : "verified",
+    };
+  }
 
   // Strict policy: a biologic whose only competition is biosimilars is NOT a
   // generic — fails G definitively (we know its modality), so this is verified.

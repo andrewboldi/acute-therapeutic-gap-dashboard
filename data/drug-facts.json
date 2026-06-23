@@ -414,7 +414,10 @@
         "patent": "purple_book"
       },
       "exclusivityExpiry": "UNVERIFIABLE",
-      "biosimilarsMarketed": "UNVERIFIABLE"
+      "biosimilarsMarketed": "UNVERIFIABLE",
+      "multi_source": false,
+      "multi_source_count": 1,
+      "multi_source_source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22alteplase%22&limit=100"
     },
     "tenecteplase": {
       "inn": "tenecteplase",
@@ -429,7 +432,10 @@
         "patent": "purple_book"
       },
       "exclusivityExpiry": "UNVERIFIABLE",
-      "biosimilarsMarketed": "UNVERIFIABLE"
+      "biosimilarsMarketed": "UNVERIFIABLE",
+      "multi_source": false,
+      "multi_source_count": 1,
+      "multi_source_source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22tenecteplase%22&limit=100"
     },
     "ticagrelor": {
       "inn": "ticagrelor",
@@ -1545,7 +1551,10 @@
         "patent": "purple_book"
       },
       "exclusivityExpiry": "UNVERIFIABLE",
-      "biosimilarsMarketed": "UNVERIFIABLE"
+      "biosimilarsMarketed": "UNVERIFIABLE",
+      "multi_source": false,
+      "multi_source_count": 6,
+      "multi_source_source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22filgrastim%22&limit=100"
     },
     "pegfilgrastim": {
       "inn": "pegfilgrastim",
@@ -1560,7 +1569,10 @@
         "patent": "purple_book"
       },
       "exclusivityExpiry": "UNVERIFIABLE",
-      "biosimilarsMarketed": "UNVERIFIABLE"
+      "biosimilarsMarketed": "UNVERIFIABLE",
+      "multi_source": false,
+      "multi_source_count": 7,
+      "multi_source_source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22pegfilgrastim%22&limit=100"
     },
     "andexanet alfa": {
       "inn": "andexanet alfa",
@@ -1575,7 +1587,10 @@
         "patent": "purple_book"
       },
       "exclusivityExpiry": "UNVERIFIABLE",
-      "biosimilarsMarketed": "UNVERIFIABLE"
+      "biosimilarsMarketed": "UNVERIFIABLE",
+      "multi_source": false,
+      "multi_source_count": 0,
+      "multi_source_source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22andexanet%20alfa%22&limit=100"
     },
     "idarucizumab": {
       "inn": "idarucizumab",
@@ -1590,7 +1605,10 @@
         "patent": "purple_book"
       },
       "exclusivityExpiry": "UNVERIFIABLE",
-      "biosimilarsMarketed": "UNVERIFIABLE"
+      "biosimilarsMarketed": "UNVERIFIABLE",
+      "multi_source": false,
+      "multi_source_count": 1,
+      "multi_source_source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22idarucizumab%22&limit=100"
     },
     "rasburicase": {
       "inn": "rasburicase",
@@ -1605,7 +1623,10 @@
         "patent": "purple_book"
       },
       "exclusivityExpiry": "UNVERIFIABLE",
-      "biosimilarsMarketed": "UNVERIFIABLE"
+      "biosimilarsMarketed": "UNVERIFIABLE",
+      "multi_source": false,
+      "multi_source_count": 1,
+      "multi_source_source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22rasburicase%22&limit=100"
     },
     "allopurinol": {
       "inn": "allopurinol",
@@ -3170,14 +3191,17 @@
       "tCliff": "UNVERIFIABLE",
       "nGen": "UNVERIFIABLE",
       "shortage": false,
-      "generic_available_strict": false,
-      "generic_available_biosim": null,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
       "source": {
         "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
         "patent": "purple_book"
       },
       "exclusivityExpiry": "UNVERIFIABLE",
-      "biosimilarsMarketed": "UNVERIFIABLE"
+      "biosimilarsMarketed": "UNVERIFIABLE",
+      "multi_source": true,
+      "multi_source_count": 3,
+      "multi_source_source": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22insulin%20human%22&limit=100"
     },
     "potassium chloride": {
       "inn": "potassium chloride",

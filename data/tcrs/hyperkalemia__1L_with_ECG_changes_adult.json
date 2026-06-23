@@ -77,7 +77,7 @@
           "retrieved": "2026-06-22"
         },
         "generic_status": {
-          "generic_available": null,
+          "generic_available": true,
           "n_anda_marketed": null,
           "biosimilars_marketed": null,
           "in_shortage": false,
@@ -88,6 +88,14 @@
               "citation": "Biosimilar/interchangeable count for regular human insulin is UNVERIFIABLE in data/drug-facts.json and could not be confirmed via openFDA (returns reference BLAs only); per brief, generic_available set null. Note: regular human insulin is universally stocked and inexpensive and is NOT the constraint on assembling the generic regimen (the calcium + albuterol + dialysis backbone is confirmed generic).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: 3 independent marketed manufacturers — multi-source off-patent biologic",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22insulin%20human%22&limit=100",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -272,7 +280,7 @@
           "retrieved": "2026-06-22"
         },
         "generic_status": {
-          "generic_available": null,
+          "generic_available": true,
           "n_anda_marketed": null,
           "biosimilars_marketed": null,
           "in_shortage": false,
@@ -283,6 +291,14 @@
               "citation": "Biosimilar/interchangeable count for regular human insulin UNVERIFIABLE per data/drug-facts.json and not confirmable via openFDA; generic_available set null per brief. Clinically off-patent and ubiquitously available; does not gate the generic regimen.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: 3 independent marketed manufacturers — multi-source off-patent biologic",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name%3A%22insulin%20human%22&limit=100",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -528,5 +544,5 @@
   ],
   "confidence": 1,
   "last_verified": "2026-06-22",
-  "state": "unverifiable"
+  "state": "verified"
 }

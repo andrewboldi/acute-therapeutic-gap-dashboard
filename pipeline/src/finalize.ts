@@ -58,6 +58,58 @@ function shortageMap(dataDir: string): Map<string, { since?: string; note?: stri
   return m;
 }
 
+/** inn → {count, source} for off-patent biologics with ≥2 independent makers. */
+function multiSourceMap(dataDir: string): Map<string, { count?: number; source?: string }> {
+  const m = new Map<string, { count?: number; source?: string }>();
+  const file = join(dataDir, "drug-facts.json");
+  if (!existsSync(file)) return m;
+  const drugs = JSON.parse(readFileSync(file, "utf8")).drugs as Record<string, {
+    multi_source?: boolean;
+    multi_source_count?: number;
+    multi_source_source?: string;
+  }>;
+  for (const [inn, f] of Object.entries(drugs)) {
+    if (f.multi_source !== true) continue;
+    const detail = { count: f.multi_source_count, source: f.multi_source_source };
+    m.set(normInn(inn), detail);
+    if (!m.has(firstWord(inn))) m.set(firstWord(inn), detail);
+  }
+  return m;
+}
+
+/**
+ * A biologic the agent left generic_available:null (no 351(k) biosimilar) but
+ * which openFDA shows has ≥2 independent marketed manufacturers is multi-source
+ * generic-available — set true with real Drugs@FDA provenance (e.g. insulin).
+ */
+function enrichMultiSource(
+  tcr: TCR,
+  map: Map<string, { count?: number; source?: string }>,
+  retrieved: string,
+): void {
+  const regimens = [tcr.frontier_soc, tcr.generic_best, ...tcr.emerging].filter(Boolean) as TCR["frontier_soc"][];
+  for (const reg of regimens) {
+    for (const d of reg.drugs) {
+      const isBio = d.modality === "biologic" || d.modality === "cell_gene";
+      if (!isBio || d.generic_status?.generic_available !== null) continue;
+      const s = map.get(normInn(d.inn)) ?? map.get(firstWord(d.inn));
+      if (!s) continue;
+      d.generic_status.generic_available = true;
+      d.generic_status.sources = [
+        ...(d.generic_status.sources ?? []),
+        {
+          source_type: "fda_label",
+          authority_tier: 2,
+          citation: `Drugs@FDA: ${s.count ?? "≥2"} independent marketed manufacturers — multi-source off-patent biologic`,
+          url: s.source ?? "https://www.accessdata.fda.gov/scripts/cder/daf/",
+          retrieved,
+          corpus_tag: "openfda",
+        },
+      ];
+    }
+  }
+}
+
 /** Attach shortage duration + FDA note to every in-shortage drug from openFDA facts. */
 function enrichShortage(tcr: TCR, map: Map<string, { since?: string; note?: string }>): void {
   const regimens = [tcr.frontier_soc, tcr.generic_best, ...tcr.emerging].filter(Boolean) as TCR["frontier_soc"][];
@@ -155,11 +207,16 @@ function main(): void {
   const log = new EvidenceLog(join(DATA_DIR, "evidence-log.ndjson"));
 
   const shortages = shortageMap(DATA_DIR);
+  const multiSources = multiSourceMap(DATA_DIR);
+  const factsRetrieved = existsSync(join(DATA_DIR, "drug-facts.json"))
+    ? JSON.parse(readFileSync(join(DATA_DIR, "drug-facts.json"), "utf8")).retrieved
+    : "2026-06-22";
   const tcrs: TCR[] = [];
   for (const r of raws) {
     const system = nodesById.get(r.disease_id)?.system ?? "Unknown";
     for (const raw of r.tcrs) {
       enrichShortage(raw, shortages);
+      enrichMultiSource(raw, multiSources, factsRetrieved);
       const withConfidence = { ...raw, confidence: computeConfidence(raw, system) };
       try {
         tcrs.push(writeTCR(withConfidence, { tcrDir: join(DATA_DIR, "tcrs"), log }));

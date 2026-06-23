@@ -61,6 +61,24 @@ test("biosimilar-only biologic: fails strict, passes when toggle on", () => {
   expect(G(bio, { ...opts, treatBiosimilarsAsGeneric: true }).available).toBe(true);
 });
 
+test("multi-source off-patent biologic (e.g. regular insulin) is generic-available", () => {
+  const insulin = drug({
+    modality: "biologic",
+    multiSource: true,
+    biosimilarsMarketed: 0,
+    shortage: false,
+  });
+  // Available even with the biosimilar toggle OFF — multiple independent makers.
+  expect(G(insulin, { ...opts, treatBiosimilarsAsGeneric: false }).available).toBe(true);
+  // ...and a multi-source biologic in shortage still fails availability.
+  expect(
+    G(drug({ modality: "biologic", multiSource: true, shortage: true }), {
+      ...opts,
+      treatBiosimilarsAsGeneric: false,
+    }).available,
+  ).toBe(false);
+});
+
 test("unverifiable marketed-count → available null, cell unverifiable", () => {
   // The gating fact is the marketed-generic count. If openFDA can't be reached
   // to count generics, availability is genuinely undeterminable (never guessed).

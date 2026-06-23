@@ -6,7 +6,7 @@ import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Modality } from "@acute/shared";
 import { CACHE_DIR, UNVERIFIABLE, type Unverifiable, isUnverifiable } from "./connectors/cache";
-import { countMarketedGenerics, inShortage } from "./connectors/openFda";
+import { countMarketedGenerics, inShortage, marketedSponsors } from "./connectors/openFda";
 import { type OrangeBookData, loadOrangeBook, tCliff } from "./connectors/orangeBook";
 import { type PurpleBookData, biologicStatus, loadPurpleBook } from "./connectors/purpleBook";
 import { type DrugFacts, G } from "./engines/genericAvailability";
@@ -16,6 +16,19 @@ interface DrugSpec {
   modality: Modality;
   purpleName?: string; // Purple Book proper name if different from inn
 }
+
+// Off-patent biologics whose multiple marketed makers are INDEPENDENT originators
+// (pre-biosimilar-era), NOT 351(k) biosimilars — so multi-source ≈ generic. This
+// allowlist prevents flagging biosimilar-competition drugs (filgrastim, etc.),
+// which the biosimilar toggle must still gate. Membership requires ≥2 marketed
+// sponsors confirmed live (data-checked), not assumed.
+const MULTI_SOURCE_BIOLOGICS = new Set([
+  "insulin human",
+  "insulin",
+  "insulin regular",
+  "insulin nph",
+  "insulin isophane",
+]);
 
 // Union of drugs across the 12-stratum seed (frontier + candidate generics).
 const SEED_DRUGS: DrugSpec[] = [
@@ -123,6 +136,9 @@ export interface ResolvedFacts {
   nGen: number | Unverifiable;
   exclusivityExpiry?: string | Unverifiable;
   biosimilarsMarketed?: number | Unverifiable;
+  multi_source?: boolean;
+  multi_source_count?: number;
+  multi_source_source?: string;
   shortage: boolean | Unverifiable;
   shortage_since?: string;
   shortage_note?: string;
@@ -152,8 +168,26 @@ async function resolveDrug(
       ? UNVERIFIABLE
       : (bs.exclusivity_expiry ?? UNVERIFIABLE);
     const biosimilarsMarketed = isUnverifiable(bs) ? UNVERIFIABLE : bs.biosimilars_marketed;
-    extra = { exclusivityExpiry, biosimilarsMarketed };
-    facts = { inn: spec.inn, modality: spec.modality, exclusivityExpiry, biosimilarsMarketed, shortage };
+    const sponsorsR = await marketedSponsors(spec.inn);
+    const multi_source =
+      MULTI_SOURCE_BIOLOGICS.has(spec.inn.toLowerCase()) &&
+      !isUnverifiable(sponsorsR) &&
+      sponsorsR.count >= 2;
+    extra = {
+      exclusivityExpiry,
+      biosimilarsMarketed,
+      multi_source,
+      multi_source_count: isUnverifiable(sponsorsR) ? undefined : sponsorsR.count,
+      multi_source_source: isUnverifiable(sponsorsR) ? undefined : sponsorsR.source,
+    };
+    facts = {
+      inn: spec.inn,
+      modality: spec.modality,
+      exclusivityExpiry,
+      biosimilarsMarketed,
+      multiSource: multi_source,
+      shortage,
+    };
   } else {
     const tc = isUnverifiable(ob) ? UNVERIFIABLE : tCliff(ob, spec.inn);
     const ngR = await countMarketedGenerics(spec.inn);

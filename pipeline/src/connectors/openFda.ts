@@ -60,6 +60,35 @@ export async function countMarketedGenerics(
   return { n: marketed.size, applications: [...marketed], source: url };
 }
 
+export interface SponsorCount {
+  count: number;
+  sponsors: string[];
+  source: string;
+}
+
+/**
+ * Count distinct independent manufacturers marketing a drug. For an off-patent
+ * BIOLOGIC, ≥2 independent marketed manufacturers ≈ generic-like multi-source
+ * availability even without a formal 351(k) biosimilar (e.g. regular insulin:
+ * Lilly / Baxter / MannKind).
+ */
+export async function marketedSponsors(
+  ingredient: string,
+  fetchImpl: FetchImpl = fetch,
+): Promise<SponsorCount | Unverifiable> {
+  const q = encodeURIComponent(`openfda.generic_name:"${ingredient}"`);
+  const url = `${BASE}/drug/drugsfda.json?search=${q}&limit=100`;
+  const results = await ofdaResults(url, fetchImpl);
+  if (results === UNVERIFIABLE) return UNVERIFIABLE;
+  const sponsors = new Set<string>();
+  for (const r of results as Array<{ sponsor_name?: string; products?: Array<{ marketing_status?: string }> }>) {
+    if ((r.products ?? []).some((p) => MARKETED.has(p.marketing_status ?? "")) && r.sponsor_name) {
+      sponsors.add(r.sponsor_name.toUpperCase());
+    }
+  }
+  return { count: sponsors.size, sponsors: [...sponsors], source: url };
+}
+
 export interface ShortageStatus {
   shortage: boolean;
   since?: string; // ISO — earliest initial_posting_date among CURRENT records

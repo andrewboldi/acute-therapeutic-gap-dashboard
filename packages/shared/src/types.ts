@@ -154,6 +154,11 @@ export interface DiseaseNode {
   burden: Burden;
   inclusion: InclusionCriteria;
   strata: Stratum[];
+  /** Frontier is primarily behavioral/lifestyle (e.g. early T2DM → diet/fasting);
+   *  included for completeness but filterable so it doesn't crowd the drug-frontier view. */
+  lifestyle_modifiable?: boolean;
+  /** Acute (emergency/decompensation) vs chronic (ongoing management). */
+  chronicity?: "acute" | "chronic";
 }
 
 export interface TherapeuticComparisonRecord {
