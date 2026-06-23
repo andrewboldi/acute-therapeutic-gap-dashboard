@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { dashboard } from "../lib/data";
 import { durationFrom, monthYear } from "../lib/format";
 import { formatR } from "../lib/gapColor";
+import { AbsoluteEfficacyBadge } from "./AbsoluteEfficacyBadge";
 import { DrugLink } from "./DrugLink";
 import { Gloss, GlossText } from "./Gloss";
 import { ProvenancePopover } from "./ProvenancePopover";
@@ -108,12 +109,17 @@ export function RegimenCard({
   const e = regimen.efficacy;
   return (
     <div className="rounded-lg border bg-panel p-4 flex-1" style={{ borderColor: accent }}>
-      <div className="flex items-center justify-between mb-2">
+      <div className="flex items-center justify-between mb-1">
         <h3 className="text-sm font-semibold" style={{ color: accent }}>
           {title}
         </h3>
         <span className="num text-xs text-muted">{regimen.status.replace(/_/g, " ")}</span>
       </div>
+      {regimen.absolute_efficacy && (
+        <div className="mb-2">
+          <AbsoluteEfficacyBadge ae={regimen.absolute_efficacy} />
+        </div>
+      )}
       <ul className="mb-3 text-sm">
         {regimen.drugs.map((d, i) => (
           <DrugRow key={`${d.inn}-${i}`} d={d} onOpenDrug={onOpenDrug} />

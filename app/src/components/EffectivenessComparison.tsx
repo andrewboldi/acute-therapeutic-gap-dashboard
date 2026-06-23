@@ -1,6 +1,7 @@
 import type { TCR } from "@acute/shared";
 import { effDiff, effShort, shortEndpoint } from "../lib/effFormat";
 import { formatR, gapClassColor } from "../lib/gapColor";
+import { AbsoluteEfficacyBadge } from "./AbsoluteEfficacyBadge";
 import { ComparisonVerdict } from "./ComparisonVerdict";
 import { Gloss, GlossText } from "./Gloss";
 
@@ -43,6 +44,8 @@ function Bar({
 export function EffectivenessComparison({ tcr }: { tcr: TCR }) {
   const f = tcr.frontier_soc.efficacy;
   const g = tcr.generic_best?.efficacy ?? null;
+  const frontierAE = tcr.frontier_soc.absolute_efficacy;
+  const genericAE = tcr.generic_best?.absolute_efficacy ?? null;
   const { retention } = effDiff(tcr);
   const gapClass = tcr.gap?.gap_class ?? (tcr.generic_best == null ? ("TRANSFORMATIVE" as const) : null);
   const color = gapClass ? gapClassColor(gapClass) : "var(--muted)";
@@ -86,6 +89,26 @@ export function EffectivenessComparison({ tcr }: { tcr: TCR }) {
         </div>
       )}
 
+      {/* absolute quality — how good each arm is *on its own*, not just relative to each other */}
+      {(frontierAE || genericAE) && (
+        <div className="mt-3 pt-2.5 border-t border-line">
+          <div className="text-[10px] uppercase tracking-wide text-muted mb-1.5">
+            <Gloss term="absolute efficacy">Absolute quality</Gloss>
+          </div>
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+            <span className="text-muted">Frontier:</span>
+            {frontierAE ? <AbsoluteEfficacyBadge ae={frontierAE} /> : <span className="text-muted">—</span>}
+            <span className="text-muted/60" aria-hidden>·</span>
+            <span className="text-muted">Generic-best:</span>
+            {genericAE ? <AbsoluteEfficacyBadge ae={genericAE} /> : <span className="text-muted">—</span>}
+          </div>
+          <div className="text-[10px] text-muted mt-1">
+            <Gloss term="R">R</Gloss> compares the two arms; absolute quality is how good each is on its own —
+            a high R on two mediocre arms still isn't a good outcome.
+          </div>
+        </div>
+      )}
+
       {/* native-unit detail */}
       <div className="mt-3 pt-2.5 border-t border-line">
         <div className="text-[10px] uppercase tracking-wide text-muted mb-1.5">
@@ -112,6 +135,7 @@ export function EffectivenessComparison({ tcr }: { tcr: TCR }) {
             <span className="num font-medium" style={{ color }}>
               {formatR(rDisplay)}
             </span>
+            <span className="text-muted"> (relative — generic ÷ frontier)</span>
           </span>
           {tcr.gap?.evidence_quality && (
             <span className="text-muted">

@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import type { Dashboard, GapClass, TCR } from "@acute/shared";
+import { TIER_META } from "../components/AbsoluteEfficacyBadge";
 import { ConfidenceChip } from "../components/ConfidenceChip";
 import { DrugLink } from "../components/DrugLink";
 import { GapSpectrumBar } from "../components/GapSpectrumBar";
@@ -50,6 +51,22 @@ function leadDrugLinks(
       ))}
       {names.length > 2 && " +…"}
     </>
+  );
+}
+
+/** Compact absolute-quality marker for the grid: a colored dot whose tooltip names the tier. */
+function TierDot({ tcr }: { tcr: TCR }) {
+  const ae = tcr.frontier_soc.absolute_efficacy;
+  if (!ae) return null;
+  const m = TIER_META[ae.tier];
+  if (!m) return null;
+  return (
+    <span
+      title={`Frontier is ${m.label.toLowerCase()} — ${m.def}${ae.note ? " " + ae.note : ""}`}
+      aria-label={`Frontier absolute quality: ${m.label}`}
+      className="inline-block w-2 h-2 rounded-full flex-shrink-0 cursor-help align-middle"
+      style={{ background: m.color }}
+    />
   );
 }
 
@@ -150,6 +167,7 @@ export function MasterGrid({
         }
         legend={[
           { term: "Frontier SoC", def: "best treatment in guidelines today (generic or not)" },
+          { term: "● dot", def: "frontier's absolute quality (curative → supportive); R is only relative" },
           { term: "Generic-best", def: "strongest regimen buildable from generics alone" },
           { term: "Gap spectrum", def: "filled = efficacy kept · hatched = benefit lost" },
           { term: <Gloss term="R">R</Gloss>, def: "efficacy retention = generic ÷ frontier" },
@@ -270,7 +288,10 @@ function GridRowItem({
         </div>
       </td>
       <td className="px-3 py-2">
-        <div className="text-muted">{leadDrugLinks(r.tcr, "frontier_soc", onOpenDrug)}</div>
+        <div className="text-muted flex items-center gap-1.5">
+          <TierDot tcr={r.tcr} />
+          <span>{leadDrugLinks(r.tcr, "frontier_soc", onOpenDrug)}</span>
+        </div>
         <div className="num text-text" style={{ fontSize: 11 }}>
           {effShort(r.tcr.frontier_soc.efficacy)}
         </div>
