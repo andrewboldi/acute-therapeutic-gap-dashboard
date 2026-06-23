@@ -1,0 +1,294 @@
+{
+  "disease_id": "chronic-hepatitis-b",
+  "node": {
+    "name": "Chronic hepatitis B (chronic HBV infection)",
+    "system": "Infectious",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": 555400,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Analysis of GBD hepatitis B and C, 1990-2019: in 2019, 555.4 thousand deaths (95% UI 487.1-630.1) were attributable to HBV globally (mostly from cirrhosis and hepatocellular carcinoma).",
+      "doi_pmid": "PMC10891767",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10891767/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Read full text PMC10891767 L34: '555.4 thousand [95% UI 487.1-630.1] for HBV' deaths in 2019; L43 'there are still more than 500,000 deaths every year due to HBV.' Concurs with GBD 2019 hepatitis B analysis PMC9349325. Absolute global HBV deaths used; mortality=555400.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "chronic-hepatitis-b",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "treatment-eligible adult, chronic HBV (oral nucleos(t)ide analogue therapy)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "tenofovir alafenamide",
+            "brand": "Vemlidy",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: tenofovir alafenamide returns 6 applications, all NDA, 0 ANDA - the newest first-line oral antiviral (Vemlidy for HBV) is on-patent / single-source in the US (better renal and bone safety than TDF). The frontier nucleotide analogue.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tenofovir%20alafenamide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: tenofovir alafenamide n_anda_marketed=0 (on-patent). openFDA shortages.json: no current TAF shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tenofovir%20alafenamide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Tenofovir alafenamide (TAF, Vemlidy) - oral nucleotide reverse-transcriptase inhibitor, once daily. AASLD/EASL/APASL first-line for chronic HBV; preferred over TDF where renal/bone risk matters because of lower systemic tenofovir exposure. Suppresses HBV DNA and reduces progression to cirrhosis/HCC. The newer on-patent frontier nucleotide.",
+        "efficacy": {
+          "endpoint": "HBV DNA suppression and reduced major adverse liver outcomes (decompensation, HCC, liver-related death) over long-term therapy",
+          "value": 94.5,
+          "comparator": "entecavir (other first-line nucleos(t)ide; tenofovir composite 5-yr adverse-outcome risk 5.5% vs entecavir 7.5%)",
+          "trial_ref": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Nationwide Taiwan cohort (55,885 CHB patients): tenofovir vs entecavir 5-year risk of major adverse liver outcomes 5.5% vs 7.5% (aHR 0.80, 95% CI 0.74-0.85); both profoundly suppress HBV DNA.",
+            "doi_pmid": "PMC12409424",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12409424/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "boxed warning: severe acute exacerbation of hepatitis B on discontinuation; lactic acidosis (class)",
+            "TAF: minimal renal/bone effects, small lipid increases",
+            "very well tolerated long-term"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "Vemlidy (tenofovir alafenamide) US Prescribing Information, Gilead - indicated for chronic HBV in adults/pediatrics; boxed warning for HBV exacerbation on discontinuation and lactic acidosis.",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/208464s000lbl.pdf",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "fda"
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Nationwide cohort (Taiwan NHIRD, 55,885 patients): tenofovir vs entecavir associated with lower risk of hepatic decompensation (aHR 0.84) and HCC (aHR 0.76); 5-year major adverse liver outcomes 5.5% vs 7.5% (aHR 0.80). Both first-line nucleos(t)ides are highly effective at HBV DNA suppression.",
+            "doi_pmid": "PMC12409424",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12409424/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text PMC12409424 L14 (5-yr major adverse liver outcomes 5.5% vs 7.5%, aHR 0.80) and L22 ('entecavir and tenofovir-based therapies... are recommended as first-line NUCs'). Concurs with meta-analysis PMC11788386 (tenofovir reduced liver cancer/mortality vs entecavir in East Asians). Two sources concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "tenofovir disoproxil fumarate",
+            "brand": "Viread (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: tenofovir disoproxil fumarate returns 36 applications including 28 ANDA - fully generic in the US and globally; first-line oral antiviral for chronic HBV.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tenofovir%20disoproxil%20fumarate%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 28,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: tenofovir disoproxil fumarate n_anda_marketed=28 (small molecule, nGen>=1 => generic_available=true). openFDA shortages.json: no current TDF shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tenofovir%20disoproxil%20fumarate%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "entecavir",
+            "brand": "Baraclude (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: entecavir returns 12 applications including 10 ANDA - fully generic in the US and globally; first-line oral antiviral for chronic HBV (alternative high-barrier nucleoside).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22entecavir%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: entecavir n_anda_marketed=10 (small molecule => generic_available=true). openFDA shortages.json: no current entecavir shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22entecavir%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic tenofovir disoproxil fumarate (TDF) or generic entecavir - oral high-genetic-barrier nucleos(t)ide analogues, once daily, fully generic. Both are co-first-line for chronic HBV in AASLD/EASL/APASL guidelines, profoundly suppress HBV DNA, and reduce cirrhosis/HCC. TDF is the same active tenofovir moiety as the TAF frontier (different prodrug); entecavir is an equally guideline-preferred generic alternative.",
+        "efficacy": {
+          "endpoint": "HBV DNA suppression and reduced major adverse liver outcomes (decompensation, HCC, liver-related death)",
+          "value": 92.5,
+          "comparator": "TAF / cross-nucleos(t)ide (entecavir 5-yr composite adverse-outcome risk 7.5%, TDF aHR 0.80 vs entecavir)",
+          "trial_ref": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Nationwide Taiwan cohort: generic-available TDF and entecavir are both first-line; both suppress HBV DNA and reduce progression. TDF 5-yr adverse-outcome risk 5.5% vs entecavir 7.5% (aHR 0.80).",
+            "doi_pmid": "PMC12409424",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12409424/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "boxed warning: severe acute HBV exacerbation on discontinuation; lactic acidosis (class)",
+            "TDF: modest declines in renal function and bone mineral density (vs TAF)",
+            "entecavir: very well tolerated; dose-adjust in renal impairment"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Nationwide cohort (PMC12409424): both tenofovir (TDF) and entecavir are guideline first-line nucleos(t)ides; both profoundly suppress HBV DNA and reduce HCC/decompensation. Generic TDF and entecavir thus deliver the full first-line benefit.",
+            "doi_pmid": "PMC12409424",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12409424/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text PMC12409424 L22: 'entecavir and tenofovir-based therapies (tenofovir disoproxil fumarate [TDF] or tenofovir alafenamide [TAF]) are recommended as first-line NUCs.' Both generic options (TDF, entecavir) are first-line, so the generic-best regimen retains essentially full efficacy. Concurs with meta-analysis PMC11788386. No conflict.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Efficacy and safety of tenofovir and entecavir in chronic hepatitis B-related cirrhosis: systematic review and meta-analysis - both nucleos(t)ides suppress HBV and improve outcomes; tenofovir reduced liver cancer and mortality in East Asians.",
+            "doi_pmid": "PMC11788386",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11788386/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 0.99,
+        "gap_class": "NEGLIGIBLE",
+        "common_comparator": "cross-nucleos(t)ide HBV DNA suppression / major adverse liver outcomes (TAF vs TDF vs entecavir, all first-line)",
+        "primary_endpoint": "HBV DNA suppression and reduced progression to cirrhosis/HCC",
+        "evidence_quality": "indirect_cross_trial",
+        "rationale": "TAF (frontier), TDF and entecavir are ALL guideline co-first-line nucleos(t)ides that profoundly suppress HBV DNA. Generic TDF delivers the same active tenofovir moiety as the TAF frontier (TDF 5-yr adverse-outcome 5.5% vs entecavir 7.5%; TAF and TDF comparable on virologic control, TAF differing mainly in renal/bone safety, not antiviral efficacy). R = E_gen/E_front ~ 0.99 - the only residual frontier advantage is TAF's renal/bone tolerability, not greater HBV suppression. Both generic agents (TDF, entecavir) provide essentially full first-line efficacy.",
+        "verification": {
+          "method": "All three agents are first-line per AASLD/EASL (PMC12409424 L22); virologic efficacy is comparable, with TAF's edge being safety not antiviral potency. Generic TDF/entecavir retain ~full benefit. Cross-trial indirect; sources concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "Vemlidy (tenofovir alafenamide) and Viread (tenofovir disoproxil fumarate) US Prescribing Information, Gilead - FDA-approved oral antivirals for chronic HBV; entecavir (Baraclude) likewise. Anchors the first-line nucleos(t)ide standard.",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/208464s000lbl.pdf",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "fda"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Tenofovir vs entecavir in CHB-related cirrhosis: systematic review and meta-analysis (PMC11788386) - both first-line generic-available nucleos(t)ides suppress HBV and reduce liver outcomes.",
+          "doi_pmid": "PMC11788386",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11788386/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

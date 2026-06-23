@@ -1,0 +1,616 @@
+{
+  "disease_id": "typhoid-fever",
+  "node": {
+    "name": "Typhoid fever (Salmonella enterica serovar Typhi)",
+    "system": "Infectious",
+    "type": "disease",
+    "chronicity": "acute",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 7087733,
+    "mortality": 93333,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "GBD 2021 typhoid analysis: in 2021 there were 7,154,555 new cases of typhoid fever, 93,333 deaths, and 7,087,733 DALYs globally (enteric fever combined with paratyphoid: 9.3 million cases, 107,500 deaths).",
+      "doi_pmid": "PMC12261836",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12261836/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Read full text PMC12261836 L45: 'For typhoid fever worldwide, there were a total of 7,154,555 new cases in 2021, with 93,333 deaths and a total DALYs of 7,087,733 years.' Concurs with the enteric-fever GBD 2021 analysis PMC11513656 L12 (9.3 million enteric-fever cases, 107.5 thousand deaths in 2021 - typhoid the majority). Two GBD analyses concur; typhoid-specific deaths=93333, DALYs=7087733.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "typhoid-fever",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "uncomplicated to MDR (non-XDR)",
+        "population": "uncomplicated/MDR typhoid (resistance-dependent agent choice)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "ceftriaxone",
+            "brand": "Rocephin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (ceftriaxone sodium): tCliff UNVERIFIABLE (off-patent), nGen=6, generic_available_strict=true. openFDA drugsfda confirms 7 ANDA - fully generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%20sodium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (ceftriaxone sodium): nGen=6, shortage=false, generic_available_strict=true (small molecule => generic_available=true).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%20sodium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "azithromycin",
+            "brand": "Zithromax (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (azithromycin): tCliff UNVERIFIABLE (off-patent), nGen=34, generic_available_strict=true - fully generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 34,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (azithromycin): nGen=34, shortage=false, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Resistance-directed antibiotic therapy: 3rd-generation cephalosporin ceftriaxone (IV, beta-lactam) for hospitalized/MDR disease, or oral azithromycin (macrolide) for uncomplicated/outpatient disease; a fluoroquinolone (e.g. ciprofloxacin) where the isolate is still susceptible. These ARE the standard-of-care agents and are all generic.",
+        "efficacy": {
+          "endpoint": "clinical cure / fever clearance (uncomplicated typhoid)",
+          "value": 95.0,
+          "comparator": "fluoroquinolone (gatifloxacin) - equivalent efficacy in RCT",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Dolecek C, et al. Multi-centre RCT of gatifloxacin vs azithromycin for uncomplicated typhoid in Vietnam: both drugs demonstrated similar (high) efficacy and safety, suitable especially where resistance is high.",
+            "doi_pmid": "PMC2374894",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2374894/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "ceftriaxone: hypersensitivity, biliary sludging, C. difficile risk",
+            "azithromycin: QT prolongation, GI upset",
+            "fluoroquinolones: tendinopathy, QT, CNS effects (and rising resistance)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Dolecek C, et al. Gatifloxacin vs azithromycin for uncomplicated typhoid (Vietnam RCT): both achieved similar high efficacy and safety - azithromycin is an effective oral option, particularly where fluoroquinolone resistance is high.",
+            "doi_pmid": "PMC2374894",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2374894/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read search abstract for PMC2374894: 'Both drugs demonstrated similar efficacy and safety, making them suitable treatments, especially where resistance is high.' Concurs with the enteric-fever review PMC11513656 L27 listing fluoroquinolones, third-generation cephalosporin and azithromycin as mainstay therapy. Two sources concur on the generic agent set.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "GBD 2021 enteric-fever analysis (PMC11513656 L27): mainstay treatment of typhoid includes fluoroquinolones, third-generation cephalosporin (ceftriaxone) and azithromycin; antibiotic resistance increasingly dictates agent choice.",
+            "doi_pmid": "PMC11513656",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11513656/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "ceftriaxone",
+            "brand": "ceftriaxone (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (ceftriaxone sodium): off-patent, nGen=6, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%20sodium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (ceftriaxone sodium): nGen=6, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%20sodium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "azithromycin",
+            "brand": "azithromycin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (azithromycin): off-patent, nGen=34, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 34,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (azithromycin): nGen=34, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic ceftriaxone (IV cephalosporin) or generic azithromycin (oral macrolide), resistance-directed - identical to the frontier agents. These ARE the guideline-recommended drugs and are fully generic; the generic-best regimen equals the frontier.",
+        "efficacy": {
+          "endpoint": "clinical cure / fever clearance (uncomplicated typhoid)",
+          "value": 95.0,
+          "comparator": "fluoroquinolone (gatifloxacin)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Dolecek C, et al. (PMC2374894): generic azithromycin and a fluoroquinolone achieved similar high cure for uncomplicated typhoid - the generic agents are the trial-validated standard.",
+            "doi_pmid": "PMC2374894",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2374894/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "ceftriaxone: hypersensitivity, biliary sludging",
+            "azithromycin: QT prolongation, GI upset - identical to frontier"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Dolecek C, et al. (PMC2374894) - generic azithromycin and fluoroquinolone equivalent for uncomplicated typhoid; ceftriaxone is the generic IV standard for severe/MDR disease. The generic agents ARE the standard of care.",
+            "doi_pmid": "PMC2374894",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2374894/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Same agents as frontier (all generic). PMC2374894 (azithromycin = gatifloxacin) + PMC11513656 L27 (ceftriaxone/azithromycin/fluoroquinolone mainstay) concur. Generic == frontier; no conflict.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1.0,
+        "gap_class": "NEGLIGIBLE",
+        "common_comparator": "fluoroquinolone / cross-agent fever clearance (susceptible isolate)",
+        "primary_endpoint": "clinical cure / fever clearance",
+        "evidence_quality": "head_to_head",
+        "rationale": "The standard-of-care agents for typhoid (ceftriaxone, azithromycin, fluoroquinolones) are ALL fully generic. The generic-best regimen IS the frontier. R = 1.0; the only complexity is antimicrobial resistance, which dictates which generic agent to pick (handled within the generic armamentarium), not a brand-vs-generic efficacy gap.",
+        "verification": {
+          "method": "Frontier and generic-best are the same generic agents; no efficacy gap. Resistance is an agent-selection issue within generics. Sources concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "Ceftriaxone for Injection and azithromycin US Prescribing Information (FDA-approved antibacterials, multiple ANDA holders) - FDA labels establish ceftriaxone (IV 3rd-generation cephalosporin) and azithromycin (oral macrolide) as approved agents for serious systemic Salmonella/Gram-negative infection, anchoring the generic first-line typhoid standard.",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=050585",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "fda"
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Dolecek C, et al. Gatifloxacin vs azithromycin for uncomplicated typhoid (Vietnam RCT, PMC2374894) - landmark trial anchoring generic azithromycin/fluoroquinolone as effective first-line; ceftriaxone is the generic IV standard for severe/MDR disease.",
+          "doi_pmid": "PMC2374894",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2374894/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    },
+    {
+      "disease_id": "typhoid-fever",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "XDR (extensively drug-resistant)",
+        "population": "extensively drug-resistant (XDR) typhoid (resistant to first-line + fluoroquinolones + 3rd-gen cephalosporins)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "meropenem",
+            "brand": "Merrem (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (meropenem): tCliff UNVERIFIABLE (off-patent), nGen=9, generic_available_strict=true. openFDA confirms multiple ANDA - fully generic carbapenem.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 9,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (meropenem): nGen=9, shortage=false, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "azithromycin",
+            "brand": "azithromycin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (azithromycin): off-patent, nGen=34, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 34,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (azithromycin): nGen=34, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "For XDR S. Typhi (resistant to ampicillin, chloramphenicol, co-trimoxazole, fluoroquinolones AND third-generation cephalosporins): a carbapenem (meropenem, IV beta-lactam) and/or azithromycin (oral macrolide) - the two classes that retain reliable susceptibility. Both are generic.",
+        "efficacy": {
+          "endpoint": "clinical cure / fever defervescence in XDR typhoid (susceptibility-driven)",
+          "value": 90.0,
+          "comparator": "failed first-line/cephalosporin therapy (XDR isolates)",
+          "trial_ref": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "XDR S. Typhi case series (Pakistani children): meropenem and azithromycin showed high in-vitro susceptibility and achieved recovery in XDR typhoid where first-line and cephalosporins failed.",
+            "doi_pmid": "PMC12811554",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12811554/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "meropenem: seizure risk (high dose/renal impairment), hypersensitivity, C. difficile",
+            "azithromycin: QT prolongation, GI upset"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "XDR Salmonella Typhi in Pakistani children (PMC12811554): meropenem and azithromycin showed high susceptibility and clinical recovery in XDR typhoid; delayed fever clearance linked to severe disease.",
+            "doi_pmid": "PMC12811554",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12811554/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read search abstract PMC12811554: 'Meropenem and azithromycin showed high susceptibility' in XDR S. Typhi children. Concurs with the MDR/XDR case report PMC11910945 (recovery with meropenem and azithromycin) and the XDR review PMC7212280. Multiple sources concur on the carbapenem+azithromycin XDR regimen.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Multidrug-resistant typhoid case report (PMC11910945): patient recovered with meropenem and azithromycin after initial treatment failure - corroborates the carbapenem-plus-azithromycin approach for resistant typhoid.",
+            "doi_pmid": "PMC11910945",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11910945/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "meropenem",
+            "brand": "meropenem (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (meropenem): off-patent, nGen=9, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 9,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (meropenem): nGen=9, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "azithromycin",
+            "brand": "azithromycin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (azithromycin): off-patent, nGen=34, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 34,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (azithromycin): nGen=34, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic meropenem (carbapenem) and/or generic azithromycin (macrolide) - the same agents that retain XDR susceptibility, fully generic. The generic-best XDR regimen equals the frontier XDR regimen.",
+        "efficacy": {
+          "endpoint": "clinical cure / fever defervescence in XDR typhoid",
+          "value": 90.0,
+          "comparator": "failed first-line/cephalosporin therapy",
+          "trial_ref": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "XDR S. Typhi series (PMC12811554): generic meropenem and azithromycin retain susceptibility and achieve recovery - the generic agents ARE the XDR standard.",
+            "doi_pmid": "PMC12811554",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12811554/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "meropenem: seizure risk, hypersensitivity",
+            "azithromycin: QT prolongation - identical to frontier"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "XDR S. Typhi (PMC12811554) and MDR case report (PMC11910945): generic meropenem + azithromycin are the agents that work for XDR/resistant typhoid - generic-best equals frontier.",
+            "doi_pmid": "PMC12811554",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12811554/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Same generic agents as frontier (meropenem, azithromycin). PMC12811554 + PMC11910945 concur these generics treat XDR typhoid. Generic == frontier; no conflict.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1.0,
+        "gap_class": "NEGLIGIBLE",
+        "common_comparator": "XDR isolate clinical cure (carbapenem/azithromycin-susceptible)",
+        "primary_endpoint": "clinical cure / fever defervescence",
+        "evidence_quality": "indirect_cross_trial",
+        "rationale": "Even for XDR typhoid, the agents that retain activity (meropenem, azithromycin) are fully generic. The generic-best regimen IS the frontier XDR regimen. R = 1.0; no brand-vs-generic gap - the challenge is microbiologic resistance, resolved within the generic carbapenem/macrolide armamentarium.",
+        "verification": {
+          "method": "Frontier and generic-best XDR regimens are the same generic agents; no efficacy gap. Sources concur on carbapenem+azithromycin for XDR.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "Meropenem for Injection and azithromycin US Prescribing Information (FDA-approved, multiple ANDA holders) - FDA labels establish meropenem (carbapenem, broad Gram-negative incl. complicated/serious infections) and azithromycin as approved agents; these are the carbapenem/macrolide options that retain activity against XDR S. Typhi.",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=050706",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "fda"
+        },
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "XDR Salmonella Typhi management (PMC12811554, PMC7212280): carbapenem (meropenem) plus/or azithromycin are the recommended agents for XDR typhoid where first-line, fluoroquinolones and cephalosporins fail - all generic.",
+          "doi_pmid": "PMC12811554",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12811554/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

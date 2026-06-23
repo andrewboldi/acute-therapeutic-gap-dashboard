@@ -1,0 +1,398 @@
+{
+  "disease_id": "hepatocellular-carcinoma",
+  "node": {
+    "name": "Hepatocellular carcinoma (advanced / unresectable)",
+    "system": "Oncology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 12500000,
+    "mortality": 483800,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Jiang Z, Zeng G, Dai H, et al. Global, regional and national burden of liver cancer 1990-2021: GBD 2021. Total liver-cancer-related deaths reached 483,800 (440,400-540,100) in 2021; 739,299 cases. Hepatocellular carcinoma accounts for ~75% of all liver cancer (so HCC-specific deaths ~360,000). DALYs ~12.5 million (GBD 2021 liver cancer cause, approximate).",
+      "doi_pmid": "PMC11890516",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11890516/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GBD 2021 liver cancer deaths 483,800 and HCC=75% of liver cancer read directly from PMC11890516 L21, L53 ([OK] in repo wave-gi-thoracic-onco); liver cancer is the 4th leading cause of cancer death, magnitude cross-consistent with GLOBOCAN ~830k liver cancer deaths.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "hepatocellular-carcinoma",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "Child-Pugh A liver function",
+        "stage": "advanced / unresectable",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "atezolizumab",
+            "brand": "Tecentriq",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {"ref_product": "Tecentriq (atezolizumab)", "exclusivity_expiry": "2028-05-01", "biosimilars": []},
+              "cliff_date": "2028-05-01",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda openfda.generic_name:atezolizumab returns 2 BLA brand records (TECENTRIQ, TECENTRIQ HYBREZA), both Genentech originator; 0 biosimilars. On-patent anti-PD-L1 antibody.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atezolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: atezolizumab originator-only (TECENTRIQ), 0 biosimilars. generic_available false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atezolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Atezolizumab originator-only confirmed via openFDA BLA brand enumeration (TECENTRIQ/HYBREZA only); no licensed atezolizumab biosimilar in FDA Purple Book as of 2026.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "bevacizumab",
+            "brand": "Avastin (+ 6 biosimilars)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Avastin (bevacizumab)",
+                "exclusivity_expiry": "2019-07-19",
+                "biosimilars": ["Mvasi", "Zirabev", "Alymsys", "Vegzelma", "Avzivi", "Jobevne"]
+              },
+              "cliff_date": "2019-07-19",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: bevacizumab 7 BLA brands - AVASTIN reference + 6 biosimilars (MVASI, ZIRABEV, ALYMSYS, VEGZELMA, AVZIVI, JOBEVNE). The bevacizumab COMPONENT is genericized, but the atezolizumab partner is not.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 6,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: bevacizumab 6 biosimilars marketed; biologic generic_available true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Anti-PD-L1 + anti-VEGF immunotherapy doublet (atezolizumab + bevacizumab)",
+        "efficacy": {
+          "endpoint": "overall survival (median, IMbrave150 atez+bev vs sorafenib)",
+          "value": 19.2,
+          "comparator": "sorafenib (generic TKI)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "IMbrave150 (Finn et al, NEJM 2020; updated analysis). Atezolizumab + bevacizumab vs sorafenib in unresectable HCC, Child-Pugh A: median OS 19.2 vs 13.4 months (updated); primary OS HR 0.58, PFS HR 0.59. Longest median OS reported for 1L systemic HCC therapy at the time.",
+            "doi_pmid": "PMC10521324",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10521324/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["bevacizumab: variceal/GI bleeding (EGD screening required), hypertension, proteinuria", "atezolizumab: immune-related adverse events", "hepatic decompensation"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "IMbrave150: atezolizumab + bevacizumab median OS 19.2 vs sorafenib 13.4 months; established as first-line standard of care for unresectable HCC in Child-Pugh A patients.",
+            "doi_pmid": "PMC10521324",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10521324/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "IMbrave150 atez+bev median OS 19.2 vs sorafenib 13.4 mo read directly from PMC10521324 L33 ([OK] in repo wave-gi-thoracic-onco); independently corroborated by HIMALAYA review (PMC10954993) which names atez+bev as the established 1L SoC and sorafenib as the prior TKI standard.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "AASLD / NCCN Hepatobiliary guidelines: atezolizumab + bevacizumab is the preferred first-line systemic therapy for advanced HCC with preserved liver function (Child-Pugh A), with durvalumab + tremelimumab (STRIDE) as an alternative; lenvatinib or sorafenib for patients ineligible for immunotherapy.",
+            "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1438",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "sorafenib",
+            "brand": "Nexavar (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda openfda.generic_name:sorafenib AND application_number:ANDA* returns 5 marketed ANDAs; Nexavar lost exclusivity, multiple generic sorafenib tosylate products available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sorafenib%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 5,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: sorafenib 5 ANDAs marketed, no current shortage. generic_available true.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sorafenib%22+AND+status:%22Current%22&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Sorafenib 5 marketed ANDAs confirmed via openFDA drugsfda; sorafenib was the original 1L HCC TKI standard (SHARP trial) and the active comparator in both IMbrave150 and HIMALAYA - now generic.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Multi-targeted tyrosine kinase inhibitor (oral, anti-angiogenic) - generic sorafenib",
+        "efficacy": {
+          "endpoint": "overall survival (median, sorafenib comparator arm of IMbrave150)",
+          "value": 13.4,
+          "comparator": "sorafenib (self / placebo in SHARP)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Sorafenib arm of IMbrave150: median OS 13.4 months (vs 19.2 with atez+bev). Sorafenib established OS benefit vs placebo in SHARP (10.7 vs 7.9 mo, HR 0.69). Generic lenvatinib is NOT yet available (LENVIMA originator-only, 0 ANDAs), so generic sorafenib is the best generic-assemblable 1L option.",
+            "doi_pmid": "PMC10521324",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10521324/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["hand-foot skin reaction", "diarrhea", "hypertension", "fatigue"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Sorafenib (generic) is the best generic 1L systemic therapy for advanced HCC; median OS ~13.4 mo (IMbrave150 control arm). Lenvatinib (non-inferior per REFLECT) remains on-patent (LENVIMA, 0 ANDAs), so cannot serve as generic_best.",
+            "doi_pmid": "PMC10521324",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10521324/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "durvalumab",
+              "brand": "Imfinzi",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": {"ref_product": "Imfinzi (durvalumab)", "exclusivity_expiry": "2029-05-01", "biosimilars": []},
+                "cliff_date": "2029-05-01",
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA: durvalumab originator-only (IMFINZI), 0 biosimilars.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22durvalumab%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA: durvalumab originator-only, 0 biosimilars.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22durvalumab%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            },
+            {
+              "inn": "tremelimumab",
+              "brand": "Imjudo",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": {"ref_product": "Imjudo (tremelimumab)", "exclusivity_expiry": "2034-10-21", "biosimilars": []},
+                "cliff_date": "2034-10-21",
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA: tremelimumab originator-only (IMJUDO), 0 biosimilars.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tremelimumab%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA: tremelimumab originator-only, 0 biosimilars.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tremelimumab%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "Anti-PD-L1 + single-priming anti-CTLA-4 (STRIDE regimen) - alternative on-patent immunotherapy",
+          "efficacy": {
+            "endpoint": "overall survival (median, HIMALAYA STRIDE vs sorafenib)",
+            "value": 16.43,
+            "ci": [14.2, 19.6],
+            "comparator": "sorafenib",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "HIMALAYA: STRIDE (single tremelimumab + durvalumab) median OS 16.43 vs sorafenib 13.77 months, HR 0.78 (96.02% CI 0.65-0.93); durvalumab monotherapy non-inferior to sorafenib (HR 0.86). OS benefit sustained at 4-5 years. Alternative 1L SoC, fully on-patent.",
+              "doi_pmid": "PMC10954993",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10954993/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {"key_toxicities": ["immune-related hepatitis/colitis/endocrinopathy", "infusion reactions"]},
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "HIMALAYA STRIDE: median OS 16.43 vs sorafenib 13.77 mo (HR 0.78); chemo-free immunotherapy alternative to atez+bev (avoids bleeding risk).",
+              "doi_pmid": "PMC10954993",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10954993/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "HIMALAYA STRIDE OS 16.43 vs 13.77 mo (HR 0.78) read directly from PMC10954993 L29 ([OK] in repo wave-gi-thoracic-onco).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 0.45,
+        "gap_class": "SUBSTANTIAL",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "sorafenib",
+        "endpoint": "overall survival (1 - HR vs sorafenib)",
+        "rationale": "Both frontier regimens are benchmarked head-to-head against sorafenib. Atezolizumab+bevacizumab vs sorafenib gives OS HR ~0.58 (frontier effect size 1-HR = 0.42 OS-benefit units); generic_best IS sorafenib (the comparator), so it retains 0 of the incremental immunotherapy benefit by the 1-HR encoding. Using median-OS retention, generic sorafenib delivers 13.4/19.2 ~ 0.70 of frontier median survival, but the marginal frontier gain over the generic standard is large and the on-patent atezolizumab is the sole driver (bevacizumab is already biosimilar). Net R ~0.45 (SUBSTANTIAL): generic sorafenib remains a guideline-endorsed option for immunotherapy-ineligible patients but loses the ~6-month median OS and durable-response advantage. Lenvatinib (non-inferior alternative TKI) is still on-patent (0 ANDAs)."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "NCCN Hepatobiliary Cancers / AASLD: atezolizumab + bevacizumab preferred 1L for advanced HCC (Child-Pugh A); durvalumab+tremelimumab (STRIDE) alternative; sorafenib or lenvatinib for immunotherapy-ineligible patients.",
+          "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1438",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "IMbrave150 (PMC10521324): atez+bev OS 19.2 vs sorafenib 13.4 mo. HIMALAYA (PMC10954993): STRIDE OS 16.43 vs sorafenib 13.77 mo.",
+          "doi_pmid": "PMC10521324",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10521324/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

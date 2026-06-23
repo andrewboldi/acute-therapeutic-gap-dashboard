@@ -1,0 +1,359 @@
+{
+  "disease_id": "gout",
+  "stratum": {
+    "line_of_therapy": "1L urate-lowering therapy (treat-to-target) plus flare management",
+    "stage": "established gout with indication for urate-lowering therapy",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "allopurinol",
+        "brand": "Zyloprim / generic allopurinol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: allopurinol — 15 marketed ANDAs (nGen=15), generic_available_strict=true, not in shortage. The ACR-recommended first-line urate-lowering xanthine oxidase inhibitor.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22allopurinol%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 15,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: allopurinol nGen=15, shortage=false, generic_available_strict=true. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22allopurinol%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "drug-facts.json: allopurinol 15 ANDAs, not in shortage. Independently confirmed by own openFDA query (15 ANDAs). Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "febuxostat",
+        "brand": "Uloric / generic febuxostat",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: febuxostat — 12 marketed ANDAs; second-line/alternative xanthine oxidase inhibitor (slightly more potent urate-lowering than allopurinol), now generic. (Own openFDA query; not in data/drug-facts.json.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22febuxostat%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 12,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: febuxostat 12 marketed ANDAs, no shortage. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22febuxostat%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: febuxostat 12 ANDAs. Status single (openFDA authoritative).",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "colchicine",
+        "brand": "Colcrys / generic colchicine (flare prophylaxis/treatment)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: colchicine — 19 marketed ANDAs; generic anti-inflammatory for acute flares and prophylaxis during urate-lowering initiation. (NSAIDs naproxen 42 ANDAs / indomethacin 13 ANDAs and prednisone 22 ANDAs are also fully generic flare options.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22colchicine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 19,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: colchicine 19 marketed ANDAs; naproxen 42, indomethacin 13, prednisone 22 (per drug-facts.json) — all generic flare agents. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22colchicine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA: colchicine 19 ANDAs, naproxen 42, indomethacin 13; prednisone 22 ANDAs per drug-facts.json. All flare therapeutics generic. Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "ACR 2020 treat-to-target gout management: start urate-lowering therapy (ULT) with a xanthine oxidase inhibitor — allopurinol FIRST-LINE (febuxostat alternative) — titrated to serum urate <6 mg/dL, with anti-inflammatory flare prophylaxis (colchicine, NSAID, or low-dose glucocorticoid) during initiation; acute flares treated with colchicine, NSAID (naproxen/indomethacin), or glucocorticoid (prednisone). Every component of this guideline-standard regimen is a multi-source generic. There is no on-patent agent that improves on guideline-directed treat-to-target ULT for the typical patient (pegloticase is reserved for refractory tophaceous gout only).",
+    "efficacy": {
+      "endpoint": "Achievement of serum urate <6.0 mg/dL (treat-to-target; proportion reaching target)",
+      "value": 1,
+      "comparator": "no urate-lowering therapy",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhang F, Wang Y. The efficacy and safety of different doses of febuxostat and allopurinol: A meta-analysis (16 RCTs, 19,683 patients). 2025 — both xanthine oxidase inhibitors effectively lower serum urate to target; febuxostat achieved SUA <=6.0 mg/dL more often than allopurinol overall (RR 1.65, 95% CI 1.40-1.94), with the difference modest at standard allopurinol-comparable doses (febuxostat 40-80 mg RR 1.66). Urate-lowering therapy reduces all-cause mortality ~22%. Both drugs are fully generic.",
+        "doi_pmid": "PMC12456345",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12456345/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Febuxostat vs allopurinol SUA<=6 RR 1.65 (1.40-1.94), 40-80mg RR 1.66; ULT mortality reduction ~22% read verbatim at PMC12456345 L10/L41/L16. Both agents generic per openFDA. The value 1.0 reflects that target urate is reliably achievable with generic ULT. Status concur.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "allopurinol hypersensitivity (rare SCAR/SJS, HLA-B*5801-associated)",
+        "febuxostat CV signal (CARES; benzbromarone/allopurinol comparison)",
+        "colchicine GI toxicity / interactions",
+        "NSAID GI/renal",
+        "glucocorticoid metabolic effects"
+      ],
+      "discontinuation_rate": 0.05
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhang F, Wang Y. Febuxostat and allopurinol dose meta-analysis (16 RCTs, 19,683 patients). 2025 — both XOIs reach target serum urate; ULT lowers mortality ~22%; international guidelines (ACR 2020) recommend treat-to-target SUA <6 mg/dL with allopurinol first-line. All ULT and flare agents generic.",
+        "doi_pmid": "PMC12456345",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12456345/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Target-urate efficacy and treat-to-target standard read at PMC12456345 L10/L17/L41. Status single.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "allopurinol",
+        "brand": "generic allopurinol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: allopurinol 15 ANDAs — the first-line ULT, generic. Frontier ULT == generic ULT.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22allopurinol%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 15,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: allopurinol 15 ANDAs, generic_available_strict=true. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22allopurinol%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "drug-facts.json 15 ANDAs; own openFDA confirms. Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "colchicine",
+        "brand": "generic colchicine (+ generic NSAID/prednisone for flares)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: colchicine 19 ANDAs, naproxen 42, indomethacin 13, prednisone 22 (drug-facts.json) — generic anti-inflammatory flare cover. Same as frontier.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22colchicine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 19,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: colchicine 19 ANDAs; flare agents all generic. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22colchicine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "colchicine 19 ANDAs via openFDA. Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic treat-to-target ULT (allopurinol first-line, titrated to SUA <6 mg/dL; febuxostat 12 ANDAs as generic alternative) plus generic anti-inflammatory flare cover (colchicine, naproxen/indomethacin, prednisone). This is IDENTICAL to the frontier — every ACR-recommended gout drug is a multi-source generic. generic_best == frontier_soc.",
+    "efficacy": {
+      "endpoint": "Serum urate <6.0 mg/dL — identical to frontier (same molecules)",
+      "value": 1,
+      "comparator": "no urate-lowering therapy",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhang F, Wang Y. 2025 — generic allopurinol/febuxostat are the same molecules used in the frontier and reach target serum urate; R = 1. Even the slightly higher target-achievement of febuxostat is captured generically (febuxostat is itself generic).",
+        "doi_pmid": "PMC12456345",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12456345/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Both XOIs generic and reach target (PMC12456345 L10/L41). Status single.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "allopurinol hypersensitivity (rare)",
+        "colchicine GI/interactions",
+        "NSAID GI/renal",
+        "glucocorticoid metabolic effects"
+      ],
+      "discontinuation_rate": 0.05
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhang F, Wang Y. 2025 — generic ULT (allopurinol/febuxostat) and generic flare therapy fully reproduce guideline-directed gout management. Frontier == generic.",
+        "doi_pmid": "PMC12456345",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12456345/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "PMC12456345 L10 verbatim. Status single.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Achievement of serum urate <6.0 mg/dL (treat-to-target), common comparator c_0 = no ULT. Every ACR-recommended gout therapeutic — allopurinol (first-line ULT), febuxostat (alternative ULT), colchicine, NSAIDs (naproxen/indomethacin), and prednisone (flare therapy) — is a multi-source generic. The generic regimen IS the frontier: generic_best == frontier_soc. Febuxostat's modestly higher target-achievement vs allopurinol (RR 1.66 at standard doses) is itself captured generically since febuxostat went generic. R = 1, NEGLIGIBLE. The only on-patent agent (pegloticase) is reserved for refractory tophaceous gout and is not first-line. Clean case: optimal therapy is entirely generic.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      0.97,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Zhang F, Wang Y. The efficacy and safety of different doses of febuxostat and allopurinol: A meta-analysis. 2025 — both xanthine oxidase inhibitors lower serum urate to the guideline target (<6 mg/dL); international guidelines (ACR 2020 Guideline for the Management of Gout) recommend allopurinol first-line treat-to-target ULT. All agents generic.",
+      "doi_pmid": "PMC12456345",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12456345/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Treat-to-target SUA<6, XOI efficacy, and ULT mortality benefit read at PMC12456345 L10/L17/L41. Corroborated by GBD gout burden context (PMC11263476). Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.4,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

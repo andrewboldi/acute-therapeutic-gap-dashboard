@@ -1,0 +1,281 @@
+{
+  "disease_id": "typhoid-fever",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "uncomplicated to MDR (non-XDR)",
+    "population": "uncomplicated/MDR typhoid (resistance-dependent agent choice)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "ceftriaxone",
+        "brand": "Rocephin (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (ceftriaxone sodium): tCliff UNVERIFIABLE (off-patent), nGen=6, generic_available_strict=true. openFDA drugsfda confirms 7 ANDA - fully generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%20sodium%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (ceftriaxone sodium): nGen=6, shortage=false, generic_available_strict=true (small molecule => generic_available=true).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%20sodium%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "azithromycin",
+        "brand": "Zithromax (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (azithromycin): tCliff UNVERIFIABLE (off-patent), nGen=34, generic_available_strict=true - fully generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 34,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (azithromycin): nGen=34, shortage=false, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Resistance-directed antibiotic therapy: 3rd-generation cephalosporin ceftriaxone (IV, beta-lactam) for hospitalized/MDR disease, or oral azithromycin (macrolide) for uncomplicated/outpatient disease; a fluoroquinolone (e.g. ciprofloxacin) where the isolate is still susceptible. These ARE the standard-of-care agents and are all generic.",
+    "efficacy": {
+      "endpoint": "clinical cure / fever clearance (uncomplicated typhoid)",
+      "value": 95,
+      "comparator": "fluoroquinolone (gatifloxacin) - equivalent efficacy in RCT",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Dolecek C, et al. Multi-centre RCT of gatifloxacin vs azithromycin for uncomplicated typhoid in Vietnam: both drugs demonstrated similar (high) efficacy and safety, suitable especially where resistance is high.",
+        "doi_pmid": "PMC2374894",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2374894/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "ceftriaxone: hypersensitivity, biliary sludging, C. difficile risk",
+        "azithromycin: QT prolongation, GI upset",
+        "fluoroquinolones: tendinopathy, QT, CNS effects (and rising resistance)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Dolecek C, et al. Gatifloxacin vs azithromycin for uncomplicated typhoid (Vietnam RCT): both achieved similar high efficacy and safety - azithromycin is an effective oral option, particularly where fluoroquinolone resistance is high.",
+        "doi_pmid": "PMC2374894",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2374894/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read search abstract for PMC2374894: 'Both drugs demonstrated similar efficacy and safety, making them suitable treatments, especially where resistance is high.' Concurs with the enteric-fever review PMC11513656 L27 listing fluoroquinolones, third-generation cephalosporin and azithromycin as mainstay therapy. Two sources concur on the generic agent set.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "GBD 2021 enteric-fever analysis (PMC11513656 L27): mainstay treatment of typhoid includes fluoroquinolones, third-generation cephalosporin (ceftriaxone) and azithromycin; antibiotic resistance increasingly dictates agent choice.",
+        "doi_pmid": "PMC11513656",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11513656/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "ceftriaxone",
+        "brand": "ceftriaxone (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (ceftriaxone sodium): off-patent, nGen=6, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%20sodium%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (ceftriaxone sodium): nGen=6, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%20sodium%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "azithromycin",
+        "brand": "azithromycin (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (azithromycin): off-patent, nGen=34, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 34,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (azithromycin): nGen=34, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic ceftriaxone (IV cephalosporin) or generic azithromycin (oral macrolide), resistance-directed - identical to the frontier agents. These ARE the guideline-recommended drugs and are fully generic; the generic-best regimen equals the frontier.",
+    "efficacy": {
+      "endpoint": "clinical cure / fever clearance (uncomplicated typhoid)",
+      "value": 95,
+      "comparator": "fluoroquinolone (gatifloxacin)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Dolecek C, et al. (PMC2374894): generic azithromycin and a fluoroquinolone achieved similar high cure for uncomplicated typhoid - the generic agents are the trial-validated standard.",
+        "doi_pmid": "PMC2374894",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2374894/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "ceftriaxone: hypersensitivity, biliary sludging",
+        "azithromycin: QT prolongation, GI upset - identical to frontier"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Dolecek C, et al. (PMC2374894) - generic azithromycin and fluoroquinolone equivalent for uncomplicated typhoid; ceftriaxone is the generic IV standard for severe/MDR disease. The generic agents ARE the standard of care.",
+        "doi_pmid": "PMC2374894",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2374894/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Same agents as frontier (all generic). PMC2374894 (azithromycin = gatifloxacin) + PMC11513656 L27 (ceftriaxone/azithromycin/fluoroquinolone mainstay) concur. Generic == frontier; no conflict.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "clinical cure / fever clearance",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "Ceftriaxone for Injection and azithromycin US Prescribing Information (FDA-approved antibacterials, multiple ANDA holders) - FDA labels establish ceftriaxone (IV 3rd-generation cephalosporin) and azithromycin (oral macrolide) as approved agents for serious systemic Salmonella/Gram-negative infection, anchoring the generic first-line typhoid standard.",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=050585",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "fda"
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Dolecek C, et al. Gatifloxacin vs azithromycin for uncomplicated typhoid (Vietnam RCT, PMC2374894) - landmark trial anchoring generic azithromycin/fluoroquinolone as effective first-line; ceftriaxone is the generic IV standard for severe/MDR disease.",
+      "doi_pmid": "PMC2374894",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2374894/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

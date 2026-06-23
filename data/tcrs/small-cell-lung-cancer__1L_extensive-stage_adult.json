@@ -1,0 +1,337 @@
+{
+  "disease_id": "small-cell-lung-cancer",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "extensive-stage",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "atezolizumab",
+        "brand": "Tecentriq",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Tecentriq (atezolizumab)",
+            "exclusivity_expiry": "2028-05-01",
+            "biosimilars": []
+          },
+          "cliff_date": "2028-05-01",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda openfda.generic_name:atezolizumab returns 2 BLA brands (TECENTRIQ, TECENTRIQ HYBREZA), originator-only, 0 biosimilars. On-patent anti-PD-L1 antibody.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atezolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: atezolizumab originator-only, 0 biosimilars. generic_available false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atezolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Atezolizumab originator-only confirmed via openFDA BLA brand enumeration; no licensed biosimilar in Purple Book. Same molecule as HCC/SCLC TCRs.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "carboplatin",
+        "brand": "Paraplatin (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda openfda.generic_name:carboplatin AND ANDA* returns 8 marketed ANDAs; off-patent platinum.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 8,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: carboplatin 8 ANDAs marketed BUT 29 current shortage records (multiple manufacturers 'Unavailable', updated 06/2026). generic_available true (marketed generic exists); in_shortage true (handled by dashboard shortage toggle, not by erasing the generic).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22carboplatin%22+AND+status:%22Current%22&limit=3",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Carboplatin 8 marketed ANDAs (generic exists) AND 29 current shortage records both confirmed via openFDA drugsfda + shortages; availability and shortage kept separate per brief rule.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "etoposide",
+        "brand": "Toposar / Etopophos (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda openfda.generic_name:etoposide AND ANDA* returns 5 marketed ANDAs; off-patent topoisomerase-II inhibitor.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22etoposide%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: etoposide 5 ANDAs marketed, no current shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22etoposide%22+AND+status:%22Current%22&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Anti-PD-L1 immune checkpoint inhibitor + platinum-etoposide chemotherapy",
+    "efficacy": {
+      "endpoint": "overall survival (median, IMpower133 atezo+CP/ET vs CP/ET)",
+      "value": 12.3,
+      "ci": [
+        10.8,
+        15.8
+      ],
+      "comparator": "carboplatin + etoposide (generic chemotherapy)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "IMpower133 (Horn/Liu et al, NEJM 2018; updated OS). Atezolizumab + carboplatin/etoposide vs placebo + carboplatin/etoposide in extensive-stage SCLC: median OS 12.3 vs 10.3 months (HR 0.76, 95% CI 0.60-0.95 updated; primary HR 0.70). First regimen in >30 years to improve OS in ES-SCLC.",
+        "doi_pmid": "PMC8078320",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8078320/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myelosuppression (neutropenia, thrombocytopenia, anemia)",
+        "atezolizumab: immune-related adverse events (rash, hypothyroidism, hepatitis, pneumonitis)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "IMpower133: atezolizumab + carboplatin/etoposide median OS 12.3 vs 10.3 months (HR 0.76). Adding a PD-L1 inhibitor to platinum-etoposide is the NCCN-preferred 1L regimen for extensive-stage SCLC.",
+        "doi_pmid": "PMC8078320",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8078320/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "IMpower133 atezo+CP/ET OS 12.3 vs 10.3 mo (HR 0.76) read directly from PMC8078320 L24, L54; independently corroborated by CASPIAN (PMC9161394): durvalumab+platinum-etoposide OS 12.9 vs 10.5 mo (HR 0.71) - two phase-3 RCTs concur that adding a checkpoint inhibitor to the same generic chemo backbone yields ~2-month median OS gain.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "CASPIAN: durvalumab + platinum-etoposide median OS 12.9 vs 10.5 months (HR 0.71, 95% CI 0.60-0.86); confirms checkpoint-inhibitor add-on benefit. Durvalumab is the alternative on-patent PD-L1 inhibitor for this stratum.",
+        "doi_pmid": "PMC9161394",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9161394/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "carboplatin",
+        "brand": "Paraplatin (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: carboplatin 8 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 8,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: carboplatin 8 ANDAs, 29 current shortage records. generic_available true, in_shortage true.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22carboplatin%22+AND+status:%22Current%22&limit=3",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "etoposide",
+        "brand": "Toposar (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: etoposide 5 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22etoposide%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: etoposide 5 ANDAs, no current shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22etoposide%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Platinum-etoposide cytotoxic doublet (the shared chemo backbone, fully generic)",
+    "efficacy": {
+      "endpoint": "overall survival (median, placebo + carboplatin/etoposide control arm)",
+      "value": 10.3,
+      "ci": [
+        9.3,
+        11.3
+      ],
+      "comparator": "carboplatin + etoposide (self / placebo arm of IMpower133)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Placebo + carboplatin/etoposide arm of IMpower133: median OS 10.3 months (vs 12.3 with added atezolizumab); CASPIAN platinum-etoposide control 10.5 months. Generic platinum-etoposide remains the chemotherapy backbone and is identical in both arms; only the checkpoint inhibitor is on-patent.",
+        "doi_pmid": "PMC8078320",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8078320/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myelosuppression (neutropenia, thrombocytopenia, anemia)",
+        "nausea/vomiting",
+        "alopecia"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Generic carboplatin/etoposide = the control arm of IMpower133 (OS 10.3 mo) and CASPIAN (OS 10.5 mo). Best generic-assemblable 1L ES-SCLC regimen; lacks only the on-patent checkpoint inhibitor.",
+        "doi_pmid": "PMC8078320",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8078320/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "overall survival (median ratio)",
+    "efficacy_retention": 0.84,
+    "evidence_quality": "head_to_head",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "NCCN Small Cell Lung Cancer guideline: first-line extensive-stage SCLC - carboplatin (or cisplatin) + etoposide + atezolizumab OR durvalumab (category 1); chemotherapy alone for patients ineligible for immunotherapy.",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1462",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "openfda"
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "IMpower133 (PMC8078320): atezo+CP/ET OS 12.3 vs 10.3 mo. CASPIAN (PMC9161394): durvalumab+EP OS 12.9 vs 10.5 mo.",
+      "doi_pmid": "PMC8078320",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8078320/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

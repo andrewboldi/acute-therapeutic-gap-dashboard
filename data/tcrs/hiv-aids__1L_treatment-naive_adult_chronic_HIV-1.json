@@ -1,0 +1,295 @@
+{
+  "disease_id": "hiv-aids",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "treatment-naive adult, chronic HIV-1"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "bictegravir/emtricitabine/tenofovir alafenamide",
+        "brand": "Biktarvy",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: bictegravir (Biktarvy single-tablet regimen, Gilead, NDA210251) returns 1 application, 0 ANDA, 1 NDA - i.e. NO marketed US generic of the bictegravir-containing single-tablet regimen exists. Bictegravir remains an on-patent, single-source product in the United States.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bictegravir%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: bictegravir single-tablet regimen (Biktarvy) n_anda_marketed=0; on-patent single-source. openFDA shortages.json returned no current shortage records for bictegravir.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bictegravir%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Co-formulated INSTI (bictegravir, high genetic barrier) + 2 NRTIs (emtricitabine + tenofovir alafenamide), once-daily single-tablet regimen. Bictegravir/F/TAF (Biktarvy) is a top US guideline-preferred first-line regimen (DHHS/IAS-USA) for treatment-naive adults: highest convenience, low toxicity, no baseline resistance testing required for INSTI. This is the on-patent 'frontier' single-tablet regimen.",
+    "efficacy": {
+      "endpoint": "HIV-1 RNA <50 copies/mL at Week 96 (FDA snapshot, ITT)",
+      "value": 87.9,
+      "ci": [
+        83,
+        91
+      ],
+      "comparator": "dolutegravir/abacavir/lamivudine (DTG/ABC/3TC)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Stellbrink HJ, et al. A Phase 3, Randomized, Controlled Clinical Trial of Bictegravir in a Fixed-Dose Combination, B/F/TAF, vs ABC/DTG/3TC in Treatment-Naive Adults at Week 96 (GS-US-380-1489).",
+        "doi_pmid": "PMC6254103",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6254103/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "boxed warning: acute exacerbation of hepatitis B on discontinuation in HBV-coinfected patients",
+        "headache, diarrhea, nausea (less nausea than DTG/ABC/3TC)",
+        "small weight gain; generally very well tolerated"
+      ],
+      "discontinuation_rate": 0
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Biktarvy (bictegravir/emtricitabine/tenofovir alafenamide) US Prescribing Information, Gilead Sciences (NDA210251). Indicated for treatment of HIV-1 in treatment-naive and virologically suppressed adults; boxed warning for HBV exacerbation on discontinuation.",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/210251s000lbl.pdf",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "fda"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Stellbrink HJ, et al. B/F/TAF vs ABC/DTG/3TC in treatment-naive adults, Week 96. At W96 B/F/TAF was noninferior: 87.9% vs 89.8% HIV-1 RNA <50 copies/mL (difference -1.9%, 95% CI -6.9 to 3.1), with no emergent resistance.",
+        "doi_pmid": "PMC6254103",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6254103/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read full text PMC6254103 L19: '87.9% vs. 89.8%... achieved HIV-1 RNA <50 copies/mL (difference -1.9%; 95%CI -6.9% to 3.1%)... no participant had emergent resistance.' Axiom 7: the head-to-head trial itself plus the DHHS/IAS-USA guideline classification of both B/F/TAF and DTG-based regimens as co-preferred concur that frontier and the DTG-anchored regimen are clinically equivalent in efficacy.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "dolutegravir",
+        "brand": "Tivicay (US); generic TLD via WHO/MPP voluntary licensing globally",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: dolutegravir returns 6 applications, all NDA, 0 ANDA in the United States - dolutegravir remains ON-PATENT in the US (no marketed US ANDA generic). HOWEVER, generic dolutegravir is widely marketed in low- and middle-income countries through ViiV/MPP voluntary licensing and is the integrase inhibitor in the WHO-recommended generic fixed-dose TLD (tenofovir DF + lamivudine + dolutegravir). This is the canonical US-patent-vs-global-generic split.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dolutegravir%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Generic dolutegravir is GLOBALLY available (WHO-prequalified generic TLD, manufactured by Mylan/Viatris, Hetero, Aurobindo, etc., under ViiV/Medicines Patent Pool voluntary licences) and is the WHO-preferred first-line INSTI worldwide; generic_available=true reflects the global generic-best regimen the dashboard scores. n_anda_marketed=0 records that NO US ANDA exists yet (US-patent-protected). openFDA shortages.json: no current dolutegravir shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dolutegravir%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "tenofovir disoproxil fumarate",
+        "brand": "Viread (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: tenofovir disoproxil fumarate returns 36 applications including 28 ANDA - fully generic in the US and globally.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tenofovir%20disoproxil%20fumarate%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 28,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: tenofovir disoproxil fumarate n_anda_marketed=28 (small molecule, nGen>=1 => generic_available=true). openFDA shortages.json: no current TDF shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tenofovir%20disoproxil%20fumarate%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "lamivudine",
+        "brand": "Epivir (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: lamivudine returns 34 applications including 25 ANDA - fully generic in the US and globally.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lamivudine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 25,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: lamivudine n_anda_marketed=25 (small molecule => generic_available=true). openFDA shortages.json: no current lamivudine shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lamivudine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic fixed-dose TLD: tenofovir disoproxil fumarate (NRTI) + lamivudine (NRTI) + dolutegravir (INSTI, high genetic barrier), once-daily single tablet. WHO-recommended preferred first-line ART worldwide; the canonical landmark generic-access success. TDF and lamivudine are fully generic everywhere (US ANDAs 28 and 25); dolutegravir is generic globally via voluntary licensing (US still on-patent). The generic TLD regimen delivers efficacy indistinguishable from the on-patent single-tablet frontier.",
+    "efficacy": {
+      "endpoint": "HIV-1 RNA <50 copies/mL (durable viral suppression, treatment-naive); dolutegravir-anchored 2-/3-drug regimens noninferior to comparators",
+      "value": 90,
+      "comparator": "dolutegravir + TDF/emtricitabine (GEMINI 3-drug comparator)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Cahn P, et al. GEMINI-1/-2: dolutegravir + lamivudine noninferior to dolutegravir + TDF/emtricitabine for HIV-1 RNA <50 copies/mL through Week 144 in treatment-naive adults.",
+        "doi_pmid": "PMC10976086",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10976086/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "boxed warning: acute HBV exacerbation on discontinuation in HBV-coinfected patients (tenofovir/lamivudine activity against HBV)",
+        "dolutegravir: insomnia, headache, modest weight gain; rare hypersensitivity",
+        "TDF: small declines in renal function and bone mineral density (vs TAF)"
+      ],
+      "discontinuation_rate": 2
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Cahn P, et al. Dolutegravir + lamivudine vs dolutegravir + TDF/emtricitabine: very-low-level HIV-1 replication through 144 weeks in GEMINI-1/-2. DTG-anchored regimens were noninferior for viral suppression with no treatment-emergent INSTI/NRTI resistance.",
+        "doi_pmid": "PMC10976086",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10976086/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read full text PMC10976086 L8 and L13: 'dolutegravir + lamivudine was non-inferior to dolutegravir + tenofovir disoproxil fumarate/emtricitabine (TDF/FTC) in achieving viral suppression... The non-inferiority... was sustained through Week 144.' Corroborated by real-world TLD outcomes (PMC12236153: TLD high tolerability and virologic efficacy, rare integrase resistance). Two independent sources concur generic TLD retains full efficacy.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Real-world TLD (tenofovir-lamivudine-dolutegravir) cohort, 13 sites: TLD demonstrated high tolerability and virologic efficacy in treatment-naive and suppressed individuals, with rare integrase resistance - supporting the WHO-recommended generic regimen.",
+        "doi_pmid": "PMC12236153",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12236153/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "HIV-1 RNA <50 copies/mL (durable viral suppression)",
+    "efficacy_retention": 0.98,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "Biktarvy (bictegravir/emtricitabine/tenofovir alafenamide) US Prescribing Information, Gilead (NDA210251) - FDA-approved single-tablet regimen for HIV-1, confirming the frontier standard.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/210251s000lbl.pdf",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "fda"
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "GEMINI-1/-2 (Cahn P, et al.) and GS-US-380-1489 (Stellbrink HJ, et al.) - landmark phase-3 RCTs anchoring dolutegravir-based first-line ART as noninferior to comparator/frontier regimens; underpins the WHO-recommended generic TLD first-line standard.",
+      "doi_pmid": "PMC10976086",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10976086/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.9,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

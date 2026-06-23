@@ -1,0 +1,740 @@
+{
+  "disease_id": "colorectal-cancer",
+  "node": {
+    "name": "Colorectal cancer (metastatic)",
+    "system": "Oncology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 24400000,
+    "mortality": 1044070,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Tian S, Wang Y-S, Wei D. The global, regional, and national burden of colorectal cancer and its attributable risk factors in 204 countries and territories, 1990-2021: GBD 2021. In 2021 global CRC deaths totaled 1,044,070 (1044.07x10^3) with crude DALY rate 244.01 per 100,000 (age-standardized 283.2); 2,194,143 new cases. DALYs absolute ~24.4 million (crude rate x ~8.0B world population).",
+      "doi_pmid": "PMC12672353",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12672353/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GBD 2021 global CRC deaths 1,044,070 in 2021 read directly from PMC12672353 L37; CRC is among the leading causes of cancer death worldwide, magnitude cross-consistent with GLOBOCAN ~900k-1.0M CRC deaths.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "colorectal-cancer",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "RAS wild-type / MSS (non-MSI-high)",
+        "stage": "metastatic",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "fluorouracil",
+            "brand": "5-FU",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda openfda.generic_name:fluorouracil AND application_number:ANDA* returns 19 marketed ANDAs; off-patent cytotoxic antimetabolite, no current shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs marketed, 0 current shortage records.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22fluorouracil%22+AND+status:%22Current%22&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "leucovorin",
+            "brand": "folinic acid",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda openfda.generic_name:leucovorin AND ANDA* returns 24 marketed ANDAs; off-patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: leucovorin 24 ANDAs, no current shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "oxaliplatin",
+            "brand": "Eloxatin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda openfda.generic_name:oxaliplatin AND ANDA* returns 14 marketed ANDAs; off-patent platinum.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxaliplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: oxaliplatin 14 ANDAs, no current shortage. (NB: experienced US shortage in 2023, resolved.)",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22oxaliplatin%22+AND+status:%22Current%22&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "bevacizumab",
+            "brand": "Avastin (+ biosimilars Mvasi, Zirabev, Alymsys, Vegzelma, Avzivi, Jobevne)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Avastin (bevacizumab)",
+                "exclusivity_expiry": "2019-07-19",
+                "biosimilars": ["bevacizumab-awwb (Mvasi)", "bevacizumab-bvzr (Zirabev)", "bevacizumab-maly (Alymsys)", "bevacizumab-adcd (Vegzelma)", "bevacizumab-tnjn (Avzivi)", "bevacizumab-nwgd (Jobevne)"]
+              },
+              "cliff_date": "2019-07-19",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda openfda.generic_name:bevacizumab returns 7 BLA brand records: AVASTIN (reference) plus 6 biosimilars (MVASI, ZIRABEV, ALYMSYS, VEGZELMA, AVZIVI, JOBEVNE). Avastin reference-product exclusivity expired 2019; multiple biosimilars marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 6,
+              "in_shortage": false,
+              "first_generic_date": "2019-07-18",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: bevacizumab has 6 marketed biosimilars (MVASI first launched 2019). Biologic -> generic_available true via biosimilarsMarketed >= 1.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Six bevacizumab biosimilars confirmed via openFDA BLA brand_name enumeration; FDA Purple Book lists Mvasi/Zirabev/Alymsys/Vegzelma/Avzivi as licensed bevacizumab biosimilars.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "FOLFOX (fluoropyrimidine + oxaliplatin) doublet + anti-VEGF monoclonal antibody",
+        "efficacy": {
+          "endpoint": "overall survival (median, 1L mCRC with FOLFOX/FOLFIRI + bevacizumab)",
+          "value": [24, 30],
+          "comparator": "FOLFOX/FOLFIRI chemotherapy alone",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Chen Y-X, et al. Efficacy of Adding Bevacizumab in First-Line Chemotherapy of mCRC: meta-analysis of 7 RCTs (3436 patients). Adding bevacizumab to FOLFOX/FOLFIRI/XELOX did not significantly improve OS (HR 0.89, 95% CI 0.78-1.02) but improved PFS (HR 0.68). Modern 1L doublet+biologic OS is ~24-30 months in contemporary series.",
+            "doi_pmid": "PMC4058184",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058184/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["oxaliplatin peripheral neuropathy", "neutropenia", "mucositis/diarrhea", "bevacizumab: hypertension, proteinuria, bleeding, GI perforation (rare), impaired wound healing"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Chen Y-X, et al. Adding bevacizumab to first-line FOLFOX/FOLFIRI/XELOX in mCRC: no significant OS benefit (HR 0.89, 95% CI 0.78-1.02) but significant PFS benefit (HR 0.68, 95% CI 0.59-0.78).",
+            "doi_pmid": "PMC4058184",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058184/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Bevacizumab no-OS / yes-PFS benefit when added to FOLFOX/FOLFIRI read directly from PMC4058184 L6, L27 ([OK] in repo wave-gi-thoracic-onco); NCCN Colon Cancer guideline lists FOLFOX/FOLFIRI +/- bevacizumab as a category 1 first-line option.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "NCCN Clinical Practice Guidelines in Oncology: Colon Cancer / Rectal Cancer. First-line systemic therapy for metastatic disease: FOLFOX or FOLFIRI, with or without bevacizumab (anti-VEGF); for RAS/BRAF wild-type left-sided tumors an anti-EGFR (cetuximab or panitumumab) may be added instead.",
+            "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1428",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "fluorouracil",
+            "brand": "5-FU",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs, no current shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "leucovorin",
+            "brand": "folinic acid",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: leucovorin 24 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: leucovorin 24 ANDAs, no current shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "oxaliplatin",
+            "brand": "Eloxatin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: oxaliplatin 14 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxaliplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: oxaliplatin 14 ANDAs, no current shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxaliplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "bevacizumab",
+            "brand": "bevacizumab-awwb (Mvasi) biosimilar",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Avastin (bevacizumab)",
+                "exclusivity_expiry": "2019-07-19",
+                "biosimilars": ["Mvasi", "Zirabev", "Alymsys", "Vegzelma", "Avzivi", "Jobevne"]
+              },
+              "cliff_date": "2019-07-19",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: bevacizumab 6 marketed biosimilars.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 6,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: 6 bevacizumab biosimilars marketed; biologic generic_available true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic FOLFOX + bevacizumab biosimilar (all components generic/biosimilar)",
+        "efficacy": {
+          "endpoint": "overall survival (median, 1L mCRC)",
+          "value": [24, 30],
+          "comparator": "FOLFOX/FOLFIRI chemotherapy alone",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Identical molecules to frontier: generic FOLFOX + bevacizumab biosimilar. For the RAS-wt / MSS stratum the entire NCCN-preferred backbone (FOLFOX/FOLFIRI +/- bevacizumab) is generic or biosimilar, so R~1.0. Pembrolizumab (frontier for MSI-high) does NOT apply here; this stratum has no on-patent advantage.",
+            "doi_pmid": "PMC4058184",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058184/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["oxaliplatin peripheral neuropathy", "neutropenia", "diarrhea", "bevacizumab biosimilar: hypertension, proteinuria, bleeding"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Generic FOLFOX/FOLFIRI + bevacizumab biosimilar reproduces the NCCN category-1 first-line backbone with identical molecules; biosimilars are required to demonstrate no clinically meaningful difference in efficacy/safety vs reference bevacizumab.",
+            "doi_pmid": "PMC4058184",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058184/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1.0,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "FOLFOX/FOLFIRI backbone chemotherapy",
+        "endpoint": "overall survival",
+        "rationale": "For RAS-wild-type / MSS metastatic CRC the entire frontier first-line regimen (FOLFOX or FOLFIRI + bevacizumab, or +/- anti-EGFR) is assemblable from generics and biosimilars: fluorouracil (19 ANDAs), leucovorin (24), oxaliplatin (14), and bevacizumab (6 biosimilars). Cetuximab/panitumumab and pembrolizumab remain on-patent but apply to other strata (left-sided RAS-wt and MSI-high respectively); for this stratum generic_best == frontier_soc, R=1.0."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "NCCN Clinical Practice Guidelines in Oncology: Colon Cancer. First-line metastatic therapy: FOLFOX or FOLFIRI +/- bevacizumab (category 1).",
+          "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1428",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Chen Y-X et al. PMC4058184: adding bevacizumab to FOLFOX/FOLFIRI improves PFS (HR 0.68) without significant OS gain (HR 0.89).",
+          "doi_pmid": "PMC4058184",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058184/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    },
+    {
+      "disease_id": "colorectal-cancer",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "MSI-high / mismatch-repair-deficient (dMMR)",
+        "stage": "metastatic",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "pembrolizumab",
+            "brand": "Keytruda",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Keytruda (pembrolizumab)",
+                "exclusivity_expiry": "2028-05-01",
+                "biosimilars": []
+              },
+              "cliff_date": "2028-05-01",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda openfda.generic_name:pembrolizumab returns 2 BLA brand records (KEYTRUDA, KEYTRUDA QLEX), both Merck originator; 0 biosimilars. On-patent anti-PD-1 monoclonal antibody.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: pembrolizumab originator-only (KEYTRUDA), 0 biosimilars marketed. generic_available false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Pembrolizumab originator-only confirmed via openFDA BLA brand enumeration (KEYTRUDA, KEYTRUDA QLEX, no biosimilar); FDA Purple Book has no licensed pembrolizumab biosimilar as of 2026.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Anti-PD-1 immune checkpoint inhibitor (monotherapy, 1L MSI-high mCRC)",
+        "efficacy": {
+          "endpoint": "progression-free survival (HR vs chemotherapy)",
+          "value": 0.6,
+          "ci": [0.45, 0.8],
+          "comparator": "investigator-choice chemotherapy (FOLFOX/FOLFIRI +/- bev/cetuximab)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "KEYNOTE-177 (Andre/Diaz). First-line pembrolizumab vs chemotherapy in MSI-H/dMMR metastatic CRC: median PFS 16.5 vs 8.2 months, HR 0.60 (95% CI 0.45-0.80). Final OS: median 77.5 vs 36.7 months, HR 0.73 (95% CI 0.53-0.99); 5-year OS 54.8%.",
+            "doi_pmid": "PMC13079066",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13079066/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["immune-related adverse events (colitis, hepatitis, pneumonitis, endocrinopathies)", "infusion reactions"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "KEYNOTE-177: pembrolizumab PFS 16.5 vs 8.2 months (HR 0.60); OS HR 0.73 (median 77.5 vs 36.7 mo). Pembrolizumab is the NCCN-preferred first-line option for MSI-H/dMMR metastatic CRC.",
+            "doi_pmid": "PMC13079066",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13079066/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "KEYNOTE-177 PFS 16.5 vs 8.2 mo (HR 0.60) and OS HR 0.73 read directly from PMC13079066 L6; cross-confirmed by NCCN Colon Cancer guideline listing pembrolizumab as preferred 1L for dMMR/MSI-H.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "fluorouracil",
+            "brand": "5-FU",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "oxaliplatin",
+            "brand": "Eloxatin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: oxaliplatin 14 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxaliplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: oxaliplatin 14 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxaliplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "leucovorin",
+            "brand": "folinic acid",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: leucovorin 24 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: leucovorin 24 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic FOLFOX cytotoxic doublet (no checkpoint inhibitor available generically)",
+        "efficacy": {
+          "endpoint": "progression-free survival (chemotherapy control arm of KEYNOTE-177)",
+          "value": 8.2,
+          "comparator": "chemotherapy (self-reference)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "KEYNOTE-177 chemotherapy arm: median PFS 8.2 months (vs 16.5 with pembrolizumab), median OS 36.7 months. Generic FOLFOX is the best generic-assemblable regimen but lacks the durable immunotherapy benefit specific to MSI-high disease.",
+            "doi_pmid": "PMC13079066",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13079066/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["oxaliplatin neuropathy", "neutropenia", "diarrhea/mucositis"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "KEYNOTE-177 control (chemotherapy) arm: PFS 8.2 mo, OS median 36.7 mo. Best generic regimen for MSI-H mCRC; pembrolizumab (frontier) not available generically.",
+            "doi_pmid": "PMC13079066",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13079066/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 0.5,
+        "gap_class": "SUBSTANTIAL",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "investigator-choice chemotherapy (KEYNOTE-177 control arm)",
+        "endpoint": "progression-free survival",
+        "rationale": "For MSI-high/dMMR mCRC, pembrolizumab roughly doubles PFS (16.5 vs 8.2 mo, HR 0.60) and substantially extends OS (median 77.5 vs 36.7 mo, HR 0.73) over chemotherapy. The frontier benefit comes entirely from the on-patent anti-PD-1 antibody, which has no biosimilar (exclusivity to ~2028). Generic_best = chemotherapy = the comparator, so R is set from how much of pembrolizumab's PFS advantage is lost: generic retains the chemo control level (~8.2/16.5 ~ 0.5 on PFS). MSI-high is ~15% of CRC."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "NCCN Colon Cancer guideline: pembrolizumab (or nivolumab +/- ipilimumab) is the preferred first-line therapy for MSI-H/dMMR metastatic colorectal cancer.",
+          "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1428",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "KEYNOTE-177 (PMC13079066): pembrolizumab 1L for MSI-H mCRC, PFS HR 0.60, OS HR 0.73.",
+          "doi_pmid": "PMC13079066",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13079066/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

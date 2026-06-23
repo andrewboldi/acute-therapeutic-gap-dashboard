@@ -1,0 +1,282 @@
+{
+  "disease_id": "colorectal-cancer",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "MSI-high / mismatch-repair-deficient (dMMR)",
+    "stage": "metastatic",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "pembrolizumab",
+        "brand": "Keytruda",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Keytruda (pembrolizumab)",
+            "exclusivity_expiry": "2028-05-01",
+            "biosimilars": []
+          },
+          "cliff_date": "2028-05-01",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda openfda.generic_name:pembrolizumab returns 2 BLA brand records (KEYTRUDA, KEYTRUDA QLEX), both Merck originator; 0 biosimilars. On-patent anti-PD-1 monoclonal antibody.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pembrolizumab originator-only (KEYTRUDA), 0 biosimilars marketed. generic_available false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Pembrolizumab originator-only confirmed via openFDA BLA brand enumeration (KEYTRUDA, KEYTRUDA QLEX, no biosimilar); FDA Purple Book has no licensed pembrolizumab biosimilar as of 2026.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Anti-PD-1 immune checkpoint inhibitor (monotherapy, 1L MSI-high mCRC)",
+    "efficacy": {
+      "endpoint": "progression-free survival (HR vs chemotherapy)",
+      "value": 0.6,
+      "ci": [
+        0.45,
+        0.8
+      ],
+      "comparator": "investigator-choice chemotherapy (FOLFOX/FOLFIRI +/- bev/cetuximab)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "KEYNOTE-177 (Andre/Diaz). First-line pembrolizumab vs chemotherapy in MSI-H/dMMR metastatic CRC: median PFS 16.5 vs 8.2 months, HR 0.60 (95% CI 0.45-0.80). Final OS: median 77.5 vs 36.7 months, HR 0.73 (95% CI 0.53-0.99); 5-year OS 54.8%.",
+        "doi_pmid": "PMC13079066",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13079066/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "immune-related adverse events (colitis, hepatitis, pneumonitis, endocrinopathies)",
+        "infusion reactions"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "KEYNOTE-177: pembrolizumab PFS 16.5 vs 8.2 months (HR 0.60); OS HR 0.73 (median 77.5 vs 36.7 mo). Pembrolizumab is the NCCN-preferred first-line option for MSI-H/dMMR metastatic CRC.",
+        "doi_pmid": "PMC13079066",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13079066/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "KEYNOTE-177 PFS 16.5 vs 8.2 mo (HR 0.60) and OS HR 0.73 read directly from PMC13079066 L6; cross-confirmed by NCCN Colon Cancer guideline listing pembrolizumab as preferred 1L for dMMR/MSI-H.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "fluorouracil",
+        "brand": "5-FU",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: fluorouracil 19 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 19,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: fluorouracil 19 ANDAs.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "oxaliplatin",
+        "brand": "Eloxatin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: oxaliplatin 14 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxaliplatin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: oxaliplatin 14 ANDAs.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxaliplatin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "leucovorin",
+        "brand": "folinic acid",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: leucovorin 24 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: leucovorin 24 ANDAs.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic FOLFOX cytotoxic doublet (no checkpoint inhibitor available generically)",
+    "efficacy": {
+      "endpoint": "progression-free survival (chemotherapy control arm of KEYNOTE-177)",
+      "value": 8.2,
+      "comparator": "chemotherapy (self-reference)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "KEYNOTE-177 chemotherapy arm: median PFS 8.2 months (vs 16.5 with pembrolizumab), median OS 36.7 months. Generic FOLFOX is the best generic-assemblable regimen but lacks the durable immunotherapy benefit specific to MSI-high disease.",
+        "doi_pmid": "PMC13079066",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13079066/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "oxaliplatin neuropathy",
+        "neutropenia",
+        "diarrhea/mucositis"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "KEYNOTE-177 control (chemotherapy) arm: PFS 8.2 mo, OS median 36.7 mo. Best generic regimen for MSI-H mCRC; pembrolizumab (frontier) not available generically.",
+        "doi_pmid": "PMC13079066",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13079066/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "progression-free survival",
+    "efficacy_retention": 0.5,
+    "evidence_quality": "head_to_head",
+    "gap_class": "SUBSTANTIAL"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "NCCN Colon Cancer guideline: pembrolizumab (or nivolumab +/- ipilimumab) is the preferred first-line therapy for MSI-H/dMMR metastatic colorectal cancer.",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1428",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "openfda"
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "KEYNOTE-177 (PMC13079066): pembrolizumab 1L for MSI-H mCRC, PFS HR 0.60, OS HR 0.73.",
+      "doi_pmid": "PMC13079066",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13079066/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

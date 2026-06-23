@@ -1,0 +1,216 @@
+{
+  "disease_id": "malaria",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "severe",
+    "population": "severe falciparum malaria (adult and pediatric) requiring parenteral therapy"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "artesunate",
+        "brand": "Artesunate for Injection (Amivas)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: intravenous Artesunate for Injection (Amivas LLC, NDA213036) is the sole FDA-registered product (1 application, 0 ANDA). Artesunate itself is an ancient artemisinin derivative manufactured as a WHO-prequalified GENERIC globally (Guilin Pharmaceutical, etc.) and used in the landmark AQUAMAT/SEAQUAMAT trials. It is a generic-class molecule; the US simply has a single branded NDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA213036%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Injectable artesunate is WHO-prequalified and manufactured as a low-cost generic worldwide (Guilin Pharmaceutical was the supplier in the AQUAMAT trial); generic_available=true (global generic-class molecule). n_anda_marketed=0 records that the US has only the single Amivas NDA213036, not a molecule-level monopoly. openFDA shortages.json: no current artesunate shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA213036%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Intravenous artesunate (artemisinin derivative) 2.4 mg/kg at 0, 12, 24 h then daily - rapid parasite killing across all asexual stages. WHO-recommended and FDA-approved first-line for severe falciparum malaria; must be followed by a full oral ACT course. This is the standard of care and is a generic-class molecule globally.",
+    "efficacy": {
+      "endpoint": "in-hospital mortality (severe falciparum malaria)",
+      "value": 8.5,
+      "ci": [
+        7.5,
+        9.6
+      ],
+      "comparator": "intravenous quinine",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Dondorp AM, et al. (AQUAMAT). Artesunate vs quinine in severe falciparum malaria in African children: in-hospital mortality 230/2712 (8.5%) artesunate vs 297/2713 (10.9%) quinine; relative reduction 22.5% (95% CI 8.1-36.9).",
+        "doi_pmid": "21062666",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033534/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "post-treatment delayed hemolytic anemia (monitor for ~4 weeks)",
+        "hypersensitivity reactions",
+        "must be followed by a complete oral antimalarial course (does not clear hypnozoites)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Artesunate for Injection US Prescribing Information (Amivas LLC, NDA213036) - intravenous antimalarial indicated for initial treatment of severe malaria in adults and children; 2.4 mg/kg at 0, 12, 24 h; warnings for post-treatment hemolytic anemia and hypersensitivity; must be followed by oral antimalarial.",
+        "doi_pmid": "fda_ccb3e59bbf86",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/213036s000lbl.pdf",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "fda"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Dondorp AM, et al. (AQUAMAT). Artesunate vs quinine in African children with severe malaria: 8.5% vs 10.9% in-hospital mortality (OR 0.75, 95% CI 0.63-0.90; relative reduction 22.5%). With SEAQUAMAT (Asian adults: 23.1% to 14.2%, RRR 38.6%), establishes artesunate as treatment of choice for severe malaria worldwide.",
+        "doi_pmid": "21062666",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033534/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read full text PMC3033534 L25 (artesunate 230/2712 [8.5%] vs quinine 297/2713 [10.9%]; relative reduction 22.5%, 95% CI 8.1-36.9) and L33 (SEAQUAMAT: 23.1% to 14.2%, RRR 38.6%). FDA label (fda_ccb3e59bbf86) concurs artesunate is indicated first-line for severe malaria. Two independent landmark trials + FDA label concur.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "artesunate",
+        "brand": "generic injectable artesunate (WHO-prequalified; Guilin Pharmaceutical, Ipca, etc.)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Injectable artesunate is off-patent and WHO-prequalified; the same generic injectable artesunate (Guilin) was used in the AQUAMAT severe-malaria trial. The generic-best regimen is the identical molecule to the frontier.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA213036%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Generic WHO-prequalified injectable artesunate is the global standard of care for severe malaria, supplied by multiple generic manufacturers; generic_available=true. openFDA shortages.json: no current shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA213036%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic intravenous artesunate (artemisinin derivative), 2.4 mg/kg dosing - identical molecule to the frontier, WHO-prequalified, the exact product used in AQUAMAT/SEAQUAMAT. Same rapid parasiticidal mechanism; the mortality benefit over quinine is intrinsic to the generic molecule.",
+    "efficacy": {
+      "endpoint": "in-hospital mortality (severe falciparum malaria)",
+      "value": 8.5,
+      "ci": [
+        7.5,
+        9.6
+      ],
+      "comparator": "intravenous quinine",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "AQUAMAT (PMC3033534): the artesunate arm used generic injectable artesunate (Guilin Pharmaceutical) - 8.5% vs 10.9% mortality vs quinine. The generic IS the trial-validated product.",
+        "doi_pmid": "21062666",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033534/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "post-treatment delayed hemolytic anemia (monitor ~4 weeks)",
+        "hypersensitivity; must be followed by complete oral ACT course"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Dondorp AM, et al. (AQUAMAT, PMC3033534) - the artesunate used was generic injectable artesunate (Guilin Pharmaceutical Factory), demonstrating the mortality benefit that defines the generic-best = frontier regimen for severe malaria.",
+        "doi_pmid": "21062666",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033534/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read full text PMC3033534 L43: 'Artesunate (Guilin Pharmaceutical Factory, Guangxi, China) was given...' - the trial-validated artesunate is the generic. Generic == frontier molecule, same mortality benefit. FDA label concurs. No conflict.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "in-hospital mortality (severe falciparum malaria)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "Artesunate for Injection US Prescribing Information (Amivas, NDA213036) - FDA-approved first-line for severe malaria; anchors the WHO-recommended IV-artesunate standard for severe falciparum malaria.",
+      "doi_pmid": "fda_ccb3e59bbf86",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/213036s000lbl.pdf",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "fda"
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Dondorp AM, et al. AQUAMAT (Lancet 2010) and SEAQUAMAT - landmark phase-3 RCTs establishing IV artesunate as treatment of choice for severe malaria (mortality reductions of 22.5% in African children and 38.6% in Asian adults vs quinine).",
+      "doi_pmid": "21062666",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033534/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.9,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

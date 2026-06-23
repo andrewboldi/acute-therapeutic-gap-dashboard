@@ -1,0 +1,512 @@
+{
+  "disease_id": "pancreatic-cancer",
+  "node": {
+    "name": "Pancreatic ductal adenocarcinoma (metastatic)",
+    "system": "Oncology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 8200000,
+    "mortality": 467000,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Zottl J, Sebesta CG, Tomosel E, et al. Trends in pancreatic cancer incidence, mortality, survival. Pancreatic cancer is the 6th leading cause of cancer death (~5% of all cancer fatalities), with one of the lowest 5-year survival rates (~12.8%). GLOBOCAN 2022: ~510,000 cases and ~467,000 deaths globally. DALYs ~8.2 million (GBD 2021 pancreatic cancer cause, approximate); near-1:1 incidence:mortality reflects dismal prognosis.",
+      "doi_pmid": "PMC12110279",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12110279/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Pancreatic cancer as 6th leading cause of cancer death (~5% of cancer deaths, 5-yr survival 12.8%) read directly from PMC12110279 L11; ~467k global deaths cross-consistent with GLOBOCAN 2022 and GBD 2021 pancreatic-cancer cause (incidence ~ mortality).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "pancreatic-cancer",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": null,
+        "stage": "metastatic",
+        "population": "adult, good performance status (ECOG 0-1)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "fluorouracil",
+            "brand": "5-FU",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs marketed; off-patent (FOLFIRINOX component).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "leucovorin",
+            "brand": "folinic acid",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: leucovorin 24 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: leucovorin 24 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "irinotecan",
+            "brand": "Camptosar",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: irinotecan 9 ANDAs marketed; off-patent topoisomerase-I inhibitor (conventional, not liposomal).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22irinotecan%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 9,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: irinotecan 9 ANDAs. (NB: liposomal irinotecan/Onivyde used in NALIRIFOX remains on-patent, but conventional irinotecan in FOLFIRINOX is generic.)",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22irinotecan%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "oxaliplatin",
+            "brand": "Eloxatin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: oxaliplatin 14 ANDAs marketed; off-patent platinum.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxaliplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: oxaliplatin 14 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxaliplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "FOLFIRINOX - four-drug cytotoxic regimen (fluorouracil + leucovorin + irinotecan + oxaliplatin)",
+        "efficacy": {
+          "endpoint": "overall survival (median, ACCORD-11 FOLFIRINOX vs gemcitabine)",
+          "value": 11.1,
+          "comparator": "gemcitabine monotherapy",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "PRODIGE/ACCORD-11 (Conroy et al, NEJM 2011): FOLFIRINOX vs gemcitabine in metastatic PDAC, median OS 11.1 vs 6.8 months (HR 0.57), PFS 6.4 vs 3.3 months. Meta-analysis (PMC10774994) confirms FOLFIRINOX PFS 7.3 months, similar to newer NALIRIFOX 7.4 and superior to gemcitabine+nab-paclitaxel 5.7 months.",
+            "doi_pmid": "PMC10774994",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10774994/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["febrile neutropenia", "diarrhea", "sensory neuropathy", "fatigue", "requires good performance status"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "FOLFIRINOX (all-generic cytotoxics) is an NCCN category-1 first-line option for metastatic PDAC with good performance status; OS 11.1 vs 6.8 mo vs gemcitabine (ACCORD-11). Modern NALIRIFOX (with on-patent liposomal irinotecan) shows similar PFS to FOLFIRINOX.",
+            "doi_pmid": "PMC10774994",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10774994/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "FOLFIRINOX PFS 7.3 mo similar to NALIRIFOX 7.4 and superior to GEM-NABP 5.7 read directly from PMC10774994 L46 ([OK] in repo wave-gi-thoracic-onco); ACCORD-11 OS 11.1 vs 6.8 mo (HR 0.57) is the established landmark result, cross-confirmed by NCCN Pancreatic guideline listing FOLFIRINOX as category 1.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "fluorouracil",
+            "brand": "5-FU",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "leucovorin",
+            "brand": "folinic acid",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: leucovorin 24 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: leucovorin 24 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "irinotecan",
+            "brand": "Camptosar",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: irinotecan 9 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22irinotecan%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 9,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: irinotecan 9 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22irinotecan%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "oxaliplatin",
+            "brand": "Eloxatin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: oxaliplatin 14 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxaliplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: oxaliplatin 14 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxaliplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "FOLFIRINOX - the frontier regimen is itself entirely generic",
+        "efficacy": {
+          "endpoint": "overall survival (median, FOLFIRINOX = frontier)",
+          "value": 11.1,
+          "comparator": "gemcitabine monotherapy",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "FOLFIRINOX (the category-1 frontier regimen) is composed entirely of generic cytotoxics: 5-FU, leucovorin, irinotecan, oxaliplatin. generic_best == frontier_soc, R=1.0. The only on-patent newer option is NALIRIFOX (substitutes liposomal irinotecan/Onivyde), which is non-superior to FOLFIRINOX in PFS, and gemcitabine+nab-paclitaxel (nab-paclitaxel/Abraxane single-source).",
+            "doi_pmid": "PMC10774994",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10774994/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["febrile neutropenia", "diarrhea", "sensory neuropathy", "fatigue"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "FOLFIRINOX is fully generic and is itself the preferred frontier; identical molecules, R=1.0.",
+            "doi_pmid": "PMC10774994",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10774994/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "irinotecan liposomal",
+              "brand": "Onivyde",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": "2031-01-01",
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA: liposomal irinotecan (Onivyde, NDA207793) is originator-only with no ANDA - on-patent (distinct from generic conventional irinotecan). Component of NALIRIFOX (NAPOLI-3).",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22ONIVYDE%22&limit=5",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA: liposomal irinotecan (Onivyde) on-patent, 0 ANDAs.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22ONIVYDE%22&limit=5",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "NALIRIFOX - liposomal-irinotecan-based four-drug regimen (NAPOLI-3)",
+          "efficacy": {
+            "endpoint": "progression-free survival (median, NALIRIFOX vs GEM-NABP)",
+            "value": 7.4,
+            "ci": [6.1, 7.7],
+            "comparator": "gemcitabine + nab-paclitaxel",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "NAPOLI-3: NALIRIFOX (liposomal irinotecan + oxaliplatin + 5-FU/LV) vs gemcitabine+nab-paclitaxel, PFS 7.4 vs 5.7 mo, OS benefit. However NALIRIFOX PFS (7.4) is not superior to all-generic FOLFIRINOX (7.3) - the on-patent liposomal formulation adds cost without clear advantage over generic FOLFIRINOX.",
+              "doi_pmid": "PMC10774994",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10774994/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {"key_toxicities": ["diarrhea (higher than FOLFIRINOX)", "neutropenia (lower than FOLFIRINOX)", "fatigue"]},
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "NAPOLI-3 NALIRIFOX PFS 7.4 vs GEM-NABP 5.7 mo; non-superior to generic FOLFIRINOX (7.3 mo).",
+              "doi_pmid": "PMC10774994",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10774994/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1.0,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "gemcitabine monotherapy",
+        "endpoint": "overall survival",
+        "rationale": "The frontier first-line regimen for fit metastatic PDAC patients (FOLFIRINOX) is composed entirely of generic cytotoxics - 5-FU (19 ANDAs), leucovorin (24), irinotecan (9), oxaliplatin (14). generic_best == frontier_soc, R=1.0. The newer on-patent options - NALIRIFOX (liposomal irinotecan/Onivyde) and gemcitabine+nab-paclitaxel (Abraxane single-source) - do not exceed generic FOLFIRINOX on PFS (NALIRIFOX 7.4 vs FOLFIRINOX 7.3 mo), so there is no meaningful frontier-vs-generic efficacy gap. Pancreatic cancer is the paradigm of a high-burden malignancy where the best therapy is already fully generic and outcomes remain poor (median OS ~11 mo)."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "NCCN Pancreatic Adenocarcinoma guideline: first-line metastatic disease (good performance status) - FOLFIRINOX/mFOLFIRINOX, NALIRIFOX, or gemcitabine + nab-paclitaxel are category-1 preferred options.",
+          "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1455",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "PMC10774994: FOLFIRINOX PFS 7.3 mo (all-generic) similar to NALIRIFOX 7.4, both superior to GEM-NABP 5.7 mo. ACCORD-11: FOLFIRINOX OS 11.1 vs gemcitabine 6.8 mo.",
+          "doi_pmid": "PMC10774994",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10774994/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

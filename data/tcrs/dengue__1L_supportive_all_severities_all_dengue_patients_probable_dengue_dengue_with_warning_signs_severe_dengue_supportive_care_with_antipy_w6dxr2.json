@@ -1,0 +1,440 @@
+{
+  "disease_id": "dengue",
+  "stratum": {
+    "line_of_therapy": "1L supportive (all severities)",
+    "population": "all dengue patients (probable dengue, dengue with warning signs, severe dengue); supportive care with antipyresis and fluid management"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "paracetamol",
+        "brand": "Tylenol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / openFDA: acetaminophen (paracetamol) is long off-patent (in use since the 1950s); no unexpired patent/exclusivity blocker. (acetaminophen absent from data/drug-facts.json; resolved via openFDA per SHARED facts.)",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 90,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 90 marketed ANDA generics of acetaminophen (paracetamol) -> generic_available = nGen>=1 = true; not in shortage. Resolved directly via openFDA (acetaminophen not in data/drug-facts.json). Used as the antipyretic/analgesic of choice in dengue; NSAIDs and aspirin are avoided.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetaminophen%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "sodium chloride (intravenous crystalloid, 0.9% saline / Ringer's lactate)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Intravenous crystalloids (0.9% sodium chloride, Ringer's lactate) are unpatented, universally generic infusion fluids; no patent/exclusivity blocker. They are the cornerstone of dengue plasma-leak/shock management.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "IV crystalloids (normal saline, Ringer's lactate) are commodity generic fluids from many manufacturers (n_anda_marketed not a meaningful single count for a basic infusion solution; generic_available=true by ubiquitous multi-source supply). The initial fluid of choice for dengue resuscitation per WHO 2009 dengue guidelines.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+chloride%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Supportive care - the WHO standard of care for dengue (no specific licensed antiviral exists). Antipyresis/analgesia with PARACETAMOL (acetaminophen), explicitly AVOIDING NSAIDs and aspirin because they increase bleeding risk; careful FLUID MANAGEMENT with intravenous CRYSTALLOIDS (0.9% saline or Ringer's lactate) titrated to clinical status and serial haematocrit during the critical plasma-leak phase; close monitoring for warning signs; prophylactic platelet transfusion is NOT recommended. This is a NO-DRUG-FRONTIER condition: the 'frontier' is supportive care built entirely from generic commodities; no branded antiviral beats it.",
+    "efficacy": {
+      "endpoint": "Survival / recovery with supportive care (no specific antiviral; supportive management is the standard, with case fatality reducible to <1% with timely fluid management)",
+      "value": null,
+      "comparator": "no comparator - there is no specific antiviral standard of care for dengue; supportive care is itself the standard",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Tayal A, Kabra SK, Lodha R. Management of Dengue: An Updated Review. Indian J Pediatr. 2023;90(2):168-177.",
+        "doi_pmid": "10.1007/s12098-022-04394-8",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9793358/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim (PMC9793358). Abstract (L5): 'There are no definitive curative medications for dengue; management is supportive. Judicious fluid resuscitation during the critical phase of dengue is the cornerstone of management. Crystalloids are the initial fluid of choice. Prophylactic platelet transfusion is not recommended ... no anti-dengue drug is available so far.' Table 3 (L16, adapted from WHO 2009 Dengue Guidelines): Group A management = 'Oral fluids, paracetamol (avoid NSAIDs), explain danger signs'; Group B/C = isotonic crystalloids (0.9% saline or Ringer lactate), judicious fluid resuscitation. L56: 'There is no antiviral drug currently approved for the treatment of dengue.' efficacy value=null because there is no specific antiviral and thus no efficacy endpoint vs a drug comparator; supportive care is the standard. Verified [OK] in paperclip repo wave-dengue-clean. Cross-confirmed by the WHO dengue fact sheet (WebFetch): 'There is no specific treatment for dengue ... use acetaminophen (paracetamol) for pain ... Non-steroidal anti-inflammatory medicines such as ibuprofen and aspirin should be avoided as they can increase the risk of bleeding.'",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "paracetamol: hepatotoxicity in overdose (dose-cap important, esp. with hepatic involvement in dengue)",
+        "IV crystalloids: fluid overload / pulmonary oedema if over-resuscitated; requires titration to serial haematocrit and clinical status",
+        "AVOID NSAIDs and aspirin (gastrointestinal bleeding, platelet inhibition - dangerous in dengue thrombocytopenia/plasma leak)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Tayal A, Kabra SK, Lodha R. Management of Dengue: An Updated Review. Indian J Pediatr. 2023;90(2):168-177. (current management protocol adapted from WHO 2009 Dengue Guidelines.)",
+        "doi_pmid": "10.1007/s12098-022-04394-8",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9793358/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim (PMC9793358 L5/L16/L56, verified [OK] in paperclip repo wave-dengue-clean): management is supportive (no curative/antiviral drug), crystalloids first-line for fluid resuscitation, paracetamol with NSAIDs avoided (WHO 2009-based Group A protocol). Concurs with the WHO dengue fact sheet (no specific treatment; paracetamol; avoid NSAIDs/aspirin).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "World Health Organization. Dengue and severe dengue. WHO fact sheet; updated 2025. (No specific treatment; supportive care, paracetamol for pain, avoid NSAIDs/aspirin; hospitalization for severe dengue.)",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim via WebFetch of the WHO dengue fact sheet: 'There is no specific treatment for dengue'; 'use acetaminophen (paracetamol) for pain'; 'Non-steroidal anti-inflammatory medicines such as ibuprofen and aspirin should be avoided as they can increase the risk of bleeding'; 'For people with severe dengue, hospitalization is often necessary.' This Tier-1 WHO source is the controlling statement that the standard of care is supportive (paracetamol + fluid management) with no specific antiviral. Concurs with Tayal 2023 (PMC9793358).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "paracetamol",
+        "brand": "Tylenol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA/openFDA: acetaminophen (paracetamol) long off-patent; no unexpired blocker.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 90,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: acetaminophen has 90 marketed ANDA generics; not in shortage (SHARED openFDA facts).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetaminophen%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "sodium chloride (intravenous crystalloid, 0.9% saline / Ringer's lactate)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "IV crystalloids are unpatented commodity infusion fluids; no blocker.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "IV crystalloids (normal saline, Ringer's lactate) are ubiquitous multi-source generic fluids; generic_available=true. Initial fluid of choice for dengue resuscitation (WHO 2009).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+chloride%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: the entire dengue standard of care (paracetamol + intravenous crystalloids + monitoring) is composed exclusively of generic commodities. generic_best == frontier_soc; there is no branded antiviral that displaces supportive care as first-line. This is a no-drug-frontier condition, so frontier and generic are by definition the same.",
+    "efficacy": {
+      "endpoint": "Survival / recovery with supportive care (no specific antiviral standard of care)",
+      "value": null,
+      "comparator": "same as frontier - supportive care is the standard; no antiviral comparator exists",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Tayal A, Kabra SK, Lodha R. Management of Dengue: An Updated Review. Indian J Pediatr. 2023;90(2):168-177.",
+        "doi_pmid": "10.1007/s12098-022-04394-8",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9793358/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "Identical to frontier: paracetamol hepatotoxicity in overdose; IV crystalloid fluid overload if over-resuscitated; NSAIDs/aspirin avoided"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Tayal A, Kabra SK, Lodha R. Management of Dengue: An Updated Review. Indian J Pediatr. 2023;90(2):168-177.",
+        "doi_pmid": "10.1007/s12098-022-04394-8",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9793358/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Because the entire dengue standard of care (paracetamol nGen=90, IV crystalloids - all generic commodities) is generic-available, generic_best is identical to frontier_soc and R=1 by construction (rule 5). Confirmed by Tayal 2023 (PMC9793358, supportive care only, verified [OK]) and the WHO dengue fact sheet (no specific treatment). No antiviral frontier exists to define a gap.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "mosnodenvir / JNJ-1802 (JNJ-A07; pan-serotype NS4B-targeted dengue antiviral)",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Goethals O, Kaptein SJF, Kesteleyn B, et al. Blocking NS3-NS4B interaction inhibits dengue virus in non-human primates. Nature. 2023;615(7953):678-686. (JNJ-1802, pan-serotype dengue antiviral, preclinical -> early clinical; not approved.)",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10033419/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "JNJ-1802 / mosnodenvir is an investigational pan-serotype dengue antiviral (NS4B inhibitor); not approved for treatment, no marketed product. A human dengue-challenge prophylaxis study (Durbin et al., NEJM 2025) tested mosnodenvir as daily prophylaxis - investigational, NOT treatment SoC.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12662413/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Investigational pan-serotype direct-acting dengue antiviral (JNJ-1802 / mosnodenvir / JNJ-A07) targeting the NS3-NS4B / NS4B replication-complex interaction. Demonstrated antiviral activity in non-human primates and reduced viral load in a human challenge/prophylaxis model. NOT an approved treatment and NOT current standard of care; would be the first specific dengue antiviral if it succeeds in efficacy trials.",
+      "efficacy": {
+        "endpoint": "Dengue viral-load reduction (preclinical NHP and human challenge model; no completed phase-3 treatment efficacy result)",
+        "value": null,
+        "comparator": "supportive care (current standard)"
+      },
+      "safety": {
+        "key_toxicities": [
+          "under investigation; emerging DENV-2 lineages with reduced mosnodenvir sensitivity already reported (potential resistance)"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Goethals O, Voge NV, Kesteleyn B, et al. A pan-serotype antiviral to prevent and treat dengue: A journey from discovery to clinical development driven by public-private partnerships. Antiviral Res. 2023;210:105495.",
+          "doi_pmid": "10.1016/j.antiviral.2022.105495",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9902276/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Durbin AP, Van Wesenbeeck L, Pierce KK, et al. Daily mosnodenvir dosing as dengue prophylaxis in a human infection model. N Engl J Med. 2025. (investigational prophylaxis, not treatment SoC.)",
+          "doi_pmid": "10.1056/NEJMoa2500179",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12662413/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    },
+    {
+      "drugs": [
+        {
+          "inn": "dengue vaccines (TAK-003/Qdenga; CYD-TDV/Dengvaxia) - PREVENTION, not treatment",
+          "brand": "Qdenga / Dengvaxia",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Tayal 2023 (PMC9793358 L63-L64) summarizes the live attenuated tetravalent dengue vaccines: CYD-TDV (Dengvaxia, Sanofi; only marketed dengue vaccine at review; ADE risk in seronegatives, pre-vaccination screening required) and TAK-003 (Takeda; ~62% efficacy vs virologically-confirmed dengue, ~83.6% vs hospitalized dengue at 3 years). These are PREVENTION (vaccines), NOT treatment standard of care.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9793358/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Branded dengue vaccines (Dengvaxia/CYD-TDV; Qdenga/TAK-003) are prophylactic biologics, not therapeutics; listed in emerging only to note that dengue R&D is concentrated on PREVENTION (vaccines) rather than treatment, and they do not change the supportive-care treatment standard.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9793358/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Live attenuated tetravalent dengue VACCINES (TAK-003/Qdenga; CYD-TDV/Dengvaxia) for PREVENTION of dengue - explicitly NOT treatment standard of care. Included in emerging only to make clear that branded dengue products are prophylactic vaccines, not antivirals that beat the generic supportive-care treatment standard.",
+      "efficacy": {
+        "endpoint": "Prevention of virologically-confirmed dengue (vaccine efficacy; TAK-003 ~62% vs VCD, ~83.6% vs hospitalized VCD at 3 y) - prophylaxis, NOT a treatment endpoint",
+        "value": null,
+        "comparator": "placebo (vaccine trials); not comparable to a treatment regimen"
+      },
+      "safety": {
+        "key_toxicities": [
+          "Dengvaxia/CYD-TDV: increased severe-dengue risk in seronegative recipients (antibody-dependent enhancement), pre-vaccination serostatus screening required"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Tayal A, Kabra SK, Lodha R. Management of Dengue: An Updated Review. Indian J Pediatr. 2023 (Table 5, dengue vaccines CYD-TDV, TAK-003, TV003/005 - prevention).",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9793358/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Treatment of dengue. There is NO specific antiviral standard of care; the frontier is supportive care (paracetamol + IV crystalloids), which is identical to the generic regimen.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "World Health Organization. Dengue and severe dengue. WHO fact sheet; updated 2025. (No specific treatment; supportive care, paracetamol, avoid NSAIDs/aspirin; hospitalization for severe dengue.)",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "WHO dengue fact sheet (read via WebFetch): 'There is no specific treatment for dengue'; 'use acetaminophen (paracetamol) for pain'; 'Non-steroidal anti-inflammatory medicines such as ibuprofen and aspirin should be avoided as they can increase the risk of bleeding'; severe dengue requires hospitalization (fluid management). Controlling Tier-1 statement that the standard of care is generic supportive care. Concurs with Tayal 2023 (PMC9793358 L5/L16, WHO 2009-based protocol).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Tayal A, Kabra SK, Lodha R. Management of Dengue: An Updated Review. Indian J Pediatr. 2023;90(2):168-177.",
+      "doi_pmid": "10.1007/s12098-022-04394-8",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9793358/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Tayal 2023 (PMC9793358 L5/L16/L56, read verbatim, verified [OK]): supportive care only, crystalloids first-line, paracetamol with NSAIDs avoided (Group A WHO 2009 protocol), no approved antiviral. Concurs with the WHO dengue fact sheet.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

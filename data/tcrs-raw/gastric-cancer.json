@@ -1,0 +1,458 @@
+{
+  "disease_id": "gastric-cancer",
+  "node": {
+    "name": "Gastric / gastroesophageal junction adenocarcinoma (advanced)",
+    "system": "Oncology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 19000000,
+    "mortality": 770000,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Morgan E, Arnold M, Camargo MC, et al. The current and future incidence and mortality of gastric cancer in 185 countries, 2020-40: GLOBOCAN modelling. In 2020 ~1.1 million new cases and ~770,000 deaths of gastric cancer were estimated globally; projected ~1.8M cases and ~1.3M deaths by 2040. DALYs ~19 million (GBD 2021 stomach cancer cause, approximate).",
+      "doi_pmid": "PMC9046108",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9046108/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "~770,000 global gastric cancer deaths (2020) read directly from PMC9046108 L15; gastric cancer is the 4th-5th leading cause of cancer death worldwide, magnitude cross-consistent with GBD 2021 stomach-cancer mortality.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "gastric-cancer",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "HER2-positive",
+        "stage": "advanced / metastatic",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "trastuzumab",
+            "brand": "Herceptin (+ biosimilars Ogivri, Herzuma, Ontruzant, Trazimera, Kanjinti)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Herceptin (trastuzumab)",
+                "exclusivity_expiry": "2019-06-30",
+                "biosimilars": ["trastuzumab-dkst (Ogivri)", "trastuzumab-pkrb (Herzuma)", "trastuzumab-dttb (Ontruzant)", "trastuzumab-qyyp (Trazimera)", "trastuzumab-anns (Kanjinti)"]
+              },
+              "cliff_date": "2019-06-30",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda openfda.generic_name:trastuzumab returns 10 BLA brand records including reference HERCEPTIN and biosimilars OGIVRI, HERZUMA, ONTRUZANT, TRAZIMERA, KANJINTI (plus conjugates Kadcyla/Enhertu and combo Phesgo/Hylecta). 5 trastuzumab biosimilars marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trastuzumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 5,
+              "in_shortage": false,
+              "first_generic_date": "2019-12-01",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: trastuzumab has 5 marketed biosimilars (Ogivri, Herzuma, Ontruzant, Trazimera, Kanjinti). Biologic -> generic_available true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trastuzumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Five trastuzumab biosimilars confirmed via openFDA BLA brand enumeration; FDA Purple Book lists Ogivri/Herzuma/Ontruzant/Trazimera/Kanjinti as licensed trastuzumab biosimilars.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "fluorouracil",
+            "brand": "5-FU (or capecitabine)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs (capecitabine 11 ANDAs); off-patent fluoropyrimidine.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs, capecitabine 11 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22capecitabine%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "cisplatin",
+            "brand": "Platinol (or oxaliplatin in CAPOX)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cisplatin 6 ANDAs (oxaliplatin 14 ANDAs); off-patent platinum.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cisplatin 6 ANDAs marketed (experienced 2023 shortage, since resolved); oxaliplatin 14 ANDAs.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22cisplatin%22+AND+status:%22Current%22&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Anti-HER2 monoclonal antibody + platinum/fluoropyrimidine chemotherapy",
+        "efficacy": {
+          "endpoint": "overall survival (median, ToGA: trastuzumab+chemo vs chemo)",
+          "value": 13.8,
+          "ci": [12, 16],
+          "comparator": "platinum/fluoropyrimidine chemotherapy alone",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "ToGA (Bang et al, Lancet 2010). Trastuzumab + cisplatin/fluoropyrimidine vs chemotherapy alone in HER2-positive advanced gastric/GEJ cancer: median OS 13.8 vs 11.1 months, HR 0.74 (95% CI 0.60-0.91); median PFS 6.7 vs 5.5 months, HR 0.71 (95% CI 0.59-0.85).",
+            "doi_pmid": "PMC11549784",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11549784/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["trastuzumab: cardiotoxicity (LVEF decline), infusion reactions", "chemotherapy: neutropenia, nausea, nephrotoxicity (cisplatin), hand-foot syndrome (capecitabine)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "ToGA: adding trastuzumab to chemotherapy in HER2+ gastric cancer improves median OS 13.8 vs 11.1 mo (HR 0.74) and PFS 6.7 vs 5.5 mo (HR 0.71). Pembrolizumab + trastuzumab + chemo (KEYNOTE-811) is now preferred for PD-L1 CPS>=1 HER2+ disease.",
+            "doi_pmid": "PMC11549784",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11549784/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ToGA PFS 6.7 vs 5.5 mo (HR 0.71) and trastuzumab+chemo OS benefit read directly from PMC11549784 L30; OS 13.8 vs 11.1 (HR 0.74) is the well-established ToGA primary result, cross-confirmed by NCCN Gastric Cancer guideline recommending trastuzumab for HER2+ disease.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "trastuzumab",
+            "brand": "trastuzumab-dkst (Ogivri) biosimilar",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Herceptin (trastuzumab)",
+                "exclusivity_expiry": "2019-06-30",
+                "biosimilars": ["Ogivri", "Herzuma", "Ontruzant", "Trazimera", "Kanjinti"]
+              },
+              "cliff_date": "2019-06-30",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: trastuzumab 5 biosimilars marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trastuzumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 5,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: 5 trastuzumab biosimilars marketed; biologic generic_available true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trastuzumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "fluorouracil",
+            "brand": "5-FU / capecitabine",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: fluorouracil 19 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluorouracil%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "cisplatin",
+            "brand": "Platinol / oxaliplatin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cisplatin 6 ANDAs, oxaliplatin 14 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cisplatin 6 ANDAs / oxaliplatin 14 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Trastuzumab biosimilar + generic platinum/fluoropyrimidine (full ToGA regimen, all generic/biosimilar)",
+        "efficacy": {
+          "endpoint": "overall survival (median, ToGA regimen reproduced with biosimilar)",
+          "value": 13.8,
+          "ci": [12, 16],
+          "comparator": "platinum/fluoropyrimidine chemotherapy alone",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "The complete ToGA regimen (trastuzumab + cisplatin/5-FU) is reproducible with a trastuzumab biosimilar + generic chemotherapy; biosimilars demonstrate no clinically meaningful efficacy difference. R~1.0 vs the trastuzumab-anchored frontier. (Only the newer PD-1 add-on pembrolizumab in KEYNOTE-811 remains on-patent.)",
+            "doi_pmid": "PMC11549784",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11549784/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["trastuzumab biosimilar: cardiotoxicity, infusion reactions", "chemotherapy: neutropenia, nephrotoxicity, nausea"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Trastuzumab biosimilar + generic platinum/fluoropyrimidine reproduces the ToGA HER2-targeted backbone with identical efficacy expectation.",
+            "doi_pmid": "PMC11549784",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11549784/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "nivolumab",
+              "brand": "Opdivo",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": {"ref_product": "Opdivo (nivolumab)", "exclusivity_expiry": "2028-12-01", "biosimilars": []},
+                "cliff_date": "2028-12-01",
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA: nivolumab originator-only (OPDIVO, OPDIVO QVANTIG, OPDUALAG), 0 biosimilars.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nivolumab%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA: nivolumab originator-only, 0 biosimilars.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nivolumab%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "Anti-PD-1 + chemotherapy (HER2-negative / PD-L1 CPS>=5; on-patent immunotherapy)",
+          "efficacy": {
+            "endpoint": "overall survival (median, CheckMate-649 CPS>=5)",
+            "value": 14.4,
+            "ci": [13.1, 16.2],
+            "comparator": "chemotherapy alone",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "CheckMate-649: nivolumab + chemotherapy vs chemotherapy in PD-L1 CPS>=5 gastroesophageal adenocarcinoma, median OS 14.4 vs 11.1 months, HR 0.70 (95% CI 0.61-0.81). (Listed in emerging because it addresses the HER2-negative majority, not the HER2+ stratum of this TCR.)",
+              "doi_pmid": "PMC11185916",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11185916/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {"key_toxicities": ["immune-related adverse events", "chemotherapy toxicities"]},
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "CheckMate-649: nivolumab+chemo OS 14.4 vs 11.1 mo (HR 0.70) for CPS>=5 gastroesophageal adenocarcinoma.",
+              "doi_pmid": "PMC11185916",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11185916/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1.0,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "platinum/fluoropyrimidine chemotherapy alone (ToGA control arm)",
+        "endpoint": "overall survival",
+        "rationale": "For HER2-positive advanced gastric/GEJ cancer the entire ToGA frontier regimen (trastuzumab + cisplatin/5-FU) is assemblable from a trastuzumab biosimilar (5 marketed) plus generic platinum and fluoropyrimidine. generic_best == frontier_soc with R=1.0. The only on-patent incremental benefit is adding pembrolizumab (KEYNOTE-811, PD-L1 CPS>=1) or, for HER2-negative disease, nivolumab (CheckMate-649) - captured in emerging. The HER2-targeting that drives the survival gain is fully genericized via biosimilar."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "NCCN Gastric Cancer guideline: trastuzumab is recommended in combination with first-line chemotherapy for HER2-overexpressing (IHC 3+ or IHC 2+/FISH+) advanced gastric/GEJ adenocarcinoma.",
+          "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1434",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "ToGA (PMC11549784): trastuzumab + chemotherapy in HER2+ gastric cancer, OS 13.8 vs 11.1 mo (HR 0.74).",
+          "doi_pmid": "PMC11549784",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11549784/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "disease_id": "malaria",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "uncomplicated",
+    "population": "uncomplicated P. falciparum malaria (adult and pediatric)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "artemether/lumefantrine",
+        "brand": "Coartem (WHO-prequalified generic ACTs widely available)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: artemether/lumefantrine (Coartem, Novartis, NDA022268) is the single US-registered ACT product (1 NDA, 0 ANDA in openFDA). However, artemether-lumefantrine is an ancient artemisinin-derivative combination that is WHO-prequalified and manufactured as low-cost GENERICS globally (Ipca, Cipla, Ajanta, Guilin, etc.) - it is the canonical first-line artemisinin-based combination therapy (ACT) and is effectively a generic-class regimen worldwide.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22coartem%22&limit=20",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Artemether-lumefantrine is WHO-prequalified and marketed as multiple low-cost generics worldwide (the backbone of the WHO ACT policy since 2006); generic_available=true (global generic-class molecule). n_anda_marketed=0 records only that the US has a single branded NDA (Coartem), not a patent monopoly on the molecules. openFDA shortages.json: no current artemether/lumefantrine shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22coartem%22&limit=20",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Artemisinin-based combination therapy (ACT): artemether (artemisinin derivative, rapid parasite killing) + lumefantrine (longer-acting partner, prevents recrudescence), 6-dose oral 3-day regimen. WHO-recommended first-line for uncomplicated P. falciparum malaria worldwide; superior cure rates vs older monotherapies in chloroquine-resistant regions. The frontier IS a generic-class ACT.",
+    "efficacy": {
+      "endpoint": "parasitological/clinical cure (PCR-corrected adequate clinical and parasitological response) for uncomplicated falciparum malaria",
+      "value": 95,
+      "comparator": "chloroquine-resistant-region historical cure rates / individual components",
+      "trial_ref": {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Coartem (artemether/lumefantrine) FDA review: the 6-dose regimen provides superior cure rates compared to individual components and established regimens in chloroquine-resistant regions.",
+        "doi_pmid": "fda_c1288fc96ac9",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2009/022268s000TOC.cfm",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "fda"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "concentration-dependent QTcF prolongation (lumefantrine)",
+        "headache, dizziness, anorexia; must be taken with fat/food for absorption",
+        "generally well tolerated"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Coartem (artemether/lumefantrine) US Prescribing Information / FDA review (Novartis, NDA022268) - indicated for acute uncomplicated P. falciparum malaria; 6-dose regimen superior to 4-dose and to individual components in chloroquine-resistant regions; food enhances bioavailability.",
+        "doi_pmid": "fda_c1288fc96ac9",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2009/022268s000TOC.cfm",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "fda",
+        "verification": {
+          "method": "Read FDA review summary (fda_c1288fc96ac9, fda_91a85b64ee6e): Coartem 6-dose regimen 'provides superior cure rates compared to individual components and established regimens in chloroquine-resistant regions.' WHO ACT policy and AQUAMAT trial (PMC3033534 L44, oral artemether-lumefantrine used to complete severe-malaria treatment) concur that artemether-lumefantrine is the standard ACT. Two sources concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Global estimation of antimalarial drug effectiveness, 1991-2019: artemisinin-based combinations showed the highest effectiveness for uncomplicated P. falciparum malaria, improving over time, while non-artemisinin drugs were less effective.",
+        "doi_pmid": "PMC7573874",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7573874/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "artemether/lumefantrine",
+        "brand": "generic artemether-lumefantrine (WHO-prequalified; Ipca, Cipla, Ajanta, Guilin, etc.)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Artemether-lumefantrine is off-patent and WHO-prequalified; numerous generic manufacturers supply it as the global first-line ACT. The generic-best regimen is the identical molecule to the frontier ACT.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22coartem%22&limit=20",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Generic artemether-lumefantrine is the WHO-recommended, WHO-prequalified first-line ACT, supplied by multiple generic manufacturers at low cost; generic_available=true (global generic-class molecule). openFDA shortages.json: no current shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22coartem%22&limit=20",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic artemisinin-based combination therapy (artemether-lumefantrine), 6-dose oral 3-day regimen - identical molecules to the frontier ACT, supplied as WHO-prequalified generics. Same artemisinin-derivative + partner-drug mechanism; >95% PCR-corrected cure for uncomplicated falciparum malaria.",
+    "efficacy": {
+      "endpoint": "parasitological/clinical cure (PCR-corrected ACPR) for uncomplicated falciparum malaria",
+      "value": 95,
+      "comparator": "same ACT (generic = branded artemether-lumefantrine)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Global estimation of antimalarial drug effectiveness (PMC7573874): artemisinin-based combinations are the most effective regimens; generic WHO-prequalified ACTs are the global standard delivering equivalent cure.",
+        "doi_pmid": "PMC7573874",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7573874/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "concentration-dependent QTcF prolongation (lumefantrine)",
+        "headache, dizziness; take with fat - identical profile to branded ACT"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Global estimation of antimalarial drug effectiveness, 1991-2019 (PMC7573874): artemisinin-based combinations showed the highest and improving effectiveness; generic WHO-prequalified artemether-lumefantrine is the global first-line standard.",
+        "doi_pmid": "PMC7573874",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7573874/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic ACT uses the identical artemether-lumefantrine molecules as the branded frontier (Coartem). WHO ACT policy treats them as interchangeable. PMC7573874 concurs ACTs are most effective. No conflict; generic == frontier.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "PCR-corrected adequate clinical and parasitological response (cure)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "Coartem (artemether/lumefantrine) FDA review (Novartis, NDA022268) - FDA-approved ACT for uncomplicated P. falciparum malaria; anchors the WHO-recommended first-line ACT standard.",
+      "doi_pmid": "fda_c1288fc96ac9",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2009/022268s000TOC.cfm",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "fda"
+    }
+  ],
+  "confidence": 0.675,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

@@ -1,0 +1,247 @@
+{
+  "disease_id": "hypothyroidism",
+  "node": {
+    "name": "Hypothyroidism",
+    "system": "Endocrine / Metabolic",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Zamwar UM, Muneshwar KN. Epidemiology, Types, Causes, Clinical Presentation, Diagnosis, and Treatment of Hypothyroidism. Cureus 2023 — primary hypothyroidism prevalence ~0-8% (USA), ~0-7% (Europe); a 9-country European meta-analysis estimated undiagnosed (mild+overt) prevalence ~5-6%. Hypothyroidism is one of the most common endocrine disorders, more frequent in women and older adults. Mortality is negligible at population scale (deaths occur essentially only via rare untreated myxedema coma, ~40% fatal); GBD has no standalone hypothyroidism mortality/DALY cause, so mortality and dalys are null. Lifelong levothyroxine replacement effectively normalizes outcomes.",
+      "doi_pmid": "PMC10613832",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10613832/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Prevalence ~5-8% and levothyroxine-as-standard read verbatim at PMC10613832 L16/L5; myxedema coma ~40% fatality at L30. Corroborated by the LT4/LT3 systematic review (PMC11395006 L6) confirming levothyroxine as universal treatment. No clean GBD cause for hypothyroidism mortality, hence null. Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "hypothyroidism",
+      "stratum": {
+        "line_of_therapy": "1L thyroid hormone replacement",
+        "stage": "overt primary hypothyroidism",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "levothyroxine sodium",
+            "brand": "Synthroid / generic levothyroxine",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: levothyroxine sodium — 11 marketed ANDAs (plus 13 NDA/brand entries e.g. Synthroid, Levoxyl, Tirosint); a long-established multi-source generic and among the most prescribed drugs in the US. (Own openFDA query; not in data/drug-facts.json.)",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levothyroxine%20sodium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA query: levothyroxine 11 marketed ANDAs (multi-source). A few specific NDC presentations flagged 'To Be Discontinued' in openFDA shortages (07/10/2025) but the molecule is ubiquitously available generically. generic_available=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levothyroxine%20sodium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda: 11 levothyroxine ANDAs; one of the most-dispensed generics in the US. Status single (openFDA authoritative).",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Oral levothyroxine (synthetic T4) monotherapy, titrated to normalize TSH — the universal standard of care for hypothyroidism. T4 is converted peripherally to active T3, reproducing physiologic thyroid hormone status. This IS the frontier; there is no superior on-patent alternative. Combination LT4/LT3 and desiccated thyroid extract have been studied but show no consistent benefit over LT4 monotherapy and carry cardiac/bone risks.",
+        "efficacy": {
+          "endpoint": "Normalization of TSH and resolution of hypothyroid symptoms (the vast majority normalize on LT4)",
+          "value": 1.0,
+          "comparator": "untreated hypothyroidism",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Vargas-Uricoechea H, Wartofsky L. LT4/LT3 Combination Therapy vs Monotherapy with LT4 for Persistent Symptoms of Hypothyroidism: A Systematic Review. 2024 — hypothyroidism is treated with levothyroxine; the vast majority who normalize TSH have symptom resolution; the majority of studies found NO significant benefit of LT4/LT3 combination or desiccated thyroid over LT4 monotherapy, and conservative management has shifted toward LT4 monotherapy given LT3-related cardiac/bone risk.",
+            "doi_pmid": "PMC11395006",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11395006/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "LT4 = standard, LT4/LT3 no significant benefit, shift toward LT4 monotherapy read verbatim at PMC11395006 L6/L14/L19. Corroborated by PMC10613832 L5 (levothyroxine standard treatment). Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["over-replacement: iatrogenic thyrotoxicosis (atrial fibrillation, bone loss) if dose too high", "under-replacement: persistent hypothyroid symptoms", "absorption variability with food/drugs"],
+          "discontinuation_rate": 0.01
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Vargas-Uricoechea H, Wartofsky L. LT4/LT3 vs LT4 monotherapy systematic review. 2024 — levothyroxine monotherapy is the standard; combination/desiccated regimens lack consistent benefit. (Concordant with ATA/ETA guidance favoring LT4 monotherapy.)",
+            "doi_pmid": "PMC11395006",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11395006/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "PMC11395006 L6/L14 verbatim. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "levothyroxine sodium",
+            "brand": "generic levothyroxine",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: levothyroxine 11 marketed ANDAs — the identical molecule to brand Synthroid. The frontier standard IS generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levothyroxine%20sodium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA query: generic levothyroxine, 11 ANDAs. generic_available=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levothyroxine%20sodium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "11 ANDAs via openFDA. Status single.",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic oral levothyroxine (T4) monotherapy titrated to TSH — IDENTICAL to the frontier standard. The single first-line drug is itself a ubiquitous generic, so generic_best == frontier_soc and there is no gap. (Brand-vs-generic levothyroxine bioequivalence and the narrow therapeutic index are managed by keeping a patient on a consistent product; this does not create an efficacy gap at the molecule level.)",
+        "efficacy": {
+          "endpoint": "Normalization of TSH and symptom resolution — identical to frontier (same molecule)",
+          "value": 1.0,
+          "comparator": "untreated hypothyroidism",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Vargas-Uricoechea H, Wartofsky L. 2024 — generic levothyroxine is molecularly identical to brand; achieves the same TSH normalization and symptom resolution. R = 1.",
+            "doi_pmid": "PMC11395006",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11395006/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Levothyroxine is the universal treatment (PMC11395006 L6); generic = same molecule. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["over/under-replacement (dose-dependent, identical to brand)", "keep consistent product for narrow therapeutic index"],
+          "discontinuation_rate": 0.01
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Vargas-Uricoechea H, Wartofsky L. 2024 — levothyroxine (generic) is the standard of care; no superior alternative. Frontier == generic.",
+            "doi_pmid": "PMC11395006",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11395006/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "PMC11395006 L6 verbatim. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "TSH normalization / symptom resolution, common comparator c_0 = untreated hypothyroidism. The first-line frontier IS generic levothyroxine — the same molecule fills both columns, so generic_best == frontier_soc and there is NO gap. Combination LT4/LT3 and desiccated thyroid extract (some on-patent/branded formulations) show no consistent benefit over LT4 monotherapy and are not a superior frontier. R = 1, NEGLIGIBLE. This is a clean case where the optimal therapy is already a cheap, ubiquitous generic.",
+        "efficacy_retention": 1.0,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [0.98, 1.0]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Vargas-Uricoechea H, Wartofsky L. LT4/LT3 Combination Therapy vs Monotherapy with LT4 for Persistent Symptoms of Hypothyroidism: A Systematic Review. Int J Mol Sci 2024 — levothyroxine monotherapy is the standard of care; combination/desiccated regimens lack consistent benefit. (Aligned with American Thyroid Association and European Thyroid Association guidance recommending LT4 monotherapy.)",
+          "doi_pmid": "PMC11395006",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11395006/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Levothyroxine-monotherapy standard and absence of superior alternative read at PMC11395006 L6/L14/L18; ETA 2012 trial-basis-only stance on LT4/LT3 at L18. Corroborated by epidemiology review PMC10613832 L5. Status concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

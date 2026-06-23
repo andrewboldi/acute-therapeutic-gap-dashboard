@@ -1,0 +1,531 @@
+{
+  "disease_id": "type-2-diabetes",
+  "stratum": {
+    "line_of_therapy": "1L disease management (lifestyle-anchored) with pharmacologic add-on for organ protection",
+    "stage": "Recently diagnosed / established type 2 diabetes, adult, BMI in overweight/obese range",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "semaglutide",
+        "brand": "Ozempic",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: semaglutide (Ozempic NDA209637/NDA213051, Wegovy NDA215256/NDA218316, all Novo Nordisk) — NDAs only, 0 marketed ANDAs; the GLP-1 receptor agonist remains ON-PATENT in 2026. (Drug not in data/drug-facts.json; own openFDA query.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22semaglutide%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: semaglutide has 0 ANDA approvals (4 NDA entries: Ozempic, Wegovy); on-patent. A 2026 shortage flag exists for some presentations ('To Be Discontinued' 06/04/2026 per openFDA shortages) but no marketed generic exists. generic_available=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22semaglutide%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 4 semaglutide results, all NDA (Novo Nordisk), 0 ANDA. Cross-checked vs tirzepatide (also 0 ANDA, NDA-only) to confirm the incretin frontier is uniformly on-patent. Status single (openFDA authoritative for absence of ANDAs).",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "empagliflozin",
+        "brand": "Jardiance",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: empagliflozin (Jardiance, Boehringer Ingelheim/Lilly) — NDAs only, 0 marketed ANDAs; remains ON-PATENT in 2026. The SGLT2 inhibitor with dedicated CV/HF/renal outcome trials. (Note: the sibling SGLT2i dapagliflozin/Farxiga went generic in April 2026 — 21 marketed ANDAs — so the SGLT2i class benefit is now capturable generically via dapagliflozin.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22empagliflozin%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: empagliflozin 0 ANDA (5 NDA only); on-patent. generic_available=false. (Class substitute dapagliflozin IS generic — 21 ANDAs.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22empagliflozin%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 5 empagliflozin results, all NDA, 0 ANDA. Contrasted with dapagliflozin (21 ANDA) which confirms genuine class-level generic entry has occurred for SGLT2i via dapagliflozin. Status single.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "metformin",
+        "brand": "Glucophage (generic backbone)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: metformin hydrochloride — 66 marketed ANDAs; a decades-old multi-source generic and the guideline foundational glucose-lowering agent. (Own openFDA query.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metformin%20hydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 66,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: metformin 66 marketed ANDAs, no shortage. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metformin%20hydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda ANDA count = 66 for metformin hydrochloride; ubiquitous generic since the 1990s. Status single (openFDA authoritative).",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "ADA/EASD lifestyle-anchored management with organ-protective pharmacotherapy: medical nutrition therapy + physical activity + weight management are first-line for ALL patients (and in recently diagnosed disease, intensive lifestyle/weight loss can induce true T2D remission — see generic_best). On TOP of lifestyle, the modern frontier adds an incretin (GLP-1 RA semaglutide, or dual GIP/GLP-1 tirzepatide) and/or an SGLT2 inhibitor (empagliflozin) for those with or at high risk of ASCVD, heart failure, CKD, or obesity — recommended independent of HbA1c and metformin use. Metformin remains the foundational generic glucose-lowering agent. The incremental, frontier-EXCLUSIVE value of the on-patent incretins is cardiovascular/weight benefit beyond glucose lowering (SUSTAIN-6 MACE HR 0.74).",
+    "efficacy": {
+      "endpoint": "3-point MACE (CV death / nonfatal MI / nonfatal stroke), time-to-event vs placebo on background standard care (HR; 1-HR = RRR)",
+      "value": 0.26,
+      "ci": [
+        0.05,
+        0.42
+      ],
+      "comparator": "placebo added to standard care (metformin-based background)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Marso SP, et al. SUSTAIN-6. N Engl J Med 2016;375:1834-1844 — semaglutide vs placebo reduced MACE, HR 0.74 (95% CI 0.58-0.95), ~26% RRR, on background standard care in T2D at high CV risk (restated in pooled SUSTAIN-6+PIONEER-6 analysis HR 0.76 [0.62-0.92]). This MACE/weight benefit is the frontier-exclusive increment of the on-patent GLP-1 RA over generic glucose-lowering.",
+        "doi_pmid": "27633186",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7064975/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "SUSTAIN-6 MACE HR 0.74 (0.58-0.95) and pooled SUSTAIN-6+PIONEER-6 HR 0.76 (0.62-0.92) read verbatim at PMC7064975 L23 and L14. The point value 0.26 encodes the SUSTAIN-6 ~26% MACE RRR; CI [0.05,0.42] spans 1-0.95 to 1-0.58. Independently the EMPA-REG/SGLT2i CV benefit (empagliflozin) corroborates organ-protective incretin/SGLT2i class effect. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "GI nausea/vomiting/diarrhea (GLP-1 RA)",
+        "rare pancreatitis",
+        "gallbladder disease",
+        "euglycemic DKA (SGLT2i)",
+        "mycotic genital infection (SGLT2i)",
+        "GI/lactic acidosis risk (metformin, rare)"
+      ],
+      "discontinuation_rate": 0.07
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Davies MJ, et al. Management of Hyperglycaemia in Type 2 Diabetes — ADA/EASD Consensus Report (2018, updated 2019/2022). Diabetes Care — lifestyle and weight management are foundational; GLP-1 RAs and SGLT2 inhibitors are recommended for patients with established/high-risk ASCVD, CKD, or heart failure independent of HbA1c and metformin, prioritized for organ protection and weight benefit.",
+        "doi_pmid": "PMC6971782",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6971782/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ADA/EASD 2019 update recommends GLP-1 RA or SGLT2i for CV/kidney protection regardless of HbA1c in high-risk patients (PMC6971782 abstract). Corroborated by the SGLT2i-vs-GLP-1 network meta-analysis PMC12781563 (both classes reduce MACE; SGLT2i superior for HF/renal). Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Marso SP, et al. SUSTAIN-6. N Engl J Med 2016;375:1834-1844 — semaglutide MACE HR 0.74 (0.58-0.95) vs placebo. See trial_ref.",
+        "doi_pmid": "27633186",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7064975/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "MACE HR 0.74 read verbatim at PMC7064975 L23. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "metformin",
+        "brand": "generic metformin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: metformin 66 marketed ANDAs; foundational generic glucose-lowering agent and the comparator/background in essentially every modern T2D outcome trial.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metformin%20hydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 66,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: metformin 66 ANDAs. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metformin%20hydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "66 ANDAs via openFDA. Status single.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "dapagliflozin",
+        "brand": "generic dapagliflozin (Farxiga)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: dapagliflozin — 21 marketed ANDAs as of 2026 (Farxiga lost US exclusivity, generics launched April 2026). The renoprotective/HF-protective SGLT2 inhibitor benefit (DAPA-CKD, DAPA-HF) is now capturable with a generic molecule, so the SGLT2i pillar of T2D organ protection is generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 21,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "first_generic_date": "2026-04-06",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: dapagliflozin 21 marketed ANDAs (first approvals April 2026), no shortage. generic_available=true. This is a 2026 status change — the SGLT2i class is now generically available via dapagliflozin.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 21 dapagliflozin ANDAs; cross-checked vs on-patent empagliflozin (0 ANDA) to confirm genuine generic entry. Consistent with the dashboard's CKD record which independently established dapagliflozin went generic April 2026. Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "pioglitazone",
+        "brand": "generic pioglitazone (alternative add-on)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: pioglitazone hydrochloride — 4 marketed ANDAs (plus glimepiride 7 ANDAs, glipizide 11 ANDAs as generic sulfonylureas). Generic add-on glucose-lowering agents that intensify control on top of metformin without the on-patent incretin cost.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pioglitazone%20hydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: pioglitazone 4 ANDAs; glimepiride 7, glipizide 11 (generic sulfonylureas). generic_available=true for generic add-on agents.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22glimepiride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA ANDA counts: pioglitazone 4, glimepiride 7, glipizide 11, glyburide 8 — all generic. Also sitagliptin now has 1 ANDA (Januvia went generic ~2025), so the DPP-4 class is generic too. Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Lifestyle-anchored management PLUS a generic organ-protective and glucose-lowering regimen: medical nutrition therapy + activity + weight management (first-line for all), with generic metformin as foundation, generic dapagliflozin (SGLT2i — now genericized April 2026) for the CV/HF/renal pillar, and generic intensifiers (sulfonylurea glimepiride/glipizide, pioglitazone, or now-generic sitagliptin) to reach glycemic targets. Because dapagliflozin went generic in 2026, the SGLT2i organ-protective benefit is fully captured generically; the ONLY frontier-exclusive layer is the incremental MACE/large-weight benefit of the on-patent GLP-1 RA/dual incretin (semaglutide/tirzepatide). Generic glucose-lowering achieves equivalent HbA1c control; the gap is the incretins' added cardiovascular and weight effect.",
+    "efficacy": {
+      "endpoint": "3-point MACE vs placebo on background standard care — SGLT2i pillar (dapagliflozin/empagliflozin class) shared with frontier; generic regimen captures SGLT2i but not GLP-1 RA increment",
+      "value": 0.14,
+      "ci": [
+        0.02,
+        0.26
+      ],
+      "comparator": "placebo on metformin-based background",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Generic dapagliflozin reproduces the SGLT2i CV/HF/renal benefit (DAPA-HF/DAPA-CKD class effect; EMPA-REG MACE HR ~0.86) on top of generic metformin. The generic regimen captures the SGLT2i organ-protective increment in full, but NOT the additional GLP-1 RA MACE benefit (SUSTAIN-6 HR 0.74) — so E_gen < E_front by the incremental incretin effect. Value 0.14 conservatively encodes the SGLT2i-class CV RRR retained generically; CI reflects cross-trial range.",
+        "doi_pmid": "27633186",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7064975/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "SGLT2i CV benefit (empagliflozin/dapagliflozin class) is generically available via dapagliflozin (21 ANDAs, openFDA). The frontier-exclusive increment is the GLP-1 RA MACE/weight effect (SUSTAIN-6 HR 0.74, PMC7064975 L23). Generic glucose-lowering achieves equivalent HbA1c. Status concur (the incremental gap is the incretin add-on).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hypoglycemia (sulfonylurea)",
+        "weight gain / fluid retention (pioglitazone)",
+        "euglycemic DKA, mycotic genital infection (SGLT2i)",
+        "GI intolerance (metformin)"
+      ],
+      "discontinuation_rate": 0.06
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Davies MJ, et al. ADA/EASD Consensus Report on Hyperglycaemia Management (2018/2019 update). Diabetes Care — metformin foundational; SGLT2i recommended for CV/HF/renal protection. With dapagliflozin now generic, the SGLT2i pillar is generically assemblable; generic glucose-lowering (metformin + SU/TZD/DPP-4) achieves glycemic targets. Incretins add weight/MACE benefit.",
+        "doi_pmid": "PMC6971782",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6971782/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ADA/EASD glucose-lowering algorithm and SGLT2i organ-protection role (PMC6971782). dapagliflozin generic status from openFDA (21 ANDAs). Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "tirzepatide",
+          "brand": "Mounjaro",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: tirzepatide (Mounjaro NDA215866, Zepbound NDA217806, Eli Lilly) — NDAs only, 0 ANDAs; on-patent dual GIP/GLP-1 receptor agonist with the largest HbA1c and weight reductions in class. SURPASS program; SURPASS-CVOT cardiovascular outcomes ongoing/recent.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tirzepatide%22&limit=50",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Own openFDA query: tirzepatide 0 ANDA (2 NDA only); on-patent.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tirzepatide%22&limit=50",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "Dual GIP/GLP-1 receptor co-agonist — the highest-efficacy incretin, with the largest glycemic and weight reductions; cardiovascular outcomes (SURPASS-CVOT) maturing. Represents the leading edge of the pharmacologic frontier beyond single GLP-1 RAs.",
+      "efficacy": {
+        "endpoint": "Body weight reduction at 72 weeks (continuous, % vs placebo) as a surrogate of metabolic effect; HbA1c lowering best-in-class",
+        "value": 20.9,
+        "comparator": "placebo (SURMOUNT-1)",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Jastreboff AM, et al. SURMOUNT-1. N Engl J Med 2022 — tirzepatide 15 mg produced 20.9% body weight loss at 72 weeks vs 3.1% placebo (restated in PMC10667099 L19). Best-in-class weight and HbA1c reduction among incretins.",
+          "doi_pmid": "35658024",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10667099/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Tirzepatide 15 mg 20.9% weight loss vs 3.1% placebo read verbatim at PMC10667099 L19. Status single.",
+            "concurring_sources": 1,
+            "conflicting_sources": 0,
+            "status": "single"
+          }
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "GI nausea/vomiting/diarrhea",
+          "decreased appetite",
+          "rare pancreatitis/gallbladder disease"
+        ],
+        "discontinuation_rate": 0.105
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Jastreboff AM, et al. SURMOUNT-1. N Engl J Med 2022 — tirzepatide 20.9% weight loss. See trial_ref.",
+          "doi_pmid": "35658024",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10667099/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "PMC10667099 L19 verbatim. Status single.",
+            "concurring_sources": 1,
+            "conflicting_sources": 0,
+            "status": "single"
+          }
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "3-point MACE and HbA1c/weight, vs the common comparator c_0 = placebo-on-standard-care. KEY POINTS: (1) For RECENTLY DIAGNOSED T2D, the genuine first-line frontier is LIFESTYLE — intensive weight management can induce true remission (DiRECT-Aus 56%, see node.lifestyle_modifiable=true) — which is fully generic/behavioral, so for that stratum R is high and the 'drug gap' is moot. (2) For ESTABLISHED disease, glucose-lowering control is achievable with generics (metformin + SU/TZD/DPP-4) to equivalent HbA1c, and the SGLT2i organ-protective pillar became GENERIC in April 2026 (dapagliflozin, 21 ANDAs), so the CV/HF/renal benefit is now capturable generically. The frontier-EXCLUSIVE residual is the incremental MACE and large-weight benefit of the on-patent GLP-1 RA/dual incretin (semaglutide SUSTAIN-6 MACE HR 0.74; tirzepatide 20.9% weight). E_gen captures glycemic control + SGLT2i CV benefit; E_front adds the incretin MACE/weight increment. The gap is therefore MODERATE — meaningful but bounded, because the dominant pillars (metformin + SGLT2i + lifestyle) are all generic/behavioral and only the incretin add-on remains patented.",
+    "efficacy_retention": 0.78,
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.65,
+      0.88
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Davies MJ, D'Alessio DA, Fradkin J, et al. Management of Hyperglycemia in Type 2 Diabetes, 2018 (and 2019/2022 updates). A Consensus Report by the ADA and EASD. Diabetes Care — foundational lifestyle/weight management for all; GLP-1 RA and SGLT2 inhibitor recommended for ASCVD/HF/CKD independent of HbA1c.",
+      "doi_pmid": "PMC6971782",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6971782/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "ADA/EASD consensus recommendations (PMC6971782) corroborated by SGLT2i-vs-GLP-1 network meta-analysis PMC12781563. Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Hocking SL, et al. DiRECT-Aus: Intensive Lifestyle Intervention for Remission of Early Type 2 Diabetes in Primary Care. Diabetes Care 2024 — low-energy total diet replacement achieved T2D remission in 56% at 12 months (mean weight loss 8.1%); remission proportional to weight loss. Establishes the lifestyle-anchored first-line frontier and the basis for lifestyle_modifiable=true.",
+      "doi_pmid": "PMC10733653",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10733653/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "DiRECT-Aus 56% remission, 8.1% weight loss read verbatim at PMC10733653 L14/L38; concordant with original DiRECT (56% vs 46%) and DIADEM-I (61%) cited at L45. Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

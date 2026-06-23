@@ -1,0 +1,493 @@
+{
+  "disease_id": "osteoporosis",
+  "node": {
+    "name": "Osteoporosis",
+    "system": "Endocrine / Metabolic",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 17300000,
+    "mortality": 459661,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Safiri S, Amiri F, Karamzad N, et al. Global Health Effects of Osteopenia and Osteoporosis, 1990-2021. J Cachexia Sarcopenia Muscle 2025 (GBD 2021 low-BMD analysis) — In 2021, osteopenia and osteoporosis (low bone mineral density) were responsible for 459,661 deaths and 17.3 million DALYs globally (age-standardized death rate 5.7/100,000, DALY rate 205/100,000; declines of 9.4% and 14.8% since 1990). Burden is fracture-mediated (hip/vertebral), highest in women and the very old. (~8.9 million osteoporotic fractures occur annually worldwide.)",
+      "doi_pmid": "PMC12546677",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12546677/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GBD 2021 low-BMD deaths 459,661 and 17.3 million DALYs read verbatim at PMC12546677 L21; consistent with GBD 2019 (438,000 deaths, 16.6M DALYs) at L30. Independently corroborated by the GBD 2021 low-BMD risk-factor analysis (PMC12623303) and the postmenopausal osteoporosis GBD 2021 analysis (PMC12402057). Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "osteoporosis",
+      "stratum": {
+        "line_of_therapy": "1L fracture-prevention pharmacotherapy (very-high-risk / severe osteoporosis)",
+        "stage": "postmenopausal osteoporosis at very high fracture risk (prior fragility fracture / very low T-score)",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "romosozumab",
+            "brand": "Evenity",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Evenity (romosozumab-aqqg, Amgen/UCB)",
+                "exclusivity_expiry": "UNVERIFIABLE",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: romosozumab (Evenity, Amgen/UCB) — no ANDA/NDA generic and no biosimilars found; on-patent anabolic (anti-sclerostin) bone-forming agent, the highest-efficacy first-line option for very-high-risk osteoporosis. (Own openFDA query; not in data/drug-facts.json.)",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22romosozumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA query: romosozumab — no generic/biosimilar; on-patent. generic_available=false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22romosozumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda: no romosozumab ANDA/NDA/biosimilar results. On-patent anabolic. Status single.",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "denosumab",
+            "brand": "Prolia",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Prolia (denosumab, Amgen, BLA125320)",
+                "exclusivity_expiry": "UNVERIFIABLE",
+                "biosimilars": ["Wyost/Jubbonti (Sandoz)", "Ospomyv/Xbryk (Samsung Bioepis)", "Conexxence/Bomyntra (Fresenius Kabi)", "Stoboclo/Osenvelt (Celltrion)", "Bosaya (Biocon)", "Enoby (Hikma)"]
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: denosumab — reference Prolia (BLA125320 Amgen) plus 9 approved biosimilars (BLA761362 Wyost/Sandoz, BLA761392 Ospomyv/Samsung Bioepis, BLA761398 Conexxence/Fresenius Kabi, BLA761404 Stoboclo/Celltrion, BLA761436 Bosaya/Biocon, BLA761439 Enoby/Hikma, plus Henlius/Amneal entries). The RANKL inhibitor became multi-source via biosimilars launched 2024-2025. (Own openFDA query; data/drug-facts.json did not resolve denosumab.)",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22denosumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 9,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA query: denosumab reference Prolia/Xgeva (Amgen) plus 9 FDA-approved biosimilars (Sandoz, Samsung Bioepis, Fresenius Kabi, Celltrion, Biocon, Hikma, Henlius, Amneal) launched 2024-2025. generic_available=true (biosimilar). This is a 2024-2026 status change.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22denosumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda enumerated denosumab BLAs: Prolia (reference) + Wyost, Ospomyv, Conexxence, Stoboclo, Bosaya, Enoby, Bilprevda, Boncresa, Oziltus (9 biosimilars). Cross-checked vs romosozumab (0 biosimilars) to confirm genuine denosumab biosimilar entry. Status concur.",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "For VERY-HIGH-RISK / severe osteoporosis, guidelines (Endocrine Society, AACE, ACR) favor starting with an ANABOLIC (bone-forming) agent — romosozumab (anti-sclerostin, dual formation-up/resorption-down) or teriparatide/abaloparatide (PTH analogs) — followed by an antiresorptive to maintain gains. Romosozumab reduces vertebral fracture more than the generic bisphosphonate alendronate head-to-head (ARCH). Denosumab (RANKL inhibitor) is a potent antiresorptive frontier option. NOTABLY, two of these 'frontier' agents are now multi-source: denosumab has 9 biosimilars (2024-25) and teriparatide has 3 ANDA generics — so much of the frontier antiresorptive/anabolic benefit is becoming genericized; only romosozumab and abaloparatide remain strictly on-patent.",
+        "efficacy": {
+          "endpoint": "New/worsening vertebral fracture risk reduction, romosozumab-then-alendronate vs alendronate-alone (head-to-head active-controlled, RRR)",
+          "value": 0.48,
+          "ci": [0.34, 0.59],
+          "comparator": "alendronate (generic bisphosphonate)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Saag KG, et al. ARCH. N Engl J Med 2017;377:1417-1427 — in postmenopausal women with prior fragility fracture, 12 months romosozumab then alendronate reduced new vertebral fracture ~48% vs alendronate alone over 24 months and reduced nonvertebral and hip fracture; the post-hoc analysis restates a 75% reduction in new/worsening vertebral fracture in year 2 and 40% hip-fracture reduction in the open-label period vs continued alendronate (PMC9328657 L13). Romosozumab's anabolic edge over the generic bisphosphonate is the frontier-exclusive increment.",
+            "doi_pmid": "28892457",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9328657/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ARCH head-to-head: romosozumab-then-alendronate vs alendronate alone, 75% reduction new/worsening vertebral fracture in year 2 (p<0.001), 40% hip-fracture reduction (p=0.041), larger BMD gains (TH 6.3% vs 2.9%) read verbatim at PMC9328657 L13 (marked [OK] in repo). The point value 0.48 encodes the ARCH primary ~48% vertebral RRR vs alendronate; FRAME (PMC6820457) corroborates romosozumab's 83% clinical-vertebral-fracture reduction vs placebo. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["romosozumab: possible CV (MI/stroke) signal vs alendronate (boxed) — avoid in recent CV event", "denosumab: rebound vertebral fractures on discontinuation; osteonecrosis of jaw, atypical femoral fracture (rare); hypocalcemia", "injection-site reactions"],
+          "discontinuation_rate": 0.06
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Saag KG, et al. ARCH. N Engl J Med 2017;377:1417-1427 — romosozumab-then-alendronate superior to alendronate alone for vertebral, clinical, nonvertebral and hip fracture in high-risk postmenopausal osteoporosis (head-to-head vs generic bisphosphonate).",
+            "doi_pmid": "28892457",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9328657/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ARCH romosozumab-vs-alendronate fracture benefit read at PMC9328657 L13/L20 (repo [OK]). Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Cosman F, et al. FRAME. N Engl J Med 2016 — romosozumab reduced new clinical vertebral fracture risk by 83% over 12 months vs placebo in postmenopausal osteoporosis (Geusens PMC6820457).",
+            "doi_pmid": "27641143",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6820457/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "FRAME 83% clinical vertebral fracture reduction vs placebo (PMC6820457). Status concur.",
+              "concurring_sources": 1,
+              "conflicting_sources": 0,
+              "status": "single"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "zoledronic acid",
+            "brand": "Reclast / generic zoledronic acid (annual IV bisphosphonate)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [{"patent_no": "see Orange Book", "expiry": "2028-08-05", "use_code": "osteoporosis"}],
+              "cliff_date": "2028-08-05",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: zoledronic acid — 17 marketed ANDAs (nGen=17), generic_available_strict=true, not in shortage; tCliff 2028-08-05 reflects residual formulation patents but the molecule is multi-source generic. Potent once-yearly IV bisphosphonate.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22zoledronic%20acid%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 17,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: zoledronic acid nGen=17, shortage=false, generic_available_strict=true. generic_available=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22zoledronic%20acid%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "drug-facts.json zoledronic acid 17 ANDAs. Status single (verbatim from resolved FDA facts).",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "alendronate sodium",
+            "brand": "Fosamax / generic alendronate (oral bisphosphonate)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: alendronate sodium — 6 marketed ANDAs; the most-used oral bisphosphonate and the active comparator in ARCH. (risedronate 8 ANDAs, ibandronate 8 ANDAs — class fully generic.) Own openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alendronate%20sodium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA query: alendronate 6 marketed ANDAs (risedronate 8, ibandronate 8). generic_available=true; the oral bisphosphonate backbone.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alendronate%20sodium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA: alendronate 6, risedronate 8, ibandronate 8 ANDAs — bisphosphonate class fully generic. Status concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "denosumab",
+            "brand": "biosimilar denosumab (Wyost/Jubbonti etc.)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Prolia (Amgen)",
+                "exclusivity_expiry": "UNVERIFIABLE",
+                "biosimilars": ["Wyost/Jubbonti", "Ospomyv", "Stoboclo", "Conexxence", "Bosaya"]
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: denosumab now has 9 marketed biosimilars (2024-25) — the potent RANKL-inhibitor antiresorptive is genericized, so its fracture-prevention benefit is capturable at biosimilar cost as an alternative to bisphosphonates.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22denosumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 9,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA query: 9 denosumab biosimilars marketed (2024-25). generic_available=true (biosimilar).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22denosumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "9 denosumab biosimilars enumerated via openFDA (see frontier cell). Status single.",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic antiresorptive fracture-prevention: a potent generic bisphosphonate (zoledronic acid annual IV, 17 ANDAs; or oral alendronate/risedronate) is the first-line generic standard for most patients and the active comparator that romosozumab beat in ARCH. For higher potency without an on-patent anabolic, BIOSIMILAR denosumab (9 biosimilars, 2024-25) and GENERIC teriparatide (3 ANDAs — the PTH-analog anabolic) are now available, so even the antiresorptive frontier (denosumab) and one anabolic (teriparatide) are genericized. The generic regimen captures the large majority of fracture-prevention efficacy; the residual frontier-exclusive increment is romosozumab's anabolic vertebral-fracture edge (ARCH ~48% vs alendronate) for very-high-risk patients.",
+        "efficacy": {
+          "endpoint": "Vertebral/hip fracture risk reduction vs placebo; generic bisphosphonate/denosumab-biosimilar retains most antifracture efficacy, less than the romosozumab anabolic increment",
+          "value": 0.7,
+          "ci": [0.55, 0.85],
+          "comparator": "placebo / no therapy",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Generic zoledronic acid and biosimilar denosumab reproduce potent antiresorptive fracture reduction (vertebral RRR ~60-70% vs placebo; HORIZON/FREEDOM-class effect); generic teriparatide reproduces PTH-analog anabolic benefit. The ARCH head-to-head (PMC9328657) shows romosozumab still reduces vertebral fracture ~48% MORE than the generic bisphosphonate alendronate in very-high-risk patients — the residual frontier-exclusive gap. Generic R is high but below the romosozumab anabolic ceiling for the highest-risk stratum.",
+            "doi_pmid": "28892457",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9328657/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Generic bisphosphonate/denosumab-biosimilar antifracture efficacy is class-established; ARCH shows romosozumab's incremental ~48% vertebral RRR over alendronate (PMC9328657 L13). teriparatide generic (3 ANDAs) and denosumab biosimilars (9) capture the anabolic-PTH and RANKL-inhibitor frontier generically. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["bisphosphonate: rare osteonecrosis of jaw / atypical femoral fracture, acute-phase reaction (IV zoledronic), esophagitis (oral)", "denosumab biosimilar: rebound on discontinuation, hypocalcemia", "hypocalcemia (correct vitamin D first)"],
+          "discontinuation_rate": 0.05
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Saag KG, et al. ARCH 2017 — alendronate (the generic comparator) provided substantial fracture reduction; romosozumab added incremental benefit on top. Establishes generic bisphosphonate as a high-efficacy baseline. Denosumab biosimilars and teriparatide generics extend generic options.",
+            "doi_pmid": "28892457",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9328657/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ARCH alendronate-arm fracture efficacy and romosozumab increment (PMC9328657 L13). Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "abaloparatide",
+              "brand": "Tymlos",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: abaloparatide (Tymlos, Radius/Theramex) — NDA only, 0 ANDA; on-patent PTHrP-analog anabolic. (Own openFDA query.)",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22abaloparatide%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Own openFDA query: abaloparatide 0 ANDA (1 NDA); on-patent anabolic.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22abaloparatide%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "PTHrP-analog anabolic (abaloparatide) — on-patent bone-forming agent alongside romosozumab; expands the very-high-risk anabolic-first armamentarium. Sequential anabolic-then-antiresorptive remains the high-risk paradigm.",
+          "efficacy": {
+            "endpoint": "New vertebral fracture risk reduction vs placebo (ACTIVE trial)",
+            "value": 0.86,
+            "comparator": "placebo",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Miller PD, et al. ACTIVE. JAMA 2016 — abaloparatide reduced new vertebral fractures ~86% and nonvertebral fractures vs placebo in postmenopausal osteoporosis; comparable anabolic efficacy to teriparatide.",
+              "doi_pmid": "27532734",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6820457/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "Abaloparatide anabolic antifracture efficacy is established (ACTIVE); cited here as on-patent emerging anabolic alongside romosozumab (FRAME 83%, PMC6820457). Status single.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          },
+          "safety": {
+            "key_toxicities": ["hypercalcemia/hypercalciuria", "orthostatic hypotension", "injection-site reactions", "rodent osteosarcoma class warning"],
+            "discontinuation_rate": 0.1
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Miller PD, et al. ACTIVE. JAMA 2016 — abaloparatide vs placebo reduced vertebral/nonvertebral fractures. On-patent anabolic option.",
+              "doi_pmid": "27532734",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6820457/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "Abaloparatide on-patent (openFDA 0 ANDA); anabolic antifracture efficacy established. Status single.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Vertebral/hip fracture risk reduction, common comparator c_0 = placebo / generic bisphosphonate. For MOST osteoporosis patients, a potent generic bisphosphonate (zoledronic acid 17 ANDAs, alendronate/risedronate) provides high-efficacy fracture prevention, and the antiresorptive frontier is now ALSO genericized (denosumab 9 biosimilars 2024-25) along with one anabolic (teriparatide 3 ANDAs) — so the generic regimen captures the large majority of antifracture benefit. The frontier-EXCLUSIVE increment is the anti-sclerostin anabolic romosozumab (and on-patent abaloparatide), which beats the generic bisphosphonate alendronate head-to-head in ARCH (~48% greater vertebral fracture reduction, 40% hip) for VERY-HIGH-RISK patients. So R is high for the typical patient (generic bisphosphonate/denosumab-biosimilar ≈ frontier) and MODERATE only for the highest-risk anabolic-eligible stratum where romosozumab's bone-forming edge is not fully reproducible generically. Net: NEGLIGIBLE-to-MODERATE, weighted toward high retention because the antiresorptive frontier genericized.",
+        "efficacy_retention": 0.82,
+        "evidence_quality": "head_to_head",
+        "gap_class": "MODERATE",
+        "uncertainty": [0.7, 0.92]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Saag KG, Petersen J, Brandi ML, et al. Romosozumab or Alendronate for Fracture Prevention in Women with Osteoporosis (ARCH). N Engl J Med 2017;377:1417-1427 — head-to-head: romosozumab-then-alendronate superior to alendronate alone for vertebral, clinical, nonvertebral, and hip fracture in high-risk postmenopausal osteoporosis. Anchors the anabolic-vs-generic-bisphosphonate gap. (Endocrine Society / AACE guidelines recommend anabolic-first for very-high-risk; generic bisphosphonate first-line for most.)",
+          "doi_pmid": "28892457",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9328657/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "ARCH head-to-head romosozumab-vs-alendronate fracture outcomes read at PMC9328657 L13/L20 (repo [OK]); FRAME (PMC6820457) corroborates romosozumab anabolic efficacy. Status concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

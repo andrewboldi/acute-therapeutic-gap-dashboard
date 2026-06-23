@@ -1,0 +1,344 @@
+{
+  "disease_id": "type-1-diabetes",
+  "stratum": {
+    "line_of_therapy": "1L lifelong insulin replacement (basal-bolus)",
+    "stage": "established autoimmune insulin-deficient diabetes",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "insulin glargine",
+        "brand": "Lantus / Toujeo (analog basal; degludec equivalent)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Lantus (insulin glargine, Sanofi, BLA021081)",
+            "biosimilars": [
+              "Semglee (Mylan, BLA761201, interchangeable)",
+              "Rezvoglar (Lilly, BLA761215, interchangeable)",
+              "Basaglar (Lilly, BLA205692, follow-on)"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: insulin glargine — reference Lantus (BLA021081 Sanofi) plus Toujeo (BLA206538), with multiple follow-on/biosimilar products: Basaglar (BLA205692 Lilly), Semglee (BLA761201 Mylan, FDA-designated interchangeable biosimilar), Rezvoglar (BLA761215 Lilly, interchangeable). The long-acting analog class is multi-source. (Own openFDA query.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin%20glargine%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: insulin glargine has multiple marketed follow-on/biosimilar products (Basaglar, Semglee [interchangeable], Rezvoglar [interchangeable]). generic_available=true (biosimilar/interchangeable). Some NDC presentations flagged 'To Be Discontinued' in openFDA shortages but the molecule is multi-source.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin%20glargine%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda enumerated 6 insulin glargine BLAs: Lantus + Toujeo (reference) + Basaglar/Semglee/Rezvoglar (follow-on/interchangeable biosimilars). Semglee was the first FDA interchangeable biosimilar insulin (2021). Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "insulin lispro",
+        "brand": "Humalog / Lyumjev (rapid-acting analog; aspart equivalent)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Humalog (insulin lispro, Lilly, BLA020563)",
+            "biosimilars": [
+              "Admelog (Sanofi, BLA209196, follow-on)",
+              "insulin lispro-aabc / Lyumjev (Lilly, BLA761109)"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: insulin lispro — reference Humalog (BLA020563/BLA205747 Lilly) plus Admelog (BLA209196 Sanofi, follow-on) and Lyumjev (BLA761109 Lilly, ultra-rapid). The rapid-acting analog class is multi-source (insulin aspart similarly has Merilog [Sanofi, BLA761325] alongside NovoLog/Fiasp).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin%20lispro%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 1,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: insulin lispro has a marketed follow-on (Admelog, Sanofi) plus Lyumjev; insulin aspart now has a biosimilar (Merilog, Sanofi 2025). generic_available=true (follow-on/biosimilar). Some presentations flagged in shortages but molecule multi-source.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin%20lispro%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: insulin lispro BLAs include Humalog (reference), Admelog (Sanofi follow-on), Lyumjev; insulin aspart includes NovoLog/Fiasp + Merilog (Sanofi biosimilar). Rapid analog class is multi-source. Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Basal-bolus physiologic insulin replacement using INSULIN ANALOGS: a long-acting basal analog (glargine, degludec, or detemir) plus a rapid-acting prandial analog (lispro, aspart, glulisine), typically with CGM and frequently automated insulin delivery (pump). Analogs reproduce near-physiologic insulin profiles (flat peakless basal; fast-on/fast-off prandial), achieving equivalent HbA1c to human insulin while REDUCING hypoglycemia — the central clinical advantage over older regimens. (Devices CGM/AID are the other frontier layer but are device_combo, not drug.)",
+    "efficacy": {
+      "endpoint": "HbA1c control with reduced hypoglycemia rate vs human insulin (treat-to-target; analogs achieve equal HbA1c with lower hypoglycemia)",
+      "value": 1,
+      "comparator": "human insulin (NPH basal + regular prandial)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Broeng-Mikkelgaard S, et al. The effect of insulin analogs in people with type 1 diabetes at increased risk of severe hypoglycemia. Front Endocrinol 2023 — across treat-to-target trials, insulin analogs achieve SIMILAR HbA1c reduction and maintenance as human insulin (NPH/regular) while delivering relative rate reductions of hypoglycemia; absolute hypoglycemia reductions are GREATEST in patients at high risk. The benefit is reduced hypoglycemia at equal glycemic control, not lower HbA1c.",
+        "doi_pmid": "PMC10711044",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10711044/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Analogs = similar HbA1c with relative hypoglycemia rate reductions read verbatim at PMC10711044 L6; reduced peak/hypoglycemia for glargine and lispro at L20/L22. The endpoint value 1.0 reflects equivalent HbA1c; the analog advantage is on the hypoglycemia safety axis. Status single.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hypoglycemia (reduced vs human insulin but not eliminated)",
+        "weight gain",
+        "injection-site reactions",
+        "DKA if insulin omitted"
+      ],
+      "discontinuation_rate": 0.02
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Broeng-Mikkelgaard S, et al. Insulin analogs in T1D at increased risk of severe hypoglycemia. Front Endocrinol 2023 — analogs match human-insulin HbA1c with reduced hypoglycemia; benefit largest in high-risk patients. ADA Standards of Care recommend analog-based basal-bolus (or AID) as preferred T1D therapy.",
+        "doi_pmid": "PMC10711044",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10711044/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Analog benefit (equal HbA1c, lower hypoglycemia) at PMC10711044 L6; analog pharmacology at L20/L22. Status single.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "insulin glargine",
+        "brand": "Semglee / Basaglar (interchangeable/biosimilar basal analog)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Lantus (Sanofi)",
+            "biosimilars": [
+              "Semglee (interchangeable)",
+              "Rezvoglar (interchangeable)",
+              "Basaglar"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: insulin glargine biosimilars Semglee (interchangeable), Rezvoglar (interchangeable), Basaglar are marketed lower-cost basal analogs — the same molecule as Lantus. The analog basal benefit is thus capturable with a multi-source (biosimilar) product.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin%20glargine%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: insulin glargine biosimilars/follow-ons (Semglee interchangeable, Rezvoglar interchangeable, Basaglar) marketed. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin%20glargine%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Interchangeable glargine biosimilars (Semglee 2021, Rezvoglar) confirmed via openFDA BLA enumeration. Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "insulin lispro",
+        "brand": "Admelog (follow-on rapid analog) / generic lispro",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Humalog (Lilly)",
+            "biosimilars": [
+              "Admelog (Sanofi follow-on)",
+              "authorized generic insulin lispro (Lilly)"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: insulin lispro follow-on Admelog (Sanofi) and Lilly's lower-cost authorized-generic insulin lispro are marketed; insulin aspart has biosimilar Merilog. The rapid prandial analog benefit is capturable with multi-source products.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin%20lispro%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 1,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: insulin lispro follow-on/authorized-generic marketed (Admelog; Lilly lispro). generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin%20lispro%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "insulin lispro follow-on (Admelog) and aspart biosimilar (Merilog) confirmed via openFDA. Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Basal-bolus replacement using MULTI-SOURCE (biosimilar / follow-on / authorized-generic) insulin ANALOGS — interchangeable glargine (Semglee/Rezvoglar) basal + follow-on lispro (Admelog) or aspart (Merilog) prandial. Because the analog molecules themselves now have biosimilars/follow-ons, the generic-best regimen captures essentially the FULL analog benefit (equal HbA1c, reduced hypoglycemia) at lower cost. The deepest-generic fallback is human insulin (Humulin R/N, multi-source), which is cheapest but carries MORE hypoglycemia and less physiologic flexibility — the residual gap. R is high because biosimilar analogs reproduce the frontier; the MODERATE framing applies only if availability is restricted to human insulin.",
+    "efficacy": {
+      "endpoint": "HbA1c with hypoglycemia rate — biosimilar analogs reproduce reference-analog effect; human-insulin fallback retains HbA1c but with more hypoglycemia",
+      "value": 1,
+      "comparator": "human insulin (NPH/regular)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Broeng-Mikkelgaard S, et al. Front Endocrinol 2023 — biosimilar/follow-on analogs are molecularly identical to reference analogs and deliver the same HbA1c-with-reduced-hypoglycemia profile. If only human insulin were available, HbA1c control is retained but hypoglycemia rises (the MODERATE residual). Since analog biosimilars exist, R approaches 1.",
+        "doi_pmid": "PMC10711044",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10711044/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Analogs match human-insulin HbA1c with lower hypoglycemia (PMC10711044 L6); biosimilar analogs reproduce the reference molecule. Status single.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hypoglycemia (low with biosimilar analogs; HIGHER if reduced to human insulin)",
+        "weight gain",
+        "DKA if insulin omitted"
+      ],
+      "discontinuation_rate": 0.02
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Broeng-Mikkelgaard S, et al. Front Endocrinol 2023 — analog (and biosimilar-analog) basal-bolus is the generic-assemblable standard; human insulin is the cheaper fallback with more hypoglycemia.",
+        "doi_pmid": "PMC10711044",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10711044/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "PMC10711044 L6 verbatim. Status single.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "HbA1c with hypoglycemia rate, common comparator c_0 = human insulin (NPH/regular). The frontier (reference insulin analogs + CGM/AID devices) and the generic-best (biosimilar/follow-on insulin analogs: Semglee, Rezvoglar, Admelog, Merilog) use the SAME analog molecules, so the generic regimen reproduces nearly the full analog benefit — equal HbA1c with reduced hypoglycemia — at lower cost. R is therefore high. The residual gap is twofold: (1) the device frontier (CGM + automated insulin delivery pumps) which is not a drug and adds further hypoglycemia/time-in-range benefit; and (2) the deepest-generic fallback (human insulin Humulin R/N), which retains HbA1c control but with MORE hypoglycemia and less flexibility — the MODERATE element the brief flags ('analogs reduce hypoglycemia'). Net pharmacologic R is high-MODERATE: biosimilar analogs close most of the gap vs human insulin.",
+    "efficacy_retention": 0.88,
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.8,
+      0.95
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Broeng-Mikkelgaard S, Brosen JMB, Kristensen PL, Thorsteinsson B, et al. The effect of insulin analogs in people with type 1 diabetes at increased risk of severe hypoglycemia. Front Endocrinol 2023 — reviews treat-to-target analog trials; analogs achieve equal HbA1c with reduced hypoglycemia, basis for analog-preferred basal-bolus standard. (ADA Standards of Care concur on analog/AID-based T1D management.)",
+      "doi_pmid": "PMC10711044",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10711044/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Analog benefit and pharmacology read at PMC10711044 L6/L20/L22. Status single (single comprehensive review; corroborated by ADA Standards practice).",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  ],
+  "confidence": 0.3,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

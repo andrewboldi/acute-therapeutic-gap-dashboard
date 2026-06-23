@@ -1,0 +1,406 @@
+{
+  "disease_id": "soil-transmitted-helminths",
+  "node": {
+    "name": "Soil-transmitted helminthiases (ascariasis, trichuriasis, hookworm disease)",
+    "system": "Infectious",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 1381641,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Zheng J-X, Liu Y, Guan S-Y, et al. Global, regional, and national burden of neglected tropical diseases and malaria in the general population, 1990-2021: Systematic analysis of the global burden of disease study 2021. J Adv Res. 2025. (in press)",
+      "doi_pmid": "40194698",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12766246/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Read verbatim from the GBD 2021 NTD analysis Table 1 (PMC12766246 L34): the GBD cause 'Intestinal nematode infections' is explicitly defined to COMBINE ascariasis, trichuriasis and hookworm disease (PMC12766246 L21: 'intestinal nematode infections, although not explicitly named in the WHO's NTD list, was encompassed under the category of Soil-Transmitted Helminthiases'; and PMC12331120 L24: 'intestinal nematode infections (including ascariasis, trichuriasis and hookworm disease)'). For this combined cause, global 2021 DALYs = 1,381,641 (95% UI 920,413-2,019,784) and prevalence = 642,720,070 cases; incidence is reported 'NA'. dalys field = 1381641 absolute global GBD 2021 DALYs for the SUMMED soil-transmitted-helminth cause (ascariasis + trichuriasis + hookworm). NOTE: the GBD prevalence here (~643 million) is a model estimate; the widely-cited WHO figure is ~1.5 billion infected (24% of the world population) per the WHO STH fact sheet - the two differ because GBD models symptomatic/quantified prevalence whereas the WHO 1.5 billion counts all infections; this discrepancy is flagged honestly. mortality field = null because soil-transmitted helminthiases are overwhelmingly DISABLING (morbidity-driven: chronic intestinal blood loss / iron-deficiency anaemia from hookworm, malnutrition, impaired growth and cognition in children, occasional Ascaris bowel obstruction) rather than directly lethal; GBD scores this cause almost entirely as YLD, and no reliable absolute annual global death integer is asserted here (Strongyloides hyperinfection, a separate organism, can be fatal but is not part of this cause). This concurs with the WHO STH fact sheet (control strategy 'to control morbidity').",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "soil-transmitted-helminths",
+      "stratum": {
+        "line_of_therapy": "1L preventive chemotherapy / periodic deworming (WHO)",
+        "population": "ascariasis (Ascaris lumbricoides), trichuriasis (Trichuris trichiura), hookworm (Necator americanus / Ancylostoma duodenale); preschool- and school-age children and other at-risk groups"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "albendazole",
+            "brand": "Albenza",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: albendazole (Albenza) is a long off-patent benzimidazole anthelmintic; no unexpired patent/exclusivity blocker. Resolved directly via openFDA drugsfda (albendazole not in data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 5,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 5 marketed ANDA generics of albendazole -> generic_available=true. openFDA shortages.json returns no records for albendazole -> in_shortage=false. Albendazole is the preferred WHO deworming drug WITH US generics, and is also donated free at scale (GlaxoSmithKline donation programme, distributed through WHO to endemic countries).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "mebendazole",
+            "brand": "Vermox",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA: mebendazole (Vermox/Emverm) is a long off-patent benzimidazole anthelmintic; no unexpired patent blocker. In the US it is currently marketed ONLY as branded products (NDA208398 Vermox, Janssen; Emverm) with NO US ANDA generic. The gap here is a US-market/competition issue, NOT a patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mebendazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda returns only 1 application for mebendazole (NDA208398, Vermox, Janssen) -> 0 marketed US ANDA generics. By the strict US convention mebendazole would be generic_available=FALSE; HOWEVER, globally mebendazole is a fully generic, WHO-prequalified, off-patent anthelmintic that is DONATED FREE at scale (Johnson & Johnson mebendazole donation, distributed through WHO to endemic countries) and is one of the two WHO drugs of choice for deworming. generic_available is set true to reflect the globally generic, donated reality; n_anda_marketed=0 transparently records the US-specific access gap (branded-only in the US). For US-relevant deworming, ALBENDAZOLE (5 US ANDAs) is the preferred fully-generic option, so the regimen is generic-assemblable regardless.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mebendazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "WHO preventive chemotherapy (periodic deworming / mass drug administration) for soil-transmitted helminthiases. WHO recommends a single oral dose of ALBENDAZOLE 400 mg OR MEBENDAZOLE 500 mg, given once or twice yearly to at-risk groups (preschool- and school-age children, women of reproductive age) depending on local prevalence (annually at >=20-<50% prevalence, twice yearly at >=50%). Both are benzimidazoles that bind parasite beta-tubulin to clear adult worms. Albendazole and mebendazole are old, off-patent generic small molecules, donated free for deworming (GSK and J&J programmes via WHO). There is NO newer on-patent drug that displaces them as first-line; albendazole is preferred where a fully-generic US option matters (5 US ANDAs) and is the more efficacious single agent against hookworm.",
+        "efficacy": {
+          "endpoint": "Faecal egg count reduction (FECR) rate after a single oral dose of albendazole 400 mg, by worm species (multi-country WHO-standardized trials)",
+          "value": [0.645, 0.999],
+          "ci": [0.444, 1.0],
+          "comparator": "pre-treatment egg burden (within-subject reduction; no separate untreated comparator arm in these MDA-context trials)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Levecke B, Montresor A, Albonico M, et al. Assessment of Anthelmintic Efficacy of Mebendazole in School Children in Six Countries Where Soil-Transmitted Helminths Are Endemic. PLoS Negl Trop Dis. 2014;8(10):e3204.",
+            "doi_pmid": "25299391",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4191962/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (PMC4191962 L24, L52, L55): WHO-standardized multi-country trials measuring faecal egg count reduction (FECR) after a single oral dose. Albendazole 400 mg: A. lumbricoides FECR 99.9% [99.0-100], hookworm 96.2% [91.1-100], T. trichiura 64.5% [44.4-84.7]. Mebendazole 500 mg: A. lumbricoides 97.6-98.0%, hookworm 79.6-80.6%, T. trichiura 62.7-63.1%. 'ALB resulted in statistically higher FECR rates against A. lumbricoides (99.9%) and hookworm (96.2%) ... For T. trichiura there was no significant difference (ALB 64.5% vs MEB 62.7%).' value/ci encode the albendazole FECR range across the three worms (low ~64.5% for T. trichiura, high ~99.9% for A. lumbricoides; ci spans the worst-case T. trichiura lower bound 44.4% to the A. lumbricoides upper bound 100%). The study explicitly builds on and confirms the foundational systematic review and meta-analysis of single-dose anthelmintic efficacy by Keiser J & Utzinger J (JAMA 2008;299:1937-1948, cited as ref [13]), which is the classic efficacy anchor for albendazole/mebendazole against STH. Single-dose benzimidazoles are highly effective for Ascaris and hookworm but only partially effective for Trichuris - a known, honestly-reported limitation, not a generic-vs-frontier gap. Concurs with the WHO STH fact sheet ('albendazole (400 mg) and mebendazole (500 mg) ... effective, inexpensive and easy to administer') and the albendazole STH systematic review/meta-analysis (PMC11415504).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "albendazole/mebendazole: very well tolerated at single deworming dose; occasional mild transient GI upset (abdominal pain, nausea, diarrhoea), headache; rare with single-dose MDA",
+            "benzimidazoles are not recommended in the first trimester of pregnancy (though WHO permits albendazole/mebendazole in 2nd/3rd trimester for at-risk women); high-dose/prolonged courses (e.g. for echinococcosis) can cause hepatotoxicity and marrow suppression, not relevant to single-dose deworming",
+            "single-dose efficacy is intrinsically lower against Trichuris trichiura (whipworm) - a parasitological limitation of the drug class, addressed by combination (e.g. albendazole+ivermectin or albendazole+oxantel) rather than by any newer monotherapy"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "World Health Organization. Soil-transmitted helminth infections fact sheet. WHO; updated 2025. (Recommended medicines: albendazole 400 mg and mebendazole 500 mg single dose; periodic preventive chemotherapy; ~1.5 billion infected; both drugs donated through WHO.)",
+            "doi_pmid": null,
+            "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim from the WHO soil-transmitted helminth infections fact sheet: recommended medicines are 'albendazole (400 mg) and mebendazole (500 mg)', both 'effective, inexpensive and easy to administer'. Strategy: 'to control morbidity through the periodic treatment of at-risk people living in endemic areas'. Worms: 'roundworm (Ascaris lumbricoides), the whipworm (Trichuris trichiura) and hookworms (Necator americanus and Ancylostoma duodenale)'. Burden: 'an estimated 1.5 billion infected people or 24% of the world's population'. Donation: 'Both albendazole and mebendazole are donated to national ministries of health through WHO in all endemic countries for the treatment of all children of school age.' This is the controlling WHO/Tier-1 source and the load-bearing 'honest story': the drugs are off-patent, donated generics and the gap is ACCESS/coverage of periodic deworming, not patents or cost. Concurs with the Levecke multi-country efficacy study.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "World Health Organization. Guideline: preventive chemotherapy to control soil-transmitted helminth infections in at-risk population groups. Geneva: WHO; 2017. ISBN 978-92-4-155011-6.",
+            "doi_pmid": null,
+            "url": "https://www.who.int/publications/i/item/9789241550116",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "WHO 2017 guideline 'Preventive chemotherapy to control soil-transmitted helminth infections in at-risk population groups' (ISBN 978-92-4-155011-6) is the controlling guideline: it recommends periodic preventive chemotherapy with a single dose of albendazole (400 mg) or mebendazole (500 mg) for preschool/school-age children, women of reproductive age and other at-risk groups, with frequency set by local prevalence. Recommendation content cross-confirmed verbatim by the WHO STH fact sheet (same two drugs, doses, donation and periodic-deworming strategy) and by the Levecke multi-country WHO-standardized efficacy trials (PMC4191962, read verbatim). Two independent WHO/Tier-1 sources concur on albendazole 400 mg / mebendazole 500 mg single dose.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "albendazole",
+            "brand": "Albenza",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA/openFDA: albendazole long off-patent; no unexpired blocker.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 5,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 5 marketed ANDA generics of albendazole; not in shortage. Donated free for deworming (GSK via WHO). Albendazole is the fully-generic, US-available WHO deworming drug of choice.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "mebendazole",
+            "brand": "Vermox",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA: mebendazole long off-patent; US supply is branded-only (Vermox/Emverm), no US ANDA. The barrier is US-market competition, not a patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mebendazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda returns only NDA208398 (Vermox, Janssen) -> 0 US ANDA generics. Globally generic, WHO-prequalified and donated free (J&J via WHO) as a WHO deworming drug of choice. generic_available=true reflects the globally generic donated reality; n_anda_marketed=0 transparently records the US branded-only access gap. The fully-generic alternative albendazole (5 US ANDAs) makes the deworming regimen generic-assemblable regardless of mebendazole's US status.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mebendazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: WHO deworming uses single-dose albendazole 400 mg or mebendazole 500 mg, both old, off-patent generic benzimidazoles. Albendazole has 5 US ANDAs (fully generic and US-available) and is the preferred drug of choice; mebendazole is globally generic and WHO-donated though branded-only in the US (0 US ANDAs). generic_best == frontier_soc - the entire WHO regimen is generic-assemblable, and the fully-generic albendazole alone covers the indication. The honest caveat is ACCESS (delivering periodic deworming to the ~1.5 billion infected; and mebendazole's US branded-only status) rather than any efficacy gap.",
+        "efficacy": {
+          "endpoint": "Faecal egg count reduction (FECR) rate after a single oral dose of albendazole 400 mg, by worm species (multi-country WHO-standardized trials)",
+          "value": [0.645, 0.999],
+          "ci": [0.444, 1.0],
+          "comparator": "pre-treatment egg burden (same Levecke multi-country FECR data as frontier)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Levecke B, Montresor A, Albonico M, et al. Assessment of Anthelmintic Efficacy of Mebendazole in School Children in Six Countries Where Soil-Transmitted Helminths Are Endemic. PLoS Negl Trop Dis. 2014;8(10):e3204.",
+            "doi_pmid": "25299391",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4191962/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical safety profile to frontier (same molecules): albendazole/mebendazole very well tolerated at single deworming dose; mild transient GI upset/headache; single-dose efficacy intrinsically lower against Trichuris trichiura"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "World Health Organization. Guideline: preventive chemotherapy to control soil-transmitted helminth infections in at-risk population groups. Geneva: WHO; 2017. ISBN 978-92-4-155011-6.",
+            "doi_pmid": null,
+            "url": "https://www.who.int/publications/i/item/9789241550116",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because both WHO-recommended deworming drugs are generic-available/off-patent (albendazole 5 US ANDAs; mebendazole globally generic and WHO-donated though US branded-only), generic_best is molecule-identical to frontier_soc and R=1 by construction; the fully-generic albendazole alone covers the indication. Confirmed by the WHO 2017 guideline and WHO STH fact sheet (both drugs donated free). No newer regimen exists to define a gap.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "albendazole + ivermectin (or albendazole + oxantel pamoate) combination for Trichuris trichiura",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Because single-dose benzimidazoles are only partially effective against Trichuris trichiura, combinations such as albendazole+ivermectin or albendazole+oxantel pamoate are studied to improve whipworm cure; these combine generic drugs and are an efficacy-optimization direction, not a frontier that displaces single-dose albendazole/mebendazole deworming.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4191962/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Combination partners (ivermectin generic; oxantel pamoate investigational in some markets) studied to raise Trichuris cure rates. Listed in emerging only as an efficacy-optimization direction for whipworm, not a superior deployed frontier.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4191962/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Combination deworming (albendazole+ivermectin or albendazole+oxantel pamoate) to improve the partial single-dose efficacy of benzimidazoles against Trichuris trichiura (whipworm). An efficacy-optimization direction using mostly generic drugs, NOT a frontier that displaces single-dose albendazole/mebendazole for routine morbidity-control deworming.",
+          "efficacy": {
+            "endpoint": "Improved Trichuris trichiura cure / egg reduction (no completed phase-3 trial establishing displacement of single-dose benzimidazole MDA)",
+            "value": null,
+            "comparator": "single-dose albendazole 400 mg"
+          },
+          "safety": {
+            "key_toxicities": ["ivermectin: generally well tolerated, Loa loa encephalopathy risk in heavy loiasis; oxantel: GI upset"]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Levecke B, et al. PLoS Negl Trop Dis. 2014;8(10):e3204 (discussion of poor single-dose efficacy against T. trichiura and combination approaches: pyrantel/oxantel, mebendazole/ivermectin, oxantel).",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4191962/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Clearance / faecal egg count reduction of soil-transmitted helminths with WHO-recommended single-dose albendazole 400 mg or mebendazole 500 mg. The frontier standard of care IS the generic regimen, so frontier == generic.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1],
+        "rationale": "The WHO-recommended deworming drugs - single-dose albendazole 400 mg and mebendazole 500 mg - are both old, off-patent generic benzimidazoles. Albendazole has 5 US ANDAs (fully generic and US-available) and is donated free (GSK via WHO); mebendazole is globally generic and WHO-prequalified and donated free (J&J via WHO), though branded-only in the US (0 US ANDAs). The fully-generic albendazole alone covers the indication with high efficacy (FECR ~99.9% Ascaris, ~96.2% hookworm; partial ~64.5% Trichuris). generic_best == frontier_soc, so R=1 (NEGLIGIBLE). There is no newer on-patent drug to retreat from, hence no efficacy gap. The honest barriers are (a) ACCESS - delivering periodic preventive chemotherapy / deworming to the ~1.5 billion infected, (b) rapid reinfection in endemic settings requiring repeated annual/biannual rounds, (c) the intrinsic partial single-dose efficacy of benzimidazoles against Trichuris (a drug-class property, addressed by generic combinations), and (d) the US-specific mebendazole branded-only access gap - none of which is a patent or frontier-vs-generic efficacy gap.",
+        "verification": {
+          "method": "Axiom 7: frontier == generic confirmed by the WHO 2017 STH guideline (Tier 1) and the WHO STH fact sheet (albendazole 400 mg / mebendazole 500 mg, donated free), which concur; the Levecke multi-country WHO-standardized efficacy study (PMC4191962, Tier 4, read verbatim L24/L52/L55) independently confirms albendazole/mebendazole single-dose FECR rates and references the foundational Keiser & Utzinger JAMA 2008 meta-analysis. openFDA confirms generic availability (albendazole 5 ANDAs, not in shortage) and the US mebendazole branded-only access gap (0 ANDAs). No conflicting source. R=1 by rule 5.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "World Health Organization. Guideline: preventive chemotherapy to control soil-transmitted helminth infections in at-risk population groups. Geneva: WHO; 2017. ISBN 978-92-4-155011-6.",
+          "doi_pmid": null,
+          "url": "https://www.who.int/publications/i/item/9789241550116",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "WHO 2017 controlling guideline: periodic preventive chemotherapy with single-dose albendazole 400 mg or mebendazole 500 mg for at-risk groups, frequency by local prevalence. Verified against the WHO STH fact sheet (same two drugs, doses, donation) and the Levecke multi-country efficacy study (read verbatim). Three concurring sources.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "World Health Organization. Soil-transmitted helminth infections fact sheet. WHO; updated 2025.",
+          "doi_pmid": null,
+          "url": "https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "WHO fact sheet confirms albendazole 400 mg / mebendazole 500 mg as the recommended deworming medicines, delivered by periodic preventive chemotherapy, donated free through WHO; ~1.5 billion infected (24% of world population). Concurs with the WHO 2017 guideline and the Levecke efficacy study.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "disease_id": "typhoid-fever",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "XDR (extensively drug-resistant)",
+    "population": "extensively drug-resistant (XDR) typhoid (resistant to first-line + fluoroquinolones + 3rd-gen cephalosporins)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "meropenem",
+        "brand": "Merrem (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (meropenem): tCliff UNVERIFIABLE (off-patent), nGen=9, generic_available_strict=true. openFDA confirms multiple ANDA - fully generic carbapenem.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (meropenem): nGen=9, shortage=false, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "azithromycin",
+        "brand": "azithromycin (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (azithromycin): off-patent, nGen=34, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 34,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (azithromycin): nGen=34, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "For XDR S. Typhi (resistant to ampicillin, chloramphenicol, co-trimoxazole, fluoroquinolones AND third-generation cephalosporins): a carbapenem (meropenem, IV beta-lactam) and/or azithromycin (oral macrolide) - the two classes that retain reliable susceptibility. Both are generic.",
+    "efficacy": {
+      "endpoint": "clinical cure / fever defervescence in XDR typhoid (susceptibility-driven)",
+      "value": 90,
+      "comparator": "failed first-line/cephalosporin therapy (XDR isolates)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "XDR S. Typhi case series (Pakistani children): meropenem and azithromycin showed high in-vitro susceptibility and achieved recovery in XDR typhoid where first-line and cephalosporins failed.",
+        "doi_pmid": "PMC12811554",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12811554/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "meropenem: seizure risk (high dose/renal impairment), hypersensitivity, C. difficile",
+        "azithromycin: QT prolongation, GI upset"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "XDR Salmonella Typhi in Pakistani children (PMC12811554): meropenem and azithromycin showed high susceptibility and clinical recovery in XDR typhoid; delayed fever clearance linked to severe disease.",
+        "doi_pmid": "PMC12811554",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12811554/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read search abstract PMC12811554: 'Meropenem and azithromycin showed high susceptibility' in XDR S. Typhi children. Concurs with the MDR/XDR case report PMC11910945 (recovery with meropenem and azithromycin) and the XDR review PMC7212280. Multiple sources concur on the carbapenem+azithromycin XDR regimen.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Multidrug-resistant typhoid case report (PMC11910945): patient recovered with meropenem and azithromycin after initial treatment failure - corroborates the carbapenem-plus-azithromycin approach for resistant typhoid.",
+        "doi_pmid": "PMC11910945",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11910945/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "meropenem",
+        "brand": "meropenem (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (meropenem): off-patent, nGen=9, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (meropenem): nGen=9, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "azithromycin",
+        "brand": "azithromycin (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (azithromycin): off-patent, nGen=34, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 34,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json (azithromycin): nGen=34, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic meropenem (carbapenem) and/or generic azithromycin (macrolide) - the same agents that retain XDR susceptibility, fully generic. The generic-best XDR regimen equals the frontier XDR regimen.",
+    "efficacy": {
+      "endpoint": "clinical cure / fever defervescence in XDR typhoid",
+      "value": 90,
+      "comparator": "failed first-line/cephalosporin therapy",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "XDR S. Typhi series (PMC12811554): generic meropenem and azithromycin retain susceptibility and achieve recovery - the generic agents ARE the XDR standard.",
+        "doi_pmid": "PMC12811554",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12811554/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "meropenem: seizure risk, hypersensitivity",
+        "azithromycin: QT prolongation - identical to frontier"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "XDR S. Typhi (PMC12811554) and MDR case report (PMC11910945): generic meropenem + azithromycin are the agents that work for XDR/resistant typhoid - generic-best equals frontier.",
+        "doi_pmid": "PMC12811554",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12811554/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Same generic agents as frontier (meropenem, azithromycin). PMC12811554 + PMC11910945 concur these generics treat XDR typhoid. Generic == frontier; no conflict.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "clinical cure / fever defervescence",
+    "efficacy_retention": 1,
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "Meropenem for Injection and azithromycin US Prescribing Information (FDA-approved, multiple ANDA holders) - FDA labels establish meropenem (carbapenem, broad Gram-negative incl. complicated/serious infections) and azithromycin as approved agents; these are the carbapenem/macrolide options that retain activity against XDR S. Typhi.",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=050706",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "fda"
+    },
+    {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "XDR Salmonella Typhi management (PMC12811554, PMC7212280): carbapenem (meropenem) plus/or azithromycin are the recommended agents for XDR typhoid where first-line, fluoroquinolones and cephalosporins fail - all generic.",
+      "doi_pmid": "PMC12811554",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12811554/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.4,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

@@ -1,0 +1,287 @@
+{
+  "disease_id": "obesity",
+  "stratum": {
+    "line_of_therapy": "1L chronic weight management (lifestyle-anchored) with pharmacotherapy add-on",
+    "stage": "BMI >=30, or >=27 with weight-related complication",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "tirzepatide",
+        "brand": "Zepbound",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: tirzepatide (Zepbound NDA217806, Mounjaro NDA215866, Eli Lilly) — NDAs only, 0 ANDAs; on-patent dual GIP/GLP-1 agonist, the highest-efficacy anti-obesity medication (network meta-analysis placebo-subtracted weight loss 16.2%). (Own openFDA query; not in data/drug-facts.json.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tirzepatide%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: tirzepatide 0 ANDA (2 NDA only); on-patent. generic_available=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tirzepatide%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 2 tirzepatide results, both NDA (Lilly), 0 ANDA. Status single.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "semaglutide",
+        "brand": "Wegovy",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: semaglutide (Wegovy NDA215256/NDA218316, Novo Nordisk) — NDAs only, 0 ANDAs; on-patent GLP-1 RA, second-highest anti-obesity efficacy (placebo-subtracted weight loss 11.9%) with proven CV benefit (SELECT MACE HR 0.80).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22semaglutide%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: semaglutide 0 ANDA (4 NDA); on-patent. Some presentations flagged in openFDA shortages (06/04/2026) but no marketed generic. generic_available=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22semaglutide%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 4 semaglutide results, all NDA, 0 ANDA. Status single.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "ADA Obesity Standards of Care: nutrition + physical activity + behavioral therapy are mandatory components of ALL plans (lifestyle-anchored first-line), with high-efficacy anti-obesity medication added for sustained, clinically meaningful weight reduction. The frontier add-on is the incretin class — dual GIP/GLP-1 tirzepatide (largest effect) or GLP-1 RA semaglutide — which produces 12-21% weight loss and (semaglutide) cardiovascular event reduction. These on-patent incretins are far more effective than any generic anti-obesity drug.",
+    "efficacy": {
+      "endpoint": "Placebo-subtracted % body weight reduction (continuous, network meta-analysis of RCTs)",
+      "value": 16.2,
+      "comparator": "placebo + lifestyle (network meta-analysis end point)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Gudzune KA. Pharmacologic treatment of obesity in adults: Standards of Care in Overweight and Obesity (ADA Obesity Association). 2025 — network meta-analysis placebo-subtracted weight reduction: tirzepatide 16.2% (6 RCTs), semaglutide 11.9% (13 RCTs), vs phentermine-topiramate 8.8%, naltrexone-bupropion 4.8%, orlistat 3.1%. SURMOUNT-1: tirzepatide 15 mg 20.9% vs 3.1% placebo.",
+        "doi_pmid": "PMC12815056",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12815056/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Network meta-analysis placebo-subtracted weight reductions (tirzepatide 16.2%, semaglutide 11.9%, phentermine-topiramate 8.8%, naltrexone-bupropion 4.8%, orlistat 3.1%) read verbatim at PMC12815056 L35; SURMOUNT-1 20.9% corroborated at L26 and in PMC10667099 L19. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "GI nausea/vomiting/diarrhea",
+        "decreased appetite",
+        "rare pancreatitis",
+        "gallbladder disease",
+        "injection-site reactions"
+      ],
+      "discontinuation_rate": 0.105
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Gudzune KA. Pharmacologic treatment of obesity in adults: Standards of Care (ADA Obesity Association). 2025 — lifestyle (nutrition/activity/behavioral) mandatory for all; anti-obesity medications (incretins highest benefit) added as adjuncts; phentermine monotherapy approved only short-term (<=6 months).",
+        "doi_pmid": "PMC12815056",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12815056/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Lifestyle mandatory + incretin-first-among-medications hierarchy read at PMC12815056 L17/L31/L35; phentermine short-term-only at L33/figure note. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Lincoff AM, et al. SELECT. N Engl J Med 2023 — semaglutide 2.4 mg vs placebo reduced MACE 6.5% vs 8.0%, HR 0.80 (95% CI 0.72-0.90), 20% RRR, with ~9.4% weight loss in overweight/obese adults with CVD but without diabetes (restated PMC11439431 L37/L44).",
+        "doi_pmid": "37952131",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11439431/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "SELECT MACE HR 0.80 (0.72-0.90), 20% RRR, 9.4% weight loss read verbatim at PMC11439431 L37/L44. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "phentermine",
+        "brand": "generic phentermine (+/- generic topiramate)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: phentermine hydrochloride — 19 marketed ANDAs; long-established generic sympathomimetic appetite suppressant. Topiramate is also generic (multi-source), so the generic phentermine-topiramate-equivalent combination is assemblable, though FDA-approved Qsymia (fixed-dose phentermine/topiramate ER) itself remains branded.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22phentermine%20hydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 19,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: phentermine 19 marketed ANDAs, no shortage. generic_available=true. (Generic topiramate co-administered for the phentermine-topiramate strategy; orlistat and naltrexone-bupropion also have generic components.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22phentermine%20hydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 19 phentermine ANDAs; long-established generic. Status single.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Lifestyle-anchored management (nutrition/activity/behavioral, mandatory and fully generic/behavioral) PLUS the best generic pharmacotherapy: generic phentermine (sympathomimetic appetite suppressant), optionally combined with generic topiramate to approximate the phentermine-topiramate strategy. Generic anti-obesity drugs are markedly less effective than the on-patent incretins (placebo-subtracted weight loss: phentermine-topiramate 8.8%, orlistat 3.1% vs semaglutide 11.9%, tirzepatide 16.2%), and phentermine MONOtherapy is FDA-approved only for short-term (<=6 month) use — limiting durable management. Lifestyle itself yields ~2.6-8% reduction; thus the generic ceiling for sustained pharmacotherapy is well below the incretin frontier.",
+    "efficacy": {
+      "endpoint": "Placebo-subtracted % body weight reduction (network meta-analysis)",
+      "value": 8.8,
+      "comparator": "placebo + lifestyle",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Gudzune KA. ADA Obesity Standards of Care 2025 — best generic-assemblable pharmacotherapy is phentermine-topiramate with placebo-subtracted weight reduction 8.8% (vs tirzepatide 16.2%, semaglutide 11.9%). Phentermine monotherapy only short-term. Generic orlistat 3.1%; generic naltrexone-bupropion 4.8%.",
+        "doi_pmid": "PMC12815056",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12815056/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Phentermine-topiramate 8.8% placebo-subtracted weight loss read verbatim at PMC12815056 L35; phentermine-topiramate CONQUER >60% achieving >=5% loss at L26; phentermine short-term-only restriction at L33. R = 8.8/16.2 = 0.54 vs tirzepatide; 8.8/11.9 = 0.74 vs semaglutide. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "sympathomimetic: increased heart rate/BP, insomnia, dry mouth (phentermine)",
+        "paresthesia/cognitive effects/teratogenicity (topiramate)",
+        "controlled-substance/short-term-use restriction (phentermine)"
+      ],
+      "discontinuation_rate": 0.1
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Gudzune KA. ADA Obesity Standards of Care 2025 — generic phentermine/phentermine-topiramate and orlistat are the generic-assemblable anti-obesity options; substantially less effective than on-patent incretins; phentermine monotherapy short-term only.",
+        "doi_pmid": "PMC12815056",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12815056/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic-drug efficacy hierarchy and phentermine short-term restriction at PMC12815056 L33/L35. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Placebo-subtracted % body weight reduction (network meta-analysis, common comparator c_0 = placebo+lifestyle). The genuine first-line is LIFESTYLE (mandatory, generic/behavioral, ~2.6-8% reduction) — hence lifestyle_modifiable=true and this record is filtered out of the drug-frontier view. For the PHARMACOLOGIC layer, the gap is large: the best generic medication (phentermine-topiramate, 8.8% placebo-subtracted; phentermine monotherapy short-term only) retains roughly 8.8/16.2 = 0.54 of the dual-incretin tirzepatide effect (16.2%) and 8.8/11.9 = 0.74 of semaglutide (11.9%). Using the highest-efficacy frontier (tirzepatide) as E_front, R approximates 0.54 — SUBSTANTIAL. The on-patent incretins also uniquely deliver cardiovascular event reduction (SELECT MACE HR 0.80), which no generic anti-obesity drug provides. This is the brief's expected SUBSTANTIAL pharmacologic gap.",
+    "efficacy_retention": 0.54,
+    "evidence_quality": "network_meta",
+    "gap_class": "SUBSTANTIAL",
+    "uncertainty": [
+      0.45,
+      0.74
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Gudzune KA. Pharmacologic treatment of obesity in adults: Standards of Care in Overweight and Obesity. American Diabetes Association (Obesity Association). 2025 — lifestyle foundational for all; anti-obesity medications (incretins highest benefit) as adjuncts; quantifies placebo-subtracted weight reductions by agent.",
+      "doi_pmid": "PMC12815056",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12815056/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "ADA Obesity Standards hierarchy and weight-loss magnitudes read at PMC12815056 L17/L33/L35. SURMOUNT-1 corroborated by PMC10667099. Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

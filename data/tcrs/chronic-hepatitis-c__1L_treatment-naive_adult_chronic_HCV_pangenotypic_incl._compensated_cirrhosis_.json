@@ -1,0 +1,223 @@
+{
+  "disease_id": "chronic-hepatitis-c",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "treatment-naive adult, chronic HCV, pangenotypic (incl. compensated cirrhosis)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "sofosbuvir/velpatasvir",
+        "brand": "Epclusa",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: sofosbuvir returns 7 applications (all NDA, 0 ANDA) and velpatasvir 3 applications (all NDA, 0 ANDA); the sofosbuvir/velpatasvir single-tablet regimen (Epclusa, Gilead, NDA208341/214187) has NO marketed US ANDA generic. On-patent and single-source in the United States.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sofosbuvir%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: sofosbuvir/velpatasvir (Epclusa) n_anda_marketed=0 in the US (on-patent). NOTE: this refers to the branded US product; WHO-prequalified generic sofosbuvir/velpatasvir is widely sold in LMICs via voluntary licensing (captured in generic_best). openFDA shortages.json: no current shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22velpatasvir%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Pangenotypic direct-acting antiviral single-tablet regimen: sofosbuvir (NS5B nucleotide polymerase inhibitor) + velpatasvir (NS5A inhibitor), once daily for 12 weeks, no ribavirin for most. AASLD/IDSA-endorsed first-line for treatment-naive chronic HCV across all genotypes including compensated cirrhosis. The on-patent branded frontier (Epclusa).",
+    "efficacy": {
+      "endpoint": "SVR12 (sustained virologic response, HCV RNA undetectable 12 weeks post-treatment)",
+      "value": 98,
+      "ci": [
+        97,
+        99
+      ],
+      "comparator": "historical/cross-trial DAA SVR (pangenotypic single-tablet regimens 95-99%)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "ASTRAL-1/2/3 program and pooled analyses: sofosbuvir/velpatasvir achieved SVR12 of ~95-99% across genotypes with or without compensated cirrhosis (summarized in PMC6418070 L31).",
+        "doi_pmid": "PMC6418070",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6418070/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "boxed warning: HBV reactivation in HCV/HBV-coinfected patients",
+        "symptomatic bradycardia if coadministered with amiodarone",
+        "headache, fatigue, nausea - generally very well tolerated"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Epclusa (sofosbuvir/velpatasvir) US Prescribing Information, Gilead Sciences - indicated for chronic HCV genotypes 1-6 in adults and pediatrics; 12-week regimen; boxed warning for HBV reactivation.",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/208341s000lbl.pdf",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "fda"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Sofosbuvir-velpatasvir single-tablet regimen for 12 weeks, phase-3 minimal-monitoring study (India): SVR12 93% (120/129) across genotypes; clinical-trial SVR for sof/vel is 95-99% with/without compensated cirrhosis.",
+        "doi_pmid": "PMC6418070",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6418070/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read full text PMC6418070 L24 (SVR12 93% [120/129], 95% CI 87-97) and L31 ('high SVR rates (95-99%)... with or without compensated cirrhosis'). Concurs with the generic-DAA meta-analysis (PMC7047023 L10) pooled SVR12 of 98%. Two independent sources concur on ~95-99% cure.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "sofosbuvir/velpatasvir",
+        "brand": "generic sofosbuvir/velpatasvir (WHO-prequalified; e.g. Mylan/Cipla/Hetero) and generic sofosbuvir/daclatasvir",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Generic sofosbuvir-based pangenotypic DAAs (sofosbuvir/velpatasvir, sofosbuvir/daclatasvir) are WHO-prequalified and widely marketed in low- and middle-income countries through Gilead/Bristol-Myers-Squibb voluntary licensing (Medicines Patent Pool). They are NOT yet available as US ANDAs (US patents persist) - the canonical US-patent-vs-global-generic split. The molecules themselves carry no monopoly outside the licensed-generic territories.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sofosbuvir%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Imported/licensed generic DAAs are established and effective: a systematic review of 19 studies (57,433 individuals across 8 territories) found pooled SVR12 of 98% with generic DAAs and RR of SVR brand-vs-generic = 1.00 (95% CI 0.98-1.02). generic_available=true (global). n_anda_marketed=0 records the absence of a US ANDA (US still on-patent).",
+              "doi_pmid": "PMC7047023",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7047023/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic pangenotypic sofosbuvir-based DAA (sofosbuvir/velpatasvir or sofosbuvir/daclatasvir), once daily for 12 weeks. Identical molecules to the branded frontier, manufactured under voluntary licence at a fraction of the cost; the same NS5B + NS5A dual mechanism. Cures >95% of chronic HCV.",
+    "efficacy": {
+      "endpoint": "SVR12 (sustained virologic response)",
+      "value": 98,
+      "ci": [
+        97,
+        99
+      ],
+      "comparator": "brand-name DAAs (same SVR12 endpoint)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zoratti MJ, et al. Effectiveness of generic direct-acting agents for HCV: systematic review and meta-analysis. Pooled SVR12 98% (per-protocol); RR brand vs generic 1.00 (95% CI 0.98-1.02).",
+        "doi_pmid": "PMC7047023",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7047023/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "boxed warning: HBV reactivation in HCV/HBV-coinfected patients (class effect)",
+        "headache, fatigue - identical safety profile to branded product"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zoratti MJ, et al. Effectiveness of generic direct-acting agents for HCV: systematic review and meta-analysis (19 studies, 57,433 individuals). Pooled SVR12 98% per-protocol, 96% ITT; brand-vs-generic RR of SVR = 1.00 (95% CI 0.98-1.02, I2=0%).",
+        "doi_pmid": "PMC7047023",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7047023/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read full text PMC7047023 L10: pooled SVR12 98% (per-protocol), RR brand vs generic 1.00 (95% CI 0.98-1.02, I2=0.0%). Corroborated by PMC6418070 (sof/vel SVR12 93% in India minimal-monitoring) and PMC5632545 (imported generic DAAs high SVR). Axiom 7: generic = brand, multiple concurring sources, no conflict.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "High sustained virological response rates using imported generic direct-acting antiviral treatment for hepatitis C - imported generic DAAs achieved high SVR, a feasible and economical route to curative treatment.",
+        "doi_pmid": "PMC5632545",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5632545/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "SVR12 (HCV cure)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "Epclusa (sofosbuvir/velpatasvir) US Prescribing Information, Gilead - FDA-approved pangenotypic 12-week regimen for chronic HCV genotypes 1-6, anchoring the frontier standard endorsed by AASLD/IDSA HCV guidance.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/208341s000lbl.pdf",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "fda"
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Zoratti MJ, et al. Generic DAAs for HCV: pooled SVR12 98%, brand-vs-generic RR 1.00 - establishes the generic-best regimen as curative-equivalent to the frontier.",
+      "doi_pmid": "PMC7047023",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7047023/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.9,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}
