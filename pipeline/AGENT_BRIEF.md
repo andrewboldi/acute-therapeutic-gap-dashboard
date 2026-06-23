@@ -34,10 +34,17 @@ For the frontier drug, the generic drug, and the gap claim: confirm against a **
 Shape (validated):
 ```jsonc
 {
-  "disease_id": "<the node id given to you>",
+  "disease_id": "<kebab-case slug you choose, unique>",
+  "node": {                        // REQUIRED for any condition NOT already in the dashboard
+    "name": "<human-readable disease/symptom name>",
+    "system": "<organ system / GBD chapter, e.g. 'Cardiovascular', 'Oncology', 'Mental health', 'Infectious'>",
+    "type": "disease" | "symptom" | "syndrome",
+    "chronicity": "acute" | "chronic",   // emergency/decompensation vs ongoing management
+    "lifestyle_modifiable": <bool>       // TRUE iff the genuine first-line frontier is behavioral/lifestyle (diet, exercise, fasting, abstinence) and drugs are adjunct/second-line — e.g. early T2DM, uncomplicated HTN, obesity, MASLD. These are INCLUDED but get filtered out of the drug-frontier view. For these, set frontier_soc honestly to the lifestyle-anchored standard and note pharmacotherapy's adjunct role.
+  },
   "burden": {                      // cited disease burden (for weighting + Gap Landscape)
     "dalys": <number|null>,        // GBD 2021 DALYs if a clean cause exists, else best PUBLISHED estimate, else null
-    "mortality": <number|null>,    // annual US deaths or case-fatality if citable, else null
+    "mortality": <number|null>,    // ABSOLUTE annual deaths (global preferred) if citable, else null
     "evidence": <EvidenceRef>      // the cited source for the above (GBD paper, Lancet, etc.)
   },
   "tcrs": [                         // one TCR per stratum you were given

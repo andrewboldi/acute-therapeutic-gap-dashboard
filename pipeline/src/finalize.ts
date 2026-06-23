@@ -30,10 +30,59 @@ const ROOT = process.cwd();
 const RAW_DIR = join(ROOT, "data", "tcrs-raw");
 const DATA_DIR = join(ROOT, "data");
 
+interface RawNode {
+  name: string;
+  system: string;
+  type?: "disease" | "symptom" | "syndrome";
+  lifestyle_modifiable?: boolean;
+  chronicity?: "acute" | "chronic";
+}
+
 interface RawFile {
   disease_id: string;
+  node?: RawNode; // present for conditions NOT in the acute seed (agent-defined)
   burden?: { dalys: number | null; mortality?: number | null; evidence?: EvidenceRef };
   tcrs: TCR[];
+}
+
+/** Distinct strata across a raw file's TCRs. */
+function strataOf(r: RawFile) {
+  const seen = new Set<string>();
+  const out: TCR["stratum"][] = [];
+  for (const t of r.tcrs) {
+    const k = JSON.stringify(t.stratum);
+    if (!seen.has(k)) {
+      seen.add(k);
+      out.push(t.stratum);
+    }
+  }
+  return out.length ? out : [{ line_of_therapy: "1L" }];
+}
+
+/** Build a DiseaseNode from an agent-provided node block + burden + strata. */
+function nodeFromRaw(r: RawFile): import("@acute/shared").DiseaseNode {
+  const n = r.node!;
+  const lifestyle = n.lifestyle_modifiable ?? false;
+  return {
+    id: r.disease_id,
+    name: n.name,
+    system: n.system,
+    type: n.type ?? "disease",
+    burden: {
+      dalys: r.burden?.dalys ?? null,
+      mortality: r.burden?.mortality ?? null,
+      evidence: r.burden?.evidence,
+      unverified: r.burden?.dalys == null,
+    },
+    inclusion: {
+      acute: n.chronicity !== "chronic",
+      drug_is_frontier: !lifestyle,
+      not_lifestyle_substitutable: !lifestyle,
+    },
+    strata: strataOf(r),
+    lifestyle_modifiable: lifestyle,
+    chronicity: n.chronicity ?? "acute",
+  };
 }
 
 const normInn = (s: string) => s.toLowerCase().replace(/[-\s]+/g, " ").trim();
@@ -169,10 +218,11 @@ function main(): void {
     : [];
   const raws: RawFile[] = files.map((f) => JSON.parse(readFileSync(join(RAW_DIR, f), "utf8")));
 
-  // Attach cited burden (dalys AND/OR mortality) to each built node — carry the
-  // figures even when DALYs are absent so display + landscape sizing work.
+  // Ontology = the acute seed (with burden attached) + any agent-defined nodes
+  // from raw files not in the seed (open-ended expansion).
   const burdenByDisease = new Map(raws.map((r) => [r.disease_id, r.burden]));
-  const nodes = ACUTE_NODES.map((n) => {
+  const acuteIds = new Set(ACUTE_NODES.map((n) => n.id));
+  const seedNodes = ACUTE_NODES.map((n) => {
     const b = burdenByDisease.get(n.id);
     if (!b) return n;
     return {
@@ -185,6 +235,8 @@ function main(): void {
       },
     };
   });
+  const agentNodes = raws.filter((r) => r.node && !acuteIds.has(r.disease_id)).map(nodeFromRaw);
+  const nodes = [...seedNodes, ...agentNodes];
   const nodesById = new Map(nodes.map((n) => [n.id, n]));
 
   // Burden weight basis: prefer ABSOLUTE annual deaths (comparable across acute
