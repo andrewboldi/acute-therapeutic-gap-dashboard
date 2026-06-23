@@ -3,6 +3,7 @@
 // plain-language definition shown on hover.
 export const GLOSSARY: Record<string, string> = {
   // ── core metrics ──
+  frontier: "The frontier standard of care — the most effective treatment in current guidelines for a condition, whether or not it is generic (often a newer on-patent drug or procedure).",
   R: "Efficacy retention: how much of the frontier treatment's benefit the best generic-only regimen keeps, R = E_generic / E_frontier on the same endpoint vs the same comparator (1.0 = identical, 0 = none).",
   "efficacy retention": "How much of the frontier treatment's benefit the best generic-only regimen keeps (R = generic ÷ frontier on the same endpoint).",
   "C_system": "System-wide retention: the burden-weighted fraction of standard-of-care effectiveness that survives if only generics were available (Σ wᵢ·Rᵢ over diseases).",

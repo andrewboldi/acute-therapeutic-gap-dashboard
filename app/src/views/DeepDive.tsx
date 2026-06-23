@@ -3,6 +3,7 @@ import type { DiseaseNode, Regimen, TCR } from "@acute/shared";
 import { ConfidenceChip } from "../components/ConfidenceChip";
 import { EffectivenessComparison } from "../components/EffectivenessComparison";
 import { Gloss, GlossText } from "../components/Gloss";
+import { LifestyleBadge } from "../components/LifestyleBadge";
 import { ProvenancePopover } from "../components/ProvenancePopover";
 import { RegimenCard } from "../components/RegimenCard";
 import { StateBadge } from "../components/StateBadge";
@@ -60,10 +61,11 @@ export function DeepDive({
           <div>
             <h2 className="text-lg font-semibold">{node?.name ?? tcr.disease_id}</h2>
             <div className="num text-xs text-muted mt-0.5">{stratumLabel(tcr.stratum)}</div>
-            <div className="flex items-center gap-3 mt-2">
+            <div className="flex items-center gap-3 mt-2 flex-wrap">
               <StateBadge state={tcr.state} withLabel />
               <ConfidenceChip c={tcr.confidence} />
               {node?.system && <span className="text-xs text-muted">{node.system}</span>}
+              {node?.lifestyle_modifiable && <LifestyleBadge />}
             </div>
           </div>
           <button onClick={onClose} aria-label="Close" className="text-muted hover:text-text text-xl leading-none">
@@ -73,10 +75,16 @@ export function DeepDive({
 
         {/* Head-to-head effectiveness: frontier, generic, and the difference */}
         <div className="mb-4">
+          <h3 className="text-xs uppercase tracking-wide text-muted mb-1.5">
+            Effectiveness — frontier vs generic-only
+          </h3>
           <EffectivenessComparison tcr={tcr} />
         </div>
 
         {/* Two columns */}
+        <h3 className="text-xs uppercase tracking-wide text-muted mb-1.5">
+          Regimen detail — what's in each arm
+        </h3>
         <div className="flex flex-col md:flex-row gap-3">
           <RegimenCard title="Frontier SoC" regimen={tcr.frontier_soc} accent="var(--text)" />
           <RegimenCard title="Generic-best" regimen={tcr.generic_best} accent={gap ? gapClassColor(gap.gap_class) : "var(--gap-low)"} />

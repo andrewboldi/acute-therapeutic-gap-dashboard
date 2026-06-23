@@ -3,7 +3,9 @@ import type { Dashboard, GapClass, TCR } from "@acute/shared";
 import { ConfidenceChip } from "../components/ConfidenceChip";
 import { GapSpectrumBar } from "../components/GapSpectrumBar";
 import { Gloss } from "../components/Gloss";
+import { LifestyleBadge } from "../components/LifestyleBadge";
 import { StateBadge } from "../components/StateBadge";
+import { ViewIntro } from "../components/ViewIntro";
 import { effShort } from "../lib/effFormat";
 import { formatR, gapColor } from "../lib/gapColor";
 import {
@@ -110,6 +112,26 @@ export function MasterGrid({
 
   return (
     <div className="px-4 py-3">
+      <ViewIntro
+        title="Master Grid — every condition, scored"
+        lead={
+          <>
+            One row per disease stratum. Each is scored by how much of the{" "}
+            <Gloss term="frontier">frontier</Gloss> standard-of-care a{" "}
+            <Gloss term="generic">generic-only</Gloss> regimen retains — the closer{" "}
+            <Gloss term="R">R</Gloss> is to 1.0, the more generics alone match the best treatment.
+            Click any row for the head-to-head; click a column header to sort.
+          </>
+        }
+        legend={[
+          { term: "Frontier SoC", def: "best treatment in guidelines today (generic or not)" },
+          { term: "Generic-best", def: "strongest regimen buildable from generics alone" },
+          { term: "Gap spectrum", def: "filled = efficacy kept · hatched = benefit lost" },
+          { term: <Gloss term="R">R</Gloss>, def: "efficacy retention = generic ÷ frontier" },
+          { term: "Conf", def: "confidence in the record" },
+          { term: "State", def: "verification status of the evidence" },
+        ]}
+      />
       <div className="flex flex-wrap items-center gap-2 mb-3">
         <input
           value={q}
@@ -212,7 +234,9 @@ function SystemGroup({
           <span className="num ml-2 text-muted/70">{rows.length}</span>
         </td>
       </tr>
-      {rows.map((r) => (
+      {rows.map((r) => {
+        const lifestyle = !!r.node?.lifestyle_modifiable;
+        return (
         <tr
           key={r.key}
           tabIndex={0}
@@ -220,8 +244,11 @@ function SystemGroup({
           onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), onSelect(r.tcr))}
           className="border-b border-line/60 hover:bg-panel cursor-pointer focus:bg-panel"
         >
-          <td className="px-3 py-2">
-            <div className="text-text">{r.diseaseName}</div>
+          <td className="px-3 py-2" style={lifestyle ? { boxShadow: "inset 3px 0 0 var(--gap-mid)" } : undefined}>
+            <div className="text-text flex items-center gap-1.5 flex-wrap">
+              {r.diseaseName}
+              {lifestyle && <LifestyleBadge />}
+            </div>
             <div className="num text-muted" style={{ fontSize: 10 }}>
               {r.stratumLabel}
             </div>
@@ -258,7 +285,8 @@ function SystemGroup({
             <StateBadge state={r.tcr.state} />
           </td>
         </tr>
-      ))}
+        );
+      })}
     </>
   );
 }

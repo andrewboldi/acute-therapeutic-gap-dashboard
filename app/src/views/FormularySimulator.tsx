@@ -1,6 +1,7 @@
 import { type ReactNode, useMemo, useState } from "react";
 import { type CSystemResult, type Dashboard, recomputeCSystem } from "@acute/shared";
 import { Gloss } from "../components/Gloss";
+import { ViewIntro } from "../components/ViewIntro";
 import { nodesById, weightsMap } from "../lib/selectors";
 
 function Toggle({
@@ -60,14 +61,41 @@ export function FormularySimulator({ dashboard }: { dashboard: Dashboard }) {
 
   return (
     <div className="px-4 py-3 max-w-3xl">
-      <h2 className="text-sm font-semibold mb-1">Formulary Simulator</h2>
-      <p className="text-xs text-muted mb-4">
-        <Gloss term="C_system">
-          C<sub>system</sub> = Σ w<sub>i</sub> · R<sub>i</sub>⋆
-        </Gloss>{" "}
-        — the burden-weighted fraction of standard of care that survives generic-only, across
-        verified strata.
-      </p>
+      <ViewIntro
+        title="Formulary Simulator — one number for the whole system"
+        lead={
+          <>
+            <Gloss term="C_system">
+              C<sub>system</sub> = Σ w<sub>i</sub> · R<sub>i</sub>⋆
+            </Gloss>{" "}
+            rolls every condition into a single score: the burden-weighted fraction of
+            standard-of-care that survives if you can only stock generics. Toggle the policy levers
+            below to watch the system-wide number — and each organ system's contribution — move.
+          </>
+        }
+        legend={[
+          {
+            term: <Gloss term="C_system">C_system</Gloss>,
+            def: "burden-weighted % of SoC kept on generics alone",
+          },
+          {
+            term: "Allow biosimilars",
+            def: (
+              <>
+                count <Gloss term="351(k)">351(k)</Gloss> biosimilars as generic-equivalent
+              </>
+            ),
+          },
+          {
+            term: "Exclude shortaged",
+            def: (
+              <>
+                drop generics in live FDA <Gloss term="shortage">shortage</Gloss>
+              </>
+            ),
+          },
+        ]}
+      />
 
       <div className="flex flex-col sm:flex-row gap-3 mb-5">
         <Toggle

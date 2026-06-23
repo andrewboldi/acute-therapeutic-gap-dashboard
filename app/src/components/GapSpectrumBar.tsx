@@ -1,9 +1,11 @@
+import { useId } from "react";
 import { gapColor } from "../lib/gapColor";
 
 /**
  * Signature element (§10.3): frontier anchored at the right edge (100% efficacy),
  * generic-best positioned by R. The filled portion = retained efficacy, colored
- * on the diverging clinical scale; the empty right portion = the gap (1 − R).
+ * on the diverging clinical scale; the hatched right portion = the gap (1 − R) —
+ * the benefit you give up by going generic-only.
  */
 export function GapSpectrumBar({
   R,
@@ -14,6 +16,7 @@ export function GapSpectrumBar({
   width?: number;
   height?: number;
 }) {
+  const hatchId = useId();
   if (R == null) {
     return (
       <svg width={width} height={height} role="img" aria-label="Gap unverifiable">
@@ -34,9 +37,19 @@ export function GapSpectrumBar({
   const color = gapColor(R);
   const cx = Math.max(4, Math.min(width - 1, width * clamped));
   return (
-    <svg width={width} height={height} role="img" aria-label={`Efficacy retention ${(clamped * 100).toFixed(0)}% of frontier`}>
+    <svg width={width} height={height} role="img" aria-label={`Efficacy retention ${(clamped * 100).toFixed(0)}% of frontier; ${(100 - clamped * 100).toFixed(0)}% lost going generic`}>
+      <defs>
+        <pattern id={hatchId} width={5} height={5} patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <rect width={5} height={5} fill="var(--line)" />
+          <line x1={0} y1={0} x2={0} y2={5} stroke="var(--gap-high)" strokeWidth={1.4} opacity={0.5} />
+        </pattern>
+      </defs>
       {/* full track (frontier reference) */}
       <rect x={0} y={height / 2 - 3} width={width} height={6} rx={3} fill="var(--line)" />
+      {/* lost portion (the gap) — hatched */}
+      {clamped < 0.999 && (
+        <rect x={cx} y={height / 2 - 3} width={width - cx} height={6} rx={3} fill={`url(#${hatchId})`} />
+      )}
       {/* retained portion */}
       <rect x={0} y={height / 2 - 3} width={cx} height={6} rx={3} fill={color} />
       {/* uncertainty band for ranges */}

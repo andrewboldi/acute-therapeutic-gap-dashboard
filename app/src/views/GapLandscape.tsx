@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { scaleLinear, scaleSqrt } from "d3-scale";
 import { type Dashboard, type TCR, strataRetention } from "@acute/shared";
 import { Gloss } from "../components/Gloss";
+import { ViewIntro } from "../components/ViewIntro";
 import { gapColor } from "../lib/gapColor";
 import { nodesById, weightsMap } from "../lib/selectors";
 
@@ -69,18 +70,34 @@ export function GapLandscape({
 
   return (
     <div className="px-4 py-3">
-      <div className="mb-2">
-        <h2 className="text-sm font-semibold">Gap Landscape</h2>
-        <p className="text-xs text-muted max-w-3xl">
-          X = burden (w<sub>i</sub>) · Y = <Gloss term="R">gap (1 − R)</Gloss> · point size = mortality.
-          The <span className="text-text">bottom</span> (gap ≈ 0) is where{" "}
-          <span style={{ color: "var(--gap-low)" }}>generics match the frontier</span> — i.e. the
-          best generic-only regimen <em>is</em> the standard of care. Higher up, generics fall
-          behind; the <span style={{ color: "var(--gap-high)" }}>upper-right</span> (high burden +
-          big gap) is where generic-only practice falls furthest behind on the conditions that
-          matter most. (Upper-<em>left</em> = a big gap but on a low-burden condition.)
-        </p>
-      </div>
+      <ViewIntro
+        title="Gap Landscape — where generics fall behind, weighted by burden"
+        lead={
+          <>
+            Each bubble is a condition; read it as a risk map. The{" "}
+            <span className="text-text">bottom</span> (<Gloss term="R">gap</Gloss> ≈ 0) is where{" "}
+            <span style={{ color: "var(--gap-low)" }}>generics match the frontier</span> — the best
+            generic-only regimen <em>is</em> the standard of care, and most conditions sit here.
+            Higher up, generics fall behind; the{" "}
+            <span style={{ color: "var(--gap-high)" }}>upper-right</span> is the danger zone — a big
+            gap <em>and</em> high population burden. (Upper-<em>left</em> = a big gap, but on a
+            low-burden condition.)
+          </>
+        }
+        legend={[
+          {
+            term: "X-axis",
+            def: (
+              <>
+                burden weight w<sub>i</sub> (share of total DALYs)
+              </>
+            ),
+          },
+          { term: "Y-axis", def: <><Gloss term="R">gap</Gloss> = 1 − R (how far generics fall behind)</> },
+          { term: "Bubble size", def: "annual mortality" },
+          { term: "Colour", def: "gap severity — green matches, red falls far behind" },
+        ]}
+      />
       <div className="overflow-x-auto">
         <svg width={W} height={H} role="img" aria-label="Gap landscape scatter plot" className="max-w-full">
           {/* upper-right danger quadrant */}
