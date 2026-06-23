@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-06-22",
+  "retrieved": "2026-06-23",
   "drugs": {
     "epinephrine": {
       "inn": "epinephrine",
@@ -7,6 +7,8 @@
       "tCliff": "2045-01-17",
       "nGen": 27,
       "shortage": true,
+      "shortage_since": "2012-02-22",
+      "shortage_note": "Available — Check wholesalers for inventory",
       "generic_available_strict": false,
       "generic_available_biosim": false,
       "source": {
@@ -375,7 +377,7 @@
       "inn": "naloxone",
       "modality": "small_molecule",
       "tCliff": "UNVERIFIABLE",
-      "nGen": 42,
+      "nGen": 41,
       "shortage": false,
       "generic_available_strict": true,
       "generic_available_biosim": true,
@@ -528,6 +530,8 @@
       "tCliff": "UNVERIFIABLE",
       "nGen": 22,
       "shortage": true,
+      "shortage_since": "2017-11-14",
+      "shortage_note": "Unavailable — Next release July 2026. Check wholesalers for inventory.",
       "generic_available_strict": false,
       "generic_available_biosim": false,
       "source": {
@@ -755,8 +759,10 @@
       "inn": "valproate sodium",
       "modality": "small_molecule",
       "tCliff": "UNVERIFIABLE",
-      "nGen": 3,
+      "nGen": 2,
       "shortage": true,
+      "shortage_since": "2020-12-30",
+      "shortage_note": "Available — Checkwholesalers for inventory",
       "generic_available_strict": false,
       "generic_available_biosim": false,
       "source": {
@@ -836,6 +842,8 @@
       "tCliff": "2034-01-08",
       "nGen": 14,
       "shortage": true,
+      "shortage_since": "2018-05-03",
+      "shortage_note": "Available — Check wholesalers for inventory",
       "generic_available_strict": false,
       "generic_available_biosim": false,
       "source": {
@@ -1210,6 +1218,8 @@
       "tCliff": "2041-04-26",
       "nGen": 49,
       "shortage": true,
+      "shortage_since": "2019-02-08",
+      "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
       "generic_available_strict": false,
       "generic_available_biosim": false,
       "source": {
@@ -1719,6 +1729,1795 @@
         "patent": "orange_book"
       },
       "tCliffBlockers": []
+    },
+    "furosemide": {
+      "inn": "furosemide",
+      "modality": "small_molecule",
+      "tCliff": "2034-04-03",
+      "nGen": 20,
+      "shortage": true,
+      "shortage_since": "2020-04-07",
+      "shortage_note": "Limited Availability — Available on allocation",
+      "generic_available_strict": false,
+      "generic_available_biosim": false,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "11433044",
+          "expiry": "2034-04-03"
+        },
+        {
+          "type": "patent",
+          "no": "9884039",
+          "expiry": "2034-04-03"
+        },
+        {
+          "type": "patent",
+          "no": "12370168",
+          "expiry": "2034-04-03"
+        },
+        {
+          "type": "patent",
+          "no": "10272064",
+          "expiry": "2034-04-03"
+        }
+      ]
+    },
+    "bumetanide": {
+      "inn": "bumetanide",
+      "modality": "small_molecule",
+      "tCliff": "2045-05-14",
+      "nGen": 19,
+      "shortage": true,
+      "shortage_since": "2017-12-13",
+      "shortage_note": "Available — Distributed by: Novadoz Pharmaceuticals LLC",
+      "generic_available_strict": false,
+      "generic_available_biosim": false,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "12558330",
+          "expiry": "2045-05-14"
+        },
+        {
+          "type": "patent",
+          "no": "12329731",
+          "expiry": "2040-12-04"
+        },
+        {
+          "type": "patent",
+          "no": "11260038",
+          "expiry": "2040-12-04"
+        },
+        {
+          "type": "patent",
+          "no": "11123319",
+          "expiry": "2040-12-04"
+        }
+      ]
+    },
+    "nitroglycerin": {
+      "inn": "nitroglycerin",
+      "modality": "small_molecule",
+      "tCliff": "2032-03-11",
+      "nGen": 16,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "7872049",
+          "expiry": "2029-03-12"
+        },
+        {
+          "type": "patent",
+          "no": "9101592",
+          "expiry": "2032-03-11"
+        }
+      ]
+    },
+    "metoprolol tartrate": {
+      "inn": "metoprolol tartrate",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 12,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "diltiazem hydrochloride": {
+      "inn": "diltiazem hydrochloride",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 30,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "digoxin": {
+      "inn": "digoxin",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 8,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "adenosine": {
+      "inn": "adenosine",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 10,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "atropine sulfate": {
+      "inn": "atropine sulfate",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 23,
+      "shortage": true,
+      "shortage_since": "2012-01-01",
+      "shortage_note": "Unavailable — Discontinuation of the manufacture of the drug",
+      "generic_available_strict": false,
+      "generic_available_biosim": false,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "amiodarone hydrochloride": {
+      "inn": "amiodarone hydrochloride",
+      "modality": "small_molecule",
+      "tCliff": "2033-02-27",
+      "nGen": 13,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "8410077",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "10117951",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "9493582",
+          "expiry": "2033-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "9200088",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "10177951",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "7635773",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "7635773",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "9493582",
+          "expiry": "2033-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "9200088",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "10117951",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "8410077",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "9750822",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "7635773",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "9750822",
+          "expiry": "2029-03-13"
+        },
+        {
+          "type": "patent",
+          "no": "10177951",
+          "expiry": "2029-03-13"
+        }
+      ]
+    },
+    "dobutamine": {
+      "inn": "dobutamine",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 3,
+      "shortage": true,
+      "shortage_since": "2017-11-06",
+      "shortage_note": "Available",
+      "generic_available_strict": false,
+      "generic_available_biosim": false,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "milrinone": {
+      "inn": "milrinone",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 11,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "esmolol hydrochloride": {
+      "inn": "esmolol hydrochloride",
+      "modality": "small_molecule",
+      "tCliff": "2033-03-15",
+      "nGen": 8,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "8829054",
+          "expiry": "2033-03-15"
+        },
+        {
+          "type": "patent",
+          "no": "8835505",
+          "expiry": "2033-03-15"
+        },
+        {
+          "type": "patent",
+          "no": "8835505",
+          "expiry": "2033-03-15"
+        },
+        {
+          "type": "patent",
+          "no": "8829054",
+          "expiry": "2033-03-15"
+        }
+      ]
+    },
+    "labetalol hydrochloride": {
+      "inn": "labetalol hydrochloride",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 16,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "nicardipine hydrochloride": {
+      "inn": "nicardipine hydrochloride",
+      "modality": "small_molecule",
+      "tCliff": "2027-12-26",
+      "nGen": 16,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "8455524",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "8455524",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "7659291",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "7659291",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "8455524",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "7659291",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "11547758",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "11547758",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "11547758",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "8455524",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "7659291",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "9364564",
+          "expiry": "2027-12-26"
+        },
+        {
+          "type": "patent",
+          "no": "7612102",
+          "expiry": "2027-12-26"
+        },
+        {
+          "type": "patent",
+          "no": "9364564",
+          "expiry": "2027-12-26"
+        },
+        {
+          "type": "patent",
+          "no": "10758616",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "10758616",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "7612102",
+          "expiry": "2027-12-26"
+        },
+        {
+          "type": "patent",
+          "no": "7612102",
+          "expiry": "2027-12-26"
+        },
+        {
+          "type": "patent",
+          "no": "9364564",
+          "expiry": "2027-12-26"
+        },
+        {
+          "type": "patent",
+          "no": "9364564",
+          "expiry": "2027-12-26"
+        },
+        {
+          "type": "patent",
+          "no": "10758616",
+          "expiry": "2027-04-18"
+        },
+        {
+          "type": "patent",
+          "no": "7612102",
+          "expiry": "2027-12-26"
+        }
+      ]
+    },
+    "nitroprusside sodium": {
+      "inn": "nitroprusside sodium",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 0,
+      "shortage": false,
+      "generic_available_strict": false,
+      "generic_available_biosim": false,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "hydralazine hydrochloride": {
+      "inn": "hydralazine hydrochloride",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 20,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "albuterol sulfate": {
+      "inn": "albuterol sulfate",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 25,
+      "shortage": true,
+      "shortage_since": "2022-10-25",
+      "shortage_note": "Available",
+      "generic_available_strict": false,
+      "generic_available_biosim": false,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "ipratropium bromide": {
+      "inn": "ipratropium bromide",
+      "modality": "small_molecule",
+      "tCliff": "2030-01-17",
+      "nGen": 20,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "8474447",
+          "expiry": "2030-01-17"
+        },
+        {
+          "type": "exclusivity",
+          "no": "PC",
+          "expiry": "2026-10-13"
+        }
+      ]
+    },
+    "methylprednisolone sodium succinate": {
+      "inn": "methylprednisolone sodium succinate",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 5,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "prednisone": {
+      "inn": "prednisone",
+      "modality": "small_molecule",
+      "tCliff": "2028-01-07",
+      "nGen": 22,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "8168218",
+          "expiry": "2028-01-07"
+        },
+        {
+          "type": "patent",
+          "no": "9504699",
+          "expiry": "2027-08-03"
+        },
+        {
+          "type": "patent",
+          "no": "9504699",
+          "expiry": "2027-08-03"
+        },
+        {
+          "type": "patent",
+          "no": "9504699",
+          "expiry": "2027-08-03"
+        }
+      ]
+    },
+    "magnesium sulfate": {
+      "inn": "magnesium sulfate",
+      "modality": "small_molecule",
+      "tCliff": "2026-02-01",
+      "nGen": 20,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "exclusivity",
+          "no": "CGT",
+          "expiry": "2026-02-01"
+        },
+        {
+          "type": "exclusivity",
+          "no": "CGT",
+          "expiry": "2026-02-01"
+        }
+      ]
+    },
+    "azithromycin": {
+      "inn": "azithromycin",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 34,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "nimodipine": {
+      "inn": "nimodipine",
+      "modality": "small_molecule",
+      "tCliff": "2038-04-16",
+      "nGen": 3,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "11413277",
+          "expiry": "2038-04-16"
+        },
+        {
+          "type": "patent",
+          "no": "12186308",
+          "expiry": "2038-04-16"
+        },
+        {
+          "type": "patent",
+          "no": "10342787",
+          "expiry": "2038-04-16"
+        },
+        {
+          "type": "patent",
+          "no": "10576070",
+          "expiry": "2038-04-16"
+        },
+        {
+          "type": "patent",
+          "no": "11207306",
+          "expiry": "2038-04-16"
+        },
+        {
+          "type": "patent",
+          "no": "11806338",
+          "expiry": "2038-04-16"
+        }
+      ]
+    },
+    "mannitol": {
+      "inn": "mannitol",
+      "modality": "small_molecule",
+      "tCliff": "2027-10-30",
+      "nGen": 1,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "exclusivity",
+          "no": "ODE-327",
+          "expiry": "2027-10-30"
+        }
+      ]
+    },
+    "sumatriptan succinate": {
+      "inn": "sumatriptan succinate",
+      "modality": "small_molecule",
+      "tCliff": "2036-01-29",
+      "nGen": 8,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "7973058",
+          "expiry": "2027-04-12"
+        },
+        {
+          "type": "patent",
+          "no": "8155737",
+          "expiry": "2027-04-12"
+        },
+        {
+          "type": "patent",
+          "no": "8366600",
+          "expiry": "2029-04-21"
+        },
+        {
+          "type": "patent",
+          "no": "8470853",
+          "expiry": "2027-04-12"
+        },
+        {
+          "type": "patent",
+          "no": "8875704",
+          "expiry": "2028-04-07"
+        },
+        {
+          "type": "patent",
+          "no": "8983594",
+          "expiry": "2030-11-19"
+        },
+        {
+          "type": "patent",
+          "no": "9427578",
+          "expiry": "2027-04-12"
+        },
+        {
+          "type": "patent",
+          "no": "9649456",
+          "expiry": "2030-10-21"
+        },
+        {
+          "type": "patent",
+          "no": "9327114",
+          "expiry": "2032-10-08"
+        },
+        {
+          "type": "patent",
+          "no": "10076615",
+          "expiry": "2029-07-30"
+        },
+        {
+          "type": "patent",
+          "no": "10076615",
+          "expiry": "2029-07-30"
+        },
+        {
+          "type": "patent",
+          "no": "10124132",
+          "expiry": "2027-03-06"
+        },
+        {
+          "type": "patent",
+          "no": "9649456",
+          "expiry": "2030-10-21"
+        },
+        {
+          "type": "patent",
+          "no": "9649456",
+          "expiry": "2030-10-21"
+        },
+        {
+          "type": "patent",
+          "no": "10537554",
+          "expiry": "2036-01-29"
+        },
+        {
+          "type": "patent",
+          "no": "10478574",
+          "expiry": "2033-11-04"
+        },
+        {
+          "type": "patent",
+          "no": "11364224",
+          "expiry": "2036-01-29"
+        },
+        {
+          "type": "patent",
+          "no": "10076615",
+          "expiry": "2029-07-30"
+        },
+        {
+          "type": "patent",
+          "no": "10124132",
+          "expiry": "2027-03-06"
+        },
+        {
+          "type": "patent",
+          "no": "11571531",
+          "expiry": "2026-02-23"
+        },
+        {
+          "type": "patent",
+          "no": "10124132",
+          "expiry": "2027-03-06"
+        },
+        {
+          "type": "patent",
+          "no": "7811254",
+          "expiry": "2027-08-26"
+        },
+        {
+          "type": "patent",
+          "no": "8597272",
+          "expiry": "2027-04-12"
+        },
+        {
+          "type": "patent",
+          "no": "7901385",
+          "expiry": "2026-07-31"
+        },
+        {
+          "type": "patent",
+          "no": "7776007",
+          "expiry": "2026-11-22"
+        },
+        {
+          "type": "patent",
+          "no": "8899229",
+          "expiry": "2030-08-18"
+        },
+        {
+          "type": "patent",
+          "no": "8978647",
+          "expiry": "2030-12-06"
+        },
+        {
+          "type": "patent",
+          "no": "10722667",
+          "expiry": "2028-12-30"
+        },
+        {
+          "type": "patent",
+          "no": "10398859",
+          "expiry": "2027-12-19"
+        },
+        {
+          "type": "patent",
+          "no": "12097183",
+          "expiry": "2036-01-29"
+        },
+        {
+          "type": "patent",
+          "no": "9272137",
+          "expiry": "2027-09-07"
+        },
+        {
+          "type": "patent",
+          "no": "8550073",
+          "expiry": "2029-10-22"
+        },
+        {
+          "type": "patent",
+          "no": "10076614",
+          "expiry": "2034-10-20"
+        }
+      ]
+    },
+    "prochlorperazine": {
+      "inn": "prochlorperazine",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 19,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "metoclopramide hydrochloride": {
+      "inn": "metoclopramide hydrochloride",
+      "modality": "small_molecule",
+      "tCliff": "2038-11-17",
+      "nGen": 3,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "11020361",
+          "expiry": "2029-12-22"
+        },
+        {
+          "type": "patent",
+          "no": "12194009",
+          "expiry": "2029-12-22"
+        },
+        {
+          "type": "patent",
+          "no": "12194008",
+          "expiry": "2029-12-22"
+        },
+        {
+          "type": "patent",
+          "no": "8334281",
+          "expiry": "2030-05-16"
+        },
+        {
+          "type": "patent",
+          "no": "11628150",
+          "expiry": "2029-12-22"
+        },
+        {
+          "type": "patent",
+          "no": "12377064",
+          "expiry": "2038-11-17"
+        },
+        {
+          "type": "patent",
+          "no": "11813231",
+          "expiry": "2029-12-22"
+        }
+      ]
+    },
+    "pantoprazole sodium": {
+      "inn": "pantoprazole sodium",
+      "modality": "small_molecule",
+      "tCliff": "2027-08-12",
+      "nGen": 23,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "7544370",
+          "expiry": "2026-06-07"
+        },
+        {
+          "type": "patent",
+          "no": "7544370*PED",
+          "expiry": "2026-12-07"
+        },
+        {
+          "type": "exclusivity",
+          "no": "NPP",
+          "expiry": "2027-08-12"
+        }
+      ]
+    },
+    "octreotide acetate": {
+      "inn": "octreotide acetate",
+      "modality": "small_molecule",
+      "tCliff": "2041-12-29",
+      "nGen": 14,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "12350475",
+          "expiry": "2041-12-29"
+        },
+        {
+          "type": "patent",
+          "no": "12350475",
+          "expiry": "2041-12-29"
+        },
+        {
+          "type": "patent",
+          "no": "12350475",
+          "expiry": "2041-12-29"
+        },
+        {
+          "type": "patent",
+          "no": "11338011",
+          "expiry": "2036-02-03"
+        },
+        {
+          "type": "patent",
+          "no": "12251418",
+          "expiry": "2036-02-03"
+        },
+        {
+          "type": "patent",
+          "no": "12246054",
+          "expiry": "2036-02-03"
+        },
+        {
+          "type": "patent",
+          "no": "11141457",
+          "expiry": "2040-12-28"
+        },
+        {
+          "type": "patent",
+          "no": "10695397",
+          "expiry": "2036-02-03"
+        },
+        {
+          "type": "patent",
+          "no": "8535695",
+          "expiry": "2029-09-17"
+        },
+        {
+          "type": "patent",
+          "no": "10238709",
+          "expiry": "2036-02-03"
+        },
+        {
+          "type": "patent",
+          "no": "11510963",
+          "expiry": "2036-02-03"
+        },
+        {
+          "type": "patent",
+          "no": "11246991",
+          "expiry": "2040-11-03"
+        },
+        {
+          "type": "patent",
+          "no": "11246991",
+          "expiry": "2040-11-03"
+        },
+        {
+          "type": "patent",
+          "no": "11246991",
+          "expiry": "2040-11-03"
+        },
+        {
+          "type": "patent",
+          "no": "11534553",
+          "expiry": "2040-11-03"
+        },
+        {
+          "type": "patent",
+          "no": "11534553",
+          "expiry": "2040-11-03"
+        },
+        {
+          "type": "patent",
+          "no": "11534553",
+          "expiry": "2040-11-03"
+        },
+        {
+          "type": "patent",
+          "no": "11052126",
+          "expiry": "2036-02-03"
+        },
+        {
+          "type": "patent",
+          "no": "11857595",
+          "expiry": "2036-02-03"
+        },
+        {
+          "type": "patent",
+          "no": "11890316",
+          "expiry": "2040-12-28"
+        },
+        {
+          "type": "patent",
+          "no": "11986529",
+          "expiry": "2029-09-17"
+        },
+        {
+          "type": "patent",
+          "no": "11052196",
+          "expiry": "2040-11-03"
+        },
+        {
+          "type": "patent",
+          "no": "11052196",
+          "expiry": "2040-11-03"
+        },
+        {
+          "type": "patent",
+          "no": "11052196",
+          "expiry": "2040-11-03"
+        },
+        {
+          "type": "patent",
+          "no": "11969471",
+          "expiry": "2029-09-17"
+        },
+        {
+          "type": "patent",
+          "no": "8329198",
+          "expiry": "2029-09-17"
+        },
+        {
+          "type": "patent",
+          "no": "9265812",
+          "expiry": "2029-09-17"
+        },
+        {
+          "type": "patent",
+          "no": "10342850",
+          "expiry": "2038-05-15"
+        },
+        {
+          "type": "patent",
+          "no": "9566246",
+          "expiry": "2029-09-17"
+        },
+        {
+          "type": "exclusivity",
+          "no": "ODE-474",
+          "expiry": "2027-06-26"
+        },
+        {
+          "type": "exclusivity",
+          "no": "CGT",
+          "expiry": "2026-08-02"
+        },
+        {
+          "type": "exclusivity",
+          "no": "CGT",
+          "expiry": "2026-07-27"
+        },
+        {
+          "type": "exclusivity",
+          "no": "CGT",
+          "expiry": "2026-07-27"
+        }
+      ]
+    },
+    "lactulose": {
+      "inn": "lactulose",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 13,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "rifaximin": {
+      "inn": "rifaximin",
+      "modality": "small_molecule",
+      "tCliff": "2029-10-02",
+      "nGen": 0,
+      "shortage": false,
+      "generic_available_strict": false,
+      "generic_available_biosim": false,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "7928115",
+          "expiry": "2029-07-24"
+        },
+        {
+          "type": "patent",
+          "no": "8193196",
+          "expiry": "2027-09-02"
+        },
+        {
+          "type": "patent",
+          "no": "8193196",
+          "expiry": "2027-09-02"
+        },
+        {
+          "type": "patent",
+          "no": "8309569",
+          "expiry": "2029-07-18"
+        },
+        {
+          "type": "patent",
+          "no": "8309569",
+          "expiry": "2029-07-18"
+        },
+        {
+          "type": "patent",
+          "no": "8741904",
+          "expiry": "2026-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "8741904",
+          "expiry": "2026-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "8829017",
+          "expiry": "2029-07-24"
+        },
+        {
+          "type": "patent",
+          "no": "8642573",
+          "expiry": "2029-10-02"
+        },
+        {
+          "type": "patent",
+          "no": "9421195",
+          "expiry": "2029-07-24"
+        },
+        {
+          "type": "patent",
+          "no": "8969398",
+          "expiry": "2029-10-02"
+        },
+        {
+          "type": "patent",
+          "no": "8946252",
+          "expiry": "2029-07-24"
+        },
+        {
+          "type": "patent",
+          "no": "10335397",
+          "expiry": "2029-07-24"
+        },
+        {
+          "type": "patent",
+          "no": "10456384",
+          "expiry": "2029-02-26"
+        },
+        {
+          "type": "patent",
+          "no": "10456384",
+          "expiry": "2029-02-26"
+        },
+        {
+          "type": "patent",
+          "no": "9629828",
+          "expiry": "2029-07-24"
+        },
+        {
+          "type": "patent",
+          "no": "10314828",
+          "expiry": "2029-07-24"
+        },
+        {
+          "type": "patent",
+          "no": "10703763",
+          "expiry": "2026-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "10703763",
+          "expiry": "2026-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "10765667",
+          "expiry": "2029-02-26"
+        },
+        {
+          "type": "patent",
+          "no": "10765667",
+          "expiry": "2029-02-26"
+        },
+        {
+          "type": "patent",
+          "no": "10709694",
+          "expiry": "2029-07-24"
+        },
+        {
+          "type": "patent",
+          "no": "10703763",
+          "expiry": "2026-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "8741904",
+          "expiry": "2026-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "8741904",
+          "expiry": "2026-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "11779571",
+          "expiry": "2029-02-26"
+        },
+        {
+          "type": "patent",
+          "no": "11564912",
+          "expiry": "2029-02-26"
+        },
+        {
+          "type": "patent",
+          "no": "11564912",
+          "expiry": "2029-02-26"
+        },
+        {
+          "type": "patent",
+          "no": "8518949",
+          "expiry": "2026-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "9271968",
+          "expiry": "2026-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "8193196",
+          "expiry": "2027-09-02"
+        },
+        {
+          "type": "patent",
+          "no": "8518949",
+          "expiry": "2026-02-27"
+        },
+        {
+          "type": "patent",
+          "no": "9271968",
+          "expiry": "2026-02-27"
+        }
+      ]
+    },
+    "acetylcysteine": {
+      "inn": "acetylcysteine",
+      "modality": "small_molecule",
+      "tCliff": "2032-05-08",
+      "nGen": 15,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "8747894",
+          "expiry": "2032-05-08"
+        },
+        {
+          "type": "patent",
+          "no": "9327028",
+          "expiry": "2031-07-21"
+        },
+        {
+          "type": "patent",
+          "no": "9561204",
+          "expiry": "2032-05-08"
+        },
+        {
+          "type": "patent",
+          "no": "8747894",
+          "expiry": "2032-05-08"
+        },
+        {
+          "type": "patent",
+          "no": "8722738",
+          "expiry": "2032-04-06"
+        },
+        {
+          "type": "patent",
+          "no": "9561204",
+          "expiry": "2032-05-08"
+        },
+        {
+          "type": "patent",
+          "no": "9427421",
+          "expiry": "2032-05-08"
+        },
+        {
+          "type": "patent",
+          "no": "8148356",
+          "expiry": "2026-05-21"
+        },
+        {
+          "type": "patent",
+          "no": "9427421",
+          "expiry": "2032-05-08"
+        },
+        {
+          "type": "exclusivity",
+          "no": "D-196",
+          "expiry": "2027-11-26"
+        }
+      ]
+    },
+    "fomepizole": {
+      "inn": "fomepizole",
+      "modality": "small_molecule",
+      "tCliff": "2027-06-30",
+      "nGen": 4,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "7553863",
+          "expiry": "2027-06-30"
+        }
+      ]
+    },
+    "flumazenil": {
+      "inn": "flumazenil",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 3,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "insulin human": {
+      "inn": "insulin human",
+      "modality": "biologic",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": "UNVERIFIABLE",
+      "shortage": false,
+      "generic_available_strict": false,
+      "generic_available_biosim": null,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "purple_book"
+      },
+      "exclusivityExpiry": "UNVERIFIABLE",
+      "biosimilarsMarketed": "UNVERIFIABLE"
+    },
+    "potassium chloride": {
+      "inn": "potassium chloride",
+      "modality": "small_molecule",
+      "tCliff": "2039-03-07",
+      "nGen": 58,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "12539314",
+          "expiry": "2039-03-07"
+        },
+        {
+          "type": "patent",
+          "no": "12539314",
+          "expiry": "2039-03-07"
+        }
+      ]
+    },
+    "sodium bicarbonate": {
+      "inn": "sodium bicarbonate",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 22,
+      "shortage": true,
+      "shortage_since": "2017-03-01",
+      "shortage_note": "Unavailable — Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+      "generic_available_strict": false,
+      "generic_available_biosim": false,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "calcium gluconate": {
+      "inn": "calcium gluconate",
+      "modality": "small_molecule",
+      "tCliff": "2037-07-25",
+      "nGen": 6,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "10130646",
+          "expiry": "2037-07-25"
+        },
+        {
+          "type": "patent",
+          "no": "10130646",
+          "expiry": "2037-07-25"
+        },
+        {
+          "type": "patent",
+          "no": "10130646",
+          "expiry": "2037-07-25"
+        },
+        {
+          "type": "patent",
+          "no": "10342813",
+          "expiry": "2037-07-25"
+        },
+        {
+          "type": "patent",
+          "no": "10342813",
+          "expiry": "2037-07-25"
+        },
+        {
+          "type": "patent",
+          "no": "10130646",
+          "expiry": "2037-07-25"
+        },
+        {
+          "type": "patent",
+          "no": "10342813",
+          "expiry": "2037-07-25"
+        },
+        {
+          "type": "patent",
+          "no": "10130646",
+          "expiry": "2037-07-25"
+        }
+      ]
+    },
+    "hydrocortisone sodium succinate": {
+      "inn": "hydrocortisone sodium succinate",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 2,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "methimazole": {
+      "inn": "methimazole",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 8,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "propranolol hydrochloride": {
+      "inn": "propranolol hydrochloride",
+      "modality": "small_molecule",
+      "tCliff": "2028-10-16",
+      "nGen": 13,
+      "shortage": true,
+      "shortage_since": "2023-10-31",
+      "shortage_note": "Available — Check wholesalers for inventory",
+      "generic_available_strict": false,
+      "generic_available_biosim": false,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "8338489",
+          "expiry": "2028-10-16"
+        },
+        {
+          "type": "patent",
+          "no": "8987262",
+          "expiry": "2028-10-16"
+        }
+      ]
+    },
+    "glucagon": {
+      "inn": "glucagon",
+      "modality": "small_molecule",
+      "tCliff": "2039-09-23",
+      "nGen": 4,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "9649364",
+          "expiry": "2036-04-22"
+        },
+        {
+          "type": "patent",
+          "no": "9649364",
+          "expiry": "2036-04-22"
+        },
+        {
+          "type": "patent",
+          "no": "9649364",
+          "expiry": "2036-04-22"
+        },
+        {
+          "type": "patent",
+          "no": "9649364",
+          "expiry": "2036-04-22"
+        },
+        {
+          "type": "patent",
+          "no": "10213487",
+          "expiry": "2036-02-16"
+        },
+        {
+          "type": "patent",
+          "no": "12370241",
+          "expiry": "2036-02-16"
+        },
+        {
+          "type": "patent",
+          "no": "11590205",
+          "expiry": "2036-04-22"
+        },
+        {
+          "type": "patent",
+          "no": "11590205",
+          "expiry": "2036-04-22"
+        },
+        {
+          "type": "patent",
+          "no": "11590205",
+          "expiry": "2036-04-22"
+        },
+        {
+          "type": "patent",
+          "no": "11590205",
+          "expiry": "2036-04-22"
+        },
+        {
+          "type": "patent",
+          "no": "11590205",
+          "expiry": "2036-04-22"
+        },
+        {
+          "type": "patent",
+          "no": "10765602",
+          "expiry": "2039-09-23"
+        },
+        {
+          "type": "exclusivity",
+          "no": "NPP",
+          "expiry": "2028-03-17"
+        },
+        {
+          "type": "exclusivity",
+          "no": "CGT",
+          "expiry": "2026-04-18"
+        }
+      ]
+    },
+    "clindamycin": {
+      "inn": "clindamycin",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 61,
+      "shortage": true,
+      "shortage_since": "2023-03-21",
+      "shortage_note": "Available — Civica Label",
+      "generic_available_strict": false,
+      "generic_available_biosim": false,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "gentamicin sulfate": {
+      "inn": "gentamicin sulfate",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 9,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "piperacillin": {
+      "inn": "piperacillin",
+      "modality": "small_molecule",
+      "tCliff": "UNVERIFIABLE",
+      "nGen": 14,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": []
+    },
+    "hydroxyurea": {
+      "inn": "hydroxyurea",
+      "modality": "small_molecule",
+      "tCliff": "2041-12-23",
+      "nGen": 4,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "12409156",
+          "expiry": "2041-12-23"
+        },
+        {
+          "type": "exclusivity",
+          "no": "NP",
+          "expiry": "2027-04-04"
+        },
+        {
+          "type": "exclusivity",
+          "no": "ODE-470",
+          "expiry": "2031-04-04"
+        }
+      ]
+    },
+    "zoledronic acid": {
+      "inn": "zoledronic acid",
+      "modality": "small_molecule",
+      "tCliff": "2028-08-05",
+      "nGen": 17,
+      "shortage": false,
+      "generic_available_strict": true,
+      "generic_available_biosim": true,
+      "source": {
+        "openfda": "https://api.fda.gov/drug/{shortages,drugsfda}",
+        "patent": "orange_book"
+      },
+      "tCliffBlockers": [
+        {
+          "type": "patent",
+          "no": "7932241",
+          "expiry": "2028-02-05"
+        },
+        {
+          "type": "patent",
+          "no": "7932241",
+          "expiry": "2028-02-05"
+        },
+        {
+          "type": "patent",
+          "no": "7932241*PED",
+          "expiry": "2028-08-05"
+        }
+      ]
     }
   }
 }

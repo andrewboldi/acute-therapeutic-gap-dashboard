@@ -64,6 +64,8 @@ export interface GenericStatus {
   n_anda_marketed: number | null;
   biosimilars_marketed: number | null;
   in_shortage: boolean | null;
+  shortage_since?: string | null; // ISO date the FDA first posted the shortage
+  shortage_note?: string | null; // FDA-published availability/status note (openFDA)
   first_generic_date?: string;
   sources: EvidenceRef[];
   retrieved: string;

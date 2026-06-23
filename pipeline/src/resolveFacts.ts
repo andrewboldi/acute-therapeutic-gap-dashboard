@@ -59,6 +59,60 @@ const SEED_DRUGS: DrugSpec[] = [
   { inn: "oxytocin", modality: "small_molecule" },
   { inn: "tranexamic acid", modality: "small_molecule" },
   { inn: "misoprostol", modality: "small_molecule" },
+
+  // ── expansion: common acute meds (for shortage detail + §4 facts) ──
+  // cardiac / resp
+  { inn: "furosemide", modality: "small_molecule" },
+  { inn: "bumetanide", modality: "small_molecule" },
+  { inn: "nitroglycerin", modality: "small_molecule" },
+  { inn: "metoprolol tartrate", modality: "small_molecule" },
+  { inn: "diltiazem hydrochloride", modality: "small_molecule" },
+  { inn: "digoxin", modality: "small_molecule" },
+  { inn: "adenosine", modality: "small_molecule" },
+  { inn: "atropine sulfate", modality: "small_molecule" },
+  { inn: "amiodarone hydrochloride", modality: "small_molecule" },
+  { inn: "dobutamine", modality: "small_molecule" },
+  { inn: "milrinone", modality: "small_molecule" },
+  { inn: "esmolol hydrochloride", modality: "small_molecule" },
+  { inn: "labetalol hydrochloride", modality: "small_molecule" },
+  { inn: "nicardipine hydrochloride", modality: "small_molecule" },
+  { inn: "nitroprusside sodium", modality: "small_molecule" },
+  { inn: "hydralazine hydrochloride", modality: "small_molecule" },
+  { inn: "albuterol sulfate", modality: "small_molecule" },
+  { inn: "ipratropium bromide", modality: "small_molecule" },
+  { inn: "methylprednisolone sodium succinate", modality: "small_molecule" },
+  { inn: "prednisone", modality: "small_molecule" },
+  { inn: "magnesium sulfate", modality: "small_molecule" },
+  { inn: "azithromycin", modality: "small_molecule" },
+  // neuro
+  { inn: "nimodipine", modality: "small_molecule" },
+  { inn: "mannitol", modality: "small_molecule" },
+  { inn: "sumatriptan succinate", modality: "small_molecule" },
+  { inn: "prochlorperazine", modality: "small_molecule" },
+  { inn: "metoclopramide hydrochloride", modality: "small_molecule" },
+  // GI / hepatic / tox
+  { inn: "pantoprazole sodium", modality: "small_molecule" },
+  { inn: "octreotide acetate", modality: "small_molecule" },
+  { inn: "lactulose", modality: "small_molecule" },
+  { inn: "rifaximin", modality: "small_molecule" },
+  { inn: "acetylcysteine", modality: "small_molecule" },
+  { inn: "fomepizole", modality: "small_molecule" },
+  { inn: "flumazenil", modality: "small_molecule" },
+  // endocrine / metabolic
+  { inn: "insulin human", modality: "biologic" },
+  { inn: "potassium chloride", modality: "small_molecule" },
+  { inn: "sodium bicarbonate", modality: "small_molecule" },
+  { inn: "calcium gluconate", modality: "small_molecule" },
+  { inn: "hydrocortisone sodium succinate", modality: "small_molecule" },
+  { inn: "methimazole", modality: "small_molecule" },
+  { inn: "propranolol hydrochloride", modality: "small_molecule" },
+  { inn: "glucagon", modality: "small_molecule" },
+  // infectious / heme-onc
+  { inn: "clindamycin", modality: "small_molecule" },
+  { inn: "gentamicin sulfate", modality: "small_molecule" },
+  { inn: "piperacillin", modality: "small_molecule" },
+  { inn: "hydroxyurea", modality: "small_molecule" },
+  { inn: "zoledronic acid", modality: "small_molecule" },
 ];
 
 export interface ResolvedFacts {
@@ -70,6 +124,8 @@ export interface ResolvedFacts {
   exclusivityExpiry?: string | Unverifiable;
   biosimilarsMarketed?: number | Unverifiable;
   shortage: boolean | Unverifiable;
+  shortage_since?: string;
+  shortage_note?: string;
   generic_available_strict: boolean | null;
   generic_available_biosim: boolean | null;
   source: { openfda: string; patent: string };
@@ -83,6 +139,8 @@ async function resolveDrug(
 ): Promise<ResolvedFacts> {
   const shortageR = await inShortage(spec.inn);
   const shortage = isUnverifiable(shortageR) ? UNVERIFIABLE : shortageR.shortage;
+  const shortage_since = isUnverifiable(shortageR) ? undefined : shortageR.since;
+  const shortage_note = isUnverifiable(shortageR) ? undefined : shortageR.note;
   const isBio = spec.modality === "biologic";
 
   let facts: DrugFacts;
@@ -118,6 +176,8 @@ async function resolveDrug(
     tCliff: facts.tCliff ?? UNVERIFIABLE,
     nGen: facts.nGen ?? UNVERIFIABLE,
     shortage,
+    shortage_since,
+    shortage_note,
     generic_available_strict: strict.available,
     generic_available_biosim: biosim.available,
     source: {

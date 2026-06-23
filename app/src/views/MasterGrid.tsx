@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import type { Dashboard, GapClass, TCR } from "@acute/shared";
-import { GapSpectrumBar } from "../components/GapSpectrumBar";
 import { ConfidenceChip } from "../components/ConfidenceChip";
+import { GapSpectrumBar } from "../components/GapSpectrumBar";
 import { StateBadge } from "../components/StateBadge";
 import { formatR } from "../lib/gapColor";
 import {
@@ -11,11 +11,13 @@ import {
   displayR,
   gapSeverity,
   groupBySystem,
-  rValue,
   unbuiltRows,
 } from "../lib/selectors";
 
 const GAP_CLASSES: GapClass[] = ["TRANSFORMATIVE", "SUBSTANTIAL", "MODERATE", "NEGLIGIBLE"];
+
+type SortKey = "disease" | "frontier" | "generic" | "gap" | "R" | "conf" | "state";
+const STATE_ORDER: Record<TCR["state"], number> = { review: 0, unverifiable: 1, provisional: 2, verified: 3 };
 
 function leadDrugs(tcr: TCR, which: "frontier_soc" | "generic_best"): string {
   const reg = tcr[which];
@@ -23,6 +25,37 @@ function leadDrugs(tcr: TCR, which: "frontier_soc" | "generic_best"): string {
   const names = reg.drugs.map((d) => d.inn);
   return names.slice(0, 2).join(" + ") + (names.length > 2 ? " +…" : "");
 }
+
+function value(row: GridRow, key: SortKey): string | number {
+  switch (key) {
+    case "disease":
+      return row.diseaseName.toLowerCase();
+    case "frontier":
+      return leadDrugs(row.tcr, "frontier_soc").toLowerCase();
+    case "generic":
+      return leadDrugs(row.tcr, "generic_best").toLowerCase();
+    case "gap":
+      return gapSeverity(row.tcr); // 0 = worst
+    case "R": {
+      const r = displayR(row.tcr);
+      return r == null ? 2 : Array.isArray(r) ? (r[0] + r[1]) / 2 : r;
+    }
+    case "conf":
+      return row.tcr.confidence ?? -1;
+    case "state":
+      return STATE_ORDER[row.tcr.state];
+  }
+}
+
+const COLS: { key: SortKey; label: string; className?: string }[] = [
+  { key: "disease", label: "Disease · stratum" },
+  { key: "frontier", label: "Frontier SoC" },
+  { key: "generic", label: "Generic-best" },
+  { key: "gap", label: "Gap spectrum", className: "w-[200px]" },
+  { key: "R", label: "R" },
+  { key: "conf", label: "Conf" },
+  { key: "state", label: "State" },
+];
 
 export function MasterGrid({
   dashboard,
@@ -33,7 +66,8 @@ export function MasterGrid({
 }) {
   const [q, setQ] = useState("");
   const [gapFilter, setGapFilter] = useState<GapClass | "all">("all");
-  const [sortBy, setSortBy] = useState<"gap" | "retention" | "confidence">("gap");
+  const [sortKey, setSortKey] = useState<SortKey>("gap");
+  const [sortDir, setSortDir] = useState<1 | -1>(1); // 1 asc (worst-gap first by default)
 
   const rows = useMemo(() => buildRows(dashboard), [dashboard]);
   const unbuilt = useMemo(() => unbuiltRows(dashboard), [dashboard]);
@@ -50,20 +84,27 @@ export function MasterGrid({
           leadDrugs(x.tcr, "generic_best").toLowerCase().includes(needle),
       );
     }
-    if (gapFilter !== "all") r = r.filter((x) => x.tcr.gap?.gap_class === gapFilter);
+    if (gapFilter !== "all") r = r.filter((x) => displayGapClass(x.tcr) === gapFilter);
     return r;
   }, [rows, q, gapFilter]);
 
-  const sorter = (a: GridRow, b: GridRow) => {
-    if (sortBy === "gap") return gapSeverity(a.tcr) - gapSeverity(b.tcr);
-    if (sortBy === "retention") return (rValue(a.tcr) ?? 1) - (rValue(b.tcr) ?? 1);
-    return (a.tcr.confidence ?? 0) - (b.tcr.confidence ?? 0);
-  };
-
   const grouped = useMemo(() => {
-    const g = groupBySystem([...filtered].sort(sorter));
-    return g;
-  }, [filtered, sortBy]);
+    const cmp = (a: GridRow, b: GridRow) => {
+      const av = value(a, sortKey);
+      const bv = value(b, sortKey);
+      const base = typeof av === "number" && typeof bv === "number" ? av - bv : String(av).localeCompare(String(bv));
+      return base * sortDir;
+    };
+    return groupBySystem([...filtered].sort(cmp));
+  }, [filtered, sortKey, sortDir]);
+
+  const onSort = (key: SortKey) => {
+    if (key === sortKey) setSortDir((d) => (d === 1 ? -1 : 1));
+    else {
+      setSortKey(key);
+      setSortDir(1);
+    }
+  };
 
   return (
     <div className="px-4 py-3">
@@ -88,16 +129,7 @@ export function MasterGrid({
             </option>
           ))}
         </select>
-        <select
-          value={sortBy}
-          onChange={(e) => setSortBy(e.target.value as typeof sortBy)}
-          aria-label="Sort by"
-          className="bg-panel border border-line rounded px-2 py-1 text-sm"
-        >
-          <option value="gap">Sort: gap severity</option>
-          <option value="retention">Sort: retention R</option>
-          <option value="confidence">Sort: confidence</option>
-        </select>
+        <span className="text-xs text-muted">click a column header to sort</span>
         <span className="num text-xs text-muted ml-auto">
           {filtered.length} strata{unbuilt.length ? ` · ${unbuilt.length} unbuilt` : ""}
         </span>
@@ -107,13 +139,22 @@ export function MasterGrid({
         <table className="w-full text-sm border-collapse min-w-[860px]">
           <thead>
             <tr className="text-muted text-xs text-left border-b border-line">
-              <th className="font-medium px-3 py-2">Disease · stratum</th>
-              <th className="font-medium px-3 py-2">Frontier SoC</th>
-              <th className="font-medium px-3 py-2">Generic-best</th>
-              <th className="font-medium px-3 py-2 w-[200px]">Gap spectrum</th>
-              <th className="font-medium px-3 py-2">R</th>
-              <th className="font-medium px-3 py-2">Conf</th>
-              <th className="font-medium px-3 py-2">State</th>
+              {COLS.map((c) => (
+                <th key={c.key} className={`font-medium ${c.className ?? ""}`}>
+                  <button
+                    type="button"
+                    onClick={() => onSort(c.key)}
+                    aria-label={`Sort by ${c.label}`}
+                    aria-sort={sortKey === c.key ? (sortDir === 1 ? "ascending" : "descending") : "none"}
+                    className="w-full text-left px-3 py-2 flex items-center gap-1 hover:text-text"
+                  >
+                    {c.label}
+                    <span className="num" aria-hidden style={{ opacity: sortKey === c.key ? 1 : 0.25 }}>
+                      {sortKey === c.key ? (sortDir === 1 ? "▲" : "▼") : "▲"}
+                    </span>
+                  </button>
+                </th>
+              ))}
             </tr>
           </thead>
           <tbody>
@@ -122,7 +163,7 @@ export function MasterGrid({
             ))}
             {grouped.length === 0 && (
               <tr>
-                <td colSpan={7} className="px-3 py-6 text-center text-muted">
+                <td colSpan={COLS.length} className="px-3 py-6 text-center text-muted">
                   No strata match — try clearing filters.
                 </td>
               </tr>
@@ -164,7 +205,7 @@ function SystemGroup({
   return (
     <>
       <tr className="bg-panel2/60">
-        <td colSpan={7} className="px-3 py-1.5 text-xs uppercase tracking-wide text-muted font-medium">
+        <td colSpan={COLS.length} className="px-3 py-1.5 text-xs uppercase tracking-wide text-muted font-medium">
           {system}
           <span className="num ml-2 text-muted/70">{rows.length}</span>
         </td>
@@ -188,9 +229,7 @@ function SystemGroup({
           <td className="px-3 py-2">
             <div className="flex items-center gap-2">
               <GapSpectrumBar R={displayR(r.tcr)} />
-              <span className="num text-xs text-muted">
-                {displayGapClass(r.tcr)?.slice(0, 4) ?? "—"}
-              </span>
+              <span className="num text-xs text-muted">{displayGapClass(r.tcr)?.slice(0, 4) ?? "—"}</span>
             </div>
           </td>
           <td className="px-3 py-2 num">{formatR(displayR(r.tcr))}</td>

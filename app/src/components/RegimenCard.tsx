@@ -1,4 +1,6 @@
 import type { DrugComponent, Regimen } from "@acute/shared";
+import { dashboard } from "../lib/data";
+import { durationFrom, monthYear } from "../lib/format";
 import { formatR } from "../lib/gapColor";
 import { ProvenancePopover } from "./ProvenancePopover";
 
@@ -32,6 +34,20 @@ function DrugRow({ d }: { d: DrugComponent }) {
         )}
         {cliff && <span>cliff {cliff}</span>}
       </div>
+      {d.generic_status.in_shortage && (
+        <div className="text-xs mt-1" style={{ color: "var(--gap-mid)" }}>
+          ⚠ FDA shortage
+          {d.generic_status.shortage_since
+            ? ` since ${monthYear(d.generic_status.shortage_since)} (~${durationFrom(
+                d.generic_status.shortage_since,
+                dashboard.generated,
+              )})`
+            : ""}
+          {d.generic_status.shortage_note && (
+            <span className="text-muted"> · FDA note: {d.generic_status.shortage_note}</span>
+          )}
+        </div>
+      )}
     </li>
   );
 }

@@ -36,6 +36,43 @@ interface RawFile {
   tcrs: TCR[];
 }
 
+const normInn = (s: string) => s.toLowerCase().replace(/[-\s]+/g, " ").trim();
+const firstWord = (s: string) => normInn(s).split(" ")[0] ?? "";
+
+/** Build inn → {since, note} from drug-facts, indexed by full name AND moiety. */
+function shortageMap(dataDir: string): Map<string, { since?: string; note?: string }> {
+  const m = new Map<string, { since?: string; note?: string }>();
+  const file = join(dataDir, "drug-facts.json");
+  if (!existsSync(file)) return m;
+  const drugs = JSON.parse(readFileSync(file, "utf8")).drugs as Record<string, {
+    shortage?: boolean;
+    shortage_since?: string;
+    shortage_note?: string;
+  }>;
+  for (const [inn, f] of Object.entries(drugs)) {
+    if (f.shortage !== true) continue;
+    const detail = { since: f.shortage_since, note: f.shortage_note };
+    m.set(normInn(inn), detail);
+    if (!m.has(firstWord(inn))) m.set(firstWord(inn), detail);
+  }
+  return m;
+}
+
+/** Attach shortage duration + FDA note to every in-shortage drug from openFDA facts. */
+function enrichShortage(tcr: TCR, map: Map<string, { since?: string; note?: string }>): void {
+  const regimens = [tcr.frontier_soc, tcr.generic_best, ...tcr.emerging].filter(Boolean) as TCR["frontier_soc"][];
+  for (const reg of regimens) {
+    for (const d of reg.drugs) {
+      if (d.generic_status?.in_shortage !== true) continue;
+      const s = map.get(normInn(d.inn)) ?? map.get(firstWord(d.inn));
+      if (s) {
+        d.generic_status.shortage_since = s.since ?? null;
+        d.generic_status.shortage_note = s.note ?? null;
+      }
+    }
+  }
+}
+
 /** C_cell = T · A · R_ec from a record's own evidence + verification + age. */
 function computeConfidence(tcr: TCR, system: string): number {
   const bt = bestTier(tcr.frontier_soc.evidence);
@@ -117,10 +154,12 @@ function main(): void {
   rmSync(join(DATA_DIR, "evidence-log.ndjson"), { force: true });
   const log = new EvidenceLog(join(DATA_DIR, "evidence-log.ndjson"));
 
+  const shortages = shortageMap(DATA_DIR);
   const tcrs: TCR[] = [];
   for (const r of raws) {
     const system = nodesById.get(r.disease_id)?.system ?? "Unknown";
     for (const raw of r.tcrs) {
+      enrichShortage(raw, shortages);
       const withConfidence = { ...raw, confidence: computeConfidence(raw, system) };
       try {
         tcrs.push(writeTCR(withConfidence, { tcrDir: join(DATA_DIR, "tcrs"), log }));

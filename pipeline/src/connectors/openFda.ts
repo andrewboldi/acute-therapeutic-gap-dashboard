@@ -62,20 +62,48 @@ export async function countMarketedGenerics(
 
 export interface ShortageStatus {
   shortage: boolean;
+  since?: string; // ISO — earliest initial_posting_date among CURRENT records
+  note?: string; // FDA availability / related_info note (openFDA has no root-cause field)
   source: string;
 }
 
-/** True iff openFDA lists a CURRENT shortage for the ingredient. */
+/** MM/DD/YYYY → YYYY-MM-DD. */
+function usDate(s: unknown): string | null {
+  if (typeof s !== "string") return null;
+  const m = s.trim().match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  return m ? `${m[3]}-${m[1]!.padStart(2, "0")}-${m[2]!.padStart(2, "0")}` : null;
+}
+
+interface ShortageRow {
+  status?: string;
+  initial_posting_date?: string;
+  availability?: string;
+  related_info?: string;
+}
+
+/** CURRENT shortage + how long (earliest posting) + FDA note. */
 export async function inShortage(
   ingredient: string,
   fetchImpl: FetchImpl = fetch,
 ): Promise<ShortageStatus | Unverifiable> {
   const q = encodeURIComponent(`generic_name:"${ingredient}"`);
-  const url = `${BASE}/drug/shortages.json?search=${q}&limit=50`;
+  const url = `${BASE}/drug/shortages.json?search=${q}&limit=100`;
   const results = await ofdaResults(url, fetchImpl);
   if (results === UNVERIFIABLE) return UNVERIFIABLE;
-  const active = (results as Array<{ status?: string }>).some(
-    (r) => typeof r.status === "string" && /^current/i.test(r.status),
-  );
-  return { shortage: active, source: url };
+
+  const current = (results as ShortageRow[]).filter((r) => /^current/i.test(r.status ?? ""));
+  if (current.length === 0) return { shortage: false, source: url };
+
+  // Earliest posting = longest-running shortage for this ingredient.
+  let since: string | undefined;
+  for (const r of current) {
+    const d = usDate(r.initial_posting_date);
+    if (d && (!since || d < since)) since = d;
+  }
+  const withNote = current.find((r) => r.related_info || r.availability);
+  const note = withNote
+    ? [withNote.availability, withNote.related_info].filter(Boolean).join(" — ") || undefined
+    : undefined;
+
+  return { shortage: true, since, note, source: url };
 }

@@ -72,6 +72,8 @@ const GenericStatusZ = z.object({
   n_anda_marketed: z.number().int().nullable(),
   biosimilars_marketed: z.number().int().nullable(),
   in_shortage: z.boolean().nullable(),
+  shortage_since: nn(z.string()),
+  shortage_note: nn(z.string()),
   first_generic_date: isoOrUndef,
   sources: z.array(EvidenceRefZ),
   retrieved: isoDate,

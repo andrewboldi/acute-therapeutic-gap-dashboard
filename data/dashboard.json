@@ -1,6 +1,6 @@
 {
-  "generated": "2026-06-22T23:04:44.211Z",
-  "drug_facts_retrieved": "2026-06-22",
+  "generated": "2026-06-23T02:58:31.980Z",
+  "drug_facts_retrieved": "2026-06-23",
   "ontology": [
     {
       "id": "anaphylaxis",
@@ -610,6 +610,996 @@
           "population": "adult"
         }
       ]
+    },
+    {
+      "id": "acute-decompensated-heart-failure",
+      "name": "Acute decompensated heart failure",
+      "system": "Cardiovascular",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "acute pulmonary edema / congestion",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "atrial-fibrillation-rvr",
+      "name": "Atrial fibrillation with rapid ventricular response",
+      "system": "Cardiovascular",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "rate control, hemodynamically stable",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "supraventricular-tachycardia",
+      "name": "Supraventricular tachycardia",
+      "system": "Cardiovascular",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "stable, regular narrow-complex",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "cardiac-arrest",
+      "name": "Cardiac arrest (ACLS)",
+      "system": "Cardiovascular",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "shockable (VF/pulseless VT)",
+          "population": "adult"
+        },
+        {
+          "line_of_therapy": "1L",
+          "stage": "non-shockable (PEA/asystole)",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "symptomatic-bradycardia",
+      "name": "Symptomatic bradycardia",
+      "system": "Cardiovascular",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "unstable",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "cardiogenic-shock",
+      "name": "Cardiogenic shock",
+      "system": "Cardiovascular",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "SCAI C-D",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "aortic-dissection",
+      "name": "Acute aortic dissection",
+      "system": "Cardiovascular",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "impulse control (HR/BP)",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "nstemi-unstable-angina",
+      "name": "NSTEMI / unstable angina",
+      "system": "Cardiovascular",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "asthma-exacerbation",
+      "name": "Acute severe asthma exacerbation",
+      "system": "Respiratory",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "severe / status asthmaticus",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "copd-exacerbation",
+      "name": "COPD exacerbation",
+      "system": "Respiratory",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "severe",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "severe-cap",
+      "name": "Severe community-acquired pneumonia",
+      "system": "Infectious",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L empiric",
+          "stage": "ICU",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "intracerebral-hemorrhage",
+      "name": "Acute intracerebral hemorrhage",
+      "system": "Cerebrovascular",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "BP control + anticoagulation reversal",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "subarachnoid-hemorrhage",
+      "name": "Aneurysmal subarachnoid hemorrhage",
+      "system": "Cerebrovascular",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "vasospasm prophylaxis + securing",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "status-migrainosus",
+      "name": "Status migrainosus",
+      "system": "Neurological",
+      "type": "symptom",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L ED",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "alcohol-withdrawal",
+      "name": "Severe alcohol withdrawal / delirium tremens",
+      "system": "Toxicology",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "severe / DTs",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "myasthenic-crisis",
+      "name": "Myasthenic crisis",
+      "system": "Neurological",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "respiratory failure",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "guillain-barre",
+      "name": "Guillain-Barré syndrome (acute)",
+      "system": "Neurological",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "upper-gi-bleed",
+      "name": "Acute upper GI bleed",
+      "system": "Gastrointestinal",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "biomarker": "non-variceal (peptic ulcer)",
+          "population": "adult"
+        },
+        {
+          "line_of_therapy": "1L",
+          "biomarker": "variceal",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "acute-pancreatitis",
+      "name": "Acute pancreatitis",
+      "system": "Gastrointestinal",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "severe",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "acute-cholangitis",
+      "name": "Acute cholangitis",
+      "system": "Gastrointestinal",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L empiric",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "hepatic-encephalopathy",
+      "name": "Acute hepatic encephalopathy",
+      "system": "Gastrointestinal",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "c-difficile-colitis",
+      "name": "C. difficile colitis (severe/fulminant)",
+      "system": "Infectious",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "severe / fulminant",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "acute-liver-failure",
+      "name": "Acute liver failure",
+      "system": "Gastrointestinal",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "biomarker": "acetaminophen-induced",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "diabetic-ketoacidosis",
+      "name": "Diabetic ketoacidosis",
+      "system": "Endocrine / Metabolic",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "hyperosmolar-hyperglycemic-state",
+      "name": "Hyperosmolar hyperglycemic state",
+      "system": "Endocrine / Metabolic",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "hyperkalemia",
+      "name": "Severe hyperkalemia",
+      "system": "Endocrine / Metabolic",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "with ECG changes",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "severe-hyponatremia",
+      "name": "Severe symptomatic hyponatremia",
+      "system": "Endocrine / Metabolic",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "symptomatic",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "severe-hypoglycemia",
+      "name": "Severe hypoglycemia",
+      "system": "Endocrine / Metabolic",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "thyroid-storm",
+      "name": "Thyroid storm",
+      "system": "Endocrine / Metabolic",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "adrenal-crisis",
+      "name": "Acute adrenal crisis",
+      "system": "Endocrine / Metabolic",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "sickle-cell-crisis",
+      "name": "Sickle cell acute crisis",
+      "system": "Hematology",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "biomarker": "vaso-occlusive pain crisis",
+          "population": "adult"
+        },
+        {
+          "line_of_therapy": "1L",
+          "biomarker": "acute chest syndrome",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "hypercalcemia-of-malignancy",
+      "name": "Hypercalcemia of malignancy",
+      "system": "Oncologic emergency",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "ttp",
+      "name": "Thrombotic thrombocytopenic purpura (acute)",
+      "system": "Hematology",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "malignant-cord-compression",
+      "name": "Malignant spinal cord compression",
+      "system": "Oncologic emergency",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "pyelonephritis-urosepsis",
+      "name": "Acute pyelonephritis / urosepsis",
+      "system": "Infectious",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L empiric",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "necrotizing-fasciitis",
+      "name": "Necrotizing soft-tissue infection",
+      "system": "Infectious",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L empiric",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "infective-endocarditis",
+      "name": "Acute infective endocarditis",
+      "system": "Infectious",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L empiric",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "acetaminophen-overdose",
+      "name": "Acetaminophen overdose",
+      "system": "Toxicology",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "salicylate-overdose",
+      "name": "Salicylate (aspirin) overdose",
+      "system": "Toxicology",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "toxic-alcohol-poisoning",
+      "name": "Toxic alcohol poisoning",
+      "system": "Toxicology",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "biomarker": "methanol / ethylene glycol",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "digoxin-toxicity",
+      "name": "Digoxin toxicity",
+      "system": "Toxicology",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "life-threatening",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "angioedema",
+      "name": "Acute angioedema",
+      "system": "Immune / Allergic",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "biomarker": "ACE-inhibitor / histaminergic",
+          "population": "adult"
+        },
+        {
+          "line_of_therapy": "1L",
+          "biomarker": "hereditary (HAE) attack",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "preeclampsia-eclampsia",
+      "name": "Preeclampsia with severe features / eclampsia",
+      "system": "Obstetric",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "stage": "severe / eclampsia",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "serotonin-syndrome",
+      "name": "Serotonin syndrome",
+      "system": "Toxicology",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
+    },
+    {
+      "id": "neuroleptic-malignant-syndrome",
+      "name": "Neuroleptic malignant syndrome",
+      "system": "Toxicology",
+      "type": "syndrome",
+      "burden": {
+        "dalys": null,
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": true,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult"
+        }
+      ]
     }
   ],
   "weights": {
@@ -628,7 +1618,52 @@
     "hypertensive-emergency": 0.0003305348465167361,
     "acute-severe-pain": 0,
     "acute-pulmonary-embolism": 0.003739552003332024,
-    "acute-agitation": 0
+    "acute-agitation": 0,
+    "acute-decompensated-heart-failure": 0,
+    "atrial-fibrillation-rvr": 0,
+    "supraventricular-tachycardia": 0,
+    "cardiac-arrest": 0,
+    "symptomatic-bradycardia": 0,
+    "cardiogenic-shock": 0,
+    "aortic-dissection": 0,
+    "nstemi-unstable-angina": 0,
+    "asthma-exacerbation": 0,
+    "copd-exacerbation": 0,
+    "severe-cap": 0,
+    "intracerebral-hemorrhage": 0,
+    "subarachnoid-hemorrhage": 0,
+    "status-migrainosus": 0,
+    "alcohol-withdrawal": 0,
+    "myasthenic-crisis": 0,
+    "guillain-barre": 0,
+    "upper-gi-bleed": 0,
+    "acute-pancreatitis": 0,
+    "acute-cholangitis": 0,
+    "hepatic-encephalopathy": 0,
+    "c-difficile-colitis": 0,
+    "acute-liver-failure": 0,
+    "diabetic-ketoacidosis": 0,
+    "hyperosmolar-hyperglycemic-state": 0,
+    "hyperkalemia": 0,
+    "severe-hyponatremia": 0,
+    "severe-hypoglycemia": 0,
+    "thyroid-storm": 0,
+    "adrenal-crisis": 0,
+    "sickle-cell-crisis": 0,
+    "hypercalcemia-of-malignancy": 0,
+    "ttp": 0,
+    "malignant-cord-compression": 0,
+    "pyelonephritis-urosepsis": 0,
+    "necrotizing-fasciitis": 0,
+    "infective-endocarditis": 0,
+    "acetaminophen-overdose": 0,
+    "salicylate-overdose": 0,
+    "toxic-alcohol-poisoning": 0,
+    "digoxin-toxicity": 0,
+    "angioedema": 0,
+    "preeclampsia-eclampsia": 0,
+    "serotonin-syndrome": 0,
+    "neuroleptic-malignant-syndrome": 0
   },
   "excluded": [
     {
@@ -727,6 +1762,8 @@
               "n_anda_marketed": 14,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2018-05-03",
+              "shortage_note": "Available — Check wholesalers for inventory",
               "sources": [
                 {
                   "source_type": "observational",
@@ -949,6 +1986,8 @@
               "n_anda_marketed": 14,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2018-05-03",
+              "shortage_note": "Available — Check wholesalers for inventory",
               "sources": [
                 {
                   "source_type": "observational",
@@ -1809,6 +2848,8 @@
               "n_anda_marketed": 22,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2017-11-14",
+              "shortage_note": "Unavailable — Next release July 2026. Check wholesalers for inventory.",
               "sources": [
                 {
                   "source_type": "fda_label",
@@ -2691,6 +3732,8 @@
               "n_anda_marketed": 27,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2012-02-22",
+              "shortage_note": "Available — Check wholesalers for inventory",
               "sources": [
                 {
                   "source_type": "fda_label",
@@ -2802,6 +3845,8 @@
               "n_anda_marketed": 27,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2012-02-22",
+              "shortage_note": "Available — Check wholesalers for inventory",
               "sources": [
                 {
                   "source_type": "fda_label",
@@ -3670,6 +4715,8 @@
               "n_anda_marketed": 49,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2019-02-08",
+              "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
               "sources": [
                 {
                   "source_type": "observational",
@@ -3921,6 +4968,8 @@
               "n_anda_marketed": 49,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2019-02-08",
+              "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
               "sources": [
                 {
                   "source_type": "observational",
@@ -4262,6 +5311,8 @@
               "n_anda_marketed": 49,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2019-02-08",
+              "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
               "sources": [
                 {
                   "source_type": "fda_label",
@@ -4493,6 +5544,8 @@
               "n_anda_marketed": 49,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2019-02-08",
+              "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
               "sources": [
                 {
                   "source_type": "fda_label",
@@ -7532,6 +8585,8 @@
               "n_anda_marketed": 3,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2020-12-30",
+              "shortage_note": "Available — Checkwholesalers for inventory",
               "sources": [
                 {
                   "source_type": "observational",
@@ -7734,6 +8789,8 @@
               "n_anda_marketed": 3,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2020-12-30",
+              "shortage_note": "Available — Checkwholesalers for inventory",
               "sources": [
                 {
                   "source_type": "observational",
@@ -8077,6 +9134,8 @@
               "n_anda_marketed": 22,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2017-11-14",
+              "shortage_note": "Unavailable — Next release July 2026. Check wholesalers for inventory.",
               "sources": [
                 {
                   "source_type": "fda_label",
@@ -8255,6 +9314,8 @@
               "n_anda_marketed": 22,
               "biosimilars_marketed": null,
               "in_shortage": true,
+              "shortage_since": "2017-11-14",
+              "shortage_note": "Unavailable — Next release July 2026. Check wholesalers for inventory.",
               "sources": [
                 {
                   "source_type": "fda_label",
@@ -8793,7 +9854,7 @@
     }
   ],
   "coverage": {
-    "total_nodes": 16,
+    "total_nodes": 61,
     "built_nodes": 16,
     "total_tcrs": 18,
     "byState": {
@@ -8802,7 +9863,188 @@
       "provisional": 0,
       "unverifiable": 0
     },
-    "unbuilt": []
+    "unbuilt": [
+      {
+        "id": "acute-decompensated-heart-failure",
+        "name": "Acute decompensated heart failure"
+      },
+      {
+        "id": "atrial-fibrillation-rvr",
+        "name": "Atrial fibrillation with rapid ventricular response"
+      },
+      {
+        "id": "supraventricular-tachycardia",
+        "name": "Supraventricular tachycardia"
+      },
+      {
+        "id": "cardiac-arrest",
+        "name": "Cardiac arrest (ACLS)"
+      },
+      {
+        "id": "symptomatic-bradycardia",
+        "name": "Symptomatic bradycardia"
+      },
+      {
+        "id": "cardiogenic-shock",
+        "name": "Cardiogenic shock"
+      },
+      {
+        "id": "aortic-dissection",
+        "name": "Acute aortic dissection"
+      },
+      {
+        "id": "nstemi-unstable-angina",
+        "name": "NSTEMI / unstable angina"
+      },
+      {
+        "id": "asthma-exacerbation",
+        "name": "Acute severe asthma exacerbation"
+      },
+      {
+        "id": "copd-exacerbation",
+        "name": "COPD exacerbation"
+      },
+      {
+        "id": "severe-cap",
+        "name": "Severe community-acquired pneumonia"
+      },
+      {
+        "id": "intracerebral-hemorrhage",
+        "name": "Acute intracerebral hemorrhage"
+      },
+      {
+        "id": "subarachnoid-hemorrhage",
+        "name": "Aneurysmal subarachnoid hemorrhage"
+      },
+      {
+        "id": "status-migrainosus",
+        "name": "Status migrainosus"
+      },
+      {
+        "id": "alcohol-withdrawal",
+        "name": "Severe alcohol withdrawal / delirium tremens"
+      },
+      {
+        "id": "myasthenic-crisis",
+        "name": "Myasthenic crisis"
+      },
+      {
+        "id": "guillain-barre",
+        "name": "Guillain-Barré syndrome (acute)"
+      },
+      {
+        "id": "upper-gi-bleed",
+        "name": "Acute upper GI bleed"
+      },
+      {
+        "id": "acute-pancreatitis",
+        "name": "Acute pancreatitis"
+      },
+      {
+        "id": "acute-cholangitis",
+        "name": "Acute cholangitis"
+      },
+      {
+        "id": "hepatic-encephalopathy",
+        "name": "Acute hepatic encephalopathy"
+      },
+      {
+        "id": "c-difficile-colitis",
+        "name": "C. difficile colitis (severe/fulminant)"
+      },
+      {
+        "id": "acute-liver-failure",
+        "name": "Acute liver failure"
+      },
+      {
+        "id": "diabetic-ketoacidosis",
+        "name": "Diabetic ketoacidosis"
+      },
+      {
+        "id": "hyperosmolar-hyperglycemic-state",
+        "name": "Hyperosmolar hyperglycemic state"
+      },
+      {
+        "id": "hyperkalemia",
+        "name": "Severe hyperkalemia"
+      },
+      {
+        "id": "severe-hyponatremia",
+        "name": "Severe symptomatic hyponatremia"
+      },
+      {
+        "id": "severe-hypoglycemia",
+        "name": "Severe hypoglycemia"
+      },
+      {
+        "id": "thyroid-storm",
+        "name": "Thyroid storm"
+      },
+      {
+        "id": "adrenal-crisis",
+        "name": "Acute adrenal crisis"
+      },
+      {
+        "id": "sickle-cell-crisis",
+        "name": "Sickle cell acute crisis"
+      },
+      {
+        "id": "hypercalcemia-of-malignancy",
+        "name": "Hypercalcemia of malignancy"
+      },
+      {
+        "id": "ttp",
+        "name": "Thrombotic thrombocytopenic purpura (acute)"
+      },
+      {
+        "id": "malignant-cord-compression",
+        "name": "Malignant spinal cord compression"
+      },
+      {
+        "id": "pyelonephritis-urosepsis",
+        "name": "Acute pyelonephritis / urosepsis"
+      },
+      {
+        "id": "necrotizing-fasciitis",
+        "name": "Necrotizing soft-tissue infection"
+      },
+      {
+        "id": "infective-endocarditis",
+        "name": "Acute infective endocarditis"
+      },
+      {
+        "id": "acetaminophen-overdose",
+        "name": "Acetaminophen overdose"
+      },
+      {
+        "id": "salicylate-overdose",
+        "name": "Salicylate (aspirin) overdose"
+      },
+      {
+        "id": "toxic-alcohol-poisoning",
+        "name": "Toxic alcohol poisoning"
+      },
+      {
+        "id": "digoxin-toxicity",
+        "name": "Digoxin toxicity"
+      },
+      {
+        "id": "angioedema",
+        "name": "Acute angioedema"
+      },
+      {
+        "id": "preeclampsia-eclampsia",
+        "name": "Preeclampsia with severe features / eclampsia"
+      },
+      {
+        "id": "serotonin-syndrome",
+        "name": "Serotonin syndrome"
+      },
+      {
+        "id": "neuroleptic-malignant-syndrome",
+        "name": "Neuroleptic malignant syndrome"
+      }
+    ]
   },
   "cSystem": {
     "strict": {

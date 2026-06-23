@@ -39,6 +39,23 @@ test("network failure → UNVERIFIABLE (flag, not guess)", async () => {
   expect(isUnverifiable(r)).toBe(true);
 });
 
+test("inShortage extracts earliest start date + FDA note", async () => {
+  const r = await inShortage(
+    "epinephrine",
+    asFetch(async () =>
+      ok([
+        { status: "Current", initial_posting_date: "06/01/2020", availability: "Available", related_info: "Check wholesalers" },
+        { status: "Current", initial_posting_date: "10/14/2016" },
+        { status: "Resolved", initial_posting_date: "01/01/2010" },
+      ]),
+    ),
+  );
+  if (isUnverifiable(r)) throw new Error("should be verifiable");
+  expect(r.shortage).toBe(true);
+  expect(r.since).toBe("2016-10-14"); // earliest CURRENT, not the resolved 2010
+  expect(r.note).toMatch(/Available/);
+});
+
 test("inShortage: Current → true, Resolved → false", async () => {
   const a = await inShortage("epinephrine", asFetch(async () => ok([{ status: "Current" }])));
   const b = await inShortage("epinephrine", asFetch(async () => ok([{ status: "Resolved" }])));
