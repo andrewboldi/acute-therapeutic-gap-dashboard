@@ -31,6 +31,7 @@
           "n_anda_marketed": 6,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2019-07-15",
           "sources": [
             {
               "source_type": "fda_label",
@@ -45,6 +46,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2019-07-15",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22icatibant%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -216,6 +225,7 @@
           "n_anda_marketed": 6,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2019-07-15",
           "sources": [
             {
               "source_type": "fda_label",
@@ -223,6 +233,14 @@
               "citation": "openFDA drugsfda: 6 marketed prescription icatibant acetate ANDAs (Alembic, Jiangsu Hansoh, Eugia, Cipla, Fresenius Kabi, Teva) plus originator NDA022150. Icatibant is a guideline-co-equal first-line on-demand HAE agent that is fully generic, so it IS the best generic-available regimen. Only the single Fresenius Kabi presentation is flagged 'To Be Discontinued' (separate supply nuance); other ANDAs remain active so in_shortage=false.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22icatibant%22&limit=10",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2019-07-15",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22icatibant%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

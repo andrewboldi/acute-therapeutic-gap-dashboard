@@ -31,7 +31,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2017-03-01",
-          "shortage_note": "Unavailable — Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+          "shortage_note": "Available",
+          "first_generic_date": "2004-02-05",
           "sources": [
             {
               "source_type": "fda_label",
@@ -46,6 +47,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-02-05",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20bicarbonate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -75,6 +84,7 @@
           "n_anda_marketed": 24,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1987-12-11",
           "sources": [
             {
               "source_type": "fda_label",
@@ -82,6 +92,14 @@
               "citation": "Generic-availability resolved by own cited openFDA query (not in drug-facts.json): 24 marketed dextrose ANDA generics (openFDA drugsfda), so generic_available=true. Some concentrations (Dextrose Monohydrate 70%/10%/5% Injection) show scattered 'Current' shortage entries in openFDA drug/shortages, but multiple generic dextrose presentations remain marketed; net in_shortage=false for the agent overall.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dextrose%22+AND+application_number:ANDA*&limit=1",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1987-12-11",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dextrose%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -117,6 +135,7 @@
           "n_anda_marketed": 58,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1972-03-16",
           "sources": [
             {
               "source_type": "fda_label",
@@ -124,6 +143,14 @@
               "citation": "data/drug-facts.json (potassium chloride: nGen=58 marketed generics, shortage=false, generic_available_strict=true), resolved from openFDA drugsfda marketed-ANDA count and the FDA drug shortages database. Small molecule with nGen>=1, so generic_available=true; not in shortage.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22potassium%20chloride%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-03-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -273,7 +300,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2017-03-01",
-          "shortage_note": "Unavailable — Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+          "shortage_note": "Available",
+          "first_generic_date": "2004-02-05",
           "sources": [
             {
               "source_type": "fda_label",
@@ -281,6 +309,14 @@
               "citation": "data/drug-facts.json + live openFDA drug/shortages (sodium bicarbonate: nGen=22, generic_available_strict=false because the strict flag down-weights an in-shortage agent, but per the brief a marketed generic exists so generic_available=true; shortage=true since 2017-03-01, 'Unavailable - next delivery Oct 2026'). The alkalinizing agent that functions as the de facto antidote IS generic but IS in active FDA shortage - the shortage is surfaced separately (in_shortage=true) and handled by the dashboard's exclude-shortaged toggle, not by erasing the generic.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium%20bicarbonate%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-02-05",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20bicarbonate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -311,6 +347,7 @@
           "n_anda_marketed": 24,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1987-12-11",
           "sources": [
             {
               "source_type": "fda_label",
@@ -318,6 +355,14 @@
               "citation": "Own cited openFDA query: 24 marketed dextrose ANDA generics, generic_available=true; net not in shortage (some single concentrations have scattered shortage entries, but multiple generic presentations remain marketed).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dextrose%22+AND+application_number:ANDA*&limit=1",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1987-12-11",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dextrose%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -353,6 +398,7 @@
           "n_anda_marketed": 58,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1972-03-16",
           "sources": [
             {
               "source_type": "fda_label",
@@ -360,6 +406,14 @@
               "citation": "data/drug-facts.json (potassium chloride: nGen=58, shortage=false, generic_available_strict=true). Small molecule with nGen>=1, so generic_available=true; not in shortage.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22potassium%20chloride%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-03-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

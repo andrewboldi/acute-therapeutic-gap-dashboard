@@ -40,6 +40,7 @@
           "n_anda_marketed": 6,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2022-10-14",
           "sources": [
             {
               "source_type": "fda_label",
@@ -47,6 +48,14 @@
               "citation": "data/drug-facts.json (calcium gluconate: nGen=6, generic_available_strict=true, shortage=false), resolved from openFDA marketed-ANDA count.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22calcium+gluconate%22&limit=50",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2022-10-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22calcium%20gluconate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -128,6 +137,7 @@
           "in_shortage": true,
           "shortage_since": "2022-10-25",
           "shortage_note": "Available",
+          "first_generic_date": "1989-02-01",
           "sources": [
             {
               "source_type": "fda_label",
@@ -142,6 +152,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1989-02-01",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albuterol%20sulfate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -243,6 +261,7 @@
           "n_anda_marketed": 6,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2022-10-14",
           "sources": [
             {
               "source_type": "fda_label",
@@ -250,6 +269,14 @@
               "citation": "data/drug-facts.json (calcium gluconate: nGen=6, generic_available_strict=true, shortage=false).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22calcium+gluconate%22&limit=50",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2022-10-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22calcium%20gluconate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -331,6 +358,7 @@
           "in_shortage": true,
           "shortage_since": "2022-10-25",
           "shortage_note": "Available",
+          "first_generic_date": "1989-02-01",
           "sources": [
             {
               "source_type": "fda_label",
@@ -338,6 +366,14 @@
               "citation": "data/drug-facts.json (albuterol sulfate: nGen=25, shortage=true since 2022-10-25). openFDA shortages.json status=Current. Generic available; shortage flagged separately.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22albuterol%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1989-02-01",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albuterol%20sulfate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

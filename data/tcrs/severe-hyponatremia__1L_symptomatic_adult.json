@@ -31,6 +31,7 @@
           "n_anda_marketed": 129,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1985-01-10",
           "sources": [
             {
               "source_type": "observational",
@@ -38,6 +39,14 @@
               "citation": "openFDA drugsfda query (openfda.generic_name:\"sodium chloride\") returns 129 total application records, overwhelmingly generic multi-source sodium chloride injection from many manufacturers (B. Braun, ICU Medical/Hospira, Baxter, Fresenius Kabi). Generic is universally available. n_anda_marketed conservatively reported as the 129 drugsfda records. The openFDA shortage feed lists only certain proprietary 0.9% ADD-Vantage saline presentations as 'To Be Discontinued' (product/format-specific, NOT a system-wide shortage of 3% hypertonic saline), so in_shortage=false for the hypertonic-saline product used to treat severe symptomatic hyponatremia. Direct openFDA query (drug absent from data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+chloride%22&limit=1",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-10",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -134,6 +143,7 @@
           "n_anda_marketed": 129,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1985-01-10",
           "sources": [
             {
               "source_type": "observational",
@@ -141,6 +151,14 @@
               "citation": "openFDA drugsfda (sodium chloride): 129 application records, overwhelmingly generic multi-source sodium chloride injection. 3% hypertonic saline is universally available and inexpensive. Direct openFDA query (drug absent from data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+chloride%22&limit=1",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-10",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -215,6 +233,7 @@
             "n_anda_marketed": 6,
             "biosimilars_marketed": null,
             "in_shortage": false,
+            "first_generic_date": "2020-05-19",
             "sources": [
               {
                 "source_type": "observational",
@@ -222,6 +241,14 @@
                 "citation": "openFDA drugsfda (openfda.generic_name:\"tolvaptan\") lists the brand SAMSCA (NDA022275) and JYNARQUE (NDA204441) plus at least 6 marketed generic ANDAs (Hetero ANDA205646, PH Health ANDA206119, Apotex ANDA207605, Alkem ANDA211891, Lupin ANDA216063, MSN ANDA216949). Tolvaptan IS now generic-available. It is placed in EMERGING (not standard of care) for this stratum because vasopressin V2-antagonists are NOT first-line and are recommended against in ACUTE SEVERE SYMPTOMATIC hyponatremia (slow, unpredictable, oral onset unsuitable for emergent cerebral edema; risk of overcorrection; reserved for non-emergent euvolemic/SIADH correction). Direct openFDA query (drug absent from data/drug-facts.json).",
                 "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tolvaptan%22&limit=20",
                 "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              },
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2020-05-19",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tolvaptan%22+AND+application_number:ANDA*",
+                "retrieved": "2026-06-23",
                 "corpus_tag": "openfda"
               }
             ],

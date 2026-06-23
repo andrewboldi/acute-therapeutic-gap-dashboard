@@ -73,12 +73,21 @@
           "n_anda_marketed": 22,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2016-01-26",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "openFDA Drugs@FDA: deferasirox 22 ANDAs (generic available); openFDA Drug Shortages: no current shortage. Generic oral chelator for transfusional iron overload.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22deferasirox%22+AND+status:%22Current%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2016-01-26",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deferasirox%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -156,12 +165,21 @@
           "n_anda_marketed": 22,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2016-01-26",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "openFDA Drugs@FDA: deferasirox 22 ANDAs, no current shortage. Generic oral chelator; backbone of iron-overload management.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22deferasirox%22+AND+status:%22Current%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2016-01-26",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deferasirox%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -193,12 +211,21 @@
           "n_anda_marketed": 3,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2019-02-08",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "openFDA Drugs@FDA: deferiprone 3 ANDAs (generic available). DEEP-2 trial showed non-inferiority to deferasirox. Deferoxamine (3 ANDAs) is also generic for parenteral/combination chelation.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deferiprone%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2019-02-08",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deferiprone%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

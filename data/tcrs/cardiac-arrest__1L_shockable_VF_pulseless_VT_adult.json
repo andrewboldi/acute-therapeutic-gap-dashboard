@@ -145,7 +145,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2012-02-22",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Available — Check wholesaler for inventory",
+          "first_generic_date": "1985-01-22",
           "sources": [
             {
               "source_type": "fda_label",
@@ -160,6 +161,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-22",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -218,6 +227,7 @@
           "n_anda_marketed": 13,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1998-04-30",
           "sources": [
             {
               "source_type": "fda_label",
@@ -225,6 +235,14 @@
               "citation": "data/drug-facts.json (amiodarone hydrochloride: nGen=13, shortage=false). Generic injectable amiodarone is available and not in shortage.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22amiodarone%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1998-04-30",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amiodarone%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -255,6 +273,7 @@
           "n_anda_marketed": 51,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1972-02-14",
           "sources": [
             {
               "source_type": "fda_label",
@@ -269,6 +288,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-02-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lidocaine%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -366,7 +393,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2012-02-22",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Available — Check wholesaler for inventory",
+          "first_generic_date": "1985-01-22",
           "sources": [
             {
               "source_type": "fda_label",
@@ -374,6 +402,14 @@
               "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). The first-line frontier regimen is itself entirely generic-available, so generic_best == frontier_soc (same molecules). Epinephrine shortage is surfaced separately and handled by the dashboard exclude-shortaged toggle.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-22",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -409,6 +445,7 @@
           "n_anda_marketed": 13,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1998-04-30",
           "sources": [
             {
               "source_type": "fda_label",
@@ -416,6 +453,14 @@
               "citation": "data/drug-facts.json (amiodarone hydrochloride: nGen=13, shortage=false). Generic injectable amiodarone available.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22amiodarone%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1998-04-30",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amiodarone%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -446,6 +491,7 @@
           "n_anda_marketed": 51,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1972-02-14",
           "sources": [
             {
               "source_type": "fda_label",
@@ -453,6 +499,14 @@
               "citation": "Direct openFDA query (lidocaine absent from drug-facts.json): >=51 marketed ANDAs -> generic_available true. Single-agent IV lidocaine broadly available per FDA shortages.json; in_shortage=false.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lidocaine%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-02-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lidocaine%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

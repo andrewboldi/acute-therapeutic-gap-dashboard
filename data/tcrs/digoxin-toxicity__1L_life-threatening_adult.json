@@ -170,7 +170,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2012-01-01",
-          "shortage_note": "Unavailable — Discontinuation of the manufacture of the drug",
+          "shortage_note": "Unavailable — Estimated recovery: TBD",
+          "first_generic_date": "1979-10-29",
           "sources": [
             {
               "source_type": "fda_label",
@@ -178,6 +179,14 @@
               "citation": "data/drug-facts.json (openFDA): atropine sulfate nGen=23 (generic available), shortage=true since 2012 (FDA drug shortage list). Shortage is independent of generic existence.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22atropine+sulfate%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1979-10-29",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atropine%20sulfate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -207,6 +216,7 @@
           "n_anda_marketed": 20,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2000-04-25",
           "sources": [
             {
               "source_type": "fda_label",
@@ -214,6 +224,14 @@
               "citation": "data/drug-facts.json (openFDA): magnesium sulfate nGen=20, shortage=false.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium+sulfate%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2000-04-25",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium%20sulfate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -243,6 +261,7 @@
           "n_anda_marketed": 51,
           "biosimilars_marketed": null,
           "in_shortage": null,
+          "first_generic_date": "1972-02-14",
           "sources": [
             {
               "source_type": "fda_label",
@@ -257,6 +276,14 @@
                 "conflicting_sources": 0,
                 "status": "single"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-02-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lidocaine%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"

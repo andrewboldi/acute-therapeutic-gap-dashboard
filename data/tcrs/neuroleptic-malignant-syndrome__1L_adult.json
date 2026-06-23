@@ -30,6 +30,7 @@
           "n_anda_marketed": 4,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2005-03-01",
           "sources": [
             {
               "source_type": "observational",
@@ -37,6 +38,14 @@
               "citation": "openFDA drugsfda query (search=openfda.generic_name:dantrolene): 7 total applications including 4 ANDA generics (generic available). No active shortage record returned. Queried 2026-06-22.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dantrolene%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2005-03-01",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dantrolene%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -67,6 +76,7 @@
           "n_anda_marketed": 4,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1998-01-13",
           "sources": [
             {
               "source_type": "observational",
@@ -74,6 +84,14 @@
               "citation": "openFDA drugsfda query (search=openfda.generic_name:bromocriptine): 6 total applications including 4 ANDA generics (generic available). No active shortage record returned. Queried 2026-06-22.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1998-01-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -104,6 +122,7 @@
           "n_anda_marketed": 21,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1987-01-07",
           "sources": [
             {
               "source_type": "observational",
@@ -111,6 +130,14 @@
               "citation": "openFDA drugsfda query (search=openfda.generic_name:amantadine): 22 total applications including 21 ANDA generics (generic widely available). No active shortage record returned for immediate-release amantadine. Queried 2026-06-22.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amantadine%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1987-01-07",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amantadine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -147,7 +174,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2018-05-03",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Unavailable — Estimated recovery: TBD",
+          "first_generic_date": "1987-10-13",
           "sources": [
             {
               "source_type": "observational",
@@ -155,6 +183,14 @@
               "citation": "openFDA drugsfda/shortages: lorazepam has 14 marketed generics (generic exists) but lorazepam injection is currently in shortage ('Available — Check wholesalers for inventory' per openFDA, shortage since 2018-05-03), resolved in data/drug-facts.json. Shortage is handled by the dashboard's exclude-shortaged toggle, not by erasing the generic; oral lorazepam and other benzodiazepines (diazepam, midazolam) remain available.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1987-10-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lorazepam%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -266,6 +302,7 @@
           "n_anda_marketed": 4,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2005-03-01",
           "sources": [
             {
               "source_type": "observational",
@@ -273,6 +310,14 @@
               "citation": "openFDA: 4 ANDA generics for dantrolene; no active shortage. Queried 2026-06-22.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dantrolene%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2005-03-01",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dantrolene%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -303,6 +348,7 @@
           "n_anda_marketed": 4,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1998-01-13",
           "sources": [
             {
               "source_type": "observational",
@@ -310,6 +356,14 @@
               "citation": "openFDA: 4 ANDA generics for bromocriptine; no active shortage. Queried 2026-06-22.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1998-01-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -340,6 +394,7 @@
           "n_anda_marketed": 21,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1987-01-07",
           "sources": [
             {
               "source_type": "observational",
@@ -347,6 +402,14 @@
               "citation": "openFDA: 21 ANDA generics for immediate-release amantadine; no active shortage. Queried 2026-06-22.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amantadine%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1987-01-07",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amantadine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -383,7 +446,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2018-05-03",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Unavailable — Estimated recovery: TBD",
+          "first_generic_date": "1987-10-13",
           "sources": [
             {
               "source_type": "observational",
@@ -391,6 +455,14 @@
               "citation": "openFDA: lorazepam has 14 marketed generics (generic exists) but the injection is currently in shortage ('Available — Check wholesalers'). Shortage handled by the exclude-shortaged toggle, not by erasing the generic; oral lorazepam / alternative benzodiazepines remain available (data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1987-10-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lorazepam%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

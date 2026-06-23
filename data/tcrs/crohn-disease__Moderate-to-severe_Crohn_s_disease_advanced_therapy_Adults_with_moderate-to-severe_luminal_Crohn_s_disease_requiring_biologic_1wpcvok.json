@@ -77,12 +77,21 @@
           "n_anda_marketed": 6,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1995-03-31",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA drugsfda: azathioprine 6 ANDA generics; no active shortage. Mercaptopurine (2 ANDA) and methotrexate also generic.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22azathioprine%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1995-03-31",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azathioprine%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -227,12 +236,21 @@
           "n_anda_marketed": 6,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1995-03-31",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA drugsfda: azathioprine 6 ANDA generics; no active shortage.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azathioprine%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1995-03-31",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azathioprine%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

@@ -30,6 +30,7 @@
           "n_anda_marketed": 19,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1989-08-29",
           "sources": [
             {
               "source_type": "observational",
@@ -37,6 +38,14 @@
               "citation": "openFDA drugsfda/shortages marketed-generic count for prochlorperazine (nGen=19, not in shortage), resolved in data/drug-facts.json.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prochlorperazine%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1989-08-29",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prochlorperazine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -80,6 +89,7 @@
           "n_anda_marketed": 3,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1991-05-28",
           "sources": [
             {
               "source_type": "observational",
@@ -87,6 +97,14 @@
               "citation": "openFDA drugsfda/shortages marketed-generic count for metoclopramide hydrochloride (nGen=3, not in shortage), resolved in data/drug-facts.json; generic IV metoclopramide widely available.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoclopramide%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1991-05-28",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoclopramide%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -117,6 +135,7 @@
           "n_anda_marketed": 30,
           "biosimilars_marketed": null,
           "in_shortage": true,
+          "first_generic_date": "1997-05-16",
           "sources": [
             {
               "source_type": "observational",
@@ -131,6 +150,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1997-05-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ketorolac%20tromethamine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -165,6 +192,7 @@
           "n_anda_marketed": 20,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2000-04-25",
           "sources": [
             {
               "source_type": "observational",
@@ -172,6 +200,14 @@
               "citation": "openFDA drugsfda/shortages marketed-generic count for magnesium sulfate (nGen=20, not in shortage), resolved in data/drug-facts.json.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium%20sulfate%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2000-04-25",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium%20sulfate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -202,6 +238,7 @@
           "n_anda_marketed": 3,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2003-06-09",
           "sources": [
             {
               "source_type": "observational",
@@ -216,6 +253,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2003-06-09",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dihydroergotamine%20mesylate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -255,7 +300,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2019-02-08",
-          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "shortage_note": "Available",
+          "first_generic_date": "1971-10-20",
           "sources": [
             {
               "source_type": "observational",
@@ -263,6 +309,14 @@
               "citation": "openFDA drugsfda/shortages: dexamethasone has 49 marketed generics (generic exists) but appears on the FDA shortage list (data/drug-facts.json). Shortage is handled by the dashboard's exclude-shortaged toggle, not by erasing the generic.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1971-10-20",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -378,6 +432,7 @@
           "n_anda_marketed": 19,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1989-08-29",
           "sources": [
             {
               "source_type": "observational",
@@ -385,6 +440,14 @@
               "citation": "openFDA: prochlorperazine has 19 marketed generics and is not in shortage (data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prochlorperazine%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1989-08-29",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prochlorperazine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -420,6 +483,7 @@
           "n_anda_marketed": 3,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1991-05-28",
           "sources": [
             {
               "source_type": "observational",
@@ -427,6 +491,14 @@
               "citation": "openFDA: metoclopramide hydrochloride has 3 marketed generics and is not in shortage (data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoclopramide%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1991-05-28",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoclopramide%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -457,6 +529,7 @@
           "n_anda_marketed": 30,
           "biosimilars_marketed": null,
           "in_shortage": true,
+          "first_generic_date": "1997-05-16",
           "sources": [
             {
               "source_type": "observational",
@@ -464,6 +537,14 @@
               "citation": "openFDA drugsfda: ~30 ANDA generics (injectable forms present); shortages.json status 'Current' on multiple injectable NDCs (some Available, some Unavailable). Generic exists; shortage tracked separately via the dashboard toggle.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22ketorolac%20tromethamine%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1997-05-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ketorolac%20tromethamine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -499,6 +580,7 @@
           "n_anda_marketed": 20,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2000-04-25",
           "sources": [
             {
               "source_type": "observational",
@@ -506,6 +588,14 @@
               "citation": "openFDA: magnesium sulfate has 20 marketed generics and is not in shortage (data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium%20sulfate%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2000-04-25",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium%20sulfate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -536,6 +626,7 @@
           "n_anda_marketed": 3,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2003-06-09",
           "sources": [
             {
               "source_type": "observational",
@@ -543,6 +634,14 @@
               "citation": "openFDA drugsfda: dihydroergotamine mesylate has multiple INJECTABLE ANDA generics (ANDA040453/ANDA206621/ANDA216747); no active injection shortage. Generic IV DHE available (direct query; drug absent from data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dihydroergotamine%20mesylate%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2003-06-09",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dihydroergotamine%20mesylate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -574,7 +673,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2019-02-08",
-          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "shortage_note": "Available",
+          "first_generic_date": "1971-10-20",
           "sources": [
             {
               "source_type": "observational",
@@ -582,6 +682,14 @@
               "citation": "openFDA: dexamethasone has 49 marketed generics (generic exists) but is on the FDA shortage list (data/drug-facts.json). Shortage handled by the exclude-shortaged toggle, not by erasing the generic.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1971-10-20",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

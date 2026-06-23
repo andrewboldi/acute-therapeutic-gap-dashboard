@@ -258,6 +258,7 @@
           "n_anda_marketed": 29,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1984-12-13",
           "sources": [
             {
               "source_type": "fda_label",
@@ -265,6 +266,14 @@
               "citation": "openFDA: tobramycin = 29 marketed ANDA => generic_available true. Inhaled tobramycin suppresses chronic Pseudomonas aeruginosa infection; supportive, not disease-modifying. Not in shortage.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22tobramycin%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1984-12-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tobramycin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -295,6 +304,7 @@
           "n_anda_marketed": 2,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2010-06-18",
           "sources": [
             {
               "source_type": "fda_label",
@@ -302,6 +312,14 @@
               "citation": "openFDA: aztreonam = 2 marketed ANDA => generic_available true. Alternative inhaled antibiotic for chronic Pseudomonas; supportive. Not in shortage.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22aztreonam%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2010-06-18",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aztreonam%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

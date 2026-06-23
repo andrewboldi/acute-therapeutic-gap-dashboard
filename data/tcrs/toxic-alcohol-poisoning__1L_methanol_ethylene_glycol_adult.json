@@ -117,6 +117,7 @@
           "n_anda_marketed": 6,
           "biosimilars_marketed": null,
           "in_shortage": null,
+          "first_generic_date": "1972-08-14",
           "sources": [
             {
               "source_type": "fda_label",
@@ -124,6 +125,14 @@
               "citation": "Direct openFDA drugsfda query (openfda.generic_name:'pyridoxine hydrochloride'): 9 total applications, 6 marketed ANDAs. Small molecule with nGen>=1, so generic_available=true. Pyridoxine (and thiamine, 12 ANDAs) are recommended adjunct cofactors for ethylene glycol poisoning (per AACT ethylene glycol guideline and Megarbane review).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyridoxine+hydrochloride%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-08-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyridoxine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -155,7 +164,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2017-03-01",
-          "shortage_note": "Unavailable — Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+          "shortage_note": "Available",
+          "first_generic_date": "2004-02-05",
           "sources": [
             {
               "source_type": "fda_label",
@@ -163,6 +173,14 @@
               "citation": "data/drug-facts.json (sodium bicarbonate: nGen=22 marketed generics, shortage=true). Per AGENT_BRIEF, generic_available is kept SEPARATE from shortage: a small molecule with nGen>=1 is generic_available=true even while in_shortage=true (the shortage is surfaced via in_shortage, handled by the dashboard's exclude-shortaged toggle). Sodium bicarbonate is given for severe academia (pH < 7.3) per the AACT guidelines and Megarbane review.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+bicarbonate%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-02-05",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20bicarbonate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -342,6 +360,7 @@
           "n_anda_marketed": 6,
           "biosimilars_marketed": null,
           "in_shortage": null,
+          "first_generic_date": "1972-08-14",
           "sources": [
             {
               "source_type": "fda_label",
@@ -349,6 +368,14 @@
               "citation": "Direct openFDA drugsfda query: pyridoxine hydrochloride 6 marketed ANDAs; thiamine hydrochloride 12 marketed ANDAs. Generic-available vitamin cofactors for ethylene glycol poisoning, identical to the frontier regimen.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyridoxine+hydrochloride%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-08-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyridoxine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -380,7 +407,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2017-03-01",
-          "shortage_note": "Unavailable — Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+          "shortage_note": "Available",
+          "first_generic_date": "2004-02-05",
           "sources": [
             {
               "source_type": "fda_label",
@@ -388,6 +416,14 @@
               "citation": "data/drug-facts.json (sodium bicarbonate: nGen=22, shortage=true). generic_available=true (22 ANDAs) with in_shortage=true surfaced separately; identical to the frontier component.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+bicarbonate%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-02-05",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20bicarbonate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

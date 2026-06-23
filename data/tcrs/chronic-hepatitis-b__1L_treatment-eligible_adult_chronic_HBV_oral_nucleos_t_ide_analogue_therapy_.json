@@ -119,12 +119,21 @@
           "n_anda_marketed": 28,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2017-06-08",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "openFDA drugsfda: tenofovir disoproxil fumarate n_anda_marketed=28 (small molecule, nGen>=1 => generic_available=true). openFDA shortages.json: no current TDF shortage.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tenofovir%20disoproxil%20fumarate%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2017-06-08",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tenofovir%20disoproxil%20fumarate%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -156,12 +165,21 @@
           "n_anda_marketed": 10,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2015-08-21",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "openFDA drugsfda: entecavir n_anda_marketed=10 (small molecule => generic_available=true). openFDA shortages.json: no current entecavir shortage.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22entecavir%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2015-08-21",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22entecavir%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

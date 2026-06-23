@@ -31,7 +31,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2017-03-01",
-          "shortage_note": "Unavailable — Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+          "shortage_note": "Available",
+          "first_generic_date": "1985-01-10",
           "sources": [
             {
               "source_type": "observational",
@@ -39,6 +40,14 @@
               "citation": "openFDA: 0.9% sodium chloride injection has 14 ANDA + 19 NDA applications (generic widely available, multi-source). openFDA shortages lists 3 records for 'Sodium Chloride 0.9% Injection' (specific ADD-Vantage flexible-container 50/100/250 mL presentations marked 'To Be Discontinued') — a presentation-level supply issue, not loss of the generic molecule. in_shortage set true (handled by the dashboard exclude-shortaged toggle). Queried 2026-06-22.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+chloride%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-10",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -123,6 +132,7 @@
           "n_anda_marketed": 58,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1972-03-16",
           "sources": [
             {
               "source_type": "observational",
@@ -130,6 +140,14 @@
               "citation": "openFDA drugsfda/shortages: potassium chloride has 58 marketed generics (generic widely available) and is not in shortage (data/drug-facts.json). Used at 20-30 mmol per liter of IV fluid to maintain serum K 4-5 mmol/L.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium+chloride%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-03-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -161,7 +179,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2017-03-01",
-          "shortage_note": "Unavailable — Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+          "shortage_note": "Available",
+          "first_generic_date": "2004-02-05",
           "sources": [
             {
               "source_type": "observational",
@@ -169,6 +188,14 @@
               "citation": "openFDA drugsfda/shortages: sodium bicarbonate injection has 22 marketed generics (generic exists) but is currently in shortage ('Unavailable - Next Delivery October 2026; manufacturing delay', since 2017-03-01) per data/drug-facts.json. Shortage handled by the exclude-shortaged toggle, not by erasing the generic. This is an optional adjunct (severe acidosis only), so its shortage does not break the core IV-fluids+insulin+potassium frontier.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+bicarbonate%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-02-05",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20bicarbonate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -267,7 +294,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2017-03-01",
-          "shortage_note": "Unavailable — Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+          "shortage_note": "Available",
+          "first_generic_date": "1985-01-10",
           "sources": [
             {
               "source_type": "observational",
@@ -275,6 +303,14 @@
               "citation": "openFDA: 14 ANDA + 19 NDA applications; only specific ADD-Vantage flexible-container presentations are 'To Be Discontinued' (presentation-level), not the molecule. Balanced crystalloids (Ringer's lactate, Plasma-Lyte-148) are equally-generic alternatives that may speed DKA resolution.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+chloride%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-10",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -359,6 +395,7 @@
           "n_anda_marketed": 58,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1972-03-16",
           "sources": [
             {
               "source_type": "observational",
@@ -366,6 +403,14 @@
               "citation": "openFDA: potassium chloride has 58 marketed generics and is not in shortage (data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium+chloride%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-03-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

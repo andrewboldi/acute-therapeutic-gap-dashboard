@@ -6,7 +6,7 @@ import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Modality } from "@acute/shared";
 import { CACHE_DIR, UNVERIFIABLE, type Unverifiable, isUnverifiable } from "./connectors/cache";
-import { countMarketedGenerics, inShortage, marketedSponsors } from "./connectors/openFda";
+import { countMarketedGenerics, firstAndaApprovalDate, inShortage, marketedSponsors } from "./connectors/openFda";
 import { type OrangeBookData, loadOrangeBook, tCliff } from "./connectors/orangeBook";
 import { type PurpleBookData, biologicStatus, loadPurpleBook } from "./connectors/purpleBook";
 import { type DrugFacts, G } from "./engines/genericAvailability";
@@ -139,6 +139,8 @@ export interface ResolvedFacts {
   multi_source?: boolean;
   multi_source_count?: number;
   multi_source_source?: string;
+  first_generic_date?: string; // ISO yyyy-mm-dd of earliest ANDA ORIG approval (openFDA)
+  first_generic_source?: string;
   shortage: boolean | Unverifiable;
   shortage_since?: string;
   shortage_note?: string;
@@ -191,12 +193,18 @@ async function resolveDrug(
   } else {
     const tc = isUnverifiable(ob) ? UNVERIFIABLE : tCliff(ob, spec.inn);
     const ngR = await countMarketedGenerics(spec.inn);
+    const fgR = await firstAndaApprovalDate(spec.inn);
     const tCliffVal = isUnverifiable(tc) ? UNVERIFIABLE : tc.date;
     const nGen = isUnverifiable(ngR) ? UNVERIFIABLE : ngR.n;
+    // Anti-hallucination: only record a date openFDA actually carries; date:null
+    // (no approved ANDA on record) and UNVERIFIABLE both leave it undefined.
+    const first_generic_date = !isUnverifiable(fgR) && fgR.date ? fgR.date : undefined;
     extra = {
       tCliffBlockers: isUnverifiable(tc)
         ? []
         : tc.blockers.map((b) => ({ type: b.type, no: b.no, expiry: b.expiry })),
+      first_generic_date,
+      first_generic_source: isUnverifiable(fgR) ? undefined : fgR.source,
     };
     facts = { inn: spec.inn, modality: spec.modality, tCliff: tCliffVal, nGen, shortage };
   }
@@ -237,7 +245,8 @@ async function main(): Promise<void> {
     const cliff = isUnverifiable(r.tCliff) ? "—" : r.tCliff;
     const excl = r.exclusivityExpiry ? (isUnverifiable(r.exclusivityExpiry) ? "—" : r.exclusivityExpiry) : "";
     const gen = r.generic_available_strict === null ? "?" : r.generic_available_strict ? "GENERIC" : "no";
-    const bio = r.modality === "biologic" ? ` biosim=${r.biosimilarsMarketed ?? "?"} strict=${gen} toggle=${r.generic_available_biosim}` : ` nGen=${r.nGen} cliff=${cliff} ${gen}`;
+    const fgd = r.first_generic_date ? ` gen-since=${r.first_generic_date.slice(0, 4)}` : "";
+    const bio = r.modality === "biologic" ? ` biosim=${r.biosimilarsMarketed ?? "?"} strict=${gen} toggle=${r.generic_available_biosim}` : ` nGen=${r.nGen} cliff=${cliff} ${gen}${fgd}`;
     console.log(`  ${spec.inn.padEnd(28)} ${r.modality.padEnd(15)}${bio}${excl ? ` excl=${excl}` : ""}${r.shortage === true ? " [SHORTAGE]" : ""}`);
   }
 

@@ -79,6 +79,7 @@
           "n_anda_marketed": 8,
           "biosimilars_marketed": null,
           "in_shortage": true,
+          "first_generic_date": "2004-10-14",
           "sources": [
             {
               "source_type": "fda_label",
@@ -93,6 +94,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-10-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-23"
@@ -122,12 +131,21 @@
           "n_anda_marketed": 5,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1995-07-17",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: etoposide 5 ANDAs marketed, no current shortage.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22etoposide%22+AND+status:%22Current%22&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1995-07-17",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22etoposide%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -215,12 +233,21 @@
           "n_anda_marketed": 8,
           "biosimilars_marketed": null,
           "in_shortage": true,
+          "first_generic_date": "2004-10-14",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: carboplatin 8 ANDAs, 29 current shortage records. generic_available true, in_shortage true.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22carboplatin%22+AND+status:%22Current%22&limit=3",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-10-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -252,12 +279,21 @@
           "n_anda_marketed": 5,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1995-07-17",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: etoposide 5 ANDAs, no current shortage.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22etoposide%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1995-07-17",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22etoposide%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

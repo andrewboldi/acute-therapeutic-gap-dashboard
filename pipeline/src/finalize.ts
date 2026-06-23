@@ -20,6 +20,8 @@ import {
 } from "@acute/shared";
 import { coverage } from "./aggregate";
 import { auditDoD } from "./audit";
+import { type Unverifiable, cached, isUnverifiable } from "./connectors/cache";
+import { type FirstGenericDate, firstAndaApprovalDate } from "./connectors/openFda";
 import { cConfidence, decayFor } from "./engines/confidence";
 import { bestTier } from "./engines/socState";
 import { EvidenceLog } from "./evidenceLog";
@@ -174,6 +176,76 @@ function enrichShortage(tcr: TCR, map: Map<string, { since?: string; note?: stri
   }
 }
 
+/** A drug eligible for a first-generic date: a marketed-generic small molecule. */
+function isMarketedGenericSmallMolecule(d: TCR["frontier_soc"]["drugs"][number]): boolean {
+  return d.modality === "small_molecule" && d.generic_status?.generic_available === true;
+}
+
+/** All distinct INNs (lowercased) across every regimen that qualify for a date. */
+function genericInns(tcrs: TCR[]): string[] {
+  const seen = new Set<string>();
+  for (const tcr of tcrs) {
+    const regimens = [tcr.frontier_soc, tcr.generic_best, ...tcr.emerging].filter(Boolean) as TCR["frontier_soc"][];
+    for (const reg of regimens) {
+      for (const d of reg.drugs) {
+        if (isMarketedGenericSmallMolecule(d)) seen.add(normInn(d.inn));
+      }
+    }
+  }
+  return [...seen];
+}
+
+const cacheKey = (inn: string) => `first-anda_${inn.replace(/[^a-z0-9]+/gi, "_")}`;
+
+/**
+ * Resolve the earliest-ANDA approval date for each distinct generic INN, once,
+ * from openFDA — cached on disk (gitignored) so re-runs stay polite/idempotent.
+ * Returns inn → ISO date for INNs where openFDA carries an approved ANDA.
+ * Anti-hallucination: a `null`/UNVERIFIABLE result contributes no entry, so the
+ * drug's first_generic_date is simply left unset (never invented).
+ */
+async function firstGenericDateMap(
+  inns: string[],
+  fetchImpl: typeof fetch = fetch,
+): Promise<Map<string, string>> {
+  const m = new Map<string, string>();
+  for (const inn of inns) {
+    const r = await cached<FirstGenericDate | Unverifiable>(cacheKey(inn), 30, () =>
+      firstAndaApprovalDate(inn, fetchImpl),
+    );
+    if (!isUnverifiable(r) && r.date) m.set(inn, r.date);
+  }
+  return m;
+}
+
+/**
+ * Set generic_status.first_generic_date (so the UI can show "generic since YYYY")
+ * for every marketed-generic small molecule whose earliest ANDA date openFDA
+ * carries, with Drugs@FDA provenance appended.
+ */
+function enrichFirstGenericDate(tcr: TCR, map: Map<string, string>, retrieved: string): void {
+  const regimens = [tcr.frontier_soc, tcr.generic_best, ...tcr.emerging].filter(Boolean) as TCR["frontier_soc"][];
+  for (const reg of regimens) {
+    for (const d of reg.drugs) {
+      if (!isMarketedGenericSmallMolecule(d)) continue;
+      const date = map.get(normInn(d.inn)) ?? map.get(firstWord(d.inn));
+      if (!date || d.generic_status.first_generic_date) continue; // never overwrite an agent-set date
+      d.generic_status.first_generic_date = date;
+      d.generic_status.sources = [
+        ...(d.generic_status.sources ?? []),
+        {
+          source_type: "fda_label",
+          authority_tier: 2,
+          citation: `Drugs@FDA: first generic (earliest approved ANDA) on ${date}`,
+          url: `https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22${encodeURIComponent(d.inn)}%22+AND+application_number:ANDA*`,
+          retrieved,
+          corpus_tag: "openfda",
+        },
+      ];
+    }
+  }
+}
+
 /** C_cell = T · A · R_ec from a record's own evidence + verification + age. */
 function computeConfidence(tcr: TCR, system: string): number {
   const bt = bestTier(tcr.frontier_soc.evidence);
@@ -212,7 +284,7 @@ function computeConfidence(tcr: TCR, system: string): number {
   return Number(c.toFixed(3));
 }
 
-function main(): void {
+async function main(): Promise<void> {
   const files = existsSync(RAW_DIR)
     ? readdirSync(RAW_DIR).filter((f) => f.endsWith(".json"))
     : [];
@@ -263,12 +335,21 @@ function main(): void {
   const factsRetrieved = existsSync(join(DATA_DIR, "drug-facts.json"))
     ? JSON.parse(readFileSync(join(DATA_DIR, "drug-facts.json"), "utf8")).retrieved
     : "2026-06-22";
+  // First-generic dates (earliest ANDA approval) for every distinct marketed-
+  // generic small molecule in the corpus, fetched once from openFDA and cached.
+  const allRawTcrs = raws.flatMap((r) => r.tcrs);
+  const inns = genericInns(allRawTcrs);
+  console.log(`Resolving first-generic dates for ${inns.length} distinct generic INNs (openFDA, cached)…`);
+  const firstGenDates = await firstGenericDateMap(inns);
+  console.log(`  openFDA carried a first-ANDA date for ${firstGenDates.size}/${inns.length} INNs.`);
+
   const tcrs: TCR[] = [];
   for (const r of raws) {
     const system = nodesById.get(r.disease_id)?.system ?? "Unknown";
     for (const raw of r.tcrs) {
       enrichShortage(raw, shortages);
       enrichMultiSource(raw, multiSources, factsRetrieved);
+      enrichFirstGenericDate(raw, firstGenDates, factsRetrieved);
       const withConfidence = { ...raw, confidence: computeConfidence(raw, system) };
       try {
         tcrs.push(writeTCR(withConfidence, { tcrDir: join(DATA_DIR, "tcrs"), log }));
@@ -321,4 +402,9 @@ function main(): void {
   if (cov.unbuilt.length) console.log(`  unbuilt (flagged): ${cov.unbuilt.map((u) => u.id).join(", ")}`);
 }
 
-if (process.argv[1]?.endsWith("finalize.ts")) main();
+if (process.argv[1]?.endsWith("finalize.ts")) {
+  main().catch((e) => {
+    console.error(e);
+    process.exit(1);
+  });
+}

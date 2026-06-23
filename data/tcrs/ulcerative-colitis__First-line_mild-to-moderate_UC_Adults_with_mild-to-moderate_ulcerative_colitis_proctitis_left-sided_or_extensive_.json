@@ -30,12 +30,21 @@
           "n_anda_marketed": 28,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2004-09-17",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA drugsfda: mesalamine 28 ANDA generics; openFDA shortages: no active mesalamine shortage. Sulfasalazine (5 ANDA) and balsalazide (4 ANDA) also generic.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22mesalamine%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-09-17",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mesalamine%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -112,12 +121,21 @@
           "n_anda_marketed": 28,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2004-09-17",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA drugsfda: mesalamine 28 ANDA generics; no active shortage.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mesalamine%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-09-17",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mesalamine%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

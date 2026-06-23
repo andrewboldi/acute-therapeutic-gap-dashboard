@@ -1,6 +1,6 @@
 import { expect, test, vi } from "vitest";
 import { isUnverifiable } from "./cache";
-import { countMarketedGenerics, inShortage } from "./openFda";
+import { countMarketedGenerics, firstAndaApprovalDate, inShortage } from "./openFda";
 
 const ok = (results: unknown[]) =>
   new Response(JSON.stringify({ results }), { status: 200 });
@@ -54,6 +54,50 @@ test("inShortage extracts earliest start date + FDA note", async () => {
   expect(r.shortage).toBe(true);
   expect(r.since).toBe("2016-10-14"); // earliest CURRENT, not the resolved 2010
   expect(r.note).toMatch(/Available/);
+});
+
+test("firstAndaApprovalDate: earliest ORIG/AP ANDA date across applications (YYYYMMDD → ISO)", async () => {
+  const results = [
+    {
+      application_number: "ANDA075972",
+      submissions: [
+        { submission_type: "ORIG", submission_status: "AP", submission_status_date: "20020124" },
+        { submission_type: "SUPPL", submission_status: "AP", submission_status_date: "19990101" }, // ignored: not ORIG
+      ],
+    },
+    {
+      application_number: "ANDA076164",
+      submissions: [
+        { submission_type: "ORIG", submission_status: "TA", submission_status_date: "20010101" }, // ignored: tentative
+        { submission_type: "ORIG", submission_status: "AP", submission_status_date: "20030701" },
+      ],
+    },
+    {
+      // brand NDA must be ignored even if it sneaks into results
+      application_number: "NDA020357",
+      submissions: [{ submission_type: "ORIG", submission_status: "AP", submission_status_date: "19950101" }],
+    },
+  ];
+  const r = await firstAndaApprovalDate("metformin hydrochloride", asFetch(async () => ok(results)));
+  if (isUnverifiable(r)) throw new Error("should be verifiable");
+  expect(r.date).toBe("2002-01-24"); // earliest ORIG/AP ANDA, not the SUPPL/TA/NDA dates
+  expect(r.application).toBe("ANDA075972");
+});
+
+test("firstAndaApprovalDate: no approved ANDA on record → date:null (leave unset, never invent)", async () => {
+  const r = await firstAndaApprovalDate("madeupdrug", asFetch(async () => notFound()));
+  if (isUnverifiable(r)) throw new Error("should be verifiable (empty is a valid answer)");
+  expect(r.date).toBeNull();
+});
+
+test("firstAndaApprovalDate: network failure → UNVERIFIABLE (flag, not guess)", async () => {
+  const r = await firstAndaApprovalDate(
+    "x",
+    asFetch(async () => {
+      throw new Error("down");
+    }),
+  );
+  expect(isUnverifiable(r)).toBe(true);
 });
 
 test("inShortage: Current → true, Resolved → false", async () => {

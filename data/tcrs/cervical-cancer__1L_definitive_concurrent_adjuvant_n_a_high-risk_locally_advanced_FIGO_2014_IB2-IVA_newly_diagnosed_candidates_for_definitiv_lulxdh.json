@@ -79,12 +79,21 @@
           "n_anda_marketed": 6,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1999-07-16",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: cisplatin 6 ANDAs marketed (generic). Radiotherapy/brachytherapy are procedures, not drugs.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1999-07-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -166,12 +175,21 @@
           "n_anda_marketed": 6,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1999-07-16",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: cisplatin 6 ANDAs marketed (generic).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1999-07-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

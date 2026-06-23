@@ -32,7 +32,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2012-01-01",
-          "shortage_note": "Unavailable — Discontinuation of the manufacture of the drug",
+          "shortage_note": "Unavailable — Estimated recovery: TBD",
+          "first_generic_date": "1979-10-29",
           "sources": [
             {
               "source_type": "fda_label",
@@ -47,6 +48,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1979-10-29",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atropine%20sulfate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -77,6 +86,7 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_note": "openFDA shortages.json (live query, generic_name 'dopamine') returned multiple Current Dopamine Hydrochloride Injection records plus one To-Be-Discontinued; single-agent generic dopamine remains available but supply is partially constrained.",
+          "first_generic_date": "2018-04-11",
           "sources": [
             {
               "source_type": "fda_label",
@@ -91,6 +101,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2018-04-11",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dopamine%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -134,7 +152,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2012-02-22",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Available — Check wholesaler for inventory",
+          "first_generic_date": "1985-01-22",
           "sources": [
             {
               "source_type": "fda_label",
@@ -149,6 +168,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-22",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -243,7 +270,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2012-01-01",
-          "shortage_note": "Unavailable — Discontinuation of the manufacture of the drug",
+          "shortage_note": "Unavailable — Estimated recovery: TBD",
+          "first_generic_date": "1979-10-29",
           "sources": [
             {
               "source_type": "fda_label",
@@ -251,6 +279,14 @@
               "citation": "data/drug-facts.json (atropine sulfate: nGen=23, shortage=true). The first-line drug is itself generic-available, so generic_best == frontier_soc (same molecules). Atropine's active FDA shortage is surfaced separately and handled by the exclude-shortaged toggle, NOT by erasing the generic.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22atropine%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1979-10-29",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atropine%20sulfate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -282,6 +318,7 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_note": "openFDA shortages.json (live) shows Current Dopamine Hydrochloride Injection records; generic available but partially supply-constrained.",
+          "first_generic_date": "2018-04-11",
           "sources": [
             {
               "source_type": "fda_label",
@@ -289,6 +326,14 @@
               "citation": "Direct openFDA (dopamine absent from drug-facts.json): 1 marketed ANDA + 3 NDA multisource generics -> generic_available true. Same molecule as frontier. Current shortage records present; in_shortage=true, kept separate from availability.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dopamine%22&limit=10",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2018-04-11",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dopamine%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -333,7 +378,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2012-02-22",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Available — Check wholesaler for inventory",
+          "first_generic_date": "1985-01-22",
           "sources": [
             {
               "source_type": "fda_label",
@@ -341,6 +387,14 @@
               "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). Same molecule as frontier. Generic-available and the ACLS alternative chronotropic infusion; shortage handled separately by the exclude-shortaged toggle.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-22",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

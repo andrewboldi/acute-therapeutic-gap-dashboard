@@ -45,7 +45,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2012-02-22",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Available — Check wholesaler for inventory",
+          "first_generic_date": "1985-01-22",
           "sources": [
             {
               "source_type": "fda_label",
@@ -60,6 +61,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-22",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -89,6 +98,7 @@
           "n_anda_marketed": 8,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1972-11-27",
           "sources": [
             {
               "source_type": "fda_label",
@@ -96,6 +106,14 @@
               "citation": "openFDA drugsfda: 8 marketed prescription injectable ANDAs under generic_name 'diphenhydramine hydrochloride'; the openFDA shortages endpoint returns no active diphenhydramine shortage. Unambiguous multi-source generic H1 antihistamine.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22diphenhydramine%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-11-27",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diphenhydramine%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -126,6 +144,7 @@
           "n_anda_marketed": 5,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2004-07-30",
           "sources": [
             {
               "source_type": "fda_label",
@@ -133,6 +152,14 @@
               "citation": "data/drug-facts.json (methylprednisolone sodium succinate: nGen=5, shortage=false, generic_available_strict=true). Multi-source generic corticosteroid for the histaminergic-angioedema steroid component.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone+sodium+succinate%22&limit=50",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-07-30",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone%20sodium%20succinate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -217,7 +244,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2012-02-22",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Available — Check wholesaler for inventory",
+          "first_generic_date": "1985-01-22",
           "sources": [
             {
               "source_type": "fda_label",
@@ -225,6 +253,14 @@
               "citation": "data/drug-facts.json (nGen=27, shortage=true) confirmed by openFDA (19 marketed prescription injectable ANDAs). The frontier histaminergic regimen is itself entirely generic, so generic_best == frontier_soc for this component; shortage is a separate supply field.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-22",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -255,6 +291,7 @@
           "n_anda_marketed": 8,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1972-11-27",
           "sources": [
             {
               "source_type": "fda_label",
@@ -262,6 +299,14 @@
               "citation": "openFDA: 8 marketed prescription injectable diphenhydramine ANDAs; no active shortage. Identical to frontier; generic_best == frontier_soc for this component.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diphenhydramine+hydrochloride%22+AND+products.dosage_form:%22INJECTABLE%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-11-27",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diphenhydramine%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -292,6 +337,7 @@
           "n_anda_marketed": 5,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2004-07-30",
           "sources": [
             {
               "source_type": "fda_label",
@@ -299,6 +345,14 @@
               "citation": "data/drug-facts.json (nGen=5, shortage=false). Identical to frontier; generic_best == frontier_soc for this component.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone+sodium+succinate%22&limit=50",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-07-30",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone%20sodium%20succinate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -381,6 +435,7 @@
             "n_anda_marketed": 6,
             "biosimilars_marketed": null,
             "in_shortage": false,
+            "first_generic_date": "2019-07-15",
             "sources": [
               {
                 "source_type": "fda_label",
@@ -388,6 +443,14 @@
                 "citation": "openFDA drugsfda: icatibant has 6 marketed prescription ANDAs plus originator NDA022150 (Firazyr). Ironically generic for HAE, but for ACE-I angioedema it has no proven acute benefit, so it is emerging/unproven for THIS stratum rather than a frontier agent.",
                 "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22icatibant%22&limit=100",
                 "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              },
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2019-07-15",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22icatibant%22+AND+application_number:ANDA*",
+                "retrieved": "2026-06-23",
                 "corpus_tag": "openfda"
               }
             ],

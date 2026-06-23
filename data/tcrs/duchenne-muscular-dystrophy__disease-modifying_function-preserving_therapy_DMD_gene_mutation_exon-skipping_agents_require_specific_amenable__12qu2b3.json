@@ -31,6 +31,7 @@
           "n_anda_marketed": 10,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2024-02-09",
           "sources": [
             {
               "source_type": "fda_label",
@@ -45,6 +46,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2024-02-09",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-23"
@@ -192,12 +201,21 @@
           "n_anda_marketed": 10,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2024-02-09",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: deflazacort = 10 ANDA => generic_available true. Not in shortage.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2024-02-09",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -234,12 +252,21 @@
           "n_anda_marketed": 22,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1972-01-17",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "drug-facts.json: prednisone nGen=22, shortage=false, generic_available_strict=true. Copied verbatim per brief.",
               "url": "https://api.fda.gov/drug/drugsfda.json",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-01-17",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

@@ -153,6 +153,7 @@
           "n_anda_marketed": 20,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2011-05-31",
           "sources": [
             {
               "source_type": "fda_label",
@@ -167,6 +168,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2011-05-31",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22donepezil%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-23"
@@ -196,12 +205,21 @@
           "n_anda_marketed": 25,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2010-04-14",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA drugsfda: memantine 25 marketed ANDAs; generic_available true. NMDA receptor antagonist for moderate-to-severe AD, symptomatic.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22memantine+hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2010-04-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22memantine%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

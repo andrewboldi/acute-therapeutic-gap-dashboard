@@ -47,6 +47,7 @@
           "n_anda_marketed": 15,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1994-08-30",
           "sources": [
             {
               "source_type": "fda_label",
@@ -61,6 +62,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1994-08-30",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetylcysteine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -177,6 +186,7 @@
           "n_anda_marketed": 15,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1994-08-30",
           "sources": [
             {
               "source_type": "fda_label",
@@ -184,6 +194,14 @@
               "citation": "data/drug-facts.json (acetylcysteine: nGen=15, shortage=false). The first-line frontier regimen is itself entirely generic-available, so generic_best == frontier_soc (same molecule, N-acetylcysteine). NAC IS the antidote and IS generic - there is no superior on-patent frontier to retain efficacy against.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22acetylcysteine%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1994-08-30",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetylcysteine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -266,6 +284,7 @@
             "n_anda_marketed": null,
             "biosimilars_marketed": null,
             "in_shortage": null,
+            "first_generic_date": "2007-12-14",
             "sources": [
               {
                 "source_type": "observational",
@@ -273,6 +292,14 @@
                 "citation": "Fomepizole is a generic small molecule (approved as ANTIZOL for toxic alcohols). Used adjunctively/off-label with NAC in massive APAP overdose. Surfaced as emerging adjunct, not a frontier replacement for NAC. n_anda_marketed not separately resolved (not in drug-facts.json).",
                 "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12511483/",
                 "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              },
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2007-12-14",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fomepizole%22+AND+application_number:ANDA*",
+                "retrieved": "2026-06-23",
                 "corpus_tag": "openfda"
               }
             ],

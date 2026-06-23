@@ -30,6 +30,7 @@
           "n_anda_marketed": 1,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2017-11-27",
           "sources": [
             {
               "source_type": "observational",
@@ -37,6 +38,14 @@
               "citation": "openFDA drugsfda returns 2 applications for praziquantel: NDA018714 (Biltricide, Bayer) + ANDA208820 (PH Health) = 1 marketed ANDA generic -> generic_available=true. openFDA shortages.json returns no records for praziquantel -> in_shortage=false. Globally praziquantel is massively generic (manufactured by many WHO-prequalified suppliers) and is donated at scale: the WHO schistosomiasis fact sheet states a 'significant amount of praziquantel - enough to treat more than 100 million school-aged children per year - has been pledged by the private sector and development partners' (Merck KGaA's praziquantel donation programme). The barrier worldwide is delivery/coverage of preventive chemotherapy (mass drug administration), NOT patents or cost.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22praziquantel%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2017-11-27",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22praziquantel%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -133,6 +142,7 @@
           "n_anda_marketed": 1,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2017-11-27",
           "sources": [
             {
               "source_type": "observational",
@@ -140,6 +150,14 @@
               "citation": "openFDA: 1 marketed ANDA generic of praziquantel (ANDA208820, PH Health) plus Biltricide NDA -> generic_available=true; no shortage records -> in_shortage=false. Globally massively generic and donated (Merck KGaA praziquantel donation; >100 million doses pledged annually).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22praziquantel%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2017-11-27",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22praziquantel%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

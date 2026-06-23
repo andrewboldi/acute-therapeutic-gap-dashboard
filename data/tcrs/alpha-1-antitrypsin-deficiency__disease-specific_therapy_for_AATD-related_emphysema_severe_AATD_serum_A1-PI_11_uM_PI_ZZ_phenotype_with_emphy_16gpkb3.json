@@ -130,6 +130,7 @@
           "n_anda_marketed": null,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2023-06-20",
           "sources": [
             {
               "source_type": "observational",
@@ -138,6 +139,14 @@
               "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
               "retrieved": "2026-06-23",
               "corpus_tag": "pmc"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2023-06-20",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tiotropium%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-23"

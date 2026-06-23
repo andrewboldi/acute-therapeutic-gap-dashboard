@@ -125,12 +125,21 @@
           "n_anda_marketed": 8,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2015-08-28",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: erlotinib 8 ANDAs, gefitinib 3 ANDAs marketed. Both generic.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gefitinib%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2015-08-28",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22erlotinib%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

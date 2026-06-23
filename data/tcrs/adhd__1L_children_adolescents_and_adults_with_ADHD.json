@@ -30,12 +30,21 @@
           "n_anda_marketed": 41,
           "biosimilars_marketed": null,
           "in_shortage": true,
+          "first_generic_date": "1998-11-27",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "openFDA drugsfda: 41 ANDA applications for methylphenidate hydrochloride (generic widely available). openFDA shortages: Methylphenidate Hydrochloride Tablet, Extended Release listed with status 'Current' (last updated 06/16/2026) - the long-running US stimulant shortage. in_shortage=true; generic availability is unaffected (handled by the dashboard 'exclude shortaged' toggle). Queried 2026-06-23.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22methylphenidate%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1998-11-27",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylphenidate%20hydrochloride%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -150,12 +159,21 @@
           "n_anda_marketed": 41,
           "biosimilars_marketed": null,
           "in_shortage": true,
+          "first_generic_date": "1998-11-27",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "openFDA drugsfda: 41 ANDA for methylphenidate hydrochloride; ER tablet in 'Current' shortage per openFDA shortages (06/16/2026). Generic availability unaffected. Queried 2026-06-23.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22methylphenidate%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1998-11-27",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylphenidate%20hydrochloride%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -187,11 +205,20 @@
           "n_anda_marketed": 1,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2017-05-30",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "openFDA drugsfda: atomoxetine hydrochloride generic (Strattera went generic in 2017); not in openFDA shortage list. Provides a non-stimulant, non-controlled generic option unaffected by the stimulant shortage. Queried 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atomoxetine%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2017-05-30",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atomoxetine%20hydrochloride%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"

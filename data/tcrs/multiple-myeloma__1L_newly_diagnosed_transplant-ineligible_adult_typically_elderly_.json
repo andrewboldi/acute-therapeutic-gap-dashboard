@@ -78,6 +78,7 @@
           "n_anda_marketed": 17,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2021-05-21",
           "sources": [
             {
               "source_type": "fda_label",
@@ -92,6 +93,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2021-05-21",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lenalidomide%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -122,7 +131,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2019-02-08",
-          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "shortage_note": "Available",
+          "first_generic_date": "1971-10-20",
           "sources": [
             {
               "source_type": "fda_label",
@@ -130,6 +140,14 @@
               "citation": "data/drug-facts.json (dexamethasone: nGen=49, generic_available_strict reflects a single novel-formulation patent thicket but 49 ANDAs are marketed; shortage=true is an intermittent injectable supply issue, not loss of generic status).",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1971-10-20",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -219,6 +237,7 @@
           "n_anda_marketed": 15,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2022-05-02",
           "sources": [
             {
               "source_type": "fda_label",
@@ -233,6 +252,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2022-05-02",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bortezomib%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -262,6 +289,7 @@
           "n_anda_marketed": 17,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2021-05-21",
           "sources": [
             {
               "source_type": "fda_label",
@@ -269,6 +297,14 @@
               "citation": "openFDA: lenalidomide 17 marketed ANDAs; generic-available, off-patent.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lenalidomide%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2021-05-21",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lenalidomide%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -300,7 +336,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2019-02-08",
-          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "shortage_note": "Available",
+          "first_generic_date": "1971-10-20",
           "sources": [
             {
               "source_type": "fda_label",
@@ -308,6 +345,14 @@
               "citation": "data/drug-facts.json (dexamethasone: nGen=49, shortage=true). Generic-available regardless of intermittent injectable shortage (dashboard exclude-shortaged toggle handles supply).",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1971-10-20",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

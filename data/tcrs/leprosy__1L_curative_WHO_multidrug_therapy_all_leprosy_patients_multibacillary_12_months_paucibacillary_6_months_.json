@@ -67,6 +67,7 @@
           "n_anda_marketed": 20,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1979-07-03",
           "sources": [
             {
               "source_type": "observational",
@@ -74,6 +75,14 @@
               "citation": "openFDA drugsfda: 20 marketed ANDA generics of dapsone -> generic_available=true. Oral dapsone is not in shortage (only the branded 7.5% topical gel has a 'To Be Discontinued' presentation, which is irrelevant to oral leprosy therapy), so in_shortage=false.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapsone%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1979-07-03",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapsone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -246,6 +255,7 @@
           "n_anda_marketed": 20,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1979-07-03",
           "sources": [
             {
               "source_type": "observational",
@@ -253,6 +263,14 @@
               "citation": "openFDA: 20 marketed ANDA generics of dapsone; oral dapsone not in shortage.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapsone%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1979-07-03",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapsone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -365,6 +383,7 @@
             "n_anda_marketed": null,
             "biosimilars_marketed": null,
             "in_shortage": null,
+            "first_generic_date": "2014-03-04",
             "sources": [
               {
                 "source_type": "preprint",
@@ -373,6 +392,14 @@
                 "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12578349/",
                 "retrieved": "2026-06-22",
                 "corpus_tag": "pmc"
+              },
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2014-03-04",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22moxifloxacin%20%2F%20minocycline%20%2F%20clarithromycin%20(alternative%20second-line%20antimycobacterials%20for%20rifampicin-resistant%20or%20MDT-intolerant%20leprosy)%22+AND+application_number:ANDA*",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
               }
             ],
             "retrieved": "2026-06-22"

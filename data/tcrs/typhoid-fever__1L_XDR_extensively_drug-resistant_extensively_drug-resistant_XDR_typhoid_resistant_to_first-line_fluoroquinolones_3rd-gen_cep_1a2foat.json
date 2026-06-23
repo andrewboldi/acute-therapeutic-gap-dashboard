@@ -31,12 +31,21 @@
           "n_anda_marketed": 9,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2011-10-26",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "data/drug-facts.json (meropenem): nGen=9, shortage=false, generic_available_strict=true.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2011-10-26",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -68,12 +77,21 @@
           "n_anda_marketed": 34,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2005-11-14",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "data/drug-facts.json (azithromycin): nGen=34, generic_available_strict=true.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2005-11-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -157,12 +175,21 @@
           "n_anda_marketed": 9,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2011-10-26",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "data/drug-facts.json (meropenem): nGen=9, generic_available_strict=true.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2011-10-26",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -194,12 +221,21 @@
           "n_anda_marketed": 34,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2005-11-14",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "data/drug-facts.json (azithromycin): nGen=34, generic_available_strict=true.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2005-11-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

@@ -240,12 +240,21 @@
           "n_anda_marketed": 175,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1992-02-28",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA drugsfda: ethinyl estradiol ANDA = 175 marketed generics.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethinyl%20estradiol%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1992-02-28",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethinyl%20estradiol%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

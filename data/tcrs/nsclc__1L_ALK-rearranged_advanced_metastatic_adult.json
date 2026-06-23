@@ -125,12 +125,21 @@
           "n_anda_marketed": 14,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2022-05-25",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: pemetrexed 14 ANDAs, carboplatin 8 ANDAs, cisplatin 6 ANDAs marketed. Generic platinum-pemetrexed doublet.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2022-05-25",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pemetrexed%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

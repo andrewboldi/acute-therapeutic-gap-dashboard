@@ -30,6 +30,7 @@
           "n_anda_marketed": 24,
           "biosimilars_marketed": null,
           "in_shortage": true,
+          "first_generic_date": "1992-09-30",
           "sources": [
             {
               "source_type": "observational",
@@ -37,6 +38,14 @@
               "citation": "openFDA Drugs@FDA: 24 distinct ANDAs for morphine sulfate. openFDA Drug Shortages: morphine sulfate Injection currently in shortage (24 presentation records, status Current). Shortage is tracked separately from availability; generic remains marketed.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22morphine+sulfate%22+AND+status:%22Current%22&limit=30",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1992-09-30",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine%20sulfate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -67,6 +76,7 @@
           "n_anda_marketed": 11,
           "biosimilars_marketed": null,
           "in_shortage": true,
+          "first_generic_date": "1998-07-29",
           "sources": [
             {
               "source_type": "observational",
@@ -74,6 +84,14 @@
               "citation": "openFDA Drugs@FDA: 11 distinct ANDAs for hydromorphone HCl. openFDA Drug Shortages: hydromorphone HCl Injection currently in shortage (26 presentation records, status Current). Shortage tracked separately from availability; generic remains marketed.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydromorphone+hydrochloride%22+AND+status:%22Current%22&limit=30",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1998-07-29",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydromorphone%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -168,6 +186,7 @@
           "n_anda_marketed": 24,
           "biosimilars_marketed": null,
           "in_shortage": true,
+          "first_generic_date": "1992-09-30",
           "sources": [
             {
               "source_type": "observational",
@@ -175,6 +194,14 @@
               "citation": "openFDA Drugs@FDA (24 ANDAs) + openFDA Shortages (morphine Injection Current). Generic marketed; shortage tracked separately.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22morphine+sulfate%22+AND+status:%22Current%22&limit=30",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1992-09-30",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine%20sulfate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -205,6 +232,7 @@
           "n_anda_marketed": 11,
           "biosimilars_marketed": null,
           "in_shortage": true,
+          "first_generic_date": "1998-07-29",
           "sources": [
             {
               "source_type": "observational",
@@ -212,6 +240,14 @@
               "citation": "openFDA Drugs@FDA (11 ANDAs) + openFDA Shortages (hydromorphone Injection Current). Generic marketed; shortage tracked separately.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydromorphone+hydrochloride%22+AND+status:%22Current%22&limit=30",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1998-07-29",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydromorphone%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

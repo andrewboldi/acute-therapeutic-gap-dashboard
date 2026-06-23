@@ -69,6 +69,7 @@
           "n_anda_marketed": 5,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2004-07-30",
           "sources": [
             {
               "source_type": "fda_label",
@@ -76,6 +77,14 @@
               "citation": "data/drug-facts.json (openFDA drugsfda + shortages, resolved): methylprednisolone sodium succinate nGen=5, generic_available_strict=true, shortage=false.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone%20sodium%20succinate%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-07-30",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone%20sodium%20succinate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -320,6 +329,7 @@
           "n_anda_marketed": 5,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2004-07-30",
           "sources": [
             {
               "source_type": "fda_label",
@@ -327,6 +337,14 @@
               "citation": "data/drug-facts.json (openFDA drugsfda + shortages): methylprednisolone sodium succinate nGen=5, generic_available_strict=true, shortage=false.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone%20sodium%20succinate%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2004-07-30",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone%20sodium%20succinate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

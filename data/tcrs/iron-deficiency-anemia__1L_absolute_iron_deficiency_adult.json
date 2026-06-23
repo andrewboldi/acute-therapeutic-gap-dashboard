@@ -186,12 +186,21 @@
           "n_anda_marketed": 3,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2025-08-08",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "openFDA Drugs@FDA: iron sucrose 3 ANDAs (generic available); openFDA Drug Shortages: no current shortage. Generic IV iron substitute for branded ferric carboxymaltose/derisomaltose when parenteral iron is required.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22iron+sucrose%22+AND+status:%22Current%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2025-08-08",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22iron%20sucrose%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

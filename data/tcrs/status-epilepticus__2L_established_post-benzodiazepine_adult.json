@@ -43,6 +43,7 @@
           "n_anda_marketed": 53,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2008-11-04",
           "sources": [
             {
               "source_type": "observational",
@@ -50,6 +51,14 @@
               "citation": "openFDA drugsfda/shortages marketed-generic count for levetiracetam (nGen=53, not in shortage), resolved in data/drug-facts.json.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levetiracetam%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2008-11-04",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levetiracetam%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -93,6 +102,7 @@
           "n_anda_marketed": 4,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2007-08-06",
           "sources": [
             {
               "source_type": "observational",
@@ -100,6 +110,14 @@
               "citation": "openFDA drugsfda/shortages marketed-generic count for fosphenytoin sodium (nGen=4, not in shortage), resolved in data/drug-facts.json.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fosphenytoin%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2007-08-06",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fosphenytoin%20sodium%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -132,6 +150,7 @@
           "in_shortage": true,
           "shortage_since": "2020-12-30",
           "shortage_note": "Available — Checkwholesalers for inventory",
+          "first_generic_date": "2002-11-14",
           "sources": [
             {
               "source_type": "observational",
@@ -139,6 +158,14 @@
               "citation": "openFDA drugsfda/shortages for valproate sodium (nGen=3 marketed generics; currently in shortage), resolved in data/drug-facts.json. Shortage is independent of marketed-generic existence.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22valproate%20sodium%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2002-11-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22valproate%20sodium%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -251,6 +278,7 @@
           "n_anda_marketed": 53,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2008-11-04",
           "sources": [
             {
               "source_type": "observational",
@@ -258,6 +286,14 @@
               "citation": "openFDA drugsfda/shortages: levetiracetam has 53 marketed generics and is not in shortage (data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levetiracetam%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2008-11-04",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levetiracetam%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -297,6 +333,7 @@
           "n_anda_marketed": 4,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2007-08-06",
           "sources": [
             {
               "source_type": "observational",
@@ -304,6 +341,14 @@
               "citation": "openFDA drugsfda/shortages: fosphenytoin sodium has 4 marketed generics and is not in shortage (data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fosphenytoin%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2007-08-06",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fosphenytoin%20sodium%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -336,6 +381,7 @@
           "in_shortage": true,
           "shortage_since": "2020-12-30",
           "shortage_note": "Available — Checkwholesalers for inventory",
+          "first_generic_date": "2002-11-14",
           "sources": [
             {
               "source_type": "observational",
@@ -343,6 +389,14 @@
               "citation": "openFDA drugsfda/shortages: valproate sodium has 3 marketed generics (generic exists) but is currently in shortage (data/drug-facts.json). Shortage is handled by the dashboard's exclude-shortaged toggle, not by erasing the generic.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22valproate%20sodium%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2002-11-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22valproate%20sodium%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -499,6 +553,7 @@
             "n_anda_marketed": null,
             "biosimilars_marketed": null,
             "in_shortage": null,
+            "first_generic_date": "1996-03-22",
             "sources": [
               {
                 "source_type": "preprint",
@@ -507,6 +562,14 @@
                 "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11840345/",
                 "retrieved": "2026-06-22",
                 "corpus_tag": "pmc"
+              },
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1996-03-22",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ketamine%22+AND+application_number:ANDA*",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
               }
             ],
             "retrieved": "2026-06-22"

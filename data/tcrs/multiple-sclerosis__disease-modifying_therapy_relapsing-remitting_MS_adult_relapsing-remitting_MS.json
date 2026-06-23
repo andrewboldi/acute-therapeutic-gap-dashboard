@@ -155,6 +155,7 @@
           "n_anda_marketed": 14,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2019-12-04",
           "sources": [
             {
               "source_type": "fda_label",
@@ -169,6 +170,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2019-12-04",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fingolimod%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-23"
@@ -198,12 +207,21 @@
           "n_anda_marketed": 12,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2020-09-24",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA drugsfda: dimethyl fumarate 12 marketed ANDAs; generic_available true. ARR RR vs placebo 0.50 (Samjoo NMA); MAIC shows the related fumarate diroximel is statistically comparable to ocrelizumab on ARR.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dimethyl+fumarate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2020-09-24",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dimethyl%20fumarate%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

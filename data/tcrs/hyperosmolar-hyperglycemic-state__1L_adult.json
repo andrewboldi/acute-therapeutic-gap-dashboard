@@ -30,6 +30,7 @@
           "n_anda_marketed": 72,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1985-01-10",
           "sources": [
             {
               "source_type": "observational",
@@ -37,6 +38,14 @@
               "citation": "openFDA: 0.9% sodium chloride injection has 72 marketed injectable products (generic widely available, multi-source). openFDA shortages lists only specific flexible-container presentations marked 'To Be Discontinued' (presentation-level supply change), not loss of the generic molecule; the bulk IV crystalloid is available, so in_shortage set false. Queried 2026-06-22. Per ADA 2024 consensus, isotonic 0.9% saline is the recommended initial HHS resuscitation fluid; 0.45% saline is indicated only if osmolality is not declining despite adequate positive fluid balance and insulin.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+chloride%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-10",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -121,6 +130,7 @@
           "n_anda_marketed": 58,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1972-03-16",
           "sources": [
             {
               "source_type": "observational",
@@ -128,6 +138,14 @@
               "citation": "openFDA drugsfda/shortages: potassium chloride has 58 marketed generics (generic widely available) and the IV form is not in shortage (data/drug-facts.json; openFDA shortage records are only for extended-release oral tablet presentations 'To Be Discontinued', not the IV electrolyte). Per ADA 2024 consensus, potassium replacement starts once serum K <5.0 mmol/L (20-30 mmol per litre of IV fluid), target 4-5 mmol/L, and insulin is delayed until K >3.5 mmol/L.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium+chloride%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-03-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -224,6 +242,7 @@
           "n_anda_marketed": 72,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1985-01-10",
           "sources": [
             {
               "source_type": "observational",
@@ -231,6 +250,14 @@
               "citation": "openFDA: 72 marketed injectable sodium chloride products; only specific flexible-container presentations are 'To Be Discontinued' (presentation-level), not the molecule. Not in active bulk shortage. Identical to the frontier fluid.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+chloride%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-10",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -315,6 +342,7 @@
           "n_anda_marketed": 58,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1972-03-16",
           "sources": [
             {
               "source_type": "observational",
@@ -322,6 +350,14 @@
               "citation": "openFDA: potassium chloride has 58 marketed generics and the IV form is not in shortage (data/drug-facts.json). Identical to the frontier component.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium+chloride%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1972-03-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium%20chloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

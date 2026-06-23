@@ -31,12 +31,21 @@
           "n_anda_marketed": 4,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1998-10-16",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "data/drug-facts.json: hydroxyurea nGen 4, shortage false, generic_available_strict true. openFDA Drug Shortages: no current shortage. The generic disease-modifying anchor of chronic SCD care.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydroxyurea%22+AND+status:%22Current%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1998-10-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxyurea%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -127,12 +136,21 @@
           "n_anda_marketed": 4,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1998-10-16",
           "sources": [
             {
               "source_type": "observational",
               "authority_tier": 5,
               "citation": "data/drug-facts.json: hydroxyurea nGen 4, shortage false, generic_available_strict true. Generic disease-modifying anchor.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydroxyurea%22+AND+status:%22Current%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1998-10-16",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxyurea%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

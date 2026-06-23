@@ -145,7 +145,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2012-02-22",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Available — Check wholesaler for inventory",
+          "first_generic_date": "1985-01-22",
           "sources": [
             {
               "source_type": "fda_label",
@@ -160,6 +161,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-22",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -255,7 +264,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2012-02-22",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Available — Check wholesaler for inventory",
+          "first_generic_date": "1985-01-22",
           "sources": [
             {
               "source_type": "fda_label",
@@ -263,6 +273,14 @@
               "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). The sole first-line drug is itself generic-available, so generic_best == frontier_soc (same molecule). Shortage surfaced separately and handled by exclude-shortaged toggle.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-01-22",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

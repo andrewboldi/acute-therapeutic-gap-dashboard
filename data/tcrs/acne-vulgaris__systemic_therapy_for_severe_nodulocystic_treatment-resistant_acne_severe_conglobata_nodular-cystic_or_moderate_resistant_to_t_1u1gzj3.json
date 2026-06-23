@@ -161,6 +161,7 @@
           "n_anda_marketed": 18,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2010-06-02",
           "sources": [
             {
               "source_type": "observational",
@@ -168,6 +169,14 @@
               "citation": "openFDA: adapalene 18 ANDAs; benzoyl peroxide 25 ANDAs; tretinoin 26 ANDAs; clindamycin 62 ANDAs; doxycycline 65 ANDAs - all generic topical/oral acne agents. Retrieved 2026-06-23.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22benzoyl%20peroxide%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2010-06-02",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adapalene%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

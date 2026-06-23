@@ -125,12 +125,21 @@
           "n_anda_marketed": 14,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2014-11-05",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: docetaxel 14 ANDAs marketed.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2014-11-05",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

@@ -30,6 +30,7 @@
           "n_anda_marketed": 5,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2019-05-14",
           "sources": [
             {
               "source_type": "observational",
@@ -37,6 +38,14 @@
               "citation": "openFDA drugsfda: 5 marketed ANDA generics of albendazole -> generic_available=true. openFDA shortages.json returns no records for albendazole -> in_shortage=false. Albendazole is the preferred WHO deworming drug WITH US generics, and is also donated free at scale (GlaxoSmithKline donation programme, distributed through WHO to endemic countries).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2019-05-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -174,6 +183,7 @@
           "n_anda_marketed": 5,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2019-05-14",
           "sources": [
             {
               "source_type": "observational",
@@ -181,6 +191,14 @@
               "citation": "openFDA: 5 marketed ANDA generics of albendazole; not in shortage. Donated free for deworming (GSK via WHO). Albendazole is the fully-generic, US-available WHO deworming drug of choice.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2019-05-14",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -296,6 +314,7 @@
             "n_anda_marketed": null,
             "biosimilars_marketed": null,
             "in_shortage": null,
+            "first_generic_date": "2019-05-14",
             "sources": [
               {
                 "source_type": "preprint",
@@ -304,6 +323,14 @@
                 "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4191962/",
                 "retrieved": "2026-06-22",
                 "corpus_tag": "pmc"
+              },
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2019-05-14",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%20%2B%20ivermectin%20(or%20albendazole%20%2B%20oxantel%20pamoate)%20combination%20for%20Trichuris%20trichiura%22+AND+application_number:ANDA*",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
               }
             ],
             "retrieved": "2026-06-22"

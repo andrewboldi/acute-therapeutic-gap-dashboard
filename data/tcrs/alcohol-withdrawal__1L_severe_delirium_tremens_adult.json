@@ -37,7 +37,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2018-05-03",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Unavailable — Estimated recovery: TBD",
+          "first_generic_date": "1987-10-13",
           "sources": [
             {
               "source_type": "observational",
@@ -45,6 +46,14 @@
               "citation": "openFDA drugsfda/shortages: lorazepam has 14 marketed generics (generic available) but is CURRENTLY IN FDA SHORTAGE (listed since 2018-05-03; 'Available - check wholesalers for inventory'), per data/drug-facts.json. The shortage is handled by the dashboard's exclude-shortaged toggle and does not erase generic availability.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1987-10-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lorazepam%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -75,6 +84,7 @@
           "n_anda_marketed": 24,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1985-09-04",
           "sources": [
             {
               "source_type": "observational",
@@ -82,6 +92,14 @@
               "citation": "openFDA drugsfda query (diazepam): 24 ANDA (generic) applications marketed (e.g. Dr Reddys, Nuvo Pharm, Novel Labs) plus 4 NDAs; no current shortage record. Resolved by direct openFDA query (drug absent from data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-09-04",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -112,6 +130,7 @@
           "n_anda_marketed": 20,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1976-06-10",
           "sources": [
             {
               "source_type": "observational",
@@ -119,6 +138,14 @@
               "citation": "openFDA drugsfda query (chlordiazepoxide): 20 ANDA (generic) applications marketed plus 1 NDA; no current shortage record. Resolved by direct openFDA query (drug absent from data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22chlordiazepoxide%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1976-06-10",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22chlordiazepoxide%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -258,7 +285,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2018-05-03",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Unavailable — Estimated recovery: TBD",
+          "first_generic_date": "1987-10-13",
           "sources": [
             {
               "source_type": "observational",
@@ -266,6 +294,14 @@
               "citation": "openFDA: lorazepam has 14 marketed generics (generic available) but is currently in FDA shortage (since 2018-05-03), per data/drug-facts.json. Shortage handled by the dashboard's exclude-shortaged toggle; diazepam and chlordiazepoxide are non-shortaged generic benzodiazepine substitutes.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1987-10-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lorazepam%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -296,6 +332,7 @@
           "n_anda_marketed": 24,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1985-09-04",
           "sources": [
             {
               "source_type": "observational",
@@ -303,6 +340,14 @@
               "citation": "openFDA drugsfda (diazepam): 24 marketed ANDA generics, no current shortage. Direct openFDA query (drug absent from data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1985-09-04",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -333,6 +378,7 @@
           "n_anda_marketed": 20,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1976-06-10",
           "sources": [
             {
               "source_type": "observational",
@@ -340,6 +386,14 @@
               "citation": "openFDA drugsfda (chlordiazepoxide): 20 marketed ANDA generics, no current shortage. Direct openFDA query (drug absent from data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22chlordiazepoxide%22&limit=100",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1976-06-10",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22chlordiazepoxide%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -451,6 +505,7 @@
             "n_anda_marketed": 23,
             "biosimilars_marketed": null,
             "in_shortage": true,
+            "first_generic_date": "2014-08-18",
             "sources": [
               {
                 "source_type": "observational",
@@ -458,6 +513,14 @@
                 "citation": "openFDA drugsfda (dexmedetomidine): 23 marketed ANDA generics (e.g. Fresenius Kabi, Amneal, Mylan); openFDA shortages shows the injection currently in shortage (27 'Current' shortage records). Direct openFDA query (drug absent from data/drug-facts.json). Listed in emerging because it is adjunct-only, not first-line.",
                 "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22Dexmedetomidine%20Hydrochloride%22",
                 "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              },
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2014-08-18",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexmedetomidine%22+AND+application_number:ANDA*",
+                "retrieved": "2026-06-23",
                 "corpus_tag": "openfda"
               }
             ],
@@ -523,6 +586,7 @@
             "n_anda_marketed": 8,
             "biosimilars_marketed": null,
             "in_shortage": false,
+            "first_generic_date": "1999-01-04",
             "sources": [
               {
                 "source_type": "observational",
@@ -530,6 +594,14 @@
                 "citation": "openFDA drugsfda (propofol): 8 marketed ANDA generics (e.g. Amneal, Hospira), no current shortage. Direct openFDA query (drug absent from data/drug-facts.json). Listed in emerging because it is a refractory-DT rescue sedative, not first-line therapy.",
                 "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propofol%22&limit=100",
                 "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              },
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1999-01-04",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propofol%22+AND+application_number:ANDA*",
+                "retrieved": "2026-06-23",
                 "corpus_tag": "openfda"
               }
             ],

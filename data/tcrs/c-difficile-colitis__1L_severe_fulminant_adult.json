@@ -165,6 +165,7 @@
           "n_anda_marketed": 33,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1983-07-13",
           "sources": [
             {
               "source_type": "observational",
@@ -172,6 +173,14 @@
               "citation": "openFDA drugsfda/shortages marketed-generic count for vancomycin hydrochloride (nGen=33, not in shortage), resolved in data/drug-facts.json. Oral vancomycin is the generic backbone for severe CDI and high-dose oral vancomycin for fulminant CDI.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1983-07-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -202,6 +211,7 @@
           "n_anda_marketed": 38,
           "biosimilars_marketed": null,
           "in_shortage": true,
+          "first_generic_date": "1984-12-06",
           "sources": [
             {
               "source_type": "observational",
@@ -209,6 +219,14 @@
               "citation": "openFDA drugsfda (resolved directly): 38 marketed ANDA generics of metronidazole injection -> generic_available=true. shortages.json returns 4 'Current' shortage records for metronidazole injection 500 mg/100 mL (multiple NDCs). Per the brief, shortage is kept SEPARATE from availability: the generic exists (in_shortage=true is handled by the dashboard exclude-shortaged toggle, not by erasing the generic). Oral metronidazole is not in shortage.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22metronidazole%22&limit=10",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1984-12-06",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metronidazole%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

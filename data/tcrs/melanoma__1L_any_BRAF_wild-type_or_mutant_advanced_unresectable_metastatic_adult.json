@@ -174,12 +174,21 @@
           "n_anda_marketed": 3,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1998-08-27",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: dacarbazine 3 ANDAs; temozolomide 7 ANDAs. Both generic.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22temozolomide%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1998-08-27",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dacarbazine%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

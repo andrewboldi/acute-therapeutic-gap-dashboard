@@ -89,6 +89,65 @@ export async function marketedSponsors(
   return { count: sponsors.size, sponsors: [...sponsors], source: url };
 }
 
+export interface FirstGenericDate {
+  /** ISO yyyy-mm-dd of the earliest ANDA ORIG approval, or null if none recorded. */
+  date: string | null;
+  application?: string; // the ANDA that carried the earliest approval
+  source: string;
+}
+
+interface DrugsFdaSubmission {
+  submission_type?: string;
+  submission_status?: string;
+  submission_status_date?: string; // YYYYMMDD (Drugs@FDA convention)
+}
+interface DrugsFdaAndaRow {
+  application_number?: string;
+  submissions?: DrugsFdaSubmission[];
+}
+
+/** YYYYMMDD → YYYY-MM-DD (Drugs@FDA submission_status_date). */
+function fdaCompactDate(s: unknown): string | null {
+  if (typeof s !== "string") return null;
+  const m = s.trim().match(/^(\d{4})(\d{2})(\d{2})$/);
+  return m ? `${m[1]}-${m[2]}-${m[3]}` : null;
+}
+
+/**
+ * First-generic date for a small-molecule ingredient = the EARLIEST original
+ * (submission_type=ORIG, submission_status=AP) approval across all ANDA
+ * applications whose openfda.generic_name matches the INN. Sorting ascending by
+ * submission date guarantees the earliest record is on the first page even when
+ * an ingredient has >limit ANDAs. Returns date:null when openFDA records no
+ * approved ANDA (anti-hallucination: caller leaves first_generic_date unset),
+ * and UNVERIFIABLE only on a genuine fetch error.
+ */
+export async function firstAndaApprovalDate(
+  ingredient: string,
+  fetchImpl: FetchImpl = fetch,
+): Promise<FirstGenericDate | Unverifiable> {
+  const q = encodeURIComponent(`openfda.generic_name:"${ingredient}" AND application_number:ANDA*`);
+  const url = `${BASE}/drug/drugsfda.json?search=${q}&sort=submissions.submission_status_date:asc&limit=100`;
+  const results = await ofdaResults(url, fetchImpl);
+  if (results === UNVERIFIABLE) return UNVERIFIABLE;
+
+  let earliest: string | null = null;
+  let earliestApp: string | undefined;
+  for (const r of results as DrugsFdaAndaRow[]) {
+    const appNo = r.application_number ?? "";
+    if (!appNo.startsWith("ANDA")) continue; // generics only (not brand NDAs)
+    for (const s of r.submissions ?? []) {
+      if (s.submission_type !== "ORIG" || s.submission_status !== "AP") continue;
+      const d = fdaCompactDate(s.submission_status_date);
+      if (d && (earliest === null || d < earliest)) {
+        earliest = d;
+        earliestApp = appNo;
+      }
+    }
+  }
+  return { date: earliest, application: earliestApp, source: url };
+}
+
 export interface ShortageStatus {
   shortage: boolean;
   since?: string; // ISO — earliest initial_posting_date among CURRENT records

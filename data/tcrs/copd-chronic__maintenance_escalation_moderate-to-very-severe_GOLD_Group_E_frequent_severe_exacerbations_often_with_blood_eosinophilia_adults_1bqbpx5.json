@@ -141,6 +141,7 @@
           "n_anda_marketed": 1,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2023-06-20",
           "sources": [
             {
               "source_type": "fda_label",
@@ -155,6 +156,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2023-06-20",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tiotropium%20bromide%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -184,6 +193,7 @@
           "n_anda_marketed": 16,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2008-11-18",
           "sources": [
             {
               "source_type": "fda_label",
@@ -198,6 +208,14 @@
                 "conflicting_sources": 0,
                 "status": "concur"
               }
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2008-11-18",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22budesonide%20%2F%20formoterol%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
             }
           ],
           "retrieved": "2026-06-22"
@@ -229,6 +247,7 @@
           "in_shortage": true,
           "shortage_since": "2022-10-25",
           "shortage_note": "Available",
+          "first_generic_date": "1989-02-01",
           "sources": [
             {
               "source_type": "fda_label",
@@ -236,6 +255,14 @@
               "citation": "openFDA/drug-facts.json: albuterol sulfate = 25 marketed ANDA => generic_available true; in active FDA shortage (since 2022-10-25, surfaced separately for the exclude-shortaged toggle, not an efficacy gap). SABA reliever component.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22albuterol%22&limit=5",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1989-02-01",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albuterol%20sulfate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

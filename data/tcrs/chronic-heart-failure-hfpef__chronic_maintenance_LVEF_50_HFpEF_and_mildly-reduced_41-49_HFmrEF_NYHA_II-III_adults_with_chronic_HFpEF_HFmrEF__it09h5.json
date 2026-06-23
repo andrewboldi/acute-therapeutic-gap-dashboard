@@ -75,12 +75,21 @@
           "n_anda_marketed": 14,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1979-08-03",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: spironolactone = 14 marketed ANDA => generic_available true. Generic MRA component (TOPCAT).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1979-08-03",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -119,13 +128,22 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2020-04-07",
-          "shortage_note": "Limited Availability — Available on allocation",
+          "shortage_note": "Unavailable — Distributed by Sagent Pharmaceuticals: 1-866-625-1618, Discontinued product",
+          "first_generic_date": "1986-01-24",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "drug-facts.json: furosemide nGen=20 => generic_available true; flagged in 'Limited Availability' shortage since 2020-04-07 (surfaced for the exclude-shortaged toggle, NOT an efficacy gap). Symptomatic loop diuretic; generic torsemide/bumetanide substitute if needed.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22furosemide%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1986-01-24",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22furosemide%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -262,12 +280,21 @@
           "n_anda_marketed": 14,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1979-08-03",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "openFDA: spironolactone = 14 marketed ANDA => generic_available true. Same molecule as frontier MRA.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1979-08-03",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
@@ -300,13 +327,22 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2020-04-07",
-          "shortage_note": "Limited Availability — Available on allocation",
+          "shortage_note": "Unavailable — Distributed by Sagent Pharmaceuticals: 1-866-625-1618, Discontinued product",
+          "first_generic_date": "1986-01-24",
           "sources": [
             {
               "source_type": "fda_label",
               "authority_tier": 2,
               "citation": "drug-facts.json: furosemide nGen=20 => generic_available true; in 'Limited Availability' shortage (exclude-shortaged toggle, not an efficacy gap); generic torsemide/bumetanide substitute.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22furosemide%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1986-01-24",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22furosemide%22+AND+application_number:ANDA*",
               "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }

@@ -30,6 +30,7 @@
           "n_anda_marketed": 42,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1993-12-21",
           "sources": [
             {
               "source_type": "fda_label",
@@ -37,6 +38,14 @@
               "citation": "openFDA drugsfda: naproxen, 42 ANDA generics (50 total records).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1993-12-21",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -112,6 +121,7 @@
           "n_anda_marketed": 42,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1993-12-21",
           "sources": [
             {
               "source_type": "fda_label",
@@ -119,6 +129,14 @@
               "citation": "openFDA drugsfda: naproxen, 42 ANDA generics.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1993-12-21",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

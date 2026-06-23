@@ -67,6 +67,7 @@
           "n_anda_marketed": 14,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2010-10-21",
           "sources": [
             {
               "source_type": "observational",
@@ -74,6 +75,14 @@
               "citation": "openFDA drugsfda/shortages marketed-generic count for piperacillin (nGen=14 ANDAs, not in shortage), resolved in data/drug-facts.json.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2010-10-21",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -113,6 +122,7 @@
           "n_anda_marketed": 33,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1983-07-13",
           "sources": [
             {
               "source_type": "observational",
@@ -120,6 +130,14 @@
               "citation": "openFDA drugsfda/shortages marketed-generic count for vancomycin hydrochloride (nGen=33 ANDAs, not in shortage), resolved in data/drug-facts.json.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1983-07-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -151,7 +169,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2023-03-21",
-          "shortage_note": "Available — Civica Label",
+          "shortage_note": "Available",
+          "first_generic_date": "1986-04-07",
           "sources": [
             {
               "source_type": "observational",
@@ -159,6 +178,14 @@
               "citation": "openFDA: clindamycin has 61 marketed ANDAs (generic available) AND is currently on the FDA drug-shortage list (since 2023-03-21, 'Available - Civica label'), resolved in data/drug-facts.json. Generic availability and shortage are tracked separately: a marketed generic exists, but supply is constrained, so the dashboard 'exclude shortaged' toggle applies. Injectable clindamycin shortage is a real operational risk for the antitoxin component of empiric NSTI therapy; linezolid (also generic, 16 ANDAs, not in shortage) is an alternative protein-synthesis-inhibitor antitoxin.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22clindamycin%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1986-04-07",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clindamycin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -286,6 +313,7 @@
           "n_anda_marketed": 14,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2010-10-21",
           "sources": [
             {
               "source_type": "observational",
@@ -293,6 +321,14 @@
               "citation": "openFDA marketed-generic count for piperacillin (nGen=14, not in shortage), data/drug-facts.json. Carbapenem (meropenem, nGen=9, generic, not in shortage) is an equally-generic alternative.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2010-10-21",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -332,6 +368,7 @@
           "n_anda_marketed": 33,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1983-07-13",
           "sources": [
             {
               "source_type": "observational",
@@ -339,6 +376,14 @@
               "citation": "openFDA marketed-generic count for vancomycin hydrochloride (nGen=33, not in shortage), data/drug-facts.json. Linezolid (16 generic ANDAs per openFDA, not in shortage) is an equally-generic MRSA/antitoxin alternative.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1983-07-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -370,7 +415,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2023-03-21",
-          "shortage_note": "Available — Civica Label",
+          "shortage_note": "Available",
+          "first_generic_date": "1986-04-07",
           "sources": [
             {
               "source_type": "observational",
@@ -378,6 +424,14 @@
               "citation": "openFDA: clindamycin 61 marketed ANDAs (generic available) but currently on FDA shortage list (since 2023-03-21). Availability and shortage tracked separately; 'exclude shortaged' toggle applies. Linezolid (generic, 16 ANDAs per openFDA, not in shortage) is an alternative protein-synthesis-inhibitor antitoxin if clindamycin supply is constrained.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22clindamycin%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1986-04-07",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clindamycin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

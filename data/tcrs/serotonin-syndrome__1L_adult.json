@@ -36,7 +36,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2018-05-03",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Unavailable — Estimated recovery: TBD",
+          "first_generic_date": "1987-10-13",
           "sources": [
             {
               "source_type": "observational",
@@ -44,6 +45,14 @@
               "citation": "openFDA drugsfda/shortages for lorazepam: 14 marketed generics (generic exists) and currently in shortage (status Current as of 2026-06), resolved in data/drug-facts.json. Shortage is independent of marketed-generic existence.",
               "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1987-10-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lorazepam%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -75,6 +84,7 @@
           "n_anda_marketed": 14,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1983-05-26",
           "sources": [
             {
               "source_type": "observational",
@@ -82,6 +92,14 @@
               "citation": "openFDA drugsfda: cyproheptadine hydrochloride has 14 marketed ANDA generics (13 with an active prescription product) and openFDA shortages returns NOT_FOUND (not in shortage). Queried directly (drug absent from data/drug-facts.json).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyproheptadine+hydrochloride%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1983-05-26",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyproheptadine%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -184,7 +202,8 @@
           "biosimilars_marketed": null,
           "in_shortage": true,
           "shortage_since": "2018-05-03",
-          "shortage_note": "Available — Check wholesalers for inventory",
+          "shortage_note": "Unavailable — Estimated recovery: TBD",
+          "first_generic_date": "1987-10-13",
           "sources": [
             {
               "source_type": "observational",
@@ -192,6 +211,14 @@
               "citation": "openFDA drugsfda/shortages: lorazepam has 14 marketed generics (generic exists) but is currently in shortage; diazepam confirmed as a non-shortaged generic benzodiazepine alternative with 24 ANDA generics (openFDA drugsfda). Resolved in data/drug-facts.json + direct openFDA query.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1987-10-13",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lorazepam%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -223,6 +250,7 @@
           "n_anda_marketed": 14,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "1983-05-26",
           "sources": [
             {
               "source_type": "observational",
@@ -230,6 +258,14 @@
               "citation": "openFDA drugsfda: cyproheptadine hydrochloride has 14 marketed ANDA generics; openFDA shortages returns NOT_FOUND (not in shortage). The antidote of serotonin syndrome is itself fully generic.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyproheptadine+hydrochloride%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 1983-05-26",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyproheptadine%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],

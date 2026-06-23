@@ -30,6 +30,7 @@
           "n_anda_marketed": 3,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2008-03-20",
           "sources": [
             {
               "source_type": "fda_label",
@@ -37,6 +38,14 @@
               "citation": "drug-facts.json (openFDA drugsfda): cefepime hydrochloride, nGen=3 marketed generics, not in shortage; independent openFDA query returned 4 marketed ANDA products (generic available).",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefepime%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2008-03-20",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefepime%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
@@ -188,6 +197,7 @@
           "n_anda_marketed": 3,
           "biosimilars_marketed": null,
           "in_shortage": false,
+          "first_generic_date": "2008-03-20",
           "sources": [
             {
               "source_type": "fda_label",
@@ -195,6 +205,14 @@
               "citation": "drug-facts.json (openFDA): cefepime hydrochloride, nGen=3, not in shortage. Interchangeable backbone options meropenem (nGen=9) and piperacillin-tazobactam (multiple ANDAs) are equally fully generic per IDSA monotherapy choices.",
               "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefepime%22",
               "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Drugs@FDA: first generic (earliest approved ANDA) on 2008-03-20",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefepime%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
               "corpus_tag": "openfda"
             }
           ],
