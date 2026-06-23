@@ -93,3 +93,33 @@ test("rejects malformed enum values via zod", () => {
   bad.state = "bogus";
   expect(() => validateTCR(bad)).toThrow();
 });
+
+test("accepts and round-trips a valid absolute_efficacy tier", () => {
+  const fixture = tcrFixture({ frontierEvidence: [guidelineRef] });
+  (fixture.frontier_soc as Record<string, unknown>).absolute_efficacy = {
+    tier: "disease_modifying",
+    note: "halts progression in pivotal RCTs",
+    evidence: guidelineRef,
+  };
+  const tcr = validateTCR(fixture);
+  expect(tcr.frontier_soc.absolute_efficacy?.tier).toBe("disease_modifying");
+  expect(tcr.frontier_soc.absolute_efficacy?.note).toMatch(/progression/);
+});
+
+test("rejects an invalid absolute_efficacy tier", () => {
+  const fixture = tcrFixture({ frontierEvidence: [guidelineRef] });
+  (fixture.frontier_soc as Record<string, unknown>).absolute_efficacy = { tier: "miraculous" };
+  expect(() => validateTCR(fixture)).toThrow();
+});
+
+test("absolute_efficacy is optional — absent and null both pass (fail-closed)", () => {
+  // absent → undefined
+  const noField = validateTCR(tcrFixture({ frontierEvidence: [guidelineRef] }));
+  expect(noField.frontier_soc.absolute_efficacy).toBeUndefined();
+
+  // explicit null is preserved (unclassified, not a guess)
+  const withNull = tcrFixture({ frontierEvidence: [guidelineRef] });
+  (withNull.frontier_soc as Record<string, unknown>).absolute_efficacy = null;
+  const parsed = validateTCR(withNull);
+  expect(parsed.frontier_soc.absolute_efficacy).toBeNull();
+});

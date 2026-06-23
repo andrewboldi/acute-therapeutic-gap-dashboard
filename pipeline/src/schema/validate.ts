@@ -133,6 +133,29 @@ const CostEstimateZ = nn(
   }),
 );
 
+const ABSOLUTE_EFFICACY_TIERS = [
+  "curative",
+  "disease_modifying",
+  "symptomatic",
+  "marginal",
+  "supportive_only",
+] as const;
+
+// Optional, fail-closed: absent → undefined, explicit null is preserved (the
+// shared type allows `| null`), and a present object must carry a valid tier
+// (invalid tier throws, matching the strict-enum style used for status/state).
+const AbsoluteEfficacyZ = z.preprocess(
+  (v) => (v === undefined ? undefined : v),
+  z
+    .object({
+      tier: z.enum(ABSOLUTE_EFFICACY_TIERS),
+      note: nn(z.string()),
+      evidence: nn(EvidenceRefZ),
+    })
+    .nullable()
+    .optional(),
+);
+
 const RegimenZ = z.object({
   drugs: z.array(DrugComponentZ),
   mechanism_class: z.string(),
@@ -141,6 +164,7 @@ const RegimenZ = z.object({
   cost: CostEstimateZ,
   status: z.enum(["approved", "guideline_preferred", "investigational"]),
   evidence: z.array(EvidenceRefZ),
+  absolute_efficacy: AbsoluteEfficacyZ,
 });
 
 const StratumZ = z.object({

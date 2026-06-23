@@ -102,6 +102,14 @@ export interface CostEstimate {
 
 export type RegimenStatus = "approved" | "guideline_preferred" | "investigational";
 
+/** Absolute efficacy tiers — "how good is this arm at all", independent of the relative gap metric R. */
+export type AbsoluteEfficacyTier =
+  | "curative"
+  | "disease_modifying"
+  | "symptomatic"
+  | "marginal"
+  | "supportive_only";
+
 export interface Regimen {
   drugs: DrugComponent[];
   mechanism_class: string;
@@ -110,6 +118,8 @@ export interface Regimen {
   cost?: CostEstimate;
   status: RegimenStatus;
   evidence: EvidenceRef[]; // ≥1 required (enforced by validateTCR)
+  /** Absolute quality of this arm's best achievable outcome (sourced; null when unclassified). Distinct from the relative gap metric R. */
+  absolute_efficacy?: { tier: AbsoluteEfficacyTier; note?: string; evidence?: EvidenceRef } | null;
 }
 
 export type GapClass = "NEGLIGIBLE" | "MODERATE" | "SUBSTANTIAL" | "TRANSFORMATIVE";
