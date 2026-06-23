@@ -89,7 +89,7 @@ export function App() {
 
       <main className="flex-1">
         {view === "drugs" ? (
-          <DrugEncyclopedia onOpen={setDrugInn} />
+          <DrugEncyclopedia />
         ) : empty ? (
           <EmptyState />
         ) : view === "grid" ? (

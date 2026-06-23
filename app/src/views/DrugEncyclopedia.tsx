@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { DrugDetailContent } from "../components/DrugDetailContent";
 import { Gloss } from "../components/Gloss";
 import { ViewIntro } from "../components/ViewIntro";
 import {
@@ -48,10 +49,12 @@ function value(d: DrugIndexEntry, key: SortKey): string | number {
   }
 }
 
-export function DrugEncyclopedia({ onOpen }: { onOpen: (inn: string) => void }) {
+export function DrugEncyclopedia() {
   const [q, setQ] = useState("");
   const [sortKey, setSortKey] = useState<SortKey>("refs");
   const [sortDir, setSortDir] = useState<1 | -1>(-1); // most-referenced first by default
+  // Local selection drives the persistent right pane (default: most-referenced drug).
+  const [selectedInn, setSelectedInn] = useState<string | null>(allDrugs[0]?.inn ?? null);
 
   const filtered = useMemo(() => {
     if (!q.trim()) return allDrugs;
@@ -87,7 +90,8 @@ export function DrugEncyclopedia({ onOpen }: { onOpen: (inn: string) => void }) 
   };
 
   return (
-    <div className="px-4 py-3">
+    <div className="flex flex-col md:flex-row md:h-[calc(100vh-150px)] gap-0 px-4 py-3">
+      <div className="w-full md:w-2/3 md:overflow-y-auto md:pr-3">
       <ViewIntro
         title="Drug Encyclopedia — every referenced molecule, sourced"
         lead={
@@ -151,7 +155,12 @@ export function DrugEncyclopedia({ onOpen }: { onOpen: (inn: string) => void }) 
           </thead>
           <tbody>
             {sorted.map((d) => (
-              <DrugRow key={d.inn} d={d} onOpen={onOpen} />
+              <DrugRow
+                key={d.inn}
+                d={d}
+                onSelect={setSelectedInn}
+                selected={d.inn === selectedInn}
+              />
             ))}
             {sorted.length === 0 && (
               <tr>
@@ -163,21 +172,37 @@ export function DrugEncyclopedia({ onOpen }: { onOpen: (inn: string) => void }) 
           </tbody>
         </table>
       </div>
+      </div>
+
+      <div className="w-full md:w-1/3 mt-4 md:mt-0 md:overflow-y-auto border-t md:border-t-0 md:border-l border-line pt-4 md:pt-0 md:pl-4">
+        <DrugDetailContent inn={selectedInn} />
+      </div>
     </div>
   );
 }
 
-function DrugRow({ d, onOpen }: { d: DrugIndexEntry; onOpen: (inn: string) => void }) {
+function DrugRow({
+  d,
+  onSelect,
+  selected,
+}: {
+  d: DrugIndexEntry;
+  onSelect: (inn: string) => void;
+  selected: boolean;
+}) {
   const smallMol = hasStructure(d);
   const exc = hasExcipients(d);
   return (
     <tr
       tabIndex={0}
-      onClick={() => onOpen(d.inn)}
+      aria-selected={selected}
+      onClick={() => onSelect(d.inn)}
       onKeyDown={(e) =>
-        (e.key === "Enter" || e.key === " ") && (e.preventDefault(), onOpen(d.inn))
+        (e.key === "Enter" || e.key === " ") && (e.preventDefault(), onSelect(d.inn))
       }
-      className="border-b border-line/60 hover:bg-panel cursor-pointer focus:bg-panel"
+      className={`border-b border-line/60 cursor-pointer ${
+        selected ? "bg-panel2" : "hover:bg-panel focus:bg-panel"
+      }`}
     >
       <td className="px-3 py-2">
         <span className="text-text capitalize">{d.inn}</span>
