@@ -1,4 +1,5 @@
 import type { CellState } from "@acute/shared";
+import { lookup } from "../lib/glossary";
 
 const MAP: Record<CellState, { glyph: string; label: string; color: string }> = {
   verified: { glyph: "✓", label: "Verified", color: "var(--gap-low)" },
@@ -11,9 +12,9 @@ export function StateBadge({ state, withLabel = false }: { state: CellState; wit
   const m = MAP[state];
   return (
     <span
-      title={m.label}
+      title={lookup(m.label) ?? m.label}
       aria-label={m.label}
-      className="inline-flex items-center gap-1 text-xs font-medium whitespace-nowrap"
+      className="inline-flex items-center gap-1 text-xs font-medium whitespace-nowrap cursor-help"
       style={{ color: m.color }}
     >
       <span aria-hidden>{m.glyph}</span>

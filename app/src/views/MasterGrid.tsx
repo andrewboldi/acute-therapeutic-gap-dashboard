@@ -2,8 +2,10 @@ import { useMemo, useState } from "react";
 import type { Dashboard, GapClass, TCR } from "@acute/shared";
 import { ConfidenceChip } from "../components/ConfidenceChip";
 import { GapSpectrumBar } from "../components/GapSpectrumBar";
+import { Gloss } from "../components/Gloss";
 import { StateBadge } from "../components/StateBadge";
-import { formatR } from "../lib/gapColor";
+import { effShort } from "../lib/effFormat";
+import { formatR, gapColor } from "../lib/gapColor";
 import {
   type GridRow,
   buildRows,
@@ -224,12 +226,28 @@ function SystemGroup({
               {r.stratumLabel}
             </div>
           </td>
-          <td className="px-3 py-2 text-muted">{leadDrugs(r.tcr, "frontier_soc")}</td>
-          <td className="px-3 py-2 text-muted">{leadDrugs(r.tcr, "generic_best")}</td>
+          <td className="px-3 py-2">
+            <div className="text-muted">{leadDrugs(r.tcr, "frontier_soc")}</div>
+            <div className="num text-text" style={{ fontSize: 11 }}>
+              {effShort(r.tcr.frontier_soc.efficacy)}
+            </div>
+          </td>
+          <td className="px-3 py-2">
+            <div className="text-muted">{leadDrugs(r.tcr, "generic_best")}</div>
+            <div className="num" style={{ fontSize: 11, color: gapColor(displayR(r.tcr)) }}>
+              {r.tcr.generic_best ? effShort(r.tcr.generic_best.efficacy) : "—"}
+            </div>
+          </td>
           <td className="px-3 py-2">
             <div className="flex items-center gap-2">
               <GapSpectrumBar R={displayR(r.tcr)} />
-              <span className="num text-xs text-muted">{displayGapClass(r.tcr)?.slice(0, 4) ?? "—"}</span>
+              {displayGapClass(r.tcr) ? (
+                <span className="num text-xs text-muted">
+                  <Gloss term={displayGapClass(r.tcr)!}>{displayGapClass(r.tcr)!.slice(0, 4)}</Gloss>
+                </span>
+              ) : (
+                <span className="num text-xs text-muted">—</span>
+              )}
             </div>
           </td>
           <td className="px-3 py-2 num">{formatR(displayR(r.tcr))}</td>

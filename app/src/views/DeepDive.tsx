@@ -1,11 +1,12 @@
 import { useEffect } from "react";
 import type { DiseaseNode, Regimen, TCR } from "@acute/shared";
-import { GapSpectrumBar } from "../components/GapSpectrumBar";
 import { ConfidenceChip } from "../components/ConfidenceChip";
-import { StateBadge } from "../components/StateBadge";
-import { RegimenCard } from "../components/RegimenCard";
+import { EffectivenessComparison } from "../components/EffectivenessComparison";
+import { Gloss, GlossText } from "../components/Gloss";
 import { ProvenancePopover } from "../components/ProvenancePopover";
-import { formatR, gapClassColor } from "../lib/gapColor";
+import { RegimenCard } from "../components/RegimenCard";
+import { StateBadge } from "../components/StateBadge";
+import { gapClassColor } from "../lib/gapColor";
 import { stratumLabel } from "../lib/selectors";
 
 function EmergingBand({ regimens }: { regimens: Regimen[] }) {
@@ -70,27 +71,10 @@ export function DeepDive({
           </button>
         </div>
 
-        {/* Gap summary */}
-        {gap && (
-          <div className="rounded-lg border border-line bg-panel p-3 mb-4">
-            <div className="flex items-center justify-between mb-2">
-              <span className="text-sm font-medium" style={{ color: gapClassColor(gap.gap_class) }}>
-                {gap.gap_class}
-              </span>
-              <span className="num text-xs text-muted">{gap.evidence_quality.replace(/_/g, " ")}</span>
-            </div>
-            <div className="flex items-center gap-3">
-              <GapSpectrumBar R={gap.efficacy_retention} width={260} height={20} />
-              <div className="num text-sm">
-                R = {formatR(gap.efficacy_retention)}
-                {gap.uncertainty && (
-                  <span className="text-muted text-xs"> CI {gap.uncertainty[0]}–{gap.uncertainty[1]}</span>
-                )}
-              </div>
-            </div>
-            <div className="text-xs text-muted mt-1">on {gap.endpoint_compared}</div>
-          </div>
-        )}
+        {/* Head-to-head effectiveness: frontier, generic, and the difference */}
+        <div className="mb-4">
+          <EffectivenessComparison tcr={tcr} />
+        </div>
 
         {/* Two columns */}
         <div className="flex flex-col md:flex-row gap-3">

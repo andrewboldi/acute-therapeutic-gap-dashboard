@@ -2,6 +2,7 @@ import type { DrugComponent, Regimen } from "@acute/shared";
 import { dashboard } from "../lib/data";
 import { durationFrom, monthYear } from "../lib/format";
 import { formatR } from "../lib/gapColor";
+import { Gloss, GlossText } from "./Gloss";
 import { ProvenancePopover } from "./ProvenancePopover";
 
 function genericLabel(d: DrugComponent): { text: string; color: string } {
@@ -27,12 +28,14 @@ function DrugRow({ d }: { d: DrugComponent }) {
         </span>
       </div>
       <div className="num text-muted flex flex-wrap gap-x-3" style={{ fontSize: 10 }}>
-        <span>{d.modality.replace(/_/g, " ")}</span>
-        {d.generic_status.n_anda_marketed != null && <span>{d.generic_status.n_anda_marketed} ANDAs</span>}
-        {d.generic_status.biosimilars_marketed != null && (
-          <span>{d.generic_status.biosimilars_marketed} biosimilars</span>
+        <span><Gloss term={d.modality}>{d.modality.replace(/_/g, " ")}</Gloss></span>
+        {d.generic_status.n_anda_marketed != null && (
+          <span>{d.generic_status.n_anda_marketed} <Gloss term="ANDA">ANDAs</Gloss></span>
         )}
-        {cliff && <span>cliff {cliff}</span>}
+        {d.generic_status.biosimilars_marketed != null && (
+          <span>{d.generic_status.biosimilars_marketed} <Gloss term="biosimilar">biosimilars</Gloss></span>
+        )}
+        {cliff && <span><Gloss term="patent cliff">cliff</Gloss> {cliff}</span>}
       </div>
       {d.generic_status.in_shortage && (
         <div className="text-xs mt-1" style={{ color: "var(--gap-mid)" }}>
@@ -91,11 +94,11 @@ export function RegimenCard({
       <dl className="text-xs space-y-1">
         <div className="flex justify-between gap-2">
           <dt className="text-muted">Mechanism</dt>
-          <dd className="text-right">{regimen.mechanism_class}</dd>
+          <dd className="text-right"><GlossText>{regimen.mechanism_class}</GlossText></dd>
         </div>
         <div className="flex justify-between gap-2">
-          <dt className="text-muted">Endpoint Y</dt>
-          <dd className="text-right">{e.endpoint}</dd>
+          <dt className="text-muted">Endpoint</dt>
+          <dd className="text-right"><GlossText>{e.endpoint}</GlossText></dd>
         </div>
         <div className="flex justify-between gap-2">
           <dt className="text-muted">Effect vs {e.comparator}</dt>

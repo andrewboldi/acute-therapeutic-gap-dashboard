@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { scaleLinear, scaleSqrt } from "d3-scale";
 import { type Dashboard, type TCR, strataRetention } from "@acute/shared";
+import { Gloss } from "../components/Gloss";
 import { gapColor } from "../lib/gapColor";
 import { nodesById, weightsMap } from "../lib/selectors";
 
@@ -70,10 +71,14 @@ export function GapLandscape({
     <div className="px-4 py-3">
       <div className="mb-2">
         <h2 className="text-sm font-semibold">Gap Landscape</h2>
-        <p className="text-xs text-muted">
-          Burden (w<sub>i</sub>) × gap (1 − R), point size = mortality. The{" "}
-          <span style={{ color: "var(--gap-high)" }}>upper-right</span> quadrant is where
-          generic-only practice falls furthest behind on the highest-burden conditions.
+        <p className="text-xs text-muted max-w-3xl">
+          X = burden (w<sub>i</sub>) · Y = <Gloss term="R">gap (1 − R)</Gloss> · point size = mortality.
+          The <span className="text-text">bottom</span> (gap ≈ 0) is where{" "}
+          <span style={{ color: "var(--gap-low)" }}>generics match the frontier</span> — i.e. the
+          best generic-only regimen <em>is</em> the standard of care. Higher up, generics fall
+          behind; the <span style={{ color: "var(--gap-high)" }}>upper-right</span> (high burden +
+          big gap) is where generic-only practice falls furthest behind on the conditions that
+          matter most. (Upper-<em>left</em> = a big gap but on a low-burden condition.)
         </p>
       </div>
       <div className="overflow-x-auto">
@@ -87,6 +92,21 @@ export function GapLandscape({
             fill="var(--gap-high)"
             opacity={0.06}
           />
+          <text x={W - pad.r - 6} y={y(0.93)} fontSize={9} fill="var(--gap-high)" textAnchor="end" opacity={0.85}>
+            generic-only falls furthest behind
+          </text>
+          {/* bottom band: generics match the frontier (gap ≈ 0) */}
+          <rect
+            x={pad.l}
+            y={y(0.1)}
+            width={W - pad.r - pad.l}
+            height={y(0) - y(0.1)}
+            fill="var(--gap-low)"
+            opacity={0.08}
+          />
+          <text x={pad.l + 6} y={(y(0) + y(0.1)) / 2 + 3} fontSize={9} fill="var(--gap-low)" opacity={0.9}>
+            generics ≈ standard of care
+          </text>
           {/* axes */}
           <line x1={pad.l} y1={pad.t} x2={pad.l} y2={H - pad.b} stroke="var(--line)" />
           <line x1={pad.l} y1={H - pad.b} x2={W - pad.r} y2={H - pad.b} stroke="var(--line)" />

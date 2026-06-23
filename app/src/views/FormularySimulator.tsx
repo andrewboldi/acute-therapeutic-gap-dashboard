@@ -1,5 +1,6 @@
-import { useMemo, useState } from "react";
+import { type ReactNode, useMemo, useState } from "react";
 import { type CSystemResult, type Dashboard, recomputeCSystem } from "@acute/shared";
+import { Gloss } from "../components/Gloss";
 import { nodesById, weightsMap } from "../lib/selectors";
 
 function Toggle({
@@ -10,8 +11,8 @@ function Toggle({
 }: {
   on: boolean;
   set: (v: boolean) => void;
-  label: string;
-  hint: string;
+  label: ReactNode;
+  hint: ReactNode;
 }) {
   return (
     <button
@@ -61,28 +62,45 @@ export function FormularySimulator({ dashboard }: { dashboard: Dashboard }) {
     <div className="px-4 py-3 max-w-3xl">
       <h2 className="text-sm font-semibold mb-1">Formulary Simulator</h2>
       <p className="text-xs text-muted mb-4">
-        C<sub>system</sub> = Σ w<sub>i</sub> · R<sub>i</sub>⋆ — the burden-weighted fraction of standard
-        of care that survives generic-only, across verified strata.
+        <Gloss term="C_system">
+          C<sub>system</sub> = Σ w<sub>i</sub> · R<sub>i</sub>⋆
+        </Gloss>{" "}
+        — the burden-weighted fraction of standard of care that survives generic-only, across
+        verified strata.
       </p>
 
       <div className="flex flex-col sm:flex-row gap-3 mb-5">
         <Toggle
           on={biosim}
           set={setBiosim}
-          label="Allow biosimilars"
-          hint="Treat 351(k) biosimilars as generic-equivalent"
+          label={
+            <>
+              Allow <Gloss term="biosimilar">biosimilars</Gloss>
+            </>
+          }
+          hint={
+            <>
+              Treat <Gloss term="351(k)">351(k)</Gloss> biosimilars as generic-equivalent
+            </>
+          }
         />
         <Toggle
           on={exclShort}
           set={setExclShort}
           label="Exclude shortaged"
-          hint="Drop generics currently in FDA shortage"
+          hint={
+            <>
+              Drop generics currently in FDA <Gloss term="shortage">shortage</Gloss>
+            </>
+          }
         />
       </div>
 
       <div className="rounded-lg border border-line bg-panel p-5 mb-5 flex items-end gap-6">
         <div>
-          <div className="text-xs text-muted uppercase tracking-wide">C_system</div>
+          <div className="text-xs text-muted uppercase tracking-wide">
+            <Gloss term="C_system">C_system</Gloss>
+          </div>
           <div className="num text-5xl font-semibold" style={{ color: "var(--gap-low)" }}>
             {(current.value * 100).toFixed(1)}
             <span className="text-2xl text-muted">%</span>
@@ -104,9 +122,11 @@ export function FormularySimulator({ dashboard }: { dashboard: Dashboard }) {
       <SystemBars current={current} baseMap={baseMap} max={maxContrib} />
 
       <p className="text-xs text-muted mt-5 leading-relaxed border-t border-line pt-3">
-        In acute care, <span className="text-text">drug shortages</span> dominate: excluding generics
-        in live FDA shortage (heparin, dexamethasone, epinephrine…) sharply lowers C<sub>system</sub>.
-        The <span className="text-text">biosimilar</span> toggle is near-flat here by design — the
+        In acute care, <Gloss term="shortage"><span className="text-text">drug shortages</span></Gloss>{" "}
+        dominate: excluding generics in live FDA shortage (heparin, dexamethasone, epinephrine…)
+        sharply lowers C<sub>system</sub>. The{" "}
+        <Gloss term="biosimilar"><span className="text-text">biosimilar</span></Gloss> toggle is
+        near-flat here by design — the
         frontier biologics in this seed (rasburicase, andexanet, tenecteplase) have no marketed
         biosimilar, so none is recoverable; biosimilars chiefly close <em>chronic</em> oncology /
         immunology gaps, which are out of scope.
