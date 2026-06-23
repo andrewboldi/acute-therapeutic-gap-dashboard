@@ -1,0 +1,183 @@
+{
+  "disease_id": "systemic-lupus-erythematosus",
+  "stratum": {
+    "line_of_therapy": "Foundational / standard-of-care (all patients)",
+    "population": "All SLE patients; mild-moderate extrarenal disease controlled on HCQ +/- conventional immunosuppressant"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "hydroxychloroquine sulfate",
+        "brand": "Plaquenil",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 10,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics (12 total records). One 'To Be Discontinued' presentation but molecule broadly available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Antimalarial immunomodulator (foundational anchor)",
+    "efficacy": {
+      "endpoint": "Reduction in flares / organ damage / mortality (foundational therapy for all SLE)",
+      "value": null,
+      "comparator": "no antimalarial",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "EULAR 2023 SLR (PMC11503129): hydroxychloroquine recommended for all SLE patients; reduces flares, damage accrual and mortality.",
+        "doi_pmid": "PMC11503129",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "retinopathy (cumulative dose)",
+        "QT prolongation",
+        "cardiomyopathy (rare)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Fanouriakis A, et al. Management of SLE: a systematic literature review informing the 2023 update of the EULAR recommendations. Ann Rheum Dis 2024. HCQ is the backbone for all patients.",
+        "doi_pmid": "PMC11503129",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "EULAR 2023 SLR (PMC11503129 L32,L40) plus practical-implementation companion (PMC12766831) both affirm HCQ as foundational backbone therapy.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "hydroxychloroquine sulfate",
+        "brand": "Plaquenil",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 10,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Antimalarial immunomodulator (foundational anchor)",
+    "efficacy": {
+      "endpoint": "Reduction in flares / organ damage / mortality",
+      "value": null,
+      "comparator": "no antimalarial",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "EULAR 2023 SLR: HCQ for all patients. Identical molecule to frontier foundational therapy.",
+        "doi_pmid": "PMC11503129",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "retinopathy (cumulative dose)",
+        "QT prolongation"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "EULAR 2023 SLR: HCQ is generic and foundational; frontier == generic for the foundational stratum.",
+        "doi_pmid": "PMC11503129",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Fanouriakis A, et al. EULAR 2023 SLE SLR. Ann Rheum Dis 2024.",
+      "doi_pmid": "PMC11503129",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

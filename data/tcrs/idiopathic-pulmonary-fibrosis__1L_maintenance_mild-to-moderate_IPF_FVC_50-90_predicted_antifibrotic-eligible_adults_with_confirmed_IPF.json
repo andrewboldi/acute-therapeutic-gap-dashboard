@@ -1,0 +1,304 @@
+{
+  "disease_id": "idiopathic-pulmonary-fibrosis",
+  "stratum": {
+    "line_of_therapy": "1L maintenance",
+    "stage": "mild-to-moderate IPF (FVC ~50-90% predicted), antifibrotic-eligible",
+    "population": "adults with confirmed IPF"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "nintedanib",
+        "brand": "Ofev (nintedanib esylate)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for nintedanib returns 6 applications: the originator Ofev NDA 205832 (100/150 mg capsules) PLUS 5 marketed ANDA generics (ANDA212609, 216915, 219227, 219283, 219819), all with Prescription marketing status at EQ 100/150 MG BASE - the exact IPF strengths. Nintedanib has GENERICIZED. No drug-facts.json entry; resolved by direct openFDA query (this revises the prior assumption that nintedanib remained on-patent).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nintedanib%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: nintedanib = 5 marketed ANDA (100/150 mg capsules, Prescription) => generic_available true. Antifibrotic tyrosine-kinase inhibitor; not in the FDA shortage database.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22nintedanib%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Nintedanib generic availability confirmed two ways: openFDA drugsfda lists 5 ANDA applications (all Prescription status, EQ 100/150 MG BASE capsules - the IPF dosage forms) alongside the Ofev NDA, and the FDA shortage database returns no record. Marketed generic nintedanib exists for the IPF indication.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "pirfenidone",
+        "brand": "Esbriet / generic pirfenidone (alternative antifibrotic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for pirfenidone returns 19 applications: the originator Esbriet NDA 208780 PLUS 18 marketed ANDA generics, all Prescription. Pirfenidone is fully genericized. No drug-facts.json entry; resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pirfenidone%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 18,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pirfenidone = 18 marketed ANDA => generic_available true. Alternative oral antifibrotic, equivalent guideline standing to nintedanib. Not in shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22pirfenidone%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Oral antifibrotic therapy. Nintedanib = intracellular tyrosine-kinase inhibitor (VEGFR/FGFR/PDGFR) that slows fibroblast proliferation and ECM deposition; pirfenidone = pleiotropic antifibrotic that downregulates TGF-beta and reduces fibroblast activity. Either agent (not both together) is recommended to slow the rate of FVC decline in IPF; neither reverses fibrosis nor is curative. Both molecules now have marketed generics, so the frontier antifibrotic standard is itself generic-available.",
+    "efficacy": {
+      "endpoint": "reduction in proportion with >=10% absolute decline in percent-predicted FVC or death at 1 year; progression-free survival",
+      "value": 0.438,
+      "ci": [
+        0.293,
+        0.554
+      ],
+      "comparator": "placebo (best supportive care)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Nathan SD, et al. Pooled analysis of 3 phase-3 trials (CAPACITY 004/006 + ASCEND; n=1247): pirfenidone reduced the proportion of patients with >=10% FVC%-predicted decline or death at 1 year by 43.8% (95% CI 29.3-55.4), improved progression-free survival (HR 0.62, 95% CI 0.51-0.75; 38% risk reduction), and slowed mean FVC decline (-216 mL vs -363 mL placebo; absolute difference 148 mL). Nintedanib (INPULSIS-1/-2, NEJM 2014) showed a concordant ~50% reduction in annual FVC decline. (PMC4697914 L20/L47/L51/L64.)",
+        "doi_pmid": "10.1136/thoraxjnl-2015-207011",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4697914/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Antifibrotic benefit cross-read across the pooled pirfenidone phase-3 analysis (PMC4697914 L20/L47: 43.8% reduction in >=10% FVC decline-or-death, PFS HR 0.62) and the nintedanib INPULSIS trials (Richeldi NEJM 2014, ~50% slowing of annual FVC decline), independently confirmed by a head-to-head effectiveness comparison finding no mortality difference between the two agents (PMC12536837). Both antifibrotics concur on a similar magnitude of FVC-decline slowing.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "nintedanib: diarrhea (most common), nausea, hepatotoxicity (monitor LFTs), bleeding risk",
+        "pirfenidone: gastrointestinal (nausea, dyspepsia), photosensitivity/rash, hepatotoxicity",
+        "neither reverses established fibrosis; antifibrotics slow but do not halt progression"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Pooled phase-3 pirfenidone analysis (CAPACITY + ASCEND, n=1247): 43.8% reduction in >=10% FVC decline-or-death and 38% improvement in progression-free survival (HR 0.62) vs placebo at 1 year. (PMC4697914 L20/L47/L51.) Nintedanib INPULSIS trials show concordant FVC-decline slowing. Both are conditionally recommended first-line antifibrotics by the ATS/ERS/JRS/ALAT IPF guideline.",
+        "doi_pmid": "10.1136/thoraxjnl-2015-207011",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4697914/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Head-to-head effectiveness comparison of nintedanib vs pirfenidone in advanced IPF: no significant mortality difference between the two antifibrotics, supporting their interchangeable first-line standing. (PMC12536837.)",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12536837/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "pirfenidone",
+        "brand": "generic pirfenidone (or generic nintedanib)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Identical molecules to frontier. openFDA: pirfenidone = 18 marketed ANDA, nintedanib = 5 marketed ANDA. The entire frontier antifibrotic standard is generic-available; the best generic regimen IS the frontier.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pirfenidone%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 18,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pirfenidone 18 marketed ANDA (and nintedanib 5 marketed ANDA) => generic_available true for both antifibrotics. Not in shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22pirfenidone%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "nintedanib",
+        "brand": "generic nintedanib esylate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Identical molecule to frontier. openFDA: nintedanib = 5 marketed ANDA (100/150 mg capsules). Generic-available antifibrotic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nintedanib%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: nintedanib = 5 marketed ANDA => generic_available true. Not in shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22nintedanib%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: oral antifibrotic monotherapy with generic pirfenidone or generic nintedanib, plus supportive care (supplemental oxygen, pulmonary rehabilitation, vaccination, transplant referral). Both controlling first-line antifibrotics are now marketed generics, so the best assemblable generic-available regimen is the frontier standard of care itself - there is no superior on-patent antifibrotic that materially improves outcomes (the on-patent next-generation agents remain investigational). Efficacy retention is 1 by identity.",
+    "efficacy": {
+      "endpoint": "reduction in >=10% FVC decline or death / progression-free survival (identical endpoint and molecules to frontier)",
+      "value": 0.438,
+      "ci": [
+        0.293,
+        0.554
+      ],
+      "comparator": "placebo (identical to frontier; same molecules, same doses)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "The generic regimen is the identical antifibrotic molecules (generic pirfenidone or generic nintedanib) at identical doses to the frontier standard of care; efficacy retention is 1 by identity (pooled pirfenidone: 43.8% reduction in >=10% FVC decline-or-death, PFS HR 0.62; PMC4697914 L20/L47/L51). No on-patent antifibrotic improves on this in routine practice.",
+        "doi_pmid": "10.1136/thoraxjnl-2015-207011",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4697914/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic are the same molecules and doses (generic pirfenidone / generic nintedanib), so R=1 by identity. Verified via openFDA (both antifibrotics have marketed ANDAs) and the pooled phase-3 efficacy data (PMC4697914). The nintedanib-vs-pirfenidone head-to-head (PMC12536837) confirms no superior alternative is being given up.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (nintedanib diarrhea/hepatotoxicity; pirfenidone GI/photosensitivity)",
+        "antifibrotics slow but do not halt fibrosis progression"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "openFDA confirms BOTH first-line IPF antifibrotics are generic-available: pirfenidone (18 marketed ANDA) and nintedanib (5 marketed ANDA, 100/150 mg IPF capsules). The frontier antifibrotic standard is therefore entirely generic; the generic regimen equals the frontier.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nintedanib%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Pooled pirfenidone phase-3 data (PMC4697914 L20/L47/L51) define the antifibrotic benefit reproduced identically by generic pirfenidone/nintedanib; no on-patent antifibrotic is superior in routine care.",
+        "doi_pmid": "10.1136/thoraxjnl-2015-207011",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4697914/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "reduction in >=10% FVC decline or death / progression-free survival - both first-line antifibrotics (pirfenidone, nintedanib) are now marketed generics, so the frontier antifibrotic standard of care is itself generic-available. Frontier and generic are the SAME molecules at the SAME doses.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Pooled phase-3 pirfenidone analysis (CAPACITY 004/006 + ASCEND, n=1247): the antifibrotic standard reduces >=10% FVC decline-or-death by 43.8% and improves progression-free survival 38% (HR 0.62) vs placebo at 1 year (PMC4697914 L20/L47/L51); nintedanib INPULSIS data concur. The ATS/ERS/JRS/ALAT clinical practice guideline conditionally recommends nintedanib or pirfenidone first-line for IPF. Both molecules are now generic (openFDA: pirfenidone 18 ANDA, nintedanib 5 ANDA), so R=1.",
+      "doi_pmid": "10.1136/thoraxjnl-2015-207011",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4697914/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Antifibrotic standard verified by direct full-text read of the pooled phase-3 pirfenidone data (PMC4697914 L20/L47/L51) and cross-anchored to nintedanib (INPULSIS) and a nintedanib-vs-pirfenidone effectiveness comparison (PMC12536837, no mortality difference). Generic status of BOTH agents verified via openFDA (pirfenidone 18 ANDA, nintedanib 5 ANDA marketed). Because the controlling first-line antifibrotics are generic, the gap is negligible (R=1).",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

@@ -1,0 +1,489 @@
+{
+  "disease_id": "follicular-lymphoma",
+  "node": {
+    "name": "Follicular lymphoma",
+    "system": "Oncology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 7766063,
+    "mortality": 267061,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Li T, Liang X, Lin B, et al. The global, regional, and national burden of Non-Hodgkin lymphoma in 204 countries and territories and 811 subnational locations, 1990-2021: an update from the Global Burden of Disease Study 2021. 2025. GBD 2021 global NON-HODGKIN LYMPHOMA deaths in 2021 = 267,061 (95% UI 246,095-288,696); incident cases = 604,554; DALYs = 7,766,063. NOTE: GBD 2021 has NO clean cause for follicular lymphoma specifically — FL rolls into the aggregate 'Non-Hodgkin lymphoma' cause and GBD does not differentiate histological subtypes or clinical stages (PMC11959821 L91). FL is ~20-22% of NHL (PMC12138771 L20: 'FL accounts for ~20% of cases of non-Hodgkin lymphoma'), so the FL-specific absolute deaths estimate is approximately 53,000-59,000/yr; because no published clean FL-only GBD absolute figure exists, mortality is set to the NHL aggregate (267,061) for cross-cause weighting comparability and DALYs to the NHL aggregate (7,766,063).",
+      "doi_pmid": "PMC12672617",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12672617/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "NHL GBD 2021 deaths (267,061), incidence (604,554) and DALYs (7,766,063) read verbatim from Li et al. PMC12672617 (L14, L40, L69) and confirmed [OK] in paperclip repo verification. Cross-verified against a fully independent GBD 2021 NHL analysis, Wang S, et al. 'Trends and projections of Non-Hodgkin lymphoma burden (1990-2040)' PMC11959821 (L82), which reports identical figures (604,554 cases, 267,061 deaths, 7,766,063 DALYs) and explicitly states GBD does not differentiate NHL histological subtypes (L91). FL-as-~20%-of-NHL anchored to JCOG2008 PMC12138771 L20.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "follicular-lymphoma",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "advanced-stage (Ann Arbor III-IV), high tumor burden (GELF criteria)",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "obinutuzumab",
+            "brand": "Gazyva",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Gazyva (obinutuzumab), BLA 125486, Genentech (a 351(a) reference product). openFDA drugsfda returns a SINGLE application (BLA125486, Genentech) and openFDA NDC returns only the Genentech reference product — there is NO licensed biosimilar or interchangeable obinutuzumab as of 2026-06-22.",
+                "exclusivity_expiry": "UNVERIFIABLE",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query for obinutuzumab returns exactly one result: BLA125486 (Gazyva), Genentech. No ANDA, no second BLA, no biosimilar. As an on-patent biologic with no marketed biosimilar, generic availability fails.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22obinutuzumab%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "obinutuzumab (Gazyva) is a single-BLA biologic (BLA125486, Genentech) with NO US biosimilar marketed; openFDA NDC returns only the Genentech reference product. openFDA shortages query returns no current shortage record. generic_available = false (biologic, biosimilarsMarketed = 0).",
+                  "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22obinutuzumab%22&limit=10",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda (single BLA125486) AND openFDA NDC (only Genentech Gazyva, marketing_category BLA) independently confirm no biosimilar obinutuzumab exists; openFDA shortages returns no record. Two concurring openFDA endpoints.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "bendamustine",
+            "brand": "Treanda / Bendeka (reference); multiple generic bendamustine HCl",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Bendamustine is fully genericized: openFDA drugsfda returns 3 marketed ANDAs (ANDA211001 Meitheal, ANDA214739 Eugia Pharma, ANDA205574 Accord Healthcare) in addition to the reference NDAs (Treanda/Cephalon, Bendeka/Eagle). Chemo backbone component, used here as the obinutuzumab + bendamustine (O-benda) regimen for high-tumor-burden FL.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bendamustine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": "2022-12-07",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda lists 3 marketed bendamustine ANDAs (Meitheal, Eugia, Accord); openFDA NDC confirms ANDA generic bendamustine HCl marketed (Accord, marketing_start_date 2022-12-07). openFDA shortages returns no current shortage record. generic_available = true (small molecule, n_anda_marketed = 3).",
+                  "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22bendamustine+hydrochloride%22&limit=10",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda (3 ANDAs) and openFDA NDC (marketed ANDA generic, start 2022-12-07) concur; shortages endpoint returns no record. Two concurring openFDA endpoints.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Anti-CD20 immunochemotherapy: obinutuzumab (glycoengineered type II anti-CD20 monoclonal antibody with greater antibody-dependent cellular cytotoxicity/phagocytosis and direct B-cell killing than rituximab) given with chemotherapy — most commonly bendamustine (O-benda), alternatively CHOP (cyclophosphamide, doxorubicin, vincristine, prednisolone) — for 6 induction cycles, followed by up to 2 years of obinutuzumab maintenance. This is the GALLIUM-trial regimen that demonstrated superior PFS versus rituximab-chemotherapy and is a controlling standard-of-care for first-line advanced-stage, high-tumor-burden FL.",
+        "efficacy": {
+          "endpoint": "3-year progression-free survival (PFS)",
+          "value": 80.0,
+          "comparator": "rituximab + chemotherapy (GALLIUM control arm)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Marcus R, Davies A, Ando K, et al. Obinutuzumab for the First-Line Treatment of Follicular Lymphoma. N Engl J Med 2017;377:1331-1344 (GALLIUM, NCT01332968; 1202 FL patients). Primary analysis (median 34.5 mo): 3-year investigator-assessed PFS 80.0% (obinutuzumab-chemo) vs 73.3% (rituximab-chemo), HR 0.66, P=0.001. As read verbatim in JCOG2008 (PMC12138771 L20): '3-year PFS, 80.0 vs. 73.3%, hazard ratio (HR) 0.66, P = 0.001'. OS was NOT significantly different between arms at the primary analysis.",
+            "doi_pmid": "10.1056/NEJMoa1614598",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12138771/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "GALLIUM 3-year PFS (80.0% vs 73.3%, HR 0.66, P=0.001) read verbatim from JCOG2008 introduction (PMC12138771 L20) and confirmed [OK] in paperclip repo verification; the HR 0.66 primary-analysis figure is independently restated in the GALLIUM final-results paper (Townsend et al. PMC10317485 L25: 'hazard ratio (HR) of 0.66') and in the Kumar & Okosun review (PMC12167646 L17). Three concurring sources.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "infusion-related reactions (61.0% obinutuzumab vs 51.1% rituximab arm)",
+            "neutropenia / grade 3-5 neutropenia (46.7%) and febrile neutropenia (7.6%)",
+            "serious infections (esp. with bendamustine during maintenance)",
+            "thrombocytopenia",
+            "second primary malignancies",
+            "fatal adverse events 4.4% (obinutuzumab) vs 4.5% (rituximab) — no difference"
+          ],
+          "discontinuation_rate": 0.16
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Townsend W, Hiddemann W, Buske C, et al. Obinutuzumab Versus Rituximab Immunochemotherapy in Previously Untreated iNHL: Final Results From the GALLIUM Study. HemaSphere 2023;7:e919. Final FL analysis (median 7.9 y): 7-year PFS 63.4% (obinutuzumab) vs 55.7% (rituximab), HR 0.77 (95% CI 0.64-0.93), P=0.006; primary-analysis PFS HR 0.66. OS similar: 7-year OS 88.5% vs 87.2%, HR 0.86 (95% CI 0.63-1.18), P=0.36 (not significant). Confirms obinutuzumab-chemo as a standard-of-care for first-line advanced-stage FL.",
+            "doi_pmid": "10.1097/HS9.0000000000000919",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10317485/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "GALLIUM final-analysis PFS (63.4% vs 55.7%, HR 0.77) and OS (88.5% vs 87.2%, HR 0.86, P=0.36, not significant) read verbatim from Townsend et al. PMC10317485 (abstract L20; results L49, L52) and confirmed [OK] in paperclip repo verification. OS-no-benefit cross-confirmed in Kumar & Okosun review PMC12167646 L17 ('without OS benefit') and Seymour et al. PMC6545851 L54 ('we have not yet seen an impact on OS in the GALLIUM study').",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Kumar E, Okosun J. Follicular Lymphoma: Current Therapeutic Landscape and Future Prospects. 2025 (PMC12167646). 'Most practice guidelines recommend either rituximab or obinutuzumab with chemotherapy for the treatment of symptomatic high tumor burden (HTB) FL' (L16); 'Final analysis of the GALLIUM trial continues to confirm a PFS advantage for obinutuzumab (O)-chemotherapy over rituximab (R)-chemotherapy (7-year PFS: 63% vs. 56%), though without OS benefit ... Since no anti-CD20 antibody-chemotherapy backbone has shown an OS benefit, the choice remains nuanced' (L17).",
+            "doi_pmid": "PMC12167646",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12167646/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Guideline-context statement and GALLIUM PFS-advantage-without-OS-benefit read verbatim from Kumar & Okosun PMC12167646 L16-L17 and confirmed [OK] in paperclip repo verification; concordant with JCOG2008 (PMC12138771 L20: O-bendamustine is the most commonly used regimen for newly diagnosed HTB FL).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Kobayashi T, Ishizawa K, Machida R, et al. Obinutuzumab maintenance versus observation for newly diagnosed high tumor burden follicular lymphoma after obinutuzumab plus bendamustine induction (JCOG2008, MAIN study). Jpn J Clin Oncol 2025 (PMC12138771). States that obinutuzumab plus bendamustine (O-benda) therapy is the most commonly used regimen for newly diagnosed high-tumor-burden FL, and cites GALLIUM 3-year PFS 80.0% vs 73.3% (HR 0.66, P=0.001).",
+            "doi_pmid": "PMC12138771",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12138771/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "rituximab",
+            "brand": "Truxima (rituximab-abbs) / Ruxience (rituximab-pvvr) / Riabni (rituximab-arrx) — biosimilars; Rituxan reference",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Rituxan (rituximab), BLA 103705, Genentech (351(a) reference product). THREE FDA-licensed 351(k) biosimilars are marketed: Truxima (rituximab-abbs, BLA761088, Celltrion), Ruxience (rituximab-pvvr, BLA761103, Pfizer), Riabni (rituximab-arrx, BLA761140, Amgen).",
+                "exclusivity_expiry": null,
+                "biosimilars": [
+                  "Truxima (rituximab-abbs, BLA761088, Celltrion)",
+                  "Ruxience (rituximab-pvvr, BLA761103, Pfizer)",
+                  "Riabni (rituximab-arrx, BLA761140, Amgen)"
+                ]
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for rituximab returns the reference Rituxan (BLA103705, Genentech), Rituxan Hycela (BLA761064), and 3 biosimilars: Truxima (BLA761088, Celltrion), Ruxience (BLA761103, Pfizer), Riabni (BLA761140, Amgen).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 3,
+              "in_shortage": false,
+              "first_generic_date": "2020-01-23",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "THREE marketed US rituximab biosimilars confirmed via openFDA NDC with marketing_start_date: Ruxience (rituximab-pvvr) since 2020-01-23, Truxima (rituximab-abbs) since 2020-05-04, Riabni (rituximab-arrx) since 2021-01-06. openFDA shortages returns no current shortage record. generic_available = true (biologic, biosimilars_marketed = 3).",
+                  "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22rituximab-arrx%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Biosimilar marketing verified across two openFDA endpoints: drugsfda (3 biosimilar BLAs: 761088/761103/761140) and NDC by INN suffix (rituximab-abbs Truxima start 2020-05-04; rituximab-pvvr Ruxience start 2020-01-23; rituximab-arrx Riabni start 2021-01-06, all marketing_category BLA). Shortages endpoint returns no record. Two concurring openFDA endpoints.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "bendamustine",
+            "brand": "bendamustine HCl (generic); Treanda/Bendeka reference",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda returns 3 marketed bendamustine ANDAs (Meitheal ANDA211001, Eugia ANDA214739, Accord ANDA205574). Generic chemotherapy backbone for the rituximab-biosimilar + bendamustine (R-benda) regimen.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bendamustine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": "2022-12-07",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "3 marketed bendamustine ANDAs (openFDA drugsfda); marketed generic confirmed via openFDA NDC (Accord ANDA, marketing_start_date 2022-12-07). No current shortage record. generic_available = true.",
+                  "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22bendamustine+hydrochloride%22&limit=10",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda (3 ANDAs) and openFDA NDC (marketed ANDA generic, start 2022-12-07) concur; shortages returns no record.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Generic-assemblable anti-CD20 immunochemotherapy: biosimilar rituximab (type I anti-CD20 monoclonal antibody, ≥3 marketed US biosimilars) plus generic bendamustine (R-benda), 6 induction cycles followed by rituximab maintenance — equivalently CHOP backbone (all 4 components generic: cyclophosphamide, doxorubicin, vincristine, prednisolone). This is exactly the GALLIUM control arm (rituximab + chemotherapy), now fully genericizable, with essentially equivalent overall survival to the obinutuzumab frontier regimen.",
+        "efficacy": {
+          "endpoint": "3-year progression-free survival (PFS)",
+          "value": 73.3,
+          "comparator": "obinutuzumab + chemotherapy (GALLIUM experimental arm; same trial)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Marcus R, Davies A, Ando K, et al. Obinutuzumab for the First-Line Treatment of Follicular Lymphoma. N Engl J Med 2017;377:1331-1344 (GALLIUM). The rituximab-chemotherapy CONTROL arm achieved 3-year PFS 73.3% (vs 80.0% obinutuzumab; HR 0.66, P=0.001) and, at final analysis (PMC10317485), 7-year PFS 55.7% and 7-year OS 87.2% (vs 88.5%; HR 0.86, P=0.36 — no significant OS difference). Because generic-best IS the GALLIUM control arm, OS is statistically equivalent to the obinutuzumab frontier.",
+            "doi_pmid": "10.1056/NEJMoa1614598",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10317485/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Rituximab-chemo control-arm 3-year PFS (73.3%) read verbatim from JCOG2008 PMC12138771 L20; final-analysis 7-year PFS 55.7% and 7-year OS 87.2% (HR 0.86, P=0.36) read verbatim from GALLIUM final paper PMC10317485 L49/L52; both [OK] in paperclip repo. OS-equivalence cross-confirmed in Kumar & Okosun PMC12167646 L17.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "infusion-related reactions (51.1% rituximab arm)",
+            "neutropenia / grade 3-5 neutropenia (40.4%) and febrile neutropenia (4.7%)",
+            "serious infections",
+            "numerically fewer SAEs than obinutuzumab arm (43.4% vs 48.9%)",
+            "fatal adverse events 4.5% — equivalent to obinutuzumab (4.4%)"
+          ],
+          "discontinuation_rate": 0.145
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Townsend W, Hiddemann W, Buske C, et al. Final Results From the GALLIUM Study. HemaSphere 2023;7:e919 (PMC10317485). The rituximab-chemotherapy arm: 7-year PFS 55.7%, 7-year OS 87.2%; OS not significantly different from obinutuzumab arm (HR 0.86, 95% CI 0.63-1.18, P=0.36). Confirms the generic-assemblable R-chemo regimen retains essentially full overall survival.",
+            "doi_pmid": "10.1097/HS9.0000000000000919",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10317485/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Control-arm 7-year PFS/OS and OS HR read verbatim from PMC10317485 L49/L52 and confirmed [OK] in paperclip repo; OS-no-benefit independently confirmed in Kumar & Okosun PMC12167646 L17 and Seymour et al. PMC6545851 L54.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Kumar E, Okosun J. Follicular Lymphoma: Current Therapeutic Landscape and Future Prospects. 2025 (PMC12167646). Confirms rituximab + chemotherapy is a guideline-recommended first-line option for symptomatic high-tumor-burden FL (L16) and that no anti-CD20-chemotherapy backbone (rituximab or obinutuzumab) has shown an OS benefit (L17), supporting near-full efficacy retention of the generic R-chemo regimen on the survival endpoint.",
+            "doi_pmid": "PMC12167646",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12167646/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "mosunetuzumab",
+              "brand": "Lunsumio",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Emerging only — CD3xCD20 bispecific antibodies (mosunetuzumab, epcoritamab) and CD3xCD19/CAR-T are being evaluated as first-line therapies for untreated advanced-stage high-tumor-burden FL in ongoing randomized trials; not yet a controlling-guideline 1L recommendation. Listed for pipeline context.",
+                    "url": "https://clinicaltrials.gov/search?cond=Follicular%20Lymphoma&intr=mosunetuzumab&aggFilters=status:rec",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "On-patent bispecific biologic, no biosimilar. Emerging/investigational for 1L FL; listed for context only.",
+                    "url": "https://clinicaltrials.gov/search?cond=Follicular%20Lymphoma&intr=bispecific",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "T-cell-engaging therapies in the frontline setting: CD3xCD20 bispecific antibodies (mosunetuzumab, epcoritamab) and CD19 CAR-T, plus chemotherapy-free doublets (e.g. lenalidomide-rituximab R2; ibrutinib-obinutuzumab). Set a high efficacy benchmark but with distinct toxicity, cost, and access considerations; investigational for first-line advanced-stage HTB FL.",
+          "efficacy": {
+            "endpoint": "progression-free survival (under study in 1L randomized trials)",
+            "value": 0,
+            "comparator": "anti-CD20 + chemotherapy",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Kumar E, Okosun J. 2025 (PMC12167646 L20-L21): 'Due to promising efficacy of BsAbs (both CD3xCD20 and CD3xCD19), these are being evaluated as initial therapies in several ongoing randomized trials.' Not guideline-controlling for the 1L HTB FL stratum.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12167646/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "clinicaltrials"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "cytokine release syndrome",
+              "ICANS / neurotoxicity (CAR-T)",
+              "CD20-negative antigen escape (post-bispecific)",
+              "hypogammaglobulinemia requiring immunoglobulin replacement"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Emerging only — T-cell-engaging bispecific antibodies and CAR-T under evaluation as initial therapy in ongoing randomized FL trials (Kumar & Okosun 2025, PMC12167646 L20-L21, Table 1). Not used to back any SoC cell.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12167646/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "clinicaltrials"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "GALLIUM is a HEAD-TO-HEAD phase 3 RCT in which generic-best (rituximab + chemotherapy) IS the control arm and frontier (obinutuzumab + chemotherapy) IS the experimental arm. On OVERALL SURVIVAL — the decisive endpoint for this curative-intent, functional-cure disease — there is NO significant difference (7-year OS 87.2% generic vs 88.5% frontier; HR 0.86, 95% CI 0.63-1.18, P=0.36); no anti-CD20-chemotherapy backbone has shown an OS benefit (Kumar & Okosun PMC12167646 L17). Efficacy retention on OS is therefore ~0.97-1.0 (NEGLIGIBLE). On PFS the generic regimen is modestly inferior (3-year PFS 73.3% vs 80.0%; 7-year 55.7% vs 63.4%; HR ~0.66-0.77), giving a borderline PFS retention of ~0.90. Gap is classed on the survival endpoint.",
+        "efficacy_retention": 0.97,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [0.90, 1.0]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Kumar E, Okosun J. Follicular Lymphoma: Current Therapeutic Landscape and Future Prospects. 2025 (PMC12167646). 'Most practice guidelines recommend either rituximab or obinutuzumab with chemotherapy for the treatment of symptomatic high tumor burden (HTB) FL' (L16); GALLIUM confirms a PFS advantage for obinutuzumab-chemo (7-yr PFS 63% vs 56%) 'though without OS benefit ... Since no anti-CD20 antibody-chemotherapy backbone has shown an OS benefit, the choice remains nuanced' (L17). Synthesizes the controlling NCCN/ESMO first-line recommendations for advanced-stage HTB FL.",
+          "doi_pmid": "PMC12167646",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12167646/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Guideline-context statements read verbatim from Kumar & Okosun PMC12167646 L16-L17 and confirmed [OK] in paperclip repo; cross-confirmed by JCOG2008 (PMC12138771 L20: O-bendamustine is the most commonly used regimen for newly diagnosed HTB FL) and GALLIUM final results (PMC10317485) establishing obinutuzumab-chemo as standard-of-care for first-line advanced-stage FL.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Townsend W, Hiddemann W, Buske C, et al. Obinutuzumab Versus Rituximab Immunochemotherapy in Previously Untreated iNHL: Final Results From the GALLIUM Study. HemaSphere 2023;7:e919 (PMC10317485). Concludes the data 'confirm its [obinutuzumab-based immunochemotherapy] role as a standard-of-care for the first-line treatment of advanced-stage FL, taking into account patient characteristics and safety considerations' — the controlling landmark RCT defining frontier SoC for this stratum.",
+          "doi_pmid": "10.1097/HS9.0000000000000919",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10317485/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Barraclough A, Agrawal S, Talaulikar D, et al. Impact and utility of follicular lymphoma GELF criteria in routine care: an Australasian Lymphoma Alliance study. Haematologica 2024 (PMC11443368). 'FL treatment initiation is largely determined by tumor burden and symptoms. In the pre-rituximab era, the Group d'Etude des Lymphomes Folliculaires (GELF) developed widely adopted criteria to identify high tumor burden FL patients' (L23) — defines the high-tumor-burden / GELF stratum used here.",
+          "doi_pmid": "PMC11443368",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11443368/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

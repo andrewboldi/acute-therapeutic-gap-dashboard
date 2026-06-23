@@ -1,0 +1,356 @@
+{
+  "disease_id": "atopic-dermatitis",
+  "stratum": {
+    "line_of_therapy": "systemic therapy for moderate-to-severe disease inadequately controlled by topicals",
+    "stage": "moderate-to-severe",
+    "population": "adults"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "dupilumab",
+        "brand": "Dupixent",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Dupixent (dupilumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: only originator BLA761055 (DUPIXENT); no biosimilar. Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dupilumab%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: dupilumab single BLA, no biosimilar marketed. Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dupilumab%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "anti-IL-4 receptor alpha monoclonal antibody (blocks IL-4/IL-13 signaling)",
+    "efficacy": {
+      "endpoint": "IGA 0/1 (clear/almost clear) at week 16",
+      "value": 38.1,
+      "comparator": "placebo (SOLO 1/SOLO 2 monotherapy; placebo IGA 0/1 10.6%)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Silverberg JI, Simpson EL, Ardeleanu M, et al. Dupilumab provides important clinical benefits to patients with atopic dermatitis... pooled analysis of two phase III trials (SOLO 1 & SOLO 2). Br J Dermatol 2019.",
+        "doi_pmid": "10.1111/bjd.17791; PMC6849829",
+        "url": "https://citations.gxl.ai/papers/PMC6849829#L33",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "SOLO 1/SOLO 2 pooled: 171/449 (38.1%) dupilumab vs 47/443 (10.6%) placebo achieved IGA 0/1 at week 16, read directly from L33. Second source PMC9455327 (CHRONOS) L31,L47: ~84% dupilumab+TCS clinically-meaningful response and up to 85% EASI-50 confirm large effect.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "conjunctivitis",
+        "injection-site reaction",
+        "headache"
+      ],
+      "discontinuation_rate": 0.043
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Silverberg JI, Simpson EL, Ardeleanu M, et al. Pooled analysis of SOLO 1 & SOLO 2 phase III dupilumab trials. Br J Dermatol 2019.",
+        "doi_pmid": "10.1111/bjd.17791; PMC6849829",
+        "url": "https://citations.gxl.ai/papers/PMC6849829#L33,L36",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Silverberg JI, Simpson EL, Boguniewicz M, et al. Dupilumab Provides Rapid and Sustained Clinically Meaningful Responses in Adults with Moderate-to-severe Atopic Dermatitis (CHRONOS). Acta Derm Venereol 2021.",
+        "doi_pmid": "10.2340/actadv.v101.307; PMC9455327",
+        "url": "https://citations.gxl.ai/papers/PMC9455327#L31,L47",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "cyclosporine",
+        "brand": "generic (Neoral/Sandimmune)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 13 marketed cyclosporine ANDAs. Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyclosporine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 13,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: cyclosporine 13 marketed ANDAs, no shortage. Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyclosporine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "tacrolimus",
+        "brand": "generic (topical Protopic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 18 marketed tacrolimus ANDAs (topical and systemic). Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 18,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: tacrolimus 18 marketed ANDAs. Topical calcineurin inhibitor for AD. Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "triamcinolone acetonide",
+        "brand": "generic (topical corticosteroid)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 59 marketed triamcinolone acetonide ANDAs. Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22triamcinolone%20acetonide%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 59,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: triamcinolone acetonide 59 marketed ANDAs. Mid/high-potency topical steroid. Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22triamcinolone%20acetonide%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "generic systemic calcineurin inhibitor (cyclosporine) for severe disease + generic topical corticosteroids/calcineurin inhibitors + emollients",
+    "efficacy": {
+      "endpoint": "SCORAD/severity-score improvement (moderate-to-severe AD)",
+      "value": null,
+      "comparator": "other systemic immunomodulators (cyclosporine non-inferior); for mild-moderate AD, topical steroids/TCI + emollients control most disease",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Kim K, Kim M, Rhee E, et al. Efficacy and Safety of Low-Dose Cyclosporine Relative to Immunomodulatory Drugs Used in Atopic Dermatitis: A Systematic Review and Meta-Analysis. J Clin Med 2023;12:1390.",
+        "doi_pmid": "10.3390/jcm12041390; PMC9959975",
+        "url": "https://citations.gxl.ai/papers/PMC9959975#L11,L39",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Meta-analysis (5 RCTs, 324 patients) read directly L11/L39: cyclosporine is effective for moderate-to-severe AD and low-dose CsA non-inferior to other systemic immunomodulators in reducing severity scores. Cyclosporine remains the principal generic-available systemic option; dupilumab/JAK inhibitors outperform it but are not generic.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "cyclosporine: nephrotoxicity, hypertension",
+        "topical steroids: skin atrophy with chronic use"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Kim K, et al. Efficacy and Safety of Low-Dose Cyclosporine Relative to Immunomodulatory Drugs Used in Atopic Dermatitis: SR and Meta-Analysis. J Clin Med 2023.",
+        "doi_pmid": "10.3390/jcm12041390; PMC9959975",
+        "url": "https://citations.gxl.ai/papers/PMC9959975#L11,L34,L39",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "upadacitinib",
+          "brand": "Rinvoq",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "openFDA: upadacitinib (RINVOQ) on-patent, no generic.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22upadacitinib%22&limit=20",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "openFDA: no generic.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22upadacitinib%22&limit=20",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "oral JAK1 inhibitor (achieves high EASI-75/EASI-90; on-patent)",
+      "efficacy": {
+        "endpoint": "EASI-75 at week 16",
+        "value": [
+          70,
+          80
+        ],
+        "comparator": "placebo/dupilumab"
+      },
+      "safety": {
+        "key_toxicities": []
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Zheng Y, Ding R-L, Bu J. Effectiveness and safety of systemic therapy for moderate-to-severe atopic dermatitis: systematic review (JAK inhibitors and dupilumab show high efficacy). 2024.",
+          "doi_pmid": "PMC11133567",
+          "url": "https://citations.gxl.ai/papers/PMC11133567#L11",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "clear/almost-clear skin and severity-score reduction (moderate-to-severe disease)",
+    "efficacy_retention": [
+      0.4,
+      0.7
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "SUBSTANTIAL"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Silverberg JI, Simpson EL, Ardeleanu M, et al. Pooled analysis of SOLO 1 & SOLO 2 phase III dupilumab trials. Br J Dermatol 2019.",
+      "doi_pmid": "10.1111/bjd.17791; PMC6849829",
+      "url": "https://citations.gxl.ai/papers/PMC6849829#L33",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Zheng Y, Ding R-L, Bu J. Effectiveness and safety of systemic therapy for moderate-to-severe atopic dermatitis: a systematic review. 2024.",
+      "doi_pmid": "PMC11133567",
+      "url": "https://citations.gxl.ai/papers/PMC11133567#L11",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.45,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

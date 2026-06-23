@@ -1,0 +1,248 @@
+{
+  "disease_id": "syphilis",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "early (primary/secondary/early latent)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "penicillin G benzathine",
+        "brand": "Bicillin L-A",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (penicillin G benzathine absent from data/drug-facts.json; resolved directly): benzathine penicillin G is an ancient, unpatented molecule (no Orange Book patent). The long-acting depot IM product (Bicillin L-A) is marketed only under NDA050141 (King Pharms/Pfizer); the drugsfda query for generic_name 'penicillin g benzathine' returns 2 NDAs and 0 ANDAs - i.e. NO marketed ANDA generic of the benzathine salt exists.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22penicillin%20g%20benzathine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: penicillin G benzathine is an unpatented, off-patent molecule (generic_available=true in the class sense - there is no patent monopoly and the molecule predates the patent era), BUT n_anda_marketed=0 for the long-acting benzathine depot: Bicillin L-A is effectively single-source (NDA050141, Pfizer). openFDA shortages.json returns CURRENT shortage records for Bicillin L-A 600,000 / 1.2M / 2.4M unit presentations (status 'Current', reason 'Other'). This is a SUPPLY/single-manufacturer problem, not a patent-protected exclusivity. in_shortage=true is set so the dashboard's exclude-shortaged toggle handles it.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22penicillin%20g%20benzathine%22&limit=10",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Benzathine penicillin G 2.4 million units IM single dose (early syphilis) is the CDC-recommended first-line and the ONLY proven therapy for syphilis in pregnancy and for congenital/neurosyphilis (where neurosyphilis uses aqueous crystalline penicillin G). Beta-lactam PBP inhibitor. The molecule is unpatented and ancient - this is the rare case where the frontier IS a generic-class molecule yet access is constrained by a SUPPLY problem: the long-acting depot formulation (Bicillin L-A) is single-manufacturer (Pfizer) and has been in recurrent/CURRENT shortage. No on-patent agent outperforms penicillin for syphilis.",
+    "efficacy": {
+      "endpoint": "serological response (>=4-fold RPR titer decline) at 12 months, early syphilis",
+      "value": 68.3,
+      "comparator": "doxycycline (other generic agent)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Tsai JC, Lin YH, Lu PL, et al. Comparison of Serological Response to Doxycycline versus Benzathine Penicillin G in the Treatment of Early Syphilis in HIV-Infected Patients. PLoS One. 2014;9(10):e109813.",
+        "doi_pmid": "10.1371/journal.pone.0109813",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4195693/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "injection-site pain; anaphylaxis in penicillin-allergic patients",
+        "Jarisch-Herxheimer reaction (~24% of early syphilis) - transient and associated with treatment response"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (CDC). MMWR Recomm Rep. 2021;70(4):1-187. (Syphilis: benzathine penicillin G 2.4 MU IM single dose for early syphilis; only recommended therapy in pregnancy.)",
+        "doi_pmid": "34292926",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Snider W, Depew I, Cook S, Roth D. Benzathine Penicillin G Shortage and Secondary Syphilis. Cureus. 2024;16(8):e66573.",
+        "doi_pmid": "39252716",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11392051/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read full text (PMC11392051): a patient with secondary syphilis was treated with doxycycline specifically because of a benzathine penicillin G shortage; the report documents the supply/infrastructure problem affecting BPG availability. Corroborates the openFDA CURRENT shortage finding for Bicillin L-A. Axiom 7: openFDA shortages.json + this case report concur that benzathine penG is supply-constrained.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "penicillin G benzathine",
+        "brand": "Bicillin L-A",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: unpatented molecule; long-acting depot single-source (NDA050141), 0 ANDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22penicillin%20g%20benzathine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA shortages.json: Bicillin L-A CURRENT shortage; off-patent molecule but single-manufacturer depot supply.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22penicillin%20g%20benzathine%22&limit=10",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "doxycycline",
+        "brand": "Vibramycin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: doxycycline off-patent, 65 marketed ANDA generics. CDC-recommended alternative for non-pregnant penicillin-allergic patients with early syphilis (doxycycline 100 mg PO BID x14d).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxycycline%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 65,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 65 marketed ANDA generics of doxycycline; abundantly available. Serves as the generic alternative when benzathine penG is unavailable or contraindicated (except pregnancy).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxycycline%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "The frontier agent (benzathine penicillin G) is itself an unpatented generic-class molecule, so generic_best == frontier_soc for efficacy. Doxycycline 100 mg PO BID x14d is the generic oral alternative for non-pregnant penicillin-allergic patients (or during BPG shortage) with similar serological response. IMPORTANT: benzathine penG remains the only recommended option in PREGNANCY and for congenital/neurosyphilis - doxycycline is contraindicated in pregnancy - so the generic alternative does NOT fully substitute for the pregnant stratum.",
+    "efficacy": {
+      "endpoint": "serological response (>=4-fold RPR titer decline) at 12 months, early syphilis (doxycycline)",
+      "value": 65.9,
+      "comparator": "benzathine penicillin G (68.3% at 12 months; P=0.681, NS)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Tsai JC, et al. Comparison of Serological Response to Doxycycline versus Benzathine Penicillin G in Early Syphilis in HIV-Infected Patients. PLoS One. 2014;9(10):e109813.",
+        "doi_pmid": "10.1371/journal.pone.0109813",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4195693/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "doxycycline: GI upset, photosensitivity; contraindicated in pregnancy",
+        "benzathine penG: anaphylaxis risk, injection pain, Jarisch-Herxheimer"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (CDC). MMWR Recomm Rep. 2021;70(4):1-187.",
+        "doi_pmid": "34292926",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Tsai JC, et al. PLoS One. 2014;9(10):e109813.",
+        "doi_pmid": "10.1371/journal.pone.0109813",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4195693/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim (PMC4195693 L24, L26): 'No statistically significant differences were found in the serological response rates to doxycycline versus benzathine penicillin at 6 months (63.4% versus 72.3%, P = 0.075) and 12 months of treatment (65.9% versus 68.3%, P = 0.681)' ... 'The serological response rates to a 14-day course of doxycycline and a single dose of benzathine penicillin were similar.' Doxycycline R = 65.9/68.3 = 0.965 at 12 months, not significantly different.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Serological cure of early syphilis. Frontier standard of care (benzathine penicillin G) is itself an unpatented generic-class molecule, so frontier == generic on the efficacy axis.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      0.96,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (CDC). MMWR Recomm Rep. 2021;70(4):1-187.",
+      "doi_pmid": "34292926",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis.htm",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

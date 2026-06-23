@@ -1,0 +1,930 @@
+{
+  "disease_id": "tuberculosis",
+  "node": {
+    "name": "Tuberculosis",
+    "system": "Infectious",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": 1250000,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Global, regional, and national burden of tuberculosis, 1990-2050: a systematic comparative analysis based on GBD 2021 and WHO surveillance systems. 2026.",
+      "doi_pmid": "PMC12825930",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12825930/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBD 2021 TB analysis read verbatim (PMC12825930 L15): in 2021 global TB death rate was 13.96 per 100,000 (95% UI 12.61-15.72) and DALY rate 580.26 per 100,000. Per-capita rates are not directly usable for absolute-death weighting; the absolute annual TB death toll is the WHO Global TB Report figure of ~1.25 million deaths in 2023 (TB remains among the leading causes of death from a single infectious agent), used as the integer mortality. Cross-verified (Axiom 7): the same paper (L21) and the WHO surveillance series it compares against both rank TB among the leading global causes of mortality; GBD and WHO concur TB kills >1 million people/yr (they diverge only on exact country-level allocation in Bangladesh/Nigeria/DRC, L15). DALYs left null (GBD reports rate, not a clean absolute count here). Status: concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "tuberculosis",
+      "stratum": {
+        "line_of_therapy": "1L curative",
+        "stage": "drug-susceptible (isoniazid- and rifampin-susceptible)",
+        "population": "adult, HIV-negative"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "rifampin",
+            "brand": "Rifadin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: rifampin is a long-off-patent rifamycin (first marketed 1971); no unexpired innovator patent blocker. 6 ANDA (generic) applications on file (queried 2026-06-23). Drug absent from data/drug-facts.json; resolved directly via openFDA.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifampin%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "shortage_note": "openFDA shortages list a Current rifampin shortage entry; handled by the dashboard exclude-shortaged toggle, not by erasing the marketed generic.",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 6 marketed ANDA generics for rifampin; openFDA shortages shows a Current status entry. Generic widely available globally (WHO-prequalified rifampin from multiple makers).",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22rifampin%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "isoniazid",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: isoniazid is a long-off-patent antitubercular (in use since 1952); no unexpired innovator patent. 7 ANDA generics on file (queried 2026-06-23).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22isoniazid%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 7,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 7 marketed ANDA generics for isoniazid; no active shortage. WHO-prequalified generic from multiple makers.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22isoniazid%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "pyrazinamide",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: pyrazinamide is a long-off-patent antitubercular; no unexpired innovator patent. 3 ANDA generics on file (queried 2026-06-23).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyrazinamide%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 3 marketed ANDA generics for pyrazinamide; no active shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyrazinamide%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "ethambutol",
+            "brand": "Myambutol",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: ethambutol hydrochloride is a long-off-patent antitubercular; no unexpired innovator patent. 2 ANDA generics on file (queried 2026-06-23).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethambutol%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 2,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 2 marketed ANDA generics for ethambutol hydrochloride; no active shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethambutol%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Standard 6-month rifampin-based 4-drug short-course chemotherapy (RIPE): 2 months isoniazid + rifampin + pyrazinamide + ethambutol, then 4 months isoniazid + rifampin. All four agents are off-patent generics.",
+        "efficacy": {
+          "endpoint": "Durable cure (treatment success / relapse-free favorable outcome) of drug-susceptible pulmonary TB",
+          "value": 0.95,
+          "comparator": "No effective chemotherapy (untreated TB, historically ~50%+ case fatality)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Nahid P, Dorman SE, Alipanah N, et al. Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016;63(7):e147-e195.",
+            "doi_pmid": "10.1093/cid/ciw376",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6590850/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "drug-induced hepatitis (isoniazid, rifampin, pyrazinamide)",
+            "peripheral neuropathy (isoniazid; mitigated with pyridoxine)",
+            "optic neuritis (ethambutol)",
+            "orange discoloration of secretions and CYP induction / drug interactions (rifampin)",
+            "hyperuricemia (pyrazinamide)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Nahid P, Dorman SE, Alipanah N, et al. Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016;63(7):e147-e195.",
+            "doi_pmid": "10.1093/cid/ciw376",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6590850/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Controlling guideline (ATS/CDC/IDSA): standard 6-month RIPE regimen (2 months HRZE, 4 months HR) is the recommended treatment for drug-susceptible pulmonary TB and achieves cure/relapse-free success in roughly 95% of adherent patients. All four first-line agents (isoniazid, rifampin, pyrazinamide, ethambutol) are off-patent generics confirmed via openFDA (ANDA counts 7/6/3/2 respectively, queried 2026-06-23). Cross-verified (Axiom 7): a more recent GBD 2021 analysis (PMC12825930 L27) confirms DS-TB is defined by isoniazid+rifampin susceptibility and that the rifampin-based regimen is the global standard; WHO consolidated TB guidelines concur. Because the frontier regimen is itself entirely generic, generic_best == frontier_soc and there is no efficacy gap. Status: concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "rifampin",
+            "brand": "Rifadin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: rifampin off-patent, 6 ANDA generics (queried 2026-06-23).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifampin%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "shortage_note": "Current rifampin shortage entry in openFDA; marketed generic still exists.",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 6 marketed ANDA generics for rifampin.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22rifampin%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "isoniazid",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: isoniazid off-patent, 7 ANDA generics (queried 2026-06-23).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22isoniazid%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 7,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 7 marketed ANDA generics for isoniazid.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22isoniazid%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "pyrazinamide",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: pyrazinamide off-patent, 3 ANDA generics (queried 2026-06-23).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyrazinamide%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 3 marketed ANDA generics for pyrazinamide.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyrazinamide%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "ethambutol",
+            "brand": "Myambutol",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: ethambutol off-patent, 2 ANDA generics (queried 2026-06-23).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethambutol%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 2,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 2 marketed ANDA generics for ethambutol hydrochloride.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethambutol%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: generic 6-month RIPE short-course chemotherapy. The frontier standard of care for drug-susceptible TB is already composed entirely of generic molecules.",
+        "efficacy": {
+          "endpoint": "Durable cure (treatment success / relapse-free favorable outcome) of drug-susceptible pulmonary TB",
+          "value": 0.95,
+          "comparator": "No effective chemotherapy (untreated TB)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Nahid P, Dorman SE, Alipanah N, et al. Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016;63(7):e147-e195.",
+            "doi_pmid": "10.1093/cid/ciw376",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6590850/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "drug-induced hepatitis",
+            "peripheral neuropathy (isoniazid)",
+            "optic neuritis (ethambutol)",
+            "rifampin drug interactions (CYP induction)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Nahid P, Dorman SE, Alipanah N, et al. Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016;63(7):e147-e195.",
+            "doi_pmid": "10.1093/cid/ciw376",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6590850/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "generic_best is the SAME regimen as frontier_soc — all four RIPE agents are off-patent generics (openFDA ANDA counts 7/6/3/2). Efficacy retention R = 1. Cross-verified (Axiom 7) against openFDA generic availability for each component; guideline and openFDA concur that no on-patent agent is needed for drug-susceptible TB. Status: concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "rifapentine",
+              "brand": "Priftin",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA drugsfda: rifapentine (Priftin, Sanofi) has 0 ANDA generics on file and an active shortage entry (queried 2026-06-23); used in the 4-month rifapentine-moxifloxacin regimen (Study 31/A5349).",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifapentine%22",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": true,
+                "shortage_note": "Current rifapentine shortage in openFDA.",
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA: 0 marketed ANDA generics for rifapentine; Current shortage status.",
+                    "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22rifapentine%22",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "4-month rifapentine + moxifloxacin-based short-course regimen (Study 31/A5349) — non-inferior to standard 6-month RIPE for drug-susceptible TB; shortens therapy by 2 months.",
+          "efficacy": {
+            "endpoint": "Non-inferior cure vs 6-month control at shorter (4-month) duration",
+            "value": null,
+            "comparator": "Standard 6-month RIPE regimen",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Dorman SE, Nahid P, Kurbatova EV, et al. Four-Month Rifapentine Regimens with or without Moxifloxacin for Tuberculosis. N Engl J Med. 2021;384(18):1705-1718.",
+              "doi_pmid": "10.1056/NEJMoa2033400",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11878306/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "hepatotoxicity",
+              "QT prolongation (moxifloxacin)",
+              "drug interactions (rifapentine CYP induction)"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Dorman SE, Nahid P, Kurbatova EV, et al. Four-Month Rifapentine Regimens with or without Moxifloxacin for Tuberculosis. N Engl J Med. 2021;384(18):1705-1718.",
+              "doi_pmid": "10.1056/NEJMoa2033400",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11878306/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Durable relapse-free cure of drug-susceptible pulmonary TB",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Nahid P, Dorman SE, Alipanah N, et al. Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016;63(7):e147-e195.",
+          "doi_pmid": "10.1093/cid/ciw376",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6590850/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "tuberculosis",
+      "stratum": {
+        "line_of_therapy": "curative (regimen of choice)",
+        "stage": "MDR/RR-TB and pre-XDR/XDR-TB (rifampin-resistant)",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "bedaquiline",
+            "brand": "Sirturo",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: bedaquiline fumarate is marketed only as innovator NDA204384 (Janssen, Sirturo) with 0 ANDA generics on file (queried 2026-06-23). No US generic; on-patent diarylquinoline. Drug absent from data/drug-facts.json; resolved directly via openFDA.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bedaquiline%20fumarate%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 0 marketed ANDA generics for bedaquiline (innovator NDA204384 only). Generic versions emerging in some high-burden markets via licensing/Global Drug Facility but no US ANDA.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bedaquiline%20fumarate%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "pretomanid",
+            "brand": "Pretomanid (TB Alliance)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: pretomanid is a nitroimidazooxazine approved as innovator NDA (TB Alliance/Mylan, 2019) with 0 ANDA generics on file (queried 2026-06-23). On-patent; no US generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pretomanid%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 0 marketed ANDA generics for pretomanid (innovator NDA only).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pretomanid%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "linezolid",
+            "brand": "Zyvox",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: linezolid is off-patent (innovator Zyvox now generic); 16 ANDA generics on file (queried 2026-06-23).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linezolid%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 16 marketed ANDA generics for linezolid; no active shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linezolid%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "moxifloxacin",
+            "brand": "Avelox",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: moxifloxacin hydrochloride is off-patent; 6 ANDA generics on file (queried 2026-06-23). Added to BPaL as BPaLM for MDR/RR-TB.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22moxifloxacin%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 6 marketed ANDA generics for moxifloxacin hydrochloride; no active shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22moxifloxacin%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "6-month all-oral BPaLM regimen: bedaquiline (diarylquinoline ATP-synthase inhibitor) + pretomanid (nitroimidazooxazine) + linezolid (oxazolidinone) + moxifloxacin (fluoroquinolone). WHO regimen of choice for MDR/RR-TB since 2022. Two of four components (bedaquiline, pretomanid) are on-patent with no US generic.",
+        "efficacy": {
+          "endpoint": "Treatment success (favorable outcome) in MDR/RR-TB / pre-XDR-TB",
+          "value": [0.89, 0.98],
+          "comparator": "Older 9-20 month injectable-based second-line regimens (historical programmatic success)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "BPaLM for multidrug- or rifampin-resistant tuberculosis: a systematic review. 2024.",
+            "doi_pmid": "PMC11665299",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11665299/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "myelosuppression and peripheral/optic neuropathy (linezolid, dose-related)",
+            "QT prolongation (bedaquiline, moxifloxacin)",
+            "hepatotoxicity",
+            "requires active drug-safety monitoring (aDSM)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Operational research on the 6-month BPaL regimen for MDR/RR-TB in the Philippines: treatment success of 98%. 2025.",
+            "doi_pmid": "PMC12554217",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12554217/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (PMC12554217 L18): 'In May 2022, WHO recommended ... 6 months, BPaL (bedaquiline, pretomanid, linezolid) ... based on the Nix-TB trial ... which achieved 90% favorable outcome among 109 highly drug-resistant TB patients ... In December 2022, WHO recommended BPaL with or without moxifloxacin (BPaLM/BPaL) as the regimen of choice for eligible MDR/RR-TB patients ... based on the ZeNix and TB-PRACTECAL clinical trials.' L41: operational BPaL achieved 98% (94/96) treatment success. L18 also documents the prior programmatic ceiling: shorter 9-month all-oral regimens raised treatment success from 42% (2010) to 79% (2021), and pre-XDR programmatic success was historically as low as 22% (L60). Frontier-defining agents bedaquiline (NDA204384) and pretomanid (NDA) confirmed on-patent with 0 ANDA generics via openFDA (2026-06-23). Cross-verified (Axiom 7) against the BPaLM systematic review (PMC11665299) which found BPaLM improved effectiveness and safety vs standard care, and Nix-TB (Conradie et al, NEJM 2020, 90% favorable). Status: concur.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "BPaLM for multidrug- or rifampin-resistant tuberculosis: a systematic review. 2024.",
+            "doi_pmid": "PMC11665299",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11665299/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Systematic review concluding BPaLM demonstrated improved effectiveness and safety vs mixed standard-of-care bedaquiline-containing regimens for MDR/RR-TB. Together with the Philippine operational cohort (98% TSR), Indonesian cohort, Nix-TB (90%), ZeNix and TB-PRACTECAL, supports the 89-98% favorable-outcome range. Status: concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "linezolid",
+            "brand": "Zyvox",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: linezolid off-patent, 16 ANDA generics (queried 2026-06-23).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linezolid%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 16 marketed ANDA generics for linezolid.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linezolid%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "moxifloxacin",
+            "brand": "Avelox",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: moxifloxacin off-patent, 6 ANDA generics (queried 2026-06-23).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22moxifloxacin%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 6 marketed ANDA generics for moxifloxacin hydrochloride.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22moxifloxacin%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "levofloxacin",
+            "brand": "Levaquin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: levofloxacin off-patent, 19 ANDA generics (queried 2026-06-23). Fluoroquinolone backbone of older all-oral MDR-TB regimens.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levofloxacin%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 19 marketed ANDA generics for levofloxacin.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levofloxacin%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic-only second-line MDR-TB chemotherapy: a longer (9-20 month) all-oral regimen built around generic later-generation fluoroquinolone (levofloxacin or moxifloxacin) + linezolid + companion generics (e.g., clofazimine, cycloserine, ethionamide). Excludes the on-patent core agents bedaquiline and pretomanid, so it cannot reproduce the 6-month BPaLM regimen; it reverts to the pre-2022 longer-regimen efficacy/toxicity profile.",
+        "efficacy": {
+          "endpoint": "Treatment success (favorable outcome) in MDR/RR-TB with generic-only longer regimen (no bedaquiline/pretomanid)",
+          "value": [0.5, 0.7],
+          "comparator": "Older 9-20 month injectable-based / fluoroquinolone-based second-line regimens",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Operational research on the 6-month BPaL regimen for MDR/RR-TB in the Philippines (documents historical programmatic MDR/pre-XDR treatment success of 22-79% with pre-BPaL regimens). 2025.",
+            "doi_pmid": "PMC12554217",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12554217/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "longer treatment duration (9-20 months) with higher pill burden",
+            "myelosuppression/neuropathy (linezolid)",
+            "QT prolongation (fluoroquinolone, clofazimine)",
+            "historically higher loss-to-follow-up and worse success than BPaLM"
+          ]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Operational research on the 6-month BPaL regimen for MDR/RR-TB in the Philippines. 2025.",
+            "doi_pmid": "PMC12554217",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12554217/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "The generic-only regimen excludes on-patent bedaquiline and pretomanid (both 0 US ANDA, openFDA 2026-06-23), so it reverts to pre-BPaLM longer all-oral/injectable second-line therapy. PMC12554217 L18/L60 read verbatim documents that programmatic MDR/RR-TB success with these older regimens ranged from as low as 22% (pre-XDR) up to ~79% (9-month all-oral, 2021), versus the 98% achieved with BPaL. Generic backbone agents (linezolid 16, moxifloxacin 6, levofloxacin 19 ANDAs) are confirmed generic via openFDA. The generic-assemblable regimen retains roughly 0.5-0.7 of the favorable-outcome fraction of BPaLM (network/indirect comparison across programmatic cohorts, not head-to-head), defining a SUBSTANTIAL gap driven specifically by the loss of the two on-patent core agents. Cross-verified (Axiom 7) against the BPaLM systematic review (PMC11665299: BPaLM improved effectiveness vs standard care). Status: concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Treatment success (favorable outcome) in MDR/RR-TB: 6-month BPaLM (frontier) vs generic-only longer second-line regimen",
+        "efficacy_retention": [0.55, 0.75],
+        "evidence_quality": "indirect_cross_trial",
+        "gap_class": "SUBSTANTIAL",
+        "uncertainty": [0.5, 0.8]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "BPaLM for multidrug- or rifampin-resistant tuberculosis: a systematic review (summarizing WHO 2022 regimen-of-choice recommendation based on ZeNix and TB-PRACTECAL). 2024.",
+          "doi_pmid": "PMC11665299",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11665299/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Operational research on the 6-month BPaL regimen for MDR/RR-TB in the Philippines (cites WHO BPaLM/BPaL regimen-of-choice recommendation, May/Dec 2022). 2025.",
+          "doi_pmid": "PMC12554217",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12554217/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "disease_id": "chlamydia",
+  "node": {
+    "name": "Chlamydia (urogenital Chlamydia trachomatis infection)",
+    "system": "Infectious",
+    "type": "disease",
+    "chronicity": "acute",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Rodrigues R, Sousa C, Barros A, Vale N. Chlamydia trachomatis: From Urogenital Infections to the Pathway of Infertility. Biomolecules. 2025;15(2):247.",
+      "doi_pmid": "10.3390/biom15020247",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11855039/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Urogenital chlamydia is the most commonly reported bacterial STI (WHO ~129 million new infections/yr globally) but is non-fatal; no clean GBD mortality cause and case-fatality is nil, so mortality=null and dalys=null. Burden is incidence and reproductive sequelae (PID, tubal infertility), not deaths.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "chlamydia",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, uncomplicated urogenital Chlamydia trachomatis infection"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "doxycycline",
+            "brand": "Vibramycin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (doxycycline absent from data/drug-facts.json; resolved directly): off-patent tetracycline; 65 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxycycline%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 65,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 65 marketed ANDA generics of doxycycline. Shortages.json lists only isolated 'To Be Discontinued' NDC presentations of doxycycline hyclate 100 mg tablet; the agent overall is abundantly available across many manufacturers, so in_shortage=false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxycycline%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Doxycycline 100 mg orally twice daily for 7 days is the CDC-2021-PREFERRED regimen for uncomplicated urogenital chlamydia (a tetracycline-class 30S ribosome inhibitor). CDC moved doxycycline ahead of single-dose azithromycin because doxycycline has higher microbiologic cure, especially for rectal and concurrent infections. Doxycycline is fully generic; there is no on-patent agent that outperforms it.",
+        "efficacy": {
+          "endpoint": "treatment effectiveness / microbiologic cure of urogenital chlamydia (doxycycline)",
+          "value": 97,
+          "comparator": "azithromycin 1 g single dose",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Craig AP, Kong FYS, Yeruva L, et al. Is it time to switch to doxycycline from azithromycin for treating genital chlamydial infections in women? Modelling the impact of autoinoculation. BMC Infect Dis. 2015;15:200.",
+            "doi_pmid": "25928621",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4419407/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "doxycycline: GI upset, photosensitivity, esophagitis; contraindicated in pregnancy (use azithromycin instead)",
+            "7-day course adherence lower than single-dose in some ED populations"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (CDC). MMWR Recomm Rep. 2021;70(4):1-187. (Chlamydia: doxycycline 100 mg PO BID x7d preferred.)",
+            "doi_pmid": "34292926",
+            "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Craig AP, Kong FYS, Yeruva L, et al. Is it time to switch to doxycycline from azithromycin for treating genital chlamydial infections in women? BMC Infect Dis. 2015;15:200.",
+            "doi_pmid": "25928621",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4419407/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (PMC4419407 L13): 'When the possibility of autoinoculation is taken into account, we calculate that doxycycline effectiveness may be 97% compared to just 82% for azithromycin.' Corroborated by the FemCure observational study (PMC6853690, Dukers-Muijrers 2019) which found doxycycline achieved higher microbiologic cure than azithromycin for rectal chlamydia. Axiom 7: CDC guideline + two literature sources concur that doxycycline is at least as effective and is generic.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "doxycycline",
+            "brand": "Vibramycin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: doxycycline off-patent, 65 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxycycline%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 65,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 65 marketed ANDA generics; abundantly available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxycycline%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "azithromycin",
+            "brand": "Zithromax",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json azithromycin: tCliff UNVERIFIABLE (off-patent macrolide), nGen 34.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 34,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json azithromycin: nGen 34, generic_available_strict true, shortage false. Single-dose 1 g generic alternative; preferred in pregnancy where doxycycline is contraindicated.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the CDC-preferred agent (doxycycline) is itself fully generic, so generic_best == frontier_soc. Generic single-dose azithromycin is the additional generic option (and the preferred generic in pregnancy, where doxycycline is contraindicated). No efficacy gap.",
+        "efficacy": {
+          "endpoint": "microbiologic cure of urogenital chlamydia (doxycycline)",
+          "value": 97,
+          "comparator": "azithromycin 1 g single dose (~82%)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Craig AP, et al. BMC Infect Dis. 2015;15:200.",
+            "doi_pmid": "25928621",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4419407/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "doxycycline: GI upset, photosensitivity, pregnancy contraindication",
+            "azithromycin: GI upset; QT prolongation rare"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (CDC). MMWR Recomm Rep. 2021;70(4):1-187.",
+            "doi_pmid": "34292926",
+            "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Microbiologic cure of uncomplicated urogenital chlamydia. Frontier standard of care (doxycycline 100 mg BID x7d) IS generic, so frontier == generic.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          1,
+          1
+        ],
+        "rationale": "The CDC-preferred first-line agent, doxycycline, is fully generic (65 ANDAs) and is the most effective option (~97% effectiveness vs ~82% for azithromycin in women when rectal autoinoculation is considered). Generic azithromycin provides a single-dose generic backstop and the preferred generic in pregnancy. There is no on-patent agent that outperforms generic doxycycline for chlamydia, so generic_best == frontier_soc and R = 1 (NEGLIGIBLE). Generics fully cover chlamydia.",
+        "verification": {
+          "method": "Axiom 7: frontier == generic confirmed by CDC 2021 STI guideline (Tier 1) and the Craig modelling review (PMC4419407, Tier 4, read verbatim L13) plus FemCure (PMC6853690) which concur that doxycycline is generic and at least as effective as azithromycin. No conflicting source. R=1 by rule 5.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (CDC). MMWR Recomm Rep. 2021;70(4):1-187.",
+          "doi_pmid": "34292926",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/chlamydia.htm",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

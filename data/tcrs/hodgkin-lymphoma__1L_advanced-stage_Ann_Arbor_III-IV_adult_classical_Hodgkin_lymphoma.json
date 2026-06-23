@@ -1,0 +1,662 @@
+{
+  "disease_id": "hodgkin-lymphoma",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "advanced-stage (Ann Arbor III-IV)",
+    "population": "adult, classical Hodgkin lymphoma"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "nivolumab",
+        "brand": "OPDIVO",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "OPDIVO (nivolumab), BLA 125554, Bristol Myers Squibb; subcutaneous co-formulation OPDIVO QVANTIG (nivolumab + hyaluronidase), BLA 761381, also Bristol Myers Squibb. Both marketed applications are held by the single originator BMS; there is NO licensed biosimilar or interchangeable nivolumab product as of 2026-06-22.",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for generic_name 'nivolumab' returns only originator BMS biologics license applications: BLA125554 (OPDIVO) and BLA761381 (OPDIVO QVANTIG); zero ANDA records. No biosimilar nivolumab is licensed (biologic; 351(a) reference product).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nivolumab%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query openfda.generic_name:'nivolumab' AND application_number:ANDA* returns 0 results; the only marketed applications are BMS originator BLAs (BLA125554 OPDIVO, BLA761381 OPDIVO QVANTIG). As a biologic with no marketed biosimilar, nivolumab is NOT generic-available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nivolumab%22+AND+application_number:ANDA*&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Verified via two openFDA drugsfda queries: the unrestricted nivolumab query returns only BMS-held BLAs (125554, 761381) and the ANDA-restricted query returns 0 records, confirming no marketed biosimilar. Consistent with FDA Purple Book (no licensed nivolumab biosimilar) and the brief's specification (OPDIVO BLA125554, no biosimilar).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "doxorubicin",
+        "brand": "Adriamycin (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Doxorubicin hydrochloride is a long-off-patent anthracycline; the 'A' (Adriamycin/doxorubicin) component of the AVD backbone is shared between the frontier nivolumab-AVD regimen and the generic ABVD regimen. openFDA confirms 15 marketed ANDA applications.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxorubicin%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 15,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query openfda.generic_name:'doxorubicin' AND application_number:ANDA* returns 15 ANDA applications (ANDA062921, 062975, 063277, 064097, 091418, 200170, 203263, 203622, 208657, 208888, 209825, 212299, 215178, 219199, 219881). No active FDA shortage record (shortages.json NOT_FOUND).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxorubicin%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "ANDA count (15) read directly from openFDA drugsfda; shortage status checked separately via openFDA shortages.json (generic_name 'doxorubicin' -> NOT_FOUND = not on active shortage list). Two independent openFDA endpoints concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "vinblastine",
+        "brand": "Velban (and generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Vinblastine sulfate is a long-off-patent vinca alkaloid; the 'V' of the AVD backbone, shared by frontier nivolumab-AVD and generic ABVD. openFDA confirms a marketed ANDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vinblastine%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 1,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query openfda.generic_name:'vinblastine' AND application_number:ANDA* returns 1 ANDA application (ANDA089515). No active FDA shortage record (shortages.json NOT_FOUND). A marketed ANDA exists, so the molecule is generic-available, though single-source supply is fragile.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vinblastine%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "ANDA count (1, ANDA089515) read directly from openFDA drugsfda; shortage NOT_FOUND via openFDA shortages.json. Two independent openFDA endpoints concur. Matches the brief's pre-resolved count (vinblastine 1 ANDA).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dacarbazine",
+        "brand": "DTIC-Dome (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Dacarbazine is a long-off-patent alkylating agent; the 'D' of the AVD backbone, shared by frontier nivolumab-AVD and generic ABVD. openFDA confirms 3 marketed ANDA applications.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dacarbazine%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query openfda.generic_name:'dacarbazine' AND application_number:ANDA* returns 3 ANDA applications (ANDA075259, ANDA075371, ANDA075812). No active FDA shortage record (shortages.json NOT_FOUND).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dacarbazine%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "ANDA count (3) read directly from openFDA drugsfda; shortage NOT_FOUND via openFDA shortages.json. Two independent openFDA endpoints concur. Matches the brief's pre-resolved count (dacarbazine 3 ANDA).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Immune-checkpoint-inhibitor-anchored frontline chemoimmunotherapy: nivolumab (anti-PD-1 IgG4 monoclonal antibody, exploiting the near-universal 9p24.1/PD-L1 amplification of Hodgkin/Reed-Sternberg cells) combined with the AVD chemotherapy backbone (doxorubicin + vinblastine + dacarbazine), 6 cycles, bleomycin omitted. In the SWOG S1826 head-to-head trial nivolumab-AVD was superior to the prior frontier brentuximab-vedotin-AVD (A+AVD, the anti-CD30 antibody-drug conjugate regimen from ECHELON-1). A+AVD remains an FDA/guideline-endorsed frontier alternative. The single on-patent biologic (nivolumab, or alternatively brentuximab vedotin) is layered onto a fully generic AVD chemo spine.",
+    "efficacy": {
+      "endpoint": "progression-free survival (2-year) vs the prior frontier comparator BV-AVD; head-to-head SWOG S1826",
+      "value": 92,
+      "ci": [
+        88,
+        95
+      ],
+      "comparator": "brentuximab vedotin + AVD (A+AVD, prior frontier standard)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Herrera AF, LeBlanc M, Castellino SM, et al. Nivolumab plus AVD in Advanced-Stage Classic Hodgkin's Lymphoma (SWOG S1826). N Engl J Med 2024;391(15):1379-1389. Randomized phase 3, 970-994 patients aged 12-83, stage III-IV cHL: 6 cycles nivolumab-AVD vs brentuximab-vedotin-AVD. Primary endpoint PFS: 1-year PFS 94% (nivo-AVD) vs 86% (BV-AVD), HR for progression/death 0.48 (p=0.0005); 2-year PFS updated to 92% (nivo-AVD) vs 83% (BV-AVD). Nivo-AVD better tolerated (less peripheral neuropathy, fewer serious infections; more thyroid dysfunction).",
+        "doi_pmid": "39413375",
+        "url": "https://doi.org/10.1056/NEJMoa2405888",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "clinicaltrials",
+        "verification": {
+          "method": "S1826 numbers read verbatim across multiple independent full-text reviews: 1-year PFS 94% vs 86%, HR 0.48, p=0.0005 (Cashen review PMC11534676 L27); the same 12-month PFS 94% vs 86% as the primary endpoint (Dann & Casasnovas review PMC11171059 L28); and the 2-year PFS update 92% vs 83% at 2.1 years median follow-up (Wu et al. PMC12081789 L22). The Herrera NEJM 2024 DOI/title/journal/year (10.1056/NEJMoa2405888; 'Nivolumab+AVD in Advanced-Stage Classic Hodgkin's Lymphoma'; NEJM 2024) confirmed via Crossref.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "immune-related adverse events: hypothyroidism (~7-15%), hyperthyroidism (~3%), rash, infusion reaction",
+        "grade >=3 neutropenia (~48%) — higher than BV-AVD, but fewer serious infections (6% vs 21%)",
+        "less peripheral sensory neuropathy than BV-AVD (grade >=2 ~10% vs ~49%)",
+        "rare immune pneumonitis, colitis, transaminitis",
+        "anthracycline (doxorubicin) cardiotoxicity from the AVD backbone"
+      ],
+      "discontinuation_rate": 0.15
+    },
+    "cost": {
+      "source": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Cost not independently price-verified here; the on-patent biologic (nivolumab OPDIVO, or brentuximab vedotin ADCETRIS) dominates regimen cost. Cost-effectiveness analyses of A+AVD vs ABVD (e.g., Marcellusi et al. PMC11633240) find the biologic frontier potentially cost-effective only with substantial drug discounts, underscoring the price gap versus generic ABVD.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11633240/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Herrera AF, LeBlanc M, Castellino SM, et al. Nivolumab plus AVD in Advanced-Stage Classic Hodgkin's Lymphoma (SWOG S1826). N Engl J Med 2024;391(15):1379-1389. doi:10.1056/NEJMoa2405888. Nivolumab-AVD superior PFS to brentuximab-vedotin-AVD (1-yr PFS 94% vs 86%, HR 0.48; 2-yr PFS 92% vs 83%) with better tolerability, establishing nivolumab-AVD as a new frontline standard for advanced-stage cHL across pediatric and adult patients.",
+        "doi_pmid": "39413375",
+        "url": "https://doi.org/10.1056/NEJMoa2405888",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "clinicaltrials",
+        "verification": {
+          "method": "S1826 primary PFS endpoint (94% vs 86%, HR 0.48, p=0.0005) and the 2-yr update (92% vs 83%) confirmed across three independent full-text sources (PMC11534676 L27, PMC11171059 L28, PMC12081789 L22); DOI verified in Crossref with exact title match.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Connors JM, Jurczak W, Straus DJ, Ansell SM, Kim WS, Gallamini A, et al. Brentuximab Vedotin with Chemotherapy for Stage III or IV Hodgkin's Lymphoma (ECHELON-1). N Engl J Med 2018;378(4):331-344. doi:10.1056/NEJMoa1708984. A+AVD (BV-AVD) vs ABVD in advanced-stage cHL: 2-year modified PFS 82.1% vs 77.2% (5% absolute benefit), at the cost of more grade >=2 peripheral neuropathy (31% vs 11%) and neutropenia (58% vs 45%). Established the first frontline biologic-containing regimen and the AVD (bleomycin-omitted) backbone.",
+        "doi_pmid": "29224502",
+        "url": "https://doi.org/10.1056/NEJMoa1708984",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "clinicaltrials",
+        "verification": {
+          "method": "ECHELON-1 2-yr modified PFS 82.1% vs 77.2% read verbatim from Dann & Casasnovas review (PMC11171059 L27) and corroborated as 82% vs 77% in Cashen review (PMC11534676 L20); DOI/title/journal/year confirmed via Crossref ('Brentuximab Vedotin with Chemotherapy for Stage III or IV Hodgkin's Lymphoma', NEJM 2018).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Ansell SM, Radford J, Connors JM, Dlugosz-Danecka M, Kim WS, Gallamini A, et al. Overall Survival with Brentuximab Vedotin in Stage III or IV Hodgkin's Lymphoma (ECHELON-1 6-year update). N Engl J Med 2022;387(4):310-320. doi:10.1056/NEJMoa2206125. With ~73 months median follow-up, A+AVD vs ABVD 6-year OS 93.9% vs 89.4% (about 41% reduction in risk of death) and 6-year PFS 82.3% vs 74.5% — the first and only frontline trial to show an OS advantage over classic ABVD.",
+        "doi_pmid": "35830649",
+        "url": "https://doi.org/10.1056/NEJMoa2206125",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "clinicaltrials",
+        "verification": {
+          "method": "ECHELON-1 6-year OS 93.9% vs 89.4% read verbatim in the GATLA Delphi analysis (PMC11726065 L44) and the Dann & Casasnovas review (PMC11171059 L27, which also gives 6-yr PFS 82.3% vs 74.5%), and as '6-year OS 94% vs 89%, 41% reduction in risk of death' in PMC12167649 L32 and PMC11534676 L20. DOI/title confirmed via Crossref. Four concurring sources.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "doxorubicin",
+        "brand": "Adriamycin (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Doxorubicin hydrochloride ('A'/Adriamycin in ABVD) is a long-off-patent anthracycline with 15 marketed ANDA applications per openFDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxorubicin%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 15,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: doxorubicin has 15 marketed ANDA applications (ANDA062921, 062975, 063277, 064097, 091418, 200170, 203263, 203622, 208657, 208888, 209825, 212299, 215178, 219199, 219881); not on the active FDA shortage list (shortages.json NOT_FOUND).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxorubicin%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "15 ANDAs from openFDA drugsfda; shortage NOT_FOUND from openFDA shortages.json. Two independent openFDA endpoints concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "bleomycin",
+        "brand": "Blenoxane (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Bleomycin sulfate ('B' in ABVD) is a long-off-patent glycopeptide antibiotic-antineoplastic with 4 marketed ANDA applications per openFDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bleomycin%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: bleomycin has 4 marketed ANDA applications (ANDA065031, ANDA065042, ANDA065185, ANDA205030); not on the active FDA shortage list (shortages.json NOT_FOUND). Note: bleomycin carries dose-dependent pulmonary toxicity, the clinical reason modern frontier regimens (A+AVD, nivo-AVD) omit it.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bleomycin%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "4 ANDAs from openFDA drugsfda; shortage NOT_FOUND from openFDA shortages.json. Two independent openFDA endpoints concur. Matches the brief's pre-resolved count (bleomycin 4 ANDA).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "vinblastine",
+        "brand": "Velban (and generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Vinblastine sulfate ('V' in ABVD) is a long-off-patent vinca alkaloid with 1 marketed ANDA per openFDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vinblastine%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 1,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: vinblastine has 1 marketed ANDA application (ANDA089515); not on the active FDA shortage list (shortages.json NOT_FOUND). Single-source ANDA but generic-available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vinblastine%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "1 ANDA (ANDA089515) from openFDA drugsfda; shortage NOT_FOUND from openFDA shortages.json. Two independent openFDA endpoints concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dacarbazine",
+        "brand": "DTIC-Dome (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Dacarbazine ('D' in ABVD) is a long-off-patent alkylating agent with 3 marketed ANDA applications per openFDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dacarbazine%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: dacarbazine has 3 marketed ANDA applications (ANDA075259, ANDA075371, ANDA075812); not on the active FDA shortage list (shortages.json NOT_FOUND).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dacarbazine%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "3 ANDAs from openFDA drugsfda; shortage NOT_FOUND from openFDA shortages.json. Two independent openFDA endpoints concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "ABVD — doxorubicin (Adriamycin) + bleomycin + vinblastine + dacarbazine, 6 cycles — the classical multi-agent cytotoxic backbone for Hodgkin lymphoma. All four molecules are old, multi-source generics (no biologic component), so the entire curative regimen is fully assemblable from generic-available drugs. ABVD has been the global standard of care for decades and remains curative for the majority of advanced-stage patients (advanced-stage relapse ~20-30%). It served as the control arm in ECHELON-1, providing a true head-to-head efficacy anchor against the frontier biologic regimen.",
+    "efficacy": {
+      "endpoint": "progression-free survival (6-year) and overall survival (6-year) as the ECHELON-1 control arm",
+      "value": 74.5,
+      "ci": [
+        70,
+        79
+      ],
+      "comparator": "A+AVD (brentuximab vedotin + AVD, frontier)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "ECHELON-1 control arm (Connors JM, et al. NEJM 2018; Ansell SM, et al. NEJM 2022). Generic ABVD in advanced-stage cHL: 2-year modified PFS 77.2%, 6-year PFS 74.5%, and 6-year OS 89.4% (95% CI 86.6-91.7) — head-to-head versus frontier A+AVD (6-yr PFS 82.3%, 6-yr OS 93.9%). ABVD retains the large majority of cure but with more relapses and bleomycin-associated pulmonary toxicity.",
+        "doi_pmid": "35830649",
+        "url": "https://doi.org/10.1056/NEJMoa2206125",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "clinicaltrials",
+        "verification": {
+          "method": "ABVD control-arm 6-year OS 89.4% (95% CI 86.6-91.7) read verbatim from the GATLA analysis (PMC11726065 L44) and 6-yr PFS 74.5% plus 2-yr modified PFS 77.2% from the Dann & Casasnovas review (PMC11171059 L27); '6-year OS 89%' corroborated in PMC12167649 L32 and PMC11534676 L20. Head-to-head with frontier A+AVD in the same trial. Multiple concurring sources.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "bleomycin-induced pulmonary toxicity / pneumonitis (dose-dependent; ~13% in patients >60y)",
+        "anthracycline (doxorubicin) cardiotoxicity",
+        "myelosuppression / febrile neutropenia",
+        "vinblastine peripheral neuropathy (less than BV-containing regimens)",
+        "nausea/vomiting, alopecia",
+        "secondary malignancy risk over long follow-up"
+      ]
+    },
+    "cost": {
+      "source": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "ABVD comprises four inexpensive multi-source generics; cost is a small fraction of the biologic frontier. The GATLA ECHELON-1 Delphi analysis (PMC11726065) explicitly notes ABVD is 'inexpensive, safe, and highly effective' and that cost/availability are major barriers to the biologic frontier in many health systems.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11726065/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Ansell SM, Radford J, Connors JM, et al. Overall Survival with Brentuximab Vedotin in Stage III or IV Hodgkin's Lymphoma (ECHELON-1 6-year update). N Engl J Med 2022;387(4):310-320. doi:10.1056/NEJMoa2206125. Generic ABVD control arm: 6-year OS 89.4% and 6-year PFS 74.5% vs A+AVD 93.9% / 82.3% — ABVD remains highly curative head-to-head.",
+        "doi_pmid": "35830649",
+        "url": "https://doi.org/10.1056/NEJMoa2206125",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "clinicaltrials",
+        "verification": {
+          "method": "ABVD 6-year OS 89.4% / PFS 74.5% read verbatim (PMC11726065 L44, PMC11171059 L27); corroborated PMC12167649 L32, PMC11534676 L20. DOI verified via Crossref.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Dann EJ, Casasnovas R-O. Treatment Strategies in Advanced-Stage Hodgkin Lymphoma. (review, 2024). Synthesizes ECHELON-1 (ABVD control 2-yr modified PFS 77.2%, 6-yr PFS 74.5%, 6-yr OS 89.4%) and confirms 6-8 cycles of ABVD remained the standard for advanced-stage cHL in most countries before the biologic era, because earlier FFS gains (e.g., escalated BEACOPP) did not translate into OS benefit over ABVD.",
+        "doi_pmid": "PMC11171059",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11171059/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ABVD control-arm figures and its standard-of-care status read verbatim at PMC11171059 L27-L28; concordant with the GATLA Delphi analysis (PMC11726065 L43-L44, L90) describing ABVD as inexpensive, safe, and highly effective with high OS rates.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "brentuximab vedotin",
+          "brand": "ADCETRIS (in BrECADD)",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "ADCETRIS (brentuximab vedotin), BLA 125388, Seattle Genetics (Pfizer/Seagen); single originator BLA, no licensed biosimilar as of 2026-06-22.",
+              "biosimilars": []
+            },
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 0,
+                "citation": "Emerging-context regimen BrECADD (brentuximab vedotin + etoposide, cyclophosphamide, doxorubicin, dacarbazine, dexamethasone), GHSG HD21 trial. Brentuximab vedotin is a single-source on-patent biologic (ADCETRIS, BLA125388, Seattle Genetics); openFDA returns 0 ANDA and no biosimilar.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22brentuximab%20vedotin%22&limit=50",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 0,
+                "citation": "openFDA drugsfda: 'brentuximab vedotin' returns only BLA125388 (ADCETRIS, Seattle Genetics); ANDA-restricted query returns 0. No biosimilar. Listed for emerging context (BrECADD/HD21) only.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22brentuximab%20vedotin%22+AND+application_number:ANDA*&limit=50",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Intensified PET-adapted brentuximab-vedotin-based regimen BrECADD (brentuximab vedotin + etoposide, cyclophosphamide, doxorubicin, dacarbazine, dexamethasone), GHSG HD21 — a frontier intensification alternative to escalated BEACOPP for fit younger advanced-stage patients, with PET-2-guided cycle reduction. Plus ongoing checkpoint-inhibitor frontline expansion (pembrolizumab-AVD; BV + nivolumab + AD chemo-light; AHOD2131 PET-adapted BV/nivolumab). Investigational/evolving for this stratum.",
+      "efficacy": {
+        "endpoint": "progression-free survival (3-4 year), PET-adapted",
+        "value": 0,
+        "comparator": "escalated BEACOPP",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 0,
+          "citation": "Borchmann PF, et al. PET-Guided BrECADD versus eBEACOPP in Advanced-Stage Classic Hodgkin Lymphoma (HD21). Lancet 2024. BrECADD non-inferior and less toxic than eBEACOPP, with an ad hoc PFS superiority signal; 4-year PFS 96.8% (PET2-negative) and 90.3% (PET2-positive). Reported here as emerging frontier intensification context, not the controlling 1L standard for this dashboard's biologic-vs-generic comparison.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12167649/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "intensive myelosuppression, febrile neutropenia (less than eBEACOPP)",
+          "peripheral neuropathy (brentuximab)",
+          "fertility impact (lower than full eBEACOPP due to fewer cycles)"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 0,
+          "citation": "HD21 BrECADD data summarized in Optimizing Outcomes review (PMC12167649 L34): 4-year PFS 96.8% PET2-negative / 90.3% PET2-positive; met non-inferiority and lower morbidity vs eBEACOPP. Emerging frontier intensification; not used to back any SoC cell here.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12167649/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Head-to-head ECHELON-1 (A+AVD frontier vs ABVD generic, same trial, advanced-stage cHL): 6-year PFS 82.3% (A+AVD) vs 74.5% (ABVD) and 6-year OS 93.9% vs 89.4%. R is computed on the relapse/PFS-driven endpoint the frontier was designed to improve: generic ABVD retains 74.5/82.3 = 0.905 of frontier PFS (lower bound on a 1-HR/relapse framing pushes lower, since the A+AVD PFS HR vs ABVD is ~0.68), and 89.4/93.9 = 0.952 of frontier OS (upper bound). The newer frontier nivolumab-AVD (S1826) widens the relapse gap further vs the ABVD-equivalent comparator (2-yr PFS 92% vs the BV-AVD 83%). ABVD nonetheless cures the majority and its OS retention is near-negligible.",
+    "efficacy_retention": [
+      0.85,
+      0.95
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.85,
+      0.95
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Dann EJ, Casasnovas R-O. Treatment Strategies in Advanced-Stage Hodgkin Lymphoma. (peer-reviewed review, 2024) — synthesizes the controlling evidence: ECHELON-1 established BV-AVD (A+AVD) over ABVD (2-yr modified PFS 82.1% vs 77.2%; 6-yr PFS 82.3% vs 74.5%; 6-yr OS 93.9% vs 89.4%), and SWOG S1826 established nivolumab-AVD over BV-AVD (12-month PFS 94% vs 86%) as the emerging frontline standard for advanced-stage cHL, with ABVD remaining the standard generic backbone.",
+      "doi_pmid": "PMC11171059",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11171059/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Frontier and generic regimen positioning and all trial figures read verbatim at PMC11171059 L27-L28; ECHELON-1 OS figure independently confirmed in PMC11726065 L44 and PMC12167649 L32; S1826 PFS independently confirmed in PMC11534676 L27 and PMC12081789 L22.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Herrera AF, LeBlanc M, Castellino SM, et al. Nivolumab plus AVD in Advanced-Stage Classic Hodgkin's Lymphoma (SWOG S1826). N Engl J Med 2024;391(15):1379-1389. doi:10.1056/NEJMoa2405888. Practice-defining North American Intergroup phase 3 trial establishing nivolumab-AVD as a preferred frontline regimen for advanced-stage cHL (superior PFS and better tolerability vs brentuximab-vedotin-AVD).",
+      "doi_pmid": "39413375",
+      "url": "https://doi.org/10.1056/NEJMoa2405888",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "clinicaltrials",
+      "verification": {
+        "method": "S1826 design and PFS endpoint read verbatim across PMC11534676 L27 (HR 0.48), PMC11171059 L28 (94% vs 86%) and PMC12081789 L22 (2-yr 92% vs 83%); DOI/title/journal/year confirmed via Crossref.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

@@ -1,0 +1,341 @@
+{
+  "disease_id": "gonorrhea",
+  "node": {
+    "name": "Gonorrhea (uncomplicated urogenital Neisseria gonorrhoeae infection)",
+    "system": "Infectious",
+    "type": "disease",
+    "chronicity": "acute",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Allen GP, Morrill HL. Safety Aspects and Rational Use of Single Intramuscular Dose Ceftriaxone: Clinical Insights on the Management of Uncomplicated Gonococcal Infections. Drug Healthc Patient Saf. 2023;15:159-171.",
+      "doi_pmid": "10.2147/DHPS.S350763",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10629349/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Uncomplicated gonorrhea is extremely common (WHO estimates ~82 million new infections/yr globally) but rarely fatal; there is no clean GBD mortality cause for uncomplicated gonococcal infection and case-fatality is effectively nil, so mortality=null and dalys=null. Burden is incidence/sequelae (PID, infertility) not deaths. Magnitude framed in the cited review and CDC surveillance.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "gonorrhea",
+      "stratum": {
+        "line_of_therapy": "1L empiric",
+        "population": "adult, uncomplicated urogenital/anorectal/pharyngeal gonococcal infection"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "ceftriaxone",
+            "brand": "Rocephin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json: ceftriaxone sodium tCliff UNVERIFIABLE (no Orange Book blocker; off-patent third-generation cephalosporin), nGen 6.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json ceftriaxone sodium: nGen 6, generic_available_strict true, shortage false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Ceftriaxone 500 mg single IM dose (1 g if >=150 kg) is the sole CDC-recommended first-line therapy for uncomplicated gonorrhea since the 2020 update (carried into the 2021 CDC STI guideline). Third-generation cephalosporin, irreversible PBP inhibition. The CDC dropped presumptive dual therapy with azithromycin in 2020; ceftriaxone is now given as MONOTHERAPY, with doxycycline added only if chlamydia is not ruled out. Ceftriaxone is fully generic. This is the antimicrobial frontier - there is no superior on-patent agent in routine use (zoliflodacin is investigational).",
+        "efficacy": {
+          "endpoint": "microbiologic cure (eradication) of urogenital N. gonorrhoeae, ceftriaxone monotherapy",
+          "value": 100,
+          "comparator": "ertapenem / gentamicin / spectinomycin (non-cephalosporin comparators in RCTs)",
+          "trial_ref": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Allen GP, Morrill HL. Safety Aspects and Rational Use of Single Intramuscular Dose Ceftriaxone (review of RCTs; Table 1). Drug Healthc Patient Saf. 2023;15:159-171.",
+            "doi_pmid": "10.2147/DHPS.S350763",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10629349/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "injection-site pain (mild); rare hypersensitivity",
+            "adverse events ~18% with ceftriaxone 500 mg, overwhelmingly mild, comparable to comparators"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (CDC). MMWR Recomm Rep. 2021;70(4):1-187. (Gonococcal infections: ceftriaxone 500 mg IM single dose.)",
+            "doi_pmid": "34292926",
+            "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Allen GP, Morrill HL. Safety Aspects and Rational Use of Single Intramuscular Dose Ceftriaxone. Drug Healthc Patient Saf. 2023;15:159-171.",
+            "doi_pmid": "10.2147/DHPS.S350763",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10629349/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (PMC10629349 L19-L20, L33): 'In a significant update in 2020, the CDC increased the recommended ceftriaxone dose to 500 mg ... ceased its recommendation of presumptive dual therapy with the addition of azithromycin ... doxycycline became the recommended second agent, only to be used in individuals in whom chlamydia has not been ruled out.' Table 1: ceftriaxone microbiologic cure 97.6-100% across RCTs (de Vries 2017 used ceftriaxone 500 mg IM -> 100% cure). Axiom 7: CDC guideline (Tier 1) and this review (Tier 5) concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "ceftriaxone",
+            "brand": "Rocephin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json ceftriaxone sodium: off-patent, nGen 6.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json ceftriaxone sodium: nGen 6, generic_available_strict true, shortage false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "cefixime",
+            "brand": "Suprax",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (cefixime absent from data/drug-facts.json; resolved directly): 6 marketed ANDA generics of cefixime (oral third-gen cephalosporin alternative when IM ceftriaxone not feasible, 800 mg single dose per CDC alternative regimen).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefixime%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 6 marketed ANDA generics of cefixime; no shortage record. Oral alternative (CDC alternative regimen cefixime 800 mg).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefixime%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the frontier agent (ceftriaxone) is itself fully generic, so generic_best == frontier_soc. Generic cefixime 800 mg orally is the additional generic alternative when IM injection is not feasible. No efficacy gap.",
+        "efficacy": {
+          "endpoint": "microbiologic cure of urogenital N. gonorrhoeae",
+          "value": 100,
+          "comparator": "non-cephalosporin comparators in RCTs",
+          "trial_ref": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Allen GP, Morrill HL. Drug Healthc Patient Saf. 2023;15:159-171 (Table 1).",
+            "doi_pmid": "10.2147/DHPS.S350763",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10629349/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "ceftriaxone: injection-site pain, rare hypersensitivity",
+            "cefixime: GI upset; lower pharyngeal efficacy than ceftriaxone"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (CDC). MMWR Recomm Rep. 2021;70(4):1-187.",
+            "doi_pmid": "34292926",
+            "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "zoliflodacin",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Zoliflodacin (first-in-class spiropyrimidinetrione topoisomerase inhibitor) - investigational oral single-dose agent for uncomplicated gonorrhea; phase 3 non-inferior to ceftriaxone+azithromycin (GTRP/Innoviva). Not FDA-approved as of retrieval.",
+                    "url": "https://clinicaltrials.gov/study/NCT03959527",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational; no approval, no generic.",
+                    "url": "https://clinicaltrials.gov/study/NCT03959527",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Investigational oral single-dose first-in-class agent; relevant only as a reserve against ceftriaxone-resistant gonorrhea, not a frontier that displaces generic ceftriaxone for routine disease.",
+          "efficacy": {
+            "endpoint": "microbiologic cure (phase 3, non-inferiority)",
+            "value": null,
+            "comparator": "ceftriaxone + azithromycin",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Zoliflodacin phase 3 (NCT03959527).",
+              "url": "https://clinicaltrials.gov/study/NCT03959527",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "clinicaltrials"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "investigational; GI events reported"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Zoliflodacin phase 3 trial (NCT03959527).",
+              "url": "https://clinicaltrials.gov/study/NCT03959527",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "clinicaltrials"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Microbiologic cure of uncomplicated urogenital gonorrhea. Frontier standard of care (ceftriaxone 500 mg IM) IS generic, so frontier == generic.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          1,
+          1
+        ],
+        "rationale": "The single CDC-recommended first-line agent, ceftriaxone, is fully generic (6 ANDAs) and achieves ~99-100% microbiologic cure. generic_best == frontier_soc, so R = 1 (NEGLIGIBLE). Generic cefixime provides an oral generic backstop. The only on-patent contender (zoliflodacin) is investigational and reserved for resistant disease. Generics fully cover gonorrhea.",
+        "verification": {
+          "method": "Axiom 7: frontier == generic confirmed by CDC 2021 STI guideline (Tier 1) and the Allen/Morrill RCT review (PMC10629349, Tier 5, read verbatim L19-L20/L33) which concur that ceftriaxone 500 mg monotherapy is the standard and that ceftriaxone is generic. No conflicting source. R=1 by rule 5.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021 (CDC). MMWR Recomm Rep. 2021;70(4):1-187.",
+          "doi_pmid": "34292926",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

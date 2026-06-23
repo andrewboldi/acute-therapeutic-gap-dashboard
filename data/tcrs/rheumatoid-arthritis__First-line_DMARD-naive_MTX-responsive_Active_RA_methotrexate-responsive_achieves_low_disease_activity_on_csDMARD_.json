@@ -1,0 +1,187 @@
+{
+  "disease_id": "rheumatoid-arthritis",
+  "stratum": {
+    "line_of_therapy": "First-line DMARD-naive / MTX-responsive",
+    "population": "Active RA, methotrexate-responsive (achieves low disease activity on csDMARD)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "methotrexate",
+        "brand": "Trexall/Rheumatrex",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: methotrexate, 21 marketed ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 21,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: methotrexate, 21 ANDA generics (total 26 records, 5 NDA). openFDA shortages: mixed Current/To Be Discontinued records for specific presentations; molecule remains broadly available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Conventional synthetic DMARD (antifolate)",
+    "efficacy": {
+      "endpoint": "ACR20 response at week 24 (treat-to-target, MTX monotherapy arm)",
+      "value": 0.25,
+      "comparator": "untreated/placebo disease activity",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Phase 3 RCT (subcutaneous tocilizumab vs methotrexate). Methotrexate-placebo arm ACR20 25.0% at week 24. JAMA Netw Open 2025.",
+        "doi_pmid": "PMC12090025",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12090025/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hepatotoxicity",
+        "cytopenias",
+        "stomatitis",
+        "pneumonitis",
+        "teratogenicity"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Fraenkel L, et al. 2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis. Arthritis Care Res 2021. Methotrexate is the strongly recommended anchor first-line DMARD.",
+        "doi_pmid": "PMC8449038",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449038/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ACR 2021 guideline methodology paper plus GBD implications text (PMC10546867 L18) both affirm methotrexate as the cost-effective anchor csDMARD that reduces RA mortality/disability.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "methotrexate",
+        "brand": "Trexall",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: methotrexate, 21 marketed ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 21,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: methotrexate, 21 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Conventional synthetic DMARD (antifolate)",
+    "efficacy": {
+      "endpoint": "ACR20 response at week 24 (MTX monotherapy)",
+      "value": 0.25,
+      "comparator": "untreated/placebo disease activity",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Phase 3 RCT methotrexate-placebo arm ACR20 25.0% at week 24. JAMA Netw Open 2025.",
+        "doi_pmid": "PMC12090025",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12090025/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hepatotoxicity",
+        "cytopenias",
+        "stomatitis",
+        "teratogenicity"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "2021 ACR RA guideline: methotrexate is the recommended anchor first-line therapy. Identical molecule to frontier in MTX-responsive disease.",
+        "doi_pmid": "PMC8449038",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449038/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Fraenkel L, et al. 2021 ACR Guideline for the Treatment of Rheumatoid Arthritis. Arthritis Care Res 2021.",
+      "doi_pmid": "PMC8449038",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449038/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

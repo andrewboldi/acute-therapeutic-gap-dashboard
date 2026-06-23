@@ -1,0 +1,258 @@
+{
+  "disease_id": "epilepsy-chronic",
+  "stratum": {
+    "line_of_therapy": "1L (newly diagnosed focal epilepsy)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "lamotrigine",
+        "brand": "Lamictal (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: lamotrigine (Lamictal, NDA 020241/020764) is long off-patent with 32 marketed ANDA holders. Cliff date long past; not tracked in data/drug-facts.json. Verified June 2026.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lamotrigine%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 32,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda query for lamotrigine returns 32 marketed ANDA applications plus 5 NDA applications, confirming abundant generic supply. Small molecule -> nGen>=1 => generic_available true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lamotrigine%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda parsed: 37 applications returned, of which 32 ANDA and 5 NDA (counted programmatically). Independently corroborated by the per-brief verified openFDA count (lamotrigine 32 ANDA holders). Lamotrigine is therefore a widely available generic small molecule.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "voltage-gated sodium-channel blockade (use-dependent), stabilising neuronal membranes and inhibiting glutamate release - oral first-line monotherapy for newly diagnosed focal epilepsy",
+    "efficacy": {
+      "endpoint": "time to 12-month remission from seizures (and time to treatment failure) - lamotrigine vs levetiracetam/zonisamide, head-to-head",
+      "value": 1,
+      "comparator": "levetiracetam and zonisamide (head-to-head, SANAD II); HR>1 favours an event on lamotrigine",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Marson A, Burnside G, Appleton R, et al. The SANAD II study of the effectiveness and cost-effectiveness of levetiracetam, zonisamide, or lamotrigine for newly diagnosed focal epilepsy: an open-label, non-inferiority, multicentre, phase 4, randomised controlled trial. Lancet 2021;397:1363-1374.",
+        "doi_pmid": "33838757",
+        "url": "https://citations.gxl.ai/papers/PMC8047799#L22,L67,L80",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "SANAD II (n=990; lamotrigine 330, levetiracetam 332, zonisamide 328), read verbatim (PMC8047799 L22, L67): levetiracetam did NOT meet non-inferiority to lamotrigine for time to 12-month remission (HR 1.18; 97.5% CI 0.95-1.47, margin 1.329) while zonisamide did (HR 1.03; 0.83-1.28). Per-protocol, lamotrigine was SUPERIOR to both levetiracetam (HR 1.32 [1.05-1.66]) and zonisamide (HR 1.37 [1.08-1.73]) (L68). Lamotrigine was significantly less likely to fail than levetiracetam (HR 0.60 [0.46-0.77]) or zonisamide (0.46 [0.36-0.60]) for time to treatment failure (L70). Conclusion verbatim (L80): 'lamotrigine should remain a first-line standard treatment for patients with focal epilepsy.' 2nd source (PMC8481725 L34): 'The drug of the first choice for focal and focal to bilateral tonic-clonic seizures is lamotrigine.' Because the guideline first-line drug IS itself generic (32 ANDA), frontier_soc == generic_best and R=1.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "serious rash / Stevens-Johnson syndrome and toxic epidermal necrolysis (requires slow dose titration)",
+        "benign maculopapular rash",
+        "hypersensitivity / DRESS (rare)",
+        "dizziness",
+        "diplopia / blurred vision",
+        "headache"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Kanner AM, Ashman E, Gloss D, et al. Practice guideline update summary: Efficacy and tolerability of the new antiseizure medications I: Treatment of new-onset epilepsy - Report of the AAN and AES. Neurology 2018;91:74-81 (synthesised and applied in Hakami T, Ther Adv Neurol Disord 2021).",
+        "doi_pmid": "10.1177/17562864211037430",
+        "url": "https://citations.gxl.ai/papers/PMC8481725#L34",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Hakami 2021 (PMC8481725), an evidence review applying the AAN/AES 2018, ILAE, NICE 2012 and SIGN 2018 guidelines, states verbatim (L34): 'The drug of the first choice for focal and focal to bilateral tonic-clonic seizures is lamotrigine ... The other most widely used first-line drugs for focal seizures include levetiracetam and zonisamide. However, findings from the SANAD II have suggested that levetiracetam and zonisamide are inferior to lamotrigine for time to 12-month remission.' L28 independently confirms SANAD II shows lamotrigine 'should remain the first-line treatment.' Concurs with the SANAD II RCT (PMC8047799 L80).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Marson A, Burnside G, Appleton R, et al. SANAD II: levetiracetam, zonisamide, or lamotrigine for newly diagnosed focal epilepsy. Lancet 2021;397:1363-1374.",
+        "doi_pmid": "33838757",
+        "url": "https://citations.gxl.ai/papers/PMC8047799#L80",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "lamotrigine",
+        "brand": "Lamictal (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: lamotrigine long off-patent, 32 marketed ANDA holders. Verified June 2026.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lamotrigine%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 32,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda returns 32 marketed ANDA holders for lamotrigine - the guideline first-line agent is itself generic, so generic_best == frontier_soc and R=1.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lamotrigine%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda parsed programmatically: 32 ANDA + 5 NDA applications for lamotrigine. The frontier standard of care (lamotrigine) is itself a long-generic small molecule, so the generic-best regimen is identical to the frontier regimen with full efficacy retention.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "voltage-gated sodium-channel blockade - oral first-line monotherapy; IDENTICAL to frontier_soc because the guideline first-line drug (lamotrigine) is already generic",
+    "efficacy": {
+      "endpoint": "time to 12-month remission from seizures (same drug as frontier_soc; R=1 by identity)",
+      "value": 1,
+      "comparator": "levetiracetam and zonisamide (head-to-head, SANAD II)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Marson A, Burnside G, Appleton R, et al. SANAD II: levetiracetam, zonisamide, or lamotrigine for newly diagnosed focal epilepsy. Lancet 2021;397:1363-1374.",
+        "doi_pmid": "33838757",
+        "url": "https://citations.gxl.ai/papers/PMC8047799#L80",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic_best is the SAME molecule (lamotrigine) as frontier_soc, which is the SANAD II head-to-head winner for newly diagnosed focal epilepsy (PMC8047799 L80, verbatim: lamotrigine 'should remain a first-line standard treatment'). Levetiracetam - the most commonly cited alternative first-line agent - is ALSO generic (53 ANDA, drug-facts.json), so even the runner-up generic option is fully available. There is therefore NO frontier-to-generic gap: efficacy_retention = 1, gap_class NEGLIGIBLE per brief rule 5.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "serious rash / Stevens-Johnson syndrome and toxic epidermal necrolysis (requires slow dose titration)",
+        "benign maculopapular rash",
+        "dizziness",
+        "diplopia / blurred vision",
+        "headache"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Kanner AM, Ashman E, Gloss D, et al. AAN/AES practice guideline update: new antiseizure medications I (new-onset epilepsy). Neurology 2018;91:74-81 (synthesised in Hakami T, Ther Adv Neurol Disord 2021).",
+        "doi_pmid": "10.1177/17562864211037430",
+        "url": "https://citations.gxl.ai/papers/PMC8481725#L34",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Hakami 2021 (PMC8481725 L34, verbatim): 'The drug of the first choice for focal and focal to bilateral tonic-clonic seizures is lamotrigine.' Levetiracetam (drug-facts.json nGen 53) is also generic and guideline-endorsed first-line, so the generic toolkit fully covers first-line focal epilepsy. Concurs with SANAD II (PMC8047799 L80).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Marson A, Burnside G, Appleton R, et al. SANAD II focal epilepsy. Lancet 2021;397:1363-1374.",
+        "doi_pmid": "33838757",
+        "url": "https://citations.gxl.ai/papers/PMC8047799#L22",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Time to 12-month remission / time to treatment failure in newly diagnosed focal epilepsy. The guideline first-line agent (lamotrigine) is itself a long-generic small molecule (32 ANDA), and the runner-up first-line agent (levetiracetam) is also generic (53 ANDA). frontier_soc == generic_best; there is no frontier-to-generic efficacy gap.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Kanner AM, Ashman E, Gloss D, et al. Practice guideline update summary: Efficacy and tolerability of the new antiseizure medications I: Treatment of new-onset epilepsy - AAN and AES. Neurology 2018;91:74-81 (applied in Hakami T, Ther Adv Neurol Disord 2021;14:17562864211037430).",
+      "doi_pmid": "10.1177/17562864211037430",
+      "url": "https://citations.gxl.ai/papers/PMC8481725#L34",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Hakami 2021 (PMC8481725) synthesises the AAN/AES 2018, ILAE, NICE 2012, and SIGN 2018 guidelines and states verbatim (L34): lamotrigine is the first choice for focal and focal-to-bilateral tonic-clonic seizures, with levetiracetam and zonisamide as other widely used first-line drugs. All three are generic. Concurs with the SANAD II pragmatic RCT (PMC8047799 L80).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Marson A, Burnside G, Appleton R, et al. The SANAD II study ... for newly diagnosed focal epilepsy. Lancet 2021;397:1363-1374.",
+      "doi_pmid": "33838757",
+      "url": "https://citations.gxl.ai/papers/PMC8047799#L80",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

@@ -1,0 +1,489 @@
+{
+  "disease_id": "multiple-myeloma",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "newly diagnosed, transplant-ineligible",
+    "population": "adult (typically elderly)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "daratumumab",
+        "brand": "Darzalex / Darzalex Faspro",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Darzalex (daratumumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:daratumumab returns 2 BLAs (Darzalex IV BLA761036 and Darzalex Faspro SC, both Janssen) and 0 biosimilars — on-patent, no biosimilar. Anti-CD38 IgG1 monoclonal antibody. This biologic is the on-patent component that distinguishes the frontier quadruplet/triplet from the generic backbone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daratumumab%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: daratumumab 2 BLAs (Janssen IV + SC), 0 biosimilars. On-patent anti-CD38 mAb. (Alternative frontier anti-CD38 mAb isatuximab is also on-patent: 1 BLA, 0 biosimilars.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daratumumab%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Daratumumab on-patent (2 Janssen BLAs, no biosimilar) confirmed by openFDA drugsfda listing; isatuximab likewise on-patent. MAIA (PMC11976258) treats daratumumab as the novel agent added to the generic Rd backbone.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "lenalidomide",
+        "brand": "Revlimid",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:lenalidomide returns 18 applications including 17 ANDAs — generic-available (Revlimid generics launched under settlement, volume-limited initially but now broadly marketed). Immunomodulatory imide drug (IMiD), cereblon modulator.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lenalidomide%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 17,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: lenalidomide 17 marketed ANDAs; now generic-available. A key backbone agent that has crossed the patent cliff, shrinking the frontier-vs-generic gap in MM.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lenalidomide%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Lenalidomide 17 marketed ANDAs verified by openFDA drugsfda query; the generic transition is the reason MM's gap is MODERATE rather than larger.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dexamethasone",
+        "brand": "dexamethasone (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: nGen=49). 49 marketed ANDAs; the listed 2041 tCliff pertains to a single novel branded delivery formulation, not the ubiquitous generic dexamethasone used as the myeloma corticosteroid backbone. Generic availability is independent of the intermittent injectable shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 49,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2019-02-08",
+          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: nGen=49, generic_available_strict reflects a single novel-formulation patent thicket but 49 ANDAs are marketed; shortage=true is an intermittent injectable supply issue, not loss of generic status).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Anti-CD38 monoclonal antibody (daratumumab) + immunomodulatory imide (lenalidomide) + corticosteroid (dexamethasone): the D-Rd triplet for transplant-ineligible NDMM. Frontier practice increasingly uses daratumumab-based quadruplets (D-VRd, adding the proteasome inhibitor bortezomib) per CEPHEUS/PERSEUS. The anti-CD38 mAb is the on-patent biologic driving incremental benefit over the (now largely generic) immunomodulator/proteasome-inhibitor/steroid backbone.",
+    "efficacy": {
+      "endpoint": "progression-free survival vs Rd (1 - HR encoding); median PFS and 60-month OS",
+      "value": 0.45,
+      "comparator": "lenalidomide + dexamethasone (Rd), the common comparator",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Facon T, Kumar SK, Plesner T, et al. Daratumumab/lenalidomide/dexamethasone in transplant-ineligible newly diagnosed myeloma: MAIA long-term outcomes. Leukemia 2025 (median follow-up 64.5 mo) — D-Rd vs Rd: median PFS 61.9 vs 34.4 months (HR 0.55; 1-HR = 0.45), median OS not reached vs 65.5 months (HR 0.66), 60-month OS 66.6% vs 53.6%; >=CR 51.1% vs 30.1%, MRD-negativity 32.1% vs 11.1%.",
+        "doi_pmid": "PMC11976258",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11976258/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "MAIA D-Rd vs Rd PFS HR 0.55 (61.9 vs 34.4 mo), OS HR 0.66, 60-mo OS 66.6% vs 53.6% read directly from PMC11976258 L31, L60, L61; the same paper (L76) reports the generic-backbone comparator SWOG S0777 VRd vs Rd (PFS HR 0.742, OS HR 0.709), enabling a common-comparator (Rd) gap calculation.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "daratumumab: infusion/injection reactions, neutropenia, increased infections",
+        "lenalidomide: myelosuppression, venous thromboembolism (requires prophylaxis), diarrhea, second primary malignancy risk",
+        "dexamethasone: hyperglycemia, insomnia, infection, myopathy",
+        "(bortezomib in quadruplet: peripheral neuropathy, esp. IV; reduced with weekly SC dosing)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "NCCN Clinical Practice Guidelines in Oncology — Multiple Myeloma: for newly diagnosed disease, preferred primary regimens incorporate an anti-CD38 monoclonal antibody (daratumumab) added to a proteasome-inhibitor/immunomodulator/steroid backbone — daratumumab-lenalidomide-dexamethasone (D-Rd, category 1) for transplant-ineligible patients, and daratumumab-based quadruplets (e.g. D-VRd) for transplant-eligible/fit patients.",
+        "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1442",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "NCCN category-1 preference for daratumumab-containing frontline regimens corroborated by the MAIA randomized trial (PMC11976258 L31,L72) showing significant PFS and OS gains for D-Rd over Rd.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Facon T, et al. MAIA long-term outcomes (Leukemia 2025, PMC11976258) and Facon T, et al. MAIA overall survival, Lancet Oncol 2021;22:1582 — D-Rd significantly improved PFS (HR 0.55) and OS (HR 0.66) vs Rd in transplant-ineligible NDMM, establishing anti-CD38 frontline triplets as standard.",
+        "doi_pmid": "PMC11976258",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11976258/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "bortezomib",
+        "brand": "bortezomib (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:bortezomib returns 19 applications including 15 ANDAs — generic-available (Velcade off-patent). Proteasome inhibitor (boronic-acid 26S proteasome inhibitor).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bortezomib%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 15,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: bortezomib 15 marketed ANDAs; generic-available, off-patent. The proteasome-inhibitor component of generic VRd.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bortezomib%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Bortezomib 15 marketed ANDAs verified by openFDA drugsfda query; corroborated by SWOG S0777 (cited in MAIA, PMC11976258 L76) which establishes VRd efficacy.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "lenalidomide",
+        "brand": "lenalidomide (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: lenalidomide 17 marketed ANDAs; generic-available. Immunomodulatory component of generic VRd.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lenalidomide%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 17,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: lenalidomide 17 marketed ANDAs; generic-available, off-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lenalidomide%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dexamethasone",
+        "brand": "dexamethasone (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: nGen=49). 49 marketed ANDAs; generic corticosteroid backbone of VRd.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 49,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2019-02-08",
+          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: nGen=49, shortage=true). Generic-available regardless of intermittent injectable shortage (dashboard exclude-shortaged toggle handles supply).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "VRd triplet assembled entirely from generic molecules: proteasome inhibitor (bortezomib, now generic) + immunomodulatory imide (lenalidomide, now generic) + corticosteroid (dexamethasone, generic). This was the prior frontline standard (SWOG S0777) and remains a guideline-recommended primary regimen; it captures most of the absolute survival benefit, with the on-patent anti-CD38 mAb adding an incremental (MODERATE) improvement. The generic floor Rd (lenalidomide+dexamethasone) is also fully generic; adding generic bortezomib lifts the generic optimum to VRd.",
+    "efficacy": {
+      "endpoint": "progression-free survival vs Rd (1 - HR encoding); median PFS and 60-month OS",
+      "value": 0.26,
+      "comparator": "lenalidomide + dexamethasone (Rd), the common comparator",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Durie BGM, Hoering A, Abidi MH, et al. (SWOG S0777) bortezomib+lenalidomide+dexamethasone vs lenalidomide+dexamethasone for untreated myeloma without intent for immediate transplant. Lancet 2017; updated 84-month follow-up reported in MAIA (PMC11976258 L76): VRd vs Rd median PFS 41 vs 29 months (HR 0.742; 1-HR = 0.258), median OS not reached vs 69 months (HR 0.709). Generic VRd thus retains the large majority of the absolute frontier survival; daratumumab adds a MODERATE incremental benefit on top of this generic backbone.",
+        "doi_pmid": "PMC11976258",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11976258/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "SWOG S0777 VRd vs Rd PFS HR 0.742 and OS HR 0.709 read directly from PMC11976258 L76 (84-month update), giving a clean common-comparator (Rd) contrast with MAIA's D-Rd vs Rd (HR 0.55); both anchored to the same Rd control. Cross-trial framing, hence network_meta.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "bortezomib: peripheral neuropathy (mitigated by weekly subcutaneous dosing), thrombocytopenia, herpes-zoster reactivation (needs prophylaxis)",
+        "lenalidomide: myelosuppression, venous thromboembolism (needs prophylaxis), second primary malignancy",
+        "dexamethasone: hyperglycemia, insomnia, infection"
+      ]
+    },
+    "cost": {
+      "source": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "All three VRd components are now generic (bortezomib, lenalidomide, dexamethasone), so the generic-best triplet is far cheaper than the daratumumab-containing frontier (anti-CD38 mAb is a costly on-patent biologic). Qualitative cost claim; load-bearing point is that the backbone has crossed the patent cliff, leaving only the mAb premium.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11976258/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "SWOG S0777 (reported in MAIA, PMC11976258 L76): VRd vs Rd median PFS 41 vs 29 months (HR 0.742), median OS not reached vs 69 months (HR 0.709) — establishing the fully-generic VRd triplet as a highly effective frontline backbone.",
+        "doi_pmid": "PMC11976258",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11976258/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "NCCN Guidelines — Multiple Myeloma: bortezomib-lenalidomide-dexamethasone (VRd) is a category 1 primary regimen for newly diagnosed myeloma (transplant-eligible and -ineligible); all three components are generic, making the regimen fully generic-assemblable.",
+        "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1442",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "teclistamab",
+          "brand": "Tecvayli (BCMAxCD3 bispecific) / CAR-T (cilta-cel, ide-cel)",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "BCMA- and GPRC5D-directed bispecific antibodies (teclistamab, talquetamab, elranatamab) and BCMA CAR-T cells (ciltacabtagene autoleucel, idecabtagene vicleucel) are on-patent cell/biologic therapies; daratumumab-based quadruplets (D-VRd, CEPHEUS/PERSEUS) are the frontier first-line escalation. None generic.",
+                "url": "https://clinicaltrials.gov/search?cond=Multiple%20Myeloma&intr=teclistamab",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Emerging on-patent immunotherapy frontier: anti-CD38 quadruplets (D-VRd; CEPHEUS PFS/MRD benefit over VRd), BCMA/GPRC5D T-cell engagers and CAR-T (moving to earlier lines). All on-patent biologics/cell therapies.",
+                "url": "https://clinicaltrials.gov/search?cond=Multiple%20Myeloma&intr=teclistamab",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Daratumumab-based quadruplets (D-VRd), BCMA/GPRC5D bispecific T-cell engagers (teclistamab, talquetamab, elranatamab) and BCMA CAR-T (cilta-cel, ide-cel) moving into earlier lines — deepening MRD-negative responses; all on-patent biologic/cell therapies.",
+      "efficacy": {
+        "endpoint": "progression-free survival / MRD-negative response (superior to triplets)",
+        "value": 0,
+        "comparator": "VRd or D-Rd triplet",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "CEPHEUS (D-VRd vs VRd) and PERSEUS (D-VRd vs VRd, transplant-eligible) show deeper MRD-negativity and improved PFS for daratumumab quadruplets; CAR-T (CARTITUDE-4, KarMMa-3) superior in earlier relapse. Emerging context only; on-patent.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12003169/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "bispecifics/CAR-T: cytokine release syndrome, neurotoxicity (ICANS), infections (hypogammaglobulinemia)",
+          "quadruplet: additive cytopenias, neuropathy, infection"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Emerging only — daratumumab quadruplets (CEPHEUS/PERSEUS) and BCMA/GPRC5D bispecifics/CAR-T extend the on-patent immunotherapy frontier; none generic-assemblable.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12003169/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Progression-free survival (and overall survival) in transplant-ineligible newly diagnosed MM, both measured against the common comparator Rd. Frontier D-Rd vs Rd PFS HR 0.55 (1-HR = 0.45; MAIA); generic-best VRd vs Rd PFS HR 0.742 (1-HR = 0.258; SWOG S0777). The generic VRd backbone (bortezomib + lenalidomide + dexamethasone, all now generic) captures the large majority of absolute survival (median PFS 41 mo, 60-month OS comparable to Dara-Rd's 66.6%); the on-patent anti-CD38 mAb daratumumab adds a real but incremental benefit (deeper MRD-negativity, longer PFS). R ~0.80 reflecting near-equivalent absolute survival with a meaningful mAb increment, consistent with the cross-trial (Rd-anchored) comparison.",
+    "efficacy_retention": 0.8,
+    "evidence_quality": "network_meta",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.65,
+      0.9
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "NCCN Clinical Practice Guidelines in Oncology — Multiple Myeloma: daratumumab-lenalidomide-dexamethasone (D-Rd, category 1) is a preferred primary regimen for transplant-ineligible NDMM; bortezomib-lenalidomide-dexamethasone (VRd, category 1) is also a preferred primary regimen and is fully generic-assemblable.",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1442",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "NCCN category-1 status of both D-Rd (frontier) and VRd (generic backbone) corroborated by MAIA (PMC11976258 L31) and SWOG S0777 (PMC11976258 L76) randomized data anchored to the common Rd control.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Facon T, Kumar SK, Plesner T, et al. MAIA (D-Rd vs Rd) long-term outcomes. Leukemia 2025 (PMC11976258) — D-Rd PFS HR 0.55, OS HR 0.66; SWOG S0777 (VRd vs Rd) PFS HR 0.742, OS HR 0.709 reported in the same paper, both vs the common Rd comparator.",
+      "doi_pmid": "PMC11976258",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11976258/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

@@ -1,0 +1,350 @@
+{
+  "disease_id": "chronic-myeloid-leukemia",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "BCR-ABL1-positive (Philadelphia chromosome+)",
+    "stage": "chronic phase",
+    "population": "adult, newly diagnosed"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "imatinib",
+        "brand": "Gleevec",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Not in data/drug-facts.json; generic availability resolved by direct openFDA drugsfda query for openfda.generic_name:imatinib — returned 10 ANDA applications in Prescription (marketed) status (Teva ANDA204285, Mylan ANDA204644, Dr Reddys ANDA206547, Apotex ANDA079179, Sun ANDA078340, Hetero ANDA212975, Chartwell ANDA208429, Eugia, Shilpa, Qilu). Reference NDA Gleevec patents long expired (core compound expired 2015).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22imatinib%22+AND+application_number:ANDA*&limit=20",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 10,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 10 marketed (Prescription-status) imatinib ANDAs from Teva, Mylan, Dr Reddys, Apotex, Sun, Hetero, Chartwell, Eugia, Shilpa, Qilu. Imatinib is robustly generic and inexpensive worldwide — the defining feature of the CML generic story.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22imatinib%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA marketed-ANDA count (10) for imatinib confirmed by listing each sponsor and Prescription marketing_status; independently corroborated by CML Study IV (PMC5668495), which treats imatinib as the universally available standard backbone.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "BCR-ABL1 tyrosine kinase inhibitor (first-generation TKI). NCCN/ELN list imatinib AND the second-generation TKIs (dasatinib, nilotinib, bosutinib) as acceptable first-line options for chronic-phase CML; choice is individualized by risk score, comorbidity and treatment-free-remission goals. Imatinib is the historic frontier that converted CML from a uniformly fatal disease to one with near-normal life expectancy.",
+    "efficacy": {
+      "endpoint": "10-year overall survival (and 10-year relative survival)",
+      "value": 82,
+      "ci": [
+        80,
+        84
+      ],
+      "comparator": "pre-TKI era cytotoxic/interferon therapy (historical) and intensified imatinib/2G-TKI arms",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Hehlmann R, Lauseker M, Sausele S, et al. Assessment of imatinib as first-line treatment of chronic myeloid leukemia: 10-year survival results of the randomized CML study IV. Leukemia 2017;31:2398-2406 — imatinib 400 mg/day: 10-year OS 82% (95% CI 80-84), 10-year PFS 80%, 10-year relative survival 92% (96% for molecular responders); no survival difference vs any intensified/experimental arm (HR IM400 vs IM800 = 1.091); concordant with IRIS 10-year OS 83.3%.",
+        "doi_pmid": "PMC5668495",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5668495/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "10-year OS 82% / relative survival 92% / HR IM400 vs IM800 1.091 read directly from PMC5668495 L81, L84, L98; the paper itself cross-confirms against IRIS (Hochhaus NEJM 2017) 10-year OS 83.3% (L98), two independent randomized cohorts agreeing.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "edema/fluid retention, periorbital edema (imatinib)",
+        "muscle cramps, myalgia",
+        "cytopenias (neutropenia, thrombocytopenia)",
+        "nausea, diarrhea",
+        "hepatotoxicity (transaminase elevation)",
+        "2G-TKI class-specific risks if used instead: pleural effusion (dasatinib), arterial occlusive/cardiovascular events and hyperglycemia (nilotinib), diarrhea/transaminitis (bosutinib)"
+      ],
+      "discontinuation_rate": 0.1
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "NCCN Clinical Practice Guidelines in Oncology — Chronic Myeloid Leukemia. National Comprehensive Cancer Network — for chronic-phase CML, first-line options are a BCR-ABL1 TKI: imatinib or a second-generation TKI (dasatinib, nilotinib, bosutinib); imatinib remains a category 1 first-line option. Treatment goal is achievement of molecular milestones (BCR-ABL1 IS <=10% at 3 months, <=1% at 12 months) with possible treatment-free remission after sustained deep molecular response.",
+        "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1427",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "NCCN listing of imatinib plus 2G-TKIs as co-equal first-line CP-CML options is corroborated by the European LeukemiaNet 2020 recommendations (Hochhaus et al., Leukemia 2020) and by CML Study IV (PMC5668495), which shows imatinib 400 mg yields survival equivalent to intensified regimens.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Hochhaus A, Saglio G, Hughes TP, et al. Long-term benefits and risks of frontline nilotinib vs imatinib for chronic myeloid leukemia in chronic phase: 5-year update of the randomized ENESTnd trial. Leukemia 2016;30:1044-1054 — frontline nilotinib achieved higher rates of deep molecular response (MR4.5) than imatinib, but overall survival was similar between arms (18, 10 and 22 deaths in nilotinib 300 mg, nilotinib 400 mg and imatinib arms); the molecular-response advantage of 2G-TKIs translates chiefly into greater treatment-free-remission eligibility rather than a demonstrated OS benefit.",
+        "doi_pmid": "PMC4858585",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4858585/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ENESTnd deep-molecular-response advantage and similar OS read from PMC4858585 L42, L54; consistent with CML Study IV (PMC5668495 L98) showing faster molecular response with intensification did not translate to longer survival.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "imatinib",
+        "brand": "imatinib (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: imatinib has 10 marketed ANDAs (compound patent expired 2015). The generic-best regimen IS the frontier first-line option — generic imatinib. Second-generation TKIs dasatinib (9 ANDAs) and nilotinib (5 ANDAs) are ALSO now generic, so even a 2G-TKI first-line strategy is generic-assemblable; only asciminib (STAMP inhibitor) and ponatinib remain on-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22imatinib%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 10,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: imatinib 10 marketed ANDAs; dasatinib 9 ANDAs; nilotinib 5 ANDAs — the curative-level frontline TKI standard is fully generic. This is the rare condition where generic_best == frontier_soc at the molecule level.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dasatinib%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic status of imatinib (10 ANDAs), dasatinib (9 ANDAs) and nilotinib (5 ANDAs) each confirmed by separate openFDA drugsfda queries returning marketed ANDA sponsors; corroborated by NCCN listing these as first-line options.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "BCR-ABL1 tyrosine kinase inhibitor — generic imatinib (first-line), with generic dasatinib or generic nilotinib available as generic second-generation alternatives for higher-risk patients or those targeting deeper/faster molecular response. The generic regimen is therapeutically identical to the frontier first-line standard.",
+    "efficacy": {
+      "endpoint": "10-year overall survival (and 10-year relative survival)",
+      "value": 82,
+      "ci": [
+        80,
+        84
+      ],
+      "comparator": "pre-TKI era cytotoxic/interferon therapy (historical)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Same molecule as frontier. Hehlmann R, et al. Leukemia 2017;31:2398 (CML Study IV) — generic-equivalent imatinib 400 mg: 10-year OS 82%, relative survival 92%. Because imatinib first-line is itself the generic, and 2G-TKIs (now also generic) confer deeper molecular response without a proven OS gain, generic imatinib retains essentially all of the frontier survival benefit. Only the small treatment-free-remission edge of on-patent asciminib/2G-TKI strategies (and salvage of resistant disease) sits outside the generic optimum.",
+        "doi_pmid": "PMC5668495",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5668495/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Imatinib generic-availability (openFDA 10 ANDAs) plus its 82% 10-year OS (PMC5668495 L81) establish generic_best at near-frontier efficacy; ENESTnd (PMC4858585 L42,L54) confirms 2G-TKIs add molecular-response depth but not a demonstrated OS benefit, so R is high (~0.95).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "edema/fluid retention, periorbital edema",
+        "muscle cramps, myalgia",
+        "cytopenias",
+        "nausea, diarrhea",
+        "hepatotoxicity"
+      ],
+      "discontinuation_rate": 0.1
+    },
+    "cost": {
+      "generic_price_monthly": 35,
+      "source": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Generic imatinib costs a small fraction of branded TKIs (generic imatinib has been reported at well under USD 100/month in many markets versus USD 10,000+/month for branded 2G/3G TKIs). The price figure is an order-of-magnitude generic estimate; the load-bearing claim is qualitative (generic imatinib is dramatically cheaper than on-patent TKIs while delivering near-identical survival).",
+        "doi_pmid": "PMC5668495",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5668495/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "NCCN Guidelines — Chronic Myeloid Leukemia: imatinib is a category 1 first-line TKI option for chronic-phase CML; dasatinib and nilotinib (now also generic) are co-equal first-line alternatives. The guideline-preferred frontline standard is therefore fully assemblable from generic molecules.",
+        "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1427",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Hehlmann R, et al. CML Study IV 10-year results (Leukemia 2017;31:2398, PMC5668495 L81,L98): imatinib 400 mg delivers 10-year OS 82% / relative survival 92%, equivalent to intensified arms — a single inexpensive generic tablet reverses a formerly uniformly fatal malignancy.",
+        "doi_pmid": "PMC5668495",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5668495/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "asciminib",
+          "brand": "Scemblix",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "openFDA drugsfda for openfda.generic_name:asciminib returns a single NDA (Scemblix, Novartis) and 0 ANDAs — on-patent, no generic. STAMP inhibitor (Specifically Targeting the ABL Myristoyl Pocket).",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22asciminib%22&limit=20",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Asciminib (allosteric STAMP inhibitor) is on-patent (0 ANDAs); the ASC4FIRST trial showed superior major molecular response vs investigator-selected TKI (including imatinib) in newly diagnosed CP-CML, but mature OS benefit over generic imatinib is not established. Ponatinib (3G-TKI, on-patent) is reserved for T315I-mutated/resistant disease.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22asciminib%22&limit=20",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Allosteric STAMP BCR-ABL1 inhibitor (asciminib) and third-generation TKI (ponatinib) — improved/faster molecular response and activity against resistance mutations (asciminib well tolerated; ponatinib covers T315I), but no demonstrated overall-survival advantage over generic imatinib in first-line chronic-phase disease.",
+      "efficacy": {
+        "endpoint": "major molecular response at 48-96 weeks (surrogate; not OS)",
+        "value": 0,
+        "comparator": "first-line imatinib / investigator-selected TKI",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "ASC4FIRST (Hochhaus et al., NEJM 2024) reported higher MMR rates with first-line asciminib vs investigator-selected TKI in newly diagnosed CP-CML; a molecular-response surrogate, not an OS endpoint. Listed as emerging only — does not displace generic imatinib as the survival frontier.",
+          "url": "https://clinicaltrials.gov/study/NCT04971226",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "clinicaltrials"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "asciminib: generally well tolerated; pancreatic enzyme elevation, hypertension, thrombocytopenia",
+          "ponatinib: arterial occlusive events, hypertension, pancreatitis (reserved for T315I/resistant disease)"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Emerging only — asciminib (ASC4FIRST) and ponatinib improve molecular-response surrogates / cover resistance mutations but have not shown an OS advantage over generic imatinib first-line; both remain on-patent.",
+          "url": "https://clinicaltrials.gov/study/NCT04971226",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "clinicaltrials"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Long-term overall/relative survival in newly diagnosed chronic-phase CML. The first-line frontier standard (imatinib, a category-1 NCCN option) IS itself generic (10 marketed ANDAs); the second-generation TKIs (dasatinib, nilotinib) are now generic too. On-patent agents (asciminib, ponatinib) and 2G-TKIs improve molecular-response depth and treatment-free-remission eligibility but have NOT demonstrated an OS benefit over imatinib (ENESTnd, CML Study IV). Generic imatinib therefore retains essentially all of the survival frontier; R~0.95.",
+    "efficacy_retention": 0.95,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      0.9,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "NCCN Clinical Practice Guidelines in Oncology — Chronic Myeloid Leukemia: imatinib (category 1) and second-generation TKIs (dasatinib, nilotinib, bosutinib) are first-line options for chronic-phase CML, individualized by risk and treatment goals.",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1427",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "NCCN first-line TKI menu corroborated by ELN 2020 recommendations (Hochhaus et al., Leukemia 2020) and by the randomized CML Study IV (PMC5668495) demonstrating imatinib 400 mg survival equivalence to intensified therapy.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Hehlmann R, Lauseker M, Sausele S, et al. 10-year survival results of the randomized CML study IV. Leukemia 2017;31:2398-2406 — imatinib 400 mg 10-year OS 82%, relative survival 92%, equivalent to all intensified arms.",
+      "doi_pmid": "PMC5668495",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5668495/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

@@ -1,0 +1,269 @@
+{
+  "disease_id": "psoriatic-arthritis",
+  "stratum": {
+    "line_of_therapy": "Active PsA / inadequate response to csDMARD (peripheral arthritis + skin domains)",
+    "population": "Active psoriatic arthritis warranting biologic / targeted therapy after or alongside csDMARD"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "secukinumab",
+        "brand": "Cosentyx",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Cosentyx (secukinumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: secukinumab 2 BLA records (reference only). Core patent to ~2029; no biosimilar marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22secukinumab%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA + DrugPatentWatch: secukinumab on-patent (~2029), no biosimilar marketed in US.",
+              "url": "https://www.drugpatentwatch.com/p/biologics/ingredient/secukinumab",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "IL-17A inhibitor (representative frontier; IL-23, anti-TNF, JAK are alternatives)",
+    "efficacy": {
+      "endpoint": "ACR20 response at week 24 (IL-17 inhibitor in PsA)",
+      "value": 0.5,
+      "comparator": "placebo (ACR20 ~15-20%)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "GRAPPA 2021 recommendations: IL-17, IL-23, TNF inhibitors strongly recommended for active peripheral PsA; FUTURE/SPIRIT trials show ACR20 ~50% vs placebo ~15-20%.",
+        "doi_pmid": "PMC9244095",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9244095/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "infection",
+        "candidiasis (IL-17)",
+        "inflammatory bowel disease flare (IL-17)",
+        "injection-site reactions"
+      ]
+    },
+    "cost": {
+      "wac_monthly": 5500,
+      "source": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Cosentyx (secukinumab) US WAC approximately $5,000-6,000/month.",
+        "url": "https://www.drugpatentwatch.com/p/biologics/tradename/COSENTYX",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Coates LC, et al. GRAPPA: updated treatment recommendations for psoriatic arthritis 2021. Nat Rev Rheumatol 2022. Domain-based: TNF, IL-17, IL-23 inhibitors and JAK for active PsA.",
+        "doi_pmid": "PMC9244095",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9244095/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "GRAPPA 2021 (PMC9244095 L36,L42) domain-based recommendations plus IL-17/TNF cycling real-world study (PMC12713275) concur that biologics are standard for active PsA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "methotrexate",
+        "brand": "Trexall",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: methotrexate, 21 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 21,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: methotrexate, 21 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "adalimumab",
+        "brand": "Amjevita (biosimilar)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Humira (adalimumab)",
+            "biosimilars": [
+              "Amjevita",
+              "Cyltezo",
+              "Hyrimoz",
+              "Hadlima",
+              "Yusimry",
+              "Hulio",
+              "Abrilada",
+              "Simlandi",
+              "Yuflyma",
+              "Idacio"
+            ]
+          },
+          "cliff_date": "2023-01-31",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: adalimumab 11 BLA records; ~10 biosimilars marketed in US since Jan 2023.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adalimumab%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 9,
+          "in_shortage": false,
+          "first_generic_date": "2023-01-31",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "PMC11645644: multiple adalimumab biosimilars marketed in US (2023-2024). Adalimumab is an effective anti-TNF for PsA across all musculoskeletal domains.",
+              "doi_pmid": "PMC11645644",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645644/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "csDMARD + anti-TNF biosimilar",
+    "efficacy": {
+      "endpoint": "ACR20 response at week 24 (adalimumab biosimilar in PsA; bioequivalent to reference)",
+      "value": 0.5,
+      "comparator": "placebo (ACR20 ~15%)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Adalimumab biosimilars are therapeutically equivalent to reference Humira (FDA-licensed). Reference adalimumab ADEPT trial ACR20 ~57% vs placebo 15% in PsA.",
+        "doi_pmid": "PMC11645644",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645644/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "serious infection",
+        "TB reactivation",
+        "injection-site reactions"
+      ]
+    },
+    "cost": {
+      "generic_price_monthly": 1000,
+      "source": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Adalimumab biosimilars priced ~85% below Humira WAC. PMC11645644.",
+        "doi_pmid": "PMC11645644",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645644/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "GRAPPA 2021: anti-TNF inhibitors (including adalimumab) are a strongly recommended option for active peripheral PsA; biosimilar position statement endorses biosimilar use. A network meta-analysis (PMC10831472) found methotrexate added to biologics did not significantly change ACR efficacy.",
+        "doi_pmid": "PMC9244095",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9244095/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": [
+      0.85,
+      1
+    ],
+    "evidence_quality": "network_meta",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Coates LC, et al. GRAPPA: updated treatment recommendations for psoriatic arthritis 2021. Nat Rev Rheumatol 2022.",
+      "doi_pmid": "PMC9244095",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9244095/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

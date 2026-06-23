@@ -1,0 +1,355 @@
+{
+  "disease_id": "plaque-psoriasis",
+  "stratum": {
+    "line_of_therapy": "systemic therapy for moderate-to-severe disease",
+    "stage": "moderate-to-severe (candidate for systemic/biologic therapy)",
+    "population": "adults"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "risankizumab",
+        "brand": "Skyrizi",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Skyrizi (risankizumab-rzaa)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda query for risankizumab, retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22risankizumab%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: only originator BLA761262/BLA761105 (SKYRIZI); no biosimilar. Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22risankizumab%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "anti-IL-23 (p19) monoclonal antibody",
+    "efficacy": {
+      "endpoint": "PASI 90 response rate (long-term, week 48-52)",
+      "value": 85.3,
+      "ci": [
+        81.4,
+        88.7
+      ],
+      "comparator": "placebo (NMA-anchored; placebo PASI 90 1.1%)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Armstrong AW, Soliman AM, Betts KA, et al. Comparative Efficacy and Relative Ranking of Biologics and Oral Therapies for Moderate-to-Severe Plaque Psoriasis: A Network Meta-analysis. Dermatol Ther (Heidelb) 2021.",
+        "doi_pmid": "10.1007/s13555-021-00511-1; PMC8163943",
+        "url": "https://citations.gxl.ai/papers/PMC8163943#L53,L61",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Bayesian NMA: long-term PASI 90 highest for risankizumab 85.3% (short-term 72.5%); class confirmed by IL-17 agents ixekizumab 72.9% short-term; verified [OK] in paperclip repo wave-dermatology.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "upper respiratory infection",
+        "injection-site reaction",
+        "rare serious infection"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Armstrong AW, et al. Comparative Efficacy and Relative Ranking of Biologics and Oral Therapies for Moderate-to-Severe Plaque Psoriasis: A Network Meta-analysis. Dermatol Ther 2021.",
+        "doi_pmid": "10.1007/s13555-021-00511-1; PMC8163943",
+        "url": "https://citations.gxl.ai/papers/PMC8163943#L14,L53,L61",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Gordon KB, Strober B, Lebwohl M, et al. Efficacy and safety of risankizumab in moderate-to-severe plaque psoriasis (UltIMMa-1 and UltIMMa-2): two double-blind, randomised, placebo- and ustekinumab-controlled phase 3 trials. Lancet 2018;392:650-661.",
+        "doi_pmid": "30097359",
+        "url": "https://citations.gxl.ai/papers/PMC8163943#L166",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "adalimumab",
+        "brand": "Humira / adalimumab biosimilars",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Humira (adalimumab)",
+            "biosimilars": [
+              "Amjevita",
+              "Cyltezo",
+              "Hadlima",
+              "Hyrimoz",
+              "Abrilada",
+              "Hulio",
+              "Yusimry",
+              "Yuflyma",
+              "Idacio",
+              "Simlandi"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 10 adalimumab biosimilar BLAs marketed beyond originator BLA125057 (HUMIRA). Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adalimumab%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 10,
+          "in_shortage": false,
+          "first_generic_date": "2023-01-31",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: AMJEVITA, CYLTEZO, HADLIMA, HYRIMOZ, ABRILADA, HULIO, YUSIMRY, YUFLYMA, IDACIO, SIMLANDI biosimilars. Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adalimumab%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "methotrexate",
+        "brand": "generic",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 21 marketed methotrexate ANDAs. Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 21,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: methotrexate 21 marketed ANDAs; injectable formulations on FDA shortage list (oral generics available). Retrieved 2026-06-23.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22methotrexate%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "anti-TNF biosimilar (cornerstone) + generic systemic antimetabolite (methotrexate) + phototherapy + generic topicals",
+    "efficacy": {
+      "endpoint": "PASI 90 response rate (adalimumab, long-term week 48-52)",
+      "value": 51.6,
+      "ci": [
+        41.8,
+        61.3
+      ],
+      "comparator": "placebo (NMA-anchored; placebo PASI 90 1.1%). Methotrexate alone achieves PASI 75 ~45.2% (vs placebo 4.4%); adalimumab biosimilar is the higher-efficacy generic-available component.",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Armstrong AW, et al. NMA of biologics and oral therapies for moderate-to-severe plaque psoriasis. Dermatol Ther 2021 (adalimumab long-term PASI 90 51.6%).",
+        "doi_pmid": "10.1007/s13555-021-00511-1; PMC8163943",
+        "url": "https://citations.gxl.ai/papers/PMC8163943#L61",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "adalimumab PASI 90 43.0% short-term / 51.6% long-term from NMA Table 1/Table 3 [OK]; methotrexate PASI 75 45.2% vs placebo 4.4% (RR 10.2) cross-confirmed in West et al meta-analysis PMC4864230 L12,L55.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "adalimumab: injection-site reaction, serious infection, TB reactivation",
+        "methotrexate: hepatotoxicity, cytopenia, pneumonitis"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Yang X, Liu Y. Comparison of adalimumab with methotrexate for psoriasis: a meta-analysis of RCTs. 2024 (adalimumab superior to MTX for PASI 75/100; PASI 75 OR 4.50).",
+        "doi_pmid": "PMC11315506",
+        "url": "https://citations.gxl.ai/papers/PMC11315506#L11,L40",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "West J, Ogston S, Foerster J. Safety and Efficacy of Methotrexate in Psoriasis: A Meta-Analysis of Published Trials. PLoS One 2016;11:e0153740 (PASI 75 45.2% vs placebo 4.4%).",
+        "doi_pmid": "10.1371/journal.pone.0153740; PMC4864230",
+        "url": "https://citations.gxl.ai/papers/PMC4864230#L12,L55",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "bimekizumab",
+          "brand": "Bimzelx",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "Bimzelx",
+              "biosimilars": []
+            },
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "openFDA: bimekizumab originator only.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bimekizumab%22&limit=20",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "openFDA: no biosimilar.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bimekizumab%22&limit=20",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "dual anti-IL-17A/IL-17F monoclonal antibody (highest PASI 100 rates; newest class)",
+      "efficacy": {
+        "endpoint": "PASI 90 (vs comparators in BE-class trials)",
+        "value": [
+          85,
+          90
+        ],
+        "comparator": "secukinumab/adalimumab"
+      },
+      "safety": {
+        "key_toxicities": []
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Armstrong AW, et al. NMA context: anti-IL-17 dual inhibition achieves the highest skin-clearance rates among approved psoriasis biologics. Dermatol Ther 2021.",
+          "doi_pmid": "PMC8163943",
+          "url": "https://citations.gxl.ai/papers/PMC8163943#L66",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "PASI 90 response rate",
+    "efficacy_retention": [
+      0.59,
+      0.6
+    ],
+    "evidence_quality": "network_meta",
+    "gap_class": "SUBSTANTIAL"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Armstrong AW, Soliman AM, Betts KA, et al. Comparative Efficacy and Relative Ranking of Biologics and Oral Therapies for Moderate-to-Severe Plaque Psoriasis: A Network Meta-analysis. Dermatol Ther (Heidelb) 2021.",
+      "doi_pmid": "10.1007/s13555-021-00511-1; PMC8163943",
+      "url": "https://citations.gxl.ai/papers/PMC8163943#L14",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Yang X, Liu Y. Comparison of adalimumab with methotrexate for psoriasis: a meta-analysis of RCTs. 2024.",
+      "doi_pmid": "PMC11315506",
+      "url": "https://citations.gxl.ai/papers/PMC11315506#L11",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.45,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

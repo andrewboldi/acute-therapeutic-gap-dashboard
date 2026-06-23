@@ -1,0 +1,576 @@
+{
+  "disease_id": "chronic-kidney-disease",
+  "stratum": {
+    "line_of_therapy": "1L disease-modifying (kidney-protective) therapy",
+    "stage": "CKD with albuminuria (eGFR ~20-75, UACR >=200 mg/g), with or without type 2 diabetes",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "dapagliflozin",
+        "brand": "Farxiga",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: dapagliflozin (Farxiga, NDA202293 AstraZeneca) — the originator SGLT2 inhibitor has now lost US exclusivity. 20+ generic ANDAs are fully approved and marketed (marketing_status 'Prescription'), earliest ANDA approval 2026-04-06 (e.g. ANDA211312 Sandoz, ANDA211523 Aizant, ANDA211531 Lupin, ANDA211541 Teva). As of 2026 dapagliflozin is a multi-source generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "first_generic_date": "2026-04-06",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query (drug not in data/drug-facts.json): dapagliflozin has 20 fully-approved/marketed ANDAs (marketing_status 'Prescription', 1 tentative) plus 2 NDAs; first ANDA approval 2026-04-06; no FDA shortage. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda enumerated 23 dapagliflozin results: 20 ANDA with marketing_status 'Prescription' (actively marketed), 1 ANDA tentative, 2 NDA; earliest ANDA AP date 20260406. Shortages endpoint returned NOT_FOUND (no shortage). This is a 2026 status change vs the original task assumption that dapagliflozin was on-patent. Cross-checked vs the on-patent SGLT2i empagliflozin (0 ANDAs) to confirm the count reflects genuine generic entry, not mislabeling. Status concur.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "empagliflozin",
+        "brand": "Jardiance",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: empagliflozin (Jardiance, Boehringer Ingelheim/Lilly) — NDAs only, 0 marketed ANDAs; remains ON-PATENT in 2026. Interchangeable renoprotectively with dapagliflozin per EMPA-KIDNEY; listed here as a frontier SGLT2i option, but the generic dapagliflozin is the cost-equivalent substitute.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22empagliflozin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: empagliflozin has 0 ANDA approvals (5 NDA entries only); no marketed generic; on-patent. generic_available=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22empagliflozin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 5 results, all NDA, 0 ANDA, earliest ANDA approval = NONE. Empagliflozin is on-patent. Status single (openFDA authoritative for absence of ANDAs).",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "finerenone",
+        "brand": "Kerendia",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: finerenone (Kerendia, Bayer) — single NDA, 0 ANDAs; novel nonsteroidal mineralocorticoid receptor antagonist, ON-PATENT in 2026. This is the genuinely frontier-exclusive add-on for T2D+CKD (no generic equivalent class member with the same evidence; steroidal MRAs spironolactone/eplerenone are generic but carry higher hyperkalemia/gynecomastia and lack the dedicated CKD outcome trials).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22finerenone%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: finerenone has 0 ANDA approvals (1 NDA only); no marketed generic; on-patent. generic_available=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22finerenone%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 1 result (NDA), 0 ANDA. Finerenone on-patent. Status single.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "ramipril",
+        "brand": "Altace (representative ACEi; ARB losartan equivalent)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: ACE inhibitors (ramipril, lisinopril, enalapril) and ARBs (losartan, valsartan, irbesartan, candesartan) are all long-established multi-source generics. ramipril 6 ANDAs, lisinopril 16, enalapril 15, losartan 24, valsartan 52, irbesartan 20, candesartan 9. A RAS inhibitor (ACEi or ARB) titrated to max tolerated dose is the universal generic backbone of CKD therapy and the control arm in every SGLT2i/finerenone trial.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ramipril%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: ramipril 6 marketed ANDAs (representative ACEi); the broader ACEi/ARB class has 9-52 ANDAs each. generic_available=true for the RAS-inhibitor backbone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22losartan%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda ANDA counts for the RAS-inhibitor class read directly (ramipril 6, lisinopril 16, enalapril 15, losartan 24, valsartan 52, irbesartan 20, candesartan 9). All are decades-old generics. KDIGO 2024 names ACEi/ARB first-line for BP/albuminuria (PMC12158546 L31/L37). Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "KDIGO 2024 holistic kidney-protective regimen: maximally-tolerated RAS inhibitor (ACEi or ARB) for BP/albuminuria control PLUS an SGLT2 inhibitor (dapagliflozin or empagliflozin) for both diabetic and non-diabetic albuminuric CKD PLUS a statin for ASCVD risk; in type-2-diabetic CKD, the nonsteroidal MRA finerenone is added on top of RAS inhibition for residual cardiorenal risk (and a GLP-1 RA for those with diabetes). The three classes (SGLT2i, RAASi, statin) are 'first-line drug therapy for most patients' and are started together (pillar approach). SGLT2i and finerenone trials all enrolled patients already on a generic ACEi/ARB, so these agents add renoprotection ON TOP of the generic backbone.",
+    "efficacy": {
+      "endpoint": "Composite kidney disease progression / kidney failure / renal or CV death (time-to-event, vs placebo on background ACEi/ARB)",
+      "value": 0.39,
+      "ci": [
+        0.28,
+        0.49
+      ],
+      "comparator": "placebo added to maximally-tolerated ACEi/ARB (the generic backbone)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Heerspink HJL, et al. DAPA-CKD. N Engl J Med 2020;383:1436-1446 — dapagliflozin vs placebo (both on max-tolerated ACEi/ARB) reduced the primary composite (>=50% eGFR decline, ESKD, renal/CV death) 9.2% vs 14.5%, HR 0.61 (95% CI 0.51-0.72), i.e. ~39% relative risk reduction added on top of the generic RAS-inhibitor backbone; all-cause death HR 0.69. EMPA-KIDNEY (Herrington 2023) confirmed HR 0.72 (0.64-0.82) for empagliflozin.",
+        "doi_pmid": "32970396",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12158546/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "DAPA-CKD primary HR 0.61 (0.51-0.72) and EMPA-KIDNEY HR 0.72 (0.64-0.82) read verbatim in the KDIGO 2024 primer at PMC12158546 L43; EMPA-KIDNEY HR 0.72 also read verbatim in the trial full text PMC7614055 L38/L61; DAPA-CKD HR 0.61 independently restated in the UK Kidney Association SGLT2 guideline PMC10598949 L1384 ('HR=0.61, 95%CI 0.51-0.72'). Two independent sources concur for each SGLT2i. The point value 0.39 encodes the ~39% RRR of the SGLT2i increment; the [0.28,0.49] CI spans the two trials' relative reductions (DAPA-CKD 39%, EMPA-KIDNEY 28%). Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "initial reversible eGFR dip with SGLT2i and RAASi",
+        "mild mycotic genital infection (SGLT2i)",
+        "rare euglycemic DKA (SGLT2i)",
+        "hyperkalemia (finerenone 14% and RAASi)",
+        "volume depletion / hypotension"
+      ],
+      "discontinuation_rate": 0.05
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD — SGLT2 inhibitors, RAASi (ACEi/ARB), and statins are the three first-line drug classes for most CKD patients; finerenone is recommended add-on in type-2-diabetic CKD on RAASi; GLP-1 RA for diabetic CKD. (Authoritative primer, full text read.)",
+        "doi_pmid": "PMC12158546",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12158546/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "KDIGO 2024 first-line classes (SGLT2i + RAASi + statin) read verbatim at PMC12158546 L12, L31 ('Three medication classes are considered first-line drug therapy for most patients... SGLT2i, RAASi, and statin therapy') and L42-L55 (SGLT2i and finerenone detail). Status concur.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Herrington WG, et al. EMPA-KIDNEY. N Engl J Med 2023;388:117-127 — empagliflozin 10 mg vs placebo on background ACEi/ARB reduced kidney disease progression or CV death 13.1% vs 16.9%, HR 0.72 (95% CI 0.64-0.82), across diabetic and non-diabetic CKD.",
+        "doi_pmid": "36331190",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7614055/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "EMPA-KIDNEY primary HR 0.72 (0.64-0.82) read verbatim at PMC7614055 L38 and L61. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "dapagliflozin",
+        "brand": "generic dapagliflozin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: generic dapagliflozin (20 marketed ANDAs, first approval 2026-04-06) — the renoprotective SGLT2 inhibitor is now generic, so the DAPA-CKD benefit (HR 0.61) is fully capturable with generic molecules.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "first_generic_date": "2026-04-06",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: dapagliflozin 20 marketed ANDAs, no shortage. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "20 marketed ANDAs confirmed via openFDA (see frontier cell). Status single.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "ramipril",
+        "brand": "generic ACEi (ramipril/lisinopril) or ARB (losartan)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: ACEi/ARB class long-generic (ramipril 6, lisinopril 16, losartan 24 ANDAs). The generic RAS-inhibitor backbone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ramipril%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: ramipril 6 marketed ANDAs; ACEi/ARB class generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22losartan%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Class ANDA counts read directly from openFDA (see frontier cell). Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "atorvastatin",
+        "brand": "generic atorvastatin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: atorvastatin is a long-established multi-source generic (off-patent since 2011); the statin component of the KDIGO first-line trio. (Not in data/drug-facts.json; well-established generic — statins are among the most widely genericized drug classes.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atorvastatin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "atorvastatin generic since 2011; multi-source. generic_available=true (n_anda not separately enumerated here; status well-established).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atorvastatin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Atorvastatin off-patent since 2011, ubiquitous generic; KDIGO names statin as one of three first-line classes (PMC12158546 L31). Status single (well-established generic).",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Generic kidney-protective trio: max-tolerated generic ACEi/ARB + generic dapagliflozin (SGLT2i) + generic statin — i.e. the full KDIGO 2024 first-line drug therapy assembled entirely from marketed generics. Because dapagliflozin went generic in 2026, the generic regimen now captures the renoprotective SGLT2i benefit (DAPA-CKD HR 0.61) that previously sat behind a patent. The ONLY frontier-exclusive component is the on-patent nonsteroidal MRA finerenone (a T2D-CKD add-on, kidney composite HR 0.77 vs placebo on RASi); generic steroidal MRAs (spironolactone/eplerenone) substitute partially but with more hyperkalemia/gynecomastia and without the dedicated CKD outcome trials.",
+    "efficacy": {
+      "endpoint": "Composite kidney disease progression / kidney failure / renal or CV death — SAME SGLT2i+RASi backbone as frontier",
+      "value": 0.39,
+      "ci": [
+        0.28,
+        0.49
+      ],
+      "comparator": "placebo added to maximally-tolerated ACEi/ARB (generic backbone)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Heerspink HJL, et al. DAPA-CKD. N Engl J Med 2020;383:1436-1446 — generic dapagliflozin delivers the SAME HR 0.61 (0.51-0.72) kidney-protection as the frontier because the molecule is identical; the generic trio (ACEi/ARB + dapagliflozin + statin) reproduces the entire KDIGO first-line drug regimen. The only uncaptured increment is on-patent finerenone's add-on cardiorenal benefit in T2D-CKD (kidney composite HR 0.77, FIDELITY).",
+        "doi_pmid": "32970396",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12158546/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic dapagliflozin is molecularly identical to Farxiga, so DAPA-CKD HR 0.61 (PMC12158546 L43; PMC10598949 L1384) applies unchanged. The finerenone increment (kidney composite HR 0.77, CV HR 0.86) read verbatim at PMC8830527 L21; finerenone is on-patent (openFDA: 0 ANDAs), so it is the only frontier-exclusive renoprotective agent. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "initial reversible eGFR dip",
+        "mild mycotic genital infection (SGLT2i)",
+        "hyperkalemia (RAASi; higher if steroidal MRA substituted for finerenone)",
+        "volume depletion"
+      ],
+      "discontinuation_rate": 0.05
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "KDIGO 2024 CKD Guideline — first-line drug therapy = SGLT2i + RAASi + statin; with dapagliflozin now generic, this entire first-line trio is assemblable from generics. Finerenone is an add-on for T2D-CKD only.",
+        "doi_pmid": "PMC12158546",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12158546/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "First-line trio read verbatim at PMC12158546 L31; SGLT2i populations and DAPA-CKD/EMPA-KIDNEY HRs at L43-L47; finerenone as RASi add-on at L49-L55. Generic status of dapagliflozin from openFDA. Status concur.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "finerenone",
+          "brand": "Kerendia",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA: finerenone on-patent (0 ANDAs). The CONFIDENCE trial is testing SGLT2i + finerenone combination vs either alone; FINEARTS-HF extends finerenone to HFpEF. Represents the frontier-exclusive residual-risk layer in T2D-CKD.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22finerenone%22&limit=100",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Own openFDA query: finerenone 0 ANDAs, on-patent.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22finerenone%22&limit=100",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Nonsteroidal selective mineralocorticoid receptor antagonist added to RASi (+/- SGLT2i) for residual cardiorenal risk in type-2-diabetic CKD; combination SGLT2i+finerenone under study (CONFIDENCE).",
+      "efficacy": {
+        "endpoint": "Composite kidney outcome (kidney failure / sustained >=57% eGFR decline / renal death) and composite CV outcome vs placebo on RASi",
+        "value": 0.23,
+        "ci": [
+          0.12,
+          0.33
+        ],
+        "comparator": "placebo on max-tolerated RASi",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Agarwal R, et al. FIDELITY pooled analysis (FIDELIO-DKD + FIGARO-DKD). Eur Heart J 2022;43:474-484 — finerenone reduced the composite kidney outcome HR 0.77 (0.67-0.88, ~23% RRR) and composite CV outcome HR 0.86 (0.78-0.95) vs placebo on background RASi in T2D+CKD; hyperkalemia 14.0% vs 6.9%.",
+          "doi_pmid": "34529781",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830527/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "FIDELITY kidney composite HR 0.77 (0.67-0.88) and CV composite HR 0.86 (0.78-0.95), hyperkalemia 14.0% vs 6.9%, read verbatim at PMC8830527 L21. Status concur.",
+            "concurring_sources": 1,
+            "conflicting_sources": 0,
+            "status": "single"
+          }
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "hyperkalemia (discontinuation 1.7% vs 0.6% placebo)"
+        ],
+        "discontinuation_rate": 0.017
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Agarwal R, et al. FIDELITY pooled analysis. Eur Heart J 2022;43:474-484 — see trial_ref.",
+          "doi_pmid": "34529781",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8830527/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "FIDELITY HRs read verbatim at PMC8830527 L21. Status concur.",
+            "concurring_sources": 1,
+            "conflicting_sources": 0,
+            "status": "single"
+          }
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Composite kidney disease progression / kidney failure / renal-or-CV death, measured vs the common comparator c_0 = placebo-on-generic-ACEi/ARB, the control arm of DAPA-CKD, EMPA-KIDNEY and the finerenone trials. KEY 2026 FINDING: the renoprotective SGLT2 inhibitor dapagliflozin went generic in April 2026 (20 marketed ANDAs, openFDA), so the generic regimen (generic ACEi/ARB + generic dapagliflozin + generic statin) now reproduces the ENTIRE KDIGO 2024 first-line drug trio and captures the SGLT2i benefit (DAPA-CKD HR 0.61) that previously required a patented drug. The frontier adds only the on-patent nonsteroidal MRA finerenone (T2D-CKD add-on, kidney composite HR 0.77 on top of RASi) and, redundantly, on-patent empagliflozin (interchangeable with generic dapagliflozin). E_gen captures the SGLT2i increment in full; E_front adds finerenone's incremental ~23% kidney-composite RRR layered on a subset (T2D) of patients. Since the dominant disease-modifying effect (RAS inhibition + SGLT2i) is now entirely generic, efficacy retention is high; the residual gap is the finerenone add-on in the diabetic subgroup. This is a substantial narrowing vs the pre-2026 picture where SGLT2i was on-patent.",
+    "efficacy_retention": 0.9,
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      0.82,
+      0.95
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease — recommends SGLT2 inhibitors, RAASi (ACEi/ARB), and statins as the three first-line drug classes for most CKD patients; finerenone added on RAASi for type-2-diabetic CKD; GLP-1 RA for diabetic CKD. (Pharmacist primer, full text read.)",
+      "doi_pmid": "PMC12158546",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12158546/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "KDIGO 2024 first-line classes and trial evidence read verbatim at PMC12158546 L12/L31/L42-L57. Independently anchored by the ERBP European commentary on KDIGO 2024 (PMC11792658) and the UK Kidney Association SGLT2 guideline (PMC10598949). Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Roddick AJ, et al. UK Kidney Association Clinical Practice Guideline: SGLT-2 Inhibition in Adults with Kidney Disease, 2023 Update — recommends SGLT2 inhibitors (dapagliflozin/empagliflozin) for a broad CKD population on background RAS inhibition; restates DAPA-CKD HR 0.61 (0.51-0.72).",
+      "doi_pmid": "PMC10598949",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10598949/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "DAPA-CKD HR 0.61 (0.51-0.72) restated verbatim at PMC10598949 L1384. Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.8,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

@@ -1,0 +1,300 @@
+{
+  "disease_id": "obstructive-sleep-apnea",
+  "stratum": {
+    "line_of_therapy": "1L maintenance",
+    "stage": "moderate-to-severe (AHI >= 15)",
+    "population": "adults, majority with overweight/obesity"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "continuous positive airway pressure (device, not a drug)",
+        "brand": "CPAP / APAP / BiPAP positive airway pressure device + weight loss",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "The genuine first-line frontier for moderate-to-severe OSA is a DEVICE plus behavioural therapy: continuous positive airway pressure (CPAP) - the treatment of choice for relieving symptoms and improving quality of life - combined with weight loss in patients with obesity (the dominant modifiable cause). This is a device/lifestyle intervention, not a pharmacologic one; pharmacotherapy is adjunct/second-line. CPAP is not a drug and has no Orange Book listing. (PMC13155447 L4; PMC12071658.) lifestyle_modifiable is therefore TRUE.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13155447/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": null,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": null,
+          "sources": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "CPAP is a medical device (commodity, many manufacturers), not a small-molecule or biologic drug, so drug generic-availability does not apply (set null). The frontier intervention being a device/lifestyle bundle is the key structural feature of this condition.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13155447/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Device + lifestyle frontier: continuous positive airway pressure (CPAP) pneumatically splints the upper airway open during sleep, abolishing obstructive apneas/hypopneas and the associated intermittent hypoxia and sleep fragmentation; combined with weight loss in patients with obesity, which reduces the anatomical load driving airway collapse. Pharmacotherapy is adjunct (e.g. an incretin agonist for weight reduction, or modafinil/solriamfetol for residual sleepiness) - no drug is first-line. Because the genuine frontier is behavioural/device-based, this condition is lifestyle_modifiable=true and is filtered out of the drug-frontier view.",
+    "efficacy": {
+      "endpoint": "major adverse cardiovascular events (MACE) and cardiovascular mortality in CPAP-adherent patients; CPAP also abolishes apnea-hypopnea events and daytime sleepiness",
+      "value": 0.29,
+      "ci": [
+        0.03,
+        0.48
+      ],
+      "comparator": "usual care / no CPAP (adherent subgroup, >=4 h/night)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Meta-analysis of 11 RCTs (6139 participants): overall CPAP did not significantly reduce MACE (RR 1.00, 95% CI 0.87-1.14), but in patients adherent to CPAP (>=4 h/night) MACE was significantly reduced (RR 0.71, 95% CI 0.52-0.97, i.e. ~29% relative reduction) and cardiovascular mortality decreased (RR 0.36, 95% CI 0.14-0.91). CPAP is the treatment of choice for symptom relief and quality of life; adherence is the critical determinant of cardiovascular benefit. (PMC13155447 L1.)",
+        "doi_pmid": "10.37616/2212-5043.1479",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13155447/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "CPAP cardiovascular effect verified by direct full-text read of the 11-RCT meta-analysis (PMC13155447 L1: overall MACE RR 1.00; adherent subgroup RR 0.71, CV mortality RR 0.36). The neutral overall result is concordant with the large SAVE trial (McEvoy NEJM 2016, neutral MACE with low adherence) and the explanation (poor adherence) is the consensus across prior meta-analyses cited at L5-L6 - sources concur that benefit is adherence-dependent.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "CPAP: nasal congestion/dryness, mask discomfort, aerophagia, claustrophobia; main limitation is adherence (~50% use <4 h/night)",
+        "no systemic drug toxicity (device-based frontier)",
+        "weight-loss pharmacotherapy adjuncts (incretin agonists) carry GI adverse effects"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Meta-analysis of 11 RCTs (6139 patients): CPAP is the standard treatment for OSA and the treatment of choice for symptom relief and quality of life; cardiovascular benefit (MACE RR 0.71, CV mortality RR 0.36) is realized in adherent patients (>=4 h/night), with no benefit in non-adherent patients. (PMC13155447 L1/L4.)",
+        "doi_pmid": "10.37616/2212-5043.1479",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13155447/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Global burden review: CPAP is the treatment of choice for OSA; weight management is central because obesity is the dominant modifiable risk factor. Confirms the frontier is a device + lifestyle bundle with pharmacotherapy adjunct. (PMC12071658 L18/L35.)",
+        "doi_pmid": "10.3390/jcm14093239",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12071658/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "continuous positive airway pressure (device) + generic adjuncts",
+        "brand": "CPAP device + generic acetazolamide / generic modafinil (adjuncts)",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "The best 'generic-available' regimen is the SAME frontier: CPAP device plus weight loss, with generic small-molecule adjuncts where indicated (acetazolamide for high-loop-gain/central-predominant components: openFDA 22 marketed ANDA; modafinil for residual sleepiness, long off-patent). The frontier intervention is itself a commodity device + lifestyle, so there is no on-patent drug to 'retreat' from. (PMC13155447.)",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13155447/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "CPAP is a commodity device (drug generic-availability N/A); the optional pharmacologic adjuncts are generic small molecules - acetazolamide (openFDA: 22 marketed ANDA) and modafinil (long off-patent, many ANDAs). No on-patent drug is required for standard OSA care, so the generic regimen equals the frontier.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetazolamide%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: CPAP device + weight loss, with generic pharmacologic adjuncts (acetazolamide, modafinil) where indicated. Because the controlling frontier for OSA is a device plus lifestyle modification - not a branded drug - the best assemblable generic-available regimen IS the standard of care. The only on-patent pharmacotherapy with OSA evidence (tirzepatide, an incretin agonist that reduces AHI via weight loss) is an emerging adjunct, not a replacement for CPAP; CPAP + generic weight management retains essentially full efficacy.",
+    "efficacy": {
+      "endpoint": "MACE / cardiovascular mortality in adherent patients; abolition of apnea-hypopnea events and sleepiness (identical to frontier)",
+      "value": 0.29,
+      "ci": [
+        0.03,
+        0.48
+      ],
+      "comparator": "usual care / no CPAP (adherent subgroup; identical device and behavioural intervention to frontier)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "The generic-available regimen uses the same CPAP device and weight-loss strategy as the frontier, so efficacy retention is 1 by identity (adherent-patient MACE RR 0.71, CV mortality RR 0.36; PMC13155447 L1). No on-patent drug is part of standard OSA care; pharmacotherapy is adjunct.",
+        "doi_pmid": "10.37616/2212-5043.1479",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13155447/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic are the same device + lifestyle intervention (CPAP + weight loss), so R=1 by identity. Verified by direct read of the CPAP meta-analysis (PMC13155447) - the standard of care is the device, with only generic adjunct drugs; no branded drug is displaced.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (CPAP mask/adherence issues; no systemic drug toxicity)",
+        "generic adjuncts (acetazolamide: paresthesia, metabolic acidosis; modafinil: headache, insomnia)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "CPAP + weight loss is the device/lifestyle standard of care (PMC13155447 L1/L4); it requires no on-patent drug, so the generic-available regimen equals the frontier and efficacy retention is 1.",
+        "doi_pmid": "10.37616/2212-5043.1479",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13155447/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "openFDA: acetazolamide (22 marketed ANDA) and modafinil (long off-patent) - the only pharmacologic adjuncts in standard OSA care - are generic-available; CPAP itself is a commodity device. No branded drug is needed.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetazolamide%22&limit=100",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "tirzepatide",
+          "brand": "Zepbound (tirzepatide) for OSA + obesity",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "rct",
+                "authority_tier": 3,
+                "citation": "SURMOUNT-OSA phase-3 trial: tirzepatide (a GIP/GLP-1 dual incretin agonist) is the first drug FDA-approved (2024) for moderate-to-severe OSA in adults with obesity; on-patent (Lilly). Adjunct/alternative that reduces AHI via weight loss, not a CPAP replacement. (PMC11645917 L15/L17.)",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11645917/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "rct",
+                "authority_tier": 3,
+                "citation": "On-patent incretin agonist (Lilly); no generic.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11645917/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "GIP/GLP-1 dual incretin agonist (tirzepatide) - reduces OSA severity by inducing substantial weight loss, addressing the dominant modifiable anatomical driver; first drug approved for OSA (2024), positioned as adjunct/alternative to CPAP in patients with obesity.",
+      "efficacy": {
+        "endpoint": "change in apnea-hypopnea index (AHI, events/h) vs placebo at 52 weeks",
+        "value": [
+          27.4,
+          30.4
+        ],
+        "comparator": "placebo (Study 1 without PAP; Study 2 with PAP)",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Malhotra A, et al. SURMOUNT-OSA (NCT05412004), 469 adults with moderate-to-severe OSA and obesity: tirzepatide reduced AHI from baseline by 27.4 (55.0%) and 30.4 (62.8%) events/h vs 4.8 (5.0%) and 6.0 (6.4%) for placebo (Study 1 and Study 2), with 18.1% and 20.1% weight loss vs 1.3%/2.3% placebo. (PMC11645917 L17.)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11645917/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "gastrointestinal (nausea, diarrhea), generally mild-moderate"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "SURMOUNT-OSA (PMC11645917 L15/L17): tirzepatide reduced AHI by 55-62.8% vs 5-6.4% placebo with 18-20% weight loss; first OSA drug approval, on-patent, adjunct to lifestyle/CPAP.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11645917/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "OSA standard of care is a device (CPAP) plus weight loss, not a branded drug - the best generic-available regimen (same CPAP device + generic adjuncts) is identical to the frontier, so there is no efficacy gap. The only on-patent pharmacotherapy (tirzepatide) is an emerging adjunct, not a displaced frontier drug.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Meta-analysis of 11 RCTs (6139 patients) confirming CPAP as the standard treatment of choice for OSA, with cardiovascular benefit (MACE RR 0.71, CV mortality RR 0.36) realized in adherent patients (>=4 h/night). Combined with weight loss (obesity is the dominant modifiable driver), this device + lifestyle bundle is the frontier; pharmacotherapy is adjunct. (PMC13155447 L1/L4.)",
+      "doi_pmid": "10.37616/2212-5043.1479",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13155447/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Frontier characterized by direct full-text read of the CPAP meta-analysis (PMC13155447 L1/L4/L5) and the global-burden review (PMC12071658 L18/L35), both confirming CPAP + weight management as the device/lifestyle standard of care with adjunct pharmacotherapy. Because the frontier is a commodity device plus lifestyle, the generic regimen equals it (R=1); tirzepatide (SURMOUNT-OSA, PMC11645917) is an emerging adjunct only.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

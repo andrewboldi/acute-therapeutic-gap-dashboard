@@ -1,0 +1,185 @@
+{
+  "disease_id": "ankylosing-spondylitis",
+  "stratum": {
+    "line_of_therapy": "First-line (active axSpA)",
+    "population": "Active ankylosing spondylitis / axial spondyloarthritis — initial management"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "naproxen",
+        "brand": "Naprosyn",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: naproxen, 42 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 42,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: naproxen, 42 ANDA generics (50 total records).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "NSAID (first-line, generic)",
+    "efficacy": {
+      "endpoint": "Symptom/disease-activity control (BASDAI/ASDAS) — first-line therapy for all active axSpA",
+      "value": null,
+      "comparator": "placebo",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "ASAS-EULAR / Australian axSpA consensus: initial management is NSAIDs + regular exercise program. PMC8814294.",
+        "doi_pmid": "PMC8814294",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8814294/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "GI bleeding",
+        "renal impairment",
+        "cardiovascular risk",
+        "hypertension"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Robinson PC, et al. Australian Consensus Statements for the Assessment and Management of axial Spondyloarthritis (aligned with ASAS-EULAR 2022). Initial management: NSAIDs + exercise; escalate to TNF/IL-17 for high disease activity unresponsive to these.",
+        "doi_pmid": "PMC8814294",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8814294/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Australian axSpA consensus (PMC8814294 L23,L31) and BASDAI/ASDAS assessment paper (PMC10979369) concur that NSAIDs + exercise are first-line with biologic escalation for refractory disease.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "naproxen",
+        "brand": "Naprosyn",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: naproxen, 42 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 42,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: naproxen, 42 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "NSAID (first-line, generic)",
+    "efficacy": {
+      "endpoint": "Symptom/disease-activity control (BASDAI/ASDAS)",
+      "value": null,
+      "comparator": "placebo",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "NSAIDs are the generic first-line; identical molecule to frontier for first-line stratum.",
+        "doi_pmid": "PMC8814294",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8814294/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "GI bleeding",
+        "renal impairment",
+        "cardiovascular risk"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Australian axSpA consensus: NSAIDs are generic first-line therapy; frontier == generic for the first-line stratum.",
+        "doi_pmid": "PMC8814294",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8814294/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Australian Consensus Statements for axial Spondyloarthritis (ASAS-EULAR-aligned). PMC8814294.",
+      "doi_pmid": "PMC8814294",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8814294/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

@@ -1,0 +1,275 @@
+{
+  "disease_id": "uncomplicated-uti",
+  "stratum": {
+    "line_of_therapy": "1L empiric",
+    "population": "non-pregnant adult women, acute uncomplicated cystitis"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "nitrofurantoin",
+        "brand": "Macrobid",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (nitrofurantoin absent from data/drug-facts.json; resolved directly): nitrofurantoin (monohydrate/macrocrystals) is an off-patent agent first marketed decades ago; 22 marketed ANDA generics counted.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nitrofurantoin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 22,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 22 marketed ANDA generics of nitrofurantoin (oral capsules/tablets). Shortages.json returns only an oral-suspension presentation flagged 'To Be Discontinued'; the oral capsule/tablet first-line formulation is widely available, so in_shortage=false for the relevant product.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nitrofurantoin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Guideline first-line oral therapy for acute uncomplicated cystitis. IDSA/ESCMID 2011 guideline (Gupta et al, Clin Infect Dis 2011) lists THREE co-equal first-line agents, all of which are inexpensive generics: nitrofurantoin monohydrate/macrocrystals 100 mg BID x5d (a nitrofuran that damages bacterial ribosomes/DNA), trimethoprim-sulfamethoxazole 160/800 mg BID x3d (folate-synthesis inhibitor, where local E. coli resistance <20%), and fosfomycin trometamol 3 g single oral dose (cell-wall MurA inhibitor). Fluoroquinolones are explicitly relegated to a non-first-line 'reserve' role due to collateral resistance/toxicity. There is no on-patent 'frontier' agent that outperforms these generics for uncomplicated cystitis.",
+    "efficacy": {
+      "endpoint": "clinical + microbiologic cure of acute uncomplicated cystitis (first-line oral regimens)",
+      "value": [
+        83,
+        95
+      ],
+      "comparator": "other first-line oral agent / placebo-equivalent",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhanel GG, Walkty AJ, Karlowsky JA. Fosfomycin: A First-Line Oral Therapy for Acute Uncomplicated Cystitis. Can J Infect Dis Med Microbiol. 2016;2016:2082693.",
+        "doi_pmid": "10.1155/2016/2082693",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904571/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "nitrofurantoin: nausea, avoid if CrCl<30 mL/min, rare pulmonary/hepatic toxicity with chronic use",
+        "TMP-SMX: rash, hyperkalemia, avoid in late pregnancy; resistance >20% in many regions limits empiric use",
+        "fosfomycin: diarrhea; single-dose convenience"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Gupta K, Hooton TM, Naber KG, et al. International Clinical Practice Guidelines for the Treatment of Acute Uncomplicated Cystitis and Pyelonephritis in Women (IDSA/ESCMID). Clin Infect Dis. 2011;52(5):e103-e120.",
+        "doi_pmid": "21292654",
+        "url": "https://academic.oup.com/cid/article/52/5/e103/388285",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhanel GG, Walkty AJ, Karlowsky JA. Fosfomycin: A First-Line Oral Therapy for Acute Uncomplicated Cystitis. Can J Infect Dis Med Microbiol. 2016;2016:2082693.",
+        "doi_pmid": "10.1155/2016/2082693",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904571/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read full text (PMC4904571): fosfomycin reviewed and recommended as a first-line oral therapy for acute uncomplicated cystitis, effective and safe even against resistant organisms. Concurs with the IDSA 2011 guideline that all three first-line agents are generic. Axiom 7: two independent concurring sources (IDSA guideline + this review).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "nitrofurantoin",
+        "brand": "Macrobid",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: nitrofurantoin off-patent, 22 marketed ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nitrofurantoin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 22,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 22 marketed ANDA generics, oral first-line product not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nitrofurantoin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "sulfamethoxazole/trimethoprim",
+        "brand": "Bactrim",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (TMP-SMX absent from data/drug-facts.json): off-patent; 11 marketed ANDA generics of sulfamethoxazole (typically co-formulated with trimethoprim, 16 trimethoprim ANDAs).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sulfamethoxazole%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 11 marketed ANDA generics (sulfamethoxazole); no shortage record.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sulfamethoxazole%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "fosfomycin",
+        "brand": "Monurol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (fosfomycin absent from data/drug-facts.json): 6 marketed ANDA generics of fosfomycin tromethamine.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fosfomycin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 6 marketed ANDA generics of fosfomycin; no shortage record.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fosfomycin%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: the controlling IDSA/ESCMID guideline's first-line agents ARE all generic (nitrofurantoin, TMP-SMX, fosfomycin). generic_best == frontier_soc. There is no efficacy gap because the standard of care is itself entirely generic.",
+    "efficacy": {
+      "endpoint": "clinical + microbiologic cure of acute uncomplicated cystitis",
+      "value": [
+        83,
+        95
+      ],
+      "comparator": "other first-line oral agent",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhanel GG, Walkty AJ, Karlowsky JA. Fosfomycin: A First-Line Oral Therapy for Acute Uncomplicated Cystitis. Can J Infect Dis Med Microbiol. 2016;2016:2082693.",
+        "doi_pmid": "10.1155/2016/2082693",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904571/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "see frontier; all three agents are well-established with decades of safety data"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Gupta K, Hooton TM, Naber KG, et al. International Clinical Practice Guidelines for the Treatment of Acute Uncomplicated Cystitis and Pyelonephritis in Women (IDSA/ESCMID). Clin Infect Dis. 2011;52(5):e103-e120.",
+        "doi_pmid": "21292654",
+        "url": "https://academic.oup.com/cid/article/52/5/e103/388285",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Clinical/microbiologic cure of acute uncomplicated cystitis. Frontier standard of care IS the generic regimen (nitrofurantoin / TMP-SMX / fosfomycin), so frontier == generic.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Gupta K, Hooton TM, Naber KG, et al. International Clinical Practice Guidelines for the Treatment of Acute Uncomplicated Cystitis and Pyelonephritis in Women (IDSA/ESCMID). Clin Infect Dis. 2011;52(5):e103-e120.",
+      "doi_pmid": "21292654",
+      "url": "https://academic.oup.com/cid/article/52/5/e103/388285",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

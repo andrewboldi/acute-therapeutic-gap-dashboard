@@ -1,0 +1,297 @@
+{
+  "disease_id": "community-acquired-pneumonia-outpatient",
+  "node": {
+    "name": "Community-acquired pneumonia (outpatient)",
+    "system": "Infectious",
+    "type": "disease",
+    "chronicity": "acute",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Metlay JP, Waterer GW, Long AC, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official ATS/IDSA Clinical Practice Guideline. Am J Respir Crit Care Med. 2019;200(7):e45-e67.",
+      "doi_pmid": "10.1164/rccm.201908-1581ST",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6812437/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "This node is the OUTPATIENT (ambulatory, low-severity) stratum of CAP specifically; mortality in healthy outpatients managed at home is low (<1-2%) and not separable as a clean GBD absolute death count distinct from the broader lower-respiratory-infection cause (which includes inpatient/severe disease, already represented by severe-cap in the dashboard). To avoid double-counting LRI deaths with severe-cap, mortality=null and dalys=null for the outpatient node, with the ATS/IDSA guideline cited as the authority for the stratum.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "community-acquired-pneumonia-outpatient",
+      "stratum": {
+        "line_of_therapy": "1L empiric, outpatient",
+        "population": "healthy adult outpatient, no comorbidities, no recent antibiotics"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "amoxicillin",
+            "brand": "Amoxil",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (amoxicillin absent from data/drug-facts.json; resolved directly): off-patent aminopenicillin; 51 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amoxicillin%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 51,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 51 marketed ANDA generics of amoxicillin; no shortage record.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amoxicillin%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "For healthy outpatient adults with no comorbidities, the 2019 ATS/IDSA CAP guideline recommends (strong recommendation) amoxicillin 1 g three times daily, OR doxycycline 100 mg twice daily, OR a macrolide (azithromycin/clarithromycin) only where local pneumococcal macrolide resistance is <25%. Amoxicillin is the lead aminopenicillin (PBP inhibitor) targeting Streptococcus pneumoniae. Every recommended outpatient agent is a long-established generic; there is no on-patent frontier for uncomplicated outpatient CAP.",
+        "efficacy": {
+          "endpoint": "clinical cure / treatment success in outpatient CAP",
+          "value": null,
+          "comparator": "alternative first-line oral agent (guideline-equivalent)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Metlay JP, et al. ATS/IDSA CAP Guideline. Am J Respir Crit Care Med. 2019;200(7):e45-e67.",
+            "doi_pmid": "10.1164/rccm.201908-1581ST",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6812437/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "amoxicillin: rash, GI upset, hypersensitivity",
+            "macrolides: QT prolongation, GI; doxycycline: photosensitivity, pregnancy contraindication"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Metlay JP, Waterer GW, Long AC, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official ATS/IDSA Clinical Practice Guideline. Am J Respir Crit Care Med. 2019;200(7):e45-e67.",
+            "doi_pmid": "10.1164/rccm.201908-1581ST",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6812437/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text (PMC6812437): for healthy outpatient adults without comorbidities, guideline recommends amoxicillin 1 g TID OR doxycycline 100 mg BID OR a macrolide (where pneumococcal resistance <25%) - all generic. Corroborated by Bonsall 2024 CAP update review (PMC11864470) which reaffirms the 2019 outpatient regimens. Axiom 7: guideline + update review concur, all first-line agents generic.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "amoxicillin",
+            "brand": "Amoxil",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: amoxicillin off-patent, 51 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amoxicillin%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 51,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 51 marketed ANDA generics; abundant.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amoxicillin%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "doxycycline",
+            "brand": "Vibramycin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: doxycycline off-patent, 65 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxycycline%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 65,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 65 marketed ANDA generics; abundant.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxycycline%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "azithromycin",
+            "brand": "Zithromax",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json azithromycin: off-patent macrolide, nGen 34.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 34,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json azithromycin: nGen 34, generic_available_strict true, shortage false. Macrolide option only where pneumococcal macrolide resistance <25%.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: every ATS/IDSA-recommended outpatient agent (amoxicillin, doxycycline, macrolide) is generic, so generic_best == frontier_soc. For outpatients WITH comorbidities the guideline recommends generic amoxicillin/clavulanate or a cephalosporin PLUS a macrolide or doxycycline, or generic respiratory fluoroquinolone (levofloxacin 19 ANDAs / moxifloxacin) monotherapy - also entirely generic. No efficacy gap.",
+        "efficacy": {
+          "endpoint": "clinical cure / treatment success in outpatient CAP",
+          "value": null,
+          "comparator": "alternative first-line oral agent",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Metlay JP, et al. ATS/IDSA CAP Guideline. Am J Respir Crit Care Med. 2019;200(7):e45-e67.",
+            "doi_pmid": "10.1164/rccm.201908-1581ST",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6812437/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "see frontier; all generic agents with long safety records"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Metlay JP, Waterer GW, Long AC, et al. ATS/IDSA CAP Guideline. Am J Respir Crit Care Med. 2019;200(7):e45-e67.",
+            "doi_pmid": "10.1164/rccm.201908-1581ST",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6812437/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Clinical cure of uncomplicated outpatient CAP. Frontier standard of care (amoxicillin / doxycycline / macrolide) is entirely generic, so frontier == generic.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          1,
+          1
+        ],
+        "rationale": "Every ATS/IDSA-recommended first-line agent for outpatient CAP (amoxicillin, doxycycline, azithromycin/clarithromycin; and amoxicillin-clavulanate or respiratory fluoroquinolone for those with comorbidities) is an inexpensive, abundantly-marketed generic. generic_best == frontier_soc, so R = 1 (NEGLIGIBLE). Newer on-patent agents (omadacycline, lefamulin, delafloxacin) exist for resistant or beta-lactam-allergic CABP but are not first-line for routine outpatient disease and confer no superiority there. Generics fully cover outpatient community-acquired pneumonia.",
+        "verification": {
+          "method": "Axiom 7: frontier == generic confirmed by the 2019 ATS/IDSA guideline (PMC6812437, Tier 1, read in full) and the Bonsall 2024 update review (PMC11864470), which concur that outpatient first-line agents are all generic. No conflicting source. R=1 by rule 5.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Metlay JP, Waterer GW, Long AC, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official ATS/IDSA Clinical Practice Guideline. Am J Respir Crit Care Med. 2019;200(7):e45-e67.",
+          "doi_pmid": "10.1164/rccm.201908-1581ST",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6812437/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

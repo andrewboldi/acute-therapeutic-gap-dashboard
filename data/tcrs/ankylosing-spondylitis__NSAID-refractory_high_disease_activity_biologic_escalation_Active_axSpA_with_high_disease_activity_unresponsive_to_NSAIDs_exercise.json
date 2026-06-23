@@ -1,0 +1,266 @@
+{
+  "disease_id": "ankylosing-spondylitis",
+  "stratum": {
+    "line_of_therapy": "NSAID-refractory / high disease activity (biologic escalation)",
+    "population": "Active axSpA with high disease activity unresponsive to NSAIDs + exercise"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "secukinumab",
+        "brand": "Cosentyx",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Cosentyx (secukinumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: secukinumab 2 BLA records (reference only). On-patent ~2029; no biosimilar.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22secukinumab%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA + DrugPatentWatch: secukinumab on-patent, no biosimilar marketed in US.",
+              "url": "https://www.drugpatentwatch.com/p/biologics/ingredient/secukinumab",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "IL-17A inhibitor (or anti-TNF) for NSAID-refractory axSpA",
+    "efficacy": {
+      "endpoint": "ASAS40 response at week 16 (IL-17 inhibitor)",
+      "value": 0.42,
+      "comparator": "placebo (ASAS40 ~18%)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "ASAS-EULAR / Australian axSpA consensus: TNF and IL-17 inhibitors for high disease activity unresponsive to NSAIDs. MEASURE/SPARTAN secukinumab ASAS40 ~42% vs placebo ~18%.",
+        "doi_pmid": "PMC8814294",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8814294/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "infection",
+        "candidiasis (IL-17)",
+        "IBD flare (IL-17)",
+        "injection-site reactions"
+      ]
+    },
+    "cost": {
+      "wac_monthly": 5500,
+      "source": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Cosentyx (secukinumab) US WAC approximately $5,000-6,000/month.",
+        "url": "https://www.drugpatentwatch.com/p/biologics/tradename/COSENTYX",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Australian axSpA consensus (PMC8814294 L23): TNF and IL-17 inhibitors used for high disease activity unresponsive to NSAIDs + exercise.",
+        "doi_pmid": "PMC8814294",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8814294/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Australian axSpA consensus (PMC8814294 L23) plus ROC-SpA biologic-switching protocol (PMC11409346) concur on TNF/IL-17 biologics for NSAID-refractory axSpA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "naproxen",
+        "brand": "Naprosyn",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: naproxen, 42 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 42,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: naproxen, 42 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "adalimumab",
+        "brand": "Amjevita (biosimilar)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Humira (adalimumab)",
+            "biosimilars": [
+              "Amjevita",
+              "Cyltezo",
+              "Hyrimoz",
+              "Hadlima",
+              "Yusimry",
+              "Hulio",
+              "Abrilada",
+              "Simlandi",
+              "Yuflyma",
+              "Idacio"
+            ]
+          },
+          "cliff_date": "2023-01-31",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: adalimumab 11 BLA records; ~10 biosimilars marketed in US since Jan 2023. Adalimumab is FDA-approved and effective for ankylosing spondylitis.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adalimumab%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 9,
+          "in_shortage": false,
+          "first_generic_date": "2023-01-31",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "PMC11645644: multiple adalimumab biosimilars marketed in US (2023-2024).",
+              "doi_pmid": "PMC11645644",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645644/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "NSAID + anti-TNF biosimilar",
+    "efficacy": {
+      "endpoint": "ASAS40 response at week 12-16 (adalimumab biosimilar; bioequivalent to reference)",
+      "value": 0.4,
+      "comparator": "placebo (ASAS40 ~21%)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Adalimumab biosimilars therapeutically equivalent to reference Humira (FDA-licensed). Reference adalimumab ATLAS trial ASAS40 ~40% vs placebo ~21% in AS.",
+        "doi_pmid": "PMC11645644",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645644/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "serious infection",
+        "TB reactivation",
+        "injection-site reactions"
+      ]
+    },
+    "cost": {
+      "generic_price_monthly": 1000,
+      "source": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Adalimumab biosimilars priced ~85% below Humira WAC. PMC11645644.",
+        "doi_pmid": "PMC11645644",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645644/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Australian axSpA consensus: anti-TNF inhibitors (incl. adalimumab) are a guideline-endorsed biologic option for NSAID-refractory axSpA; marketed adalimumab biosimilars make this regimen fully generic-assemblable.",
+        "doi_pmid": "PMC8814294",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8814294/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": 1,
+    "evidence_quality": "network_meta",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Australian Consensus Statements for axial Spondyloarthritis (ASAS-EULAR-aligned). PMC8814294.",
+      "doi_pmid": "PMC8814294",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8814294/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

@@ -1,0 +1,268 @@
+{
+  "disease_id": "acne-vulgaris",
+  "node": {
+    "name": "Acne Vulgaris (moderate-to-severe / nodulocystic)",
+    "system": "Dermatology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 5125473,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Shi H, Song L, Liu M, et al. Analysis and Comparison of the Trends in Burden of Acne Vulgaris in China and Worldwide from 1990 to 2021 (GBD 2021). Clin Cosmet Investig Dermatol 2026.",
+      "doi_pmid": "10.2147/CCID.S578990; PMC13024374",
+      "url": "https://citations.gxl.ai/papers/PMC13024374#L10,L8",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GBD 2021: global acne vulgaris DALYs 5,125,473 (5.13 million) in 2021, global prevalent cases 239.7 million, read directly from L10/L8. Acne is non-fatal (mortality set null). Cross-consistent with GBD 2021 Diseases Collaborators (Lancet 2024).",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "acne-vulgaris",
+      "stratum": { "line_of_therapy": "systemic therapy for severe / nodulocystic / treatment-resistant acne", "biomarker": null, "stage": "severe (conglobata / nodular-cystic) or moderate resistant to topicals+antibiotics", "population": "adolescents and adults" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "isotretinoin",
+            "brand": "generic (formerly Accutane)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": null,
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 13 marketed isotretinoin ANDAs (first generic ~2002). Retrieved 2026-06-23.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22isotretinoin%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 13,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": "2002-11-08",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 13 marketed isotretinoin ANDAs, earliest ANDA submission 2002-11-08; openFDA shortages: zero shortage records. Retrieved 2026-06-23.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22isotretinoin%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "oral retinoid (13-cis-retinoic acid); reduces sebum, follicular keratinization, C. acnes, and inflammation",
+        "efficacy": {
+          "endpoint": "cure / prolonged remission after a single treatment course",
+          "value": 67,
+          "ci": null,
+          "comparator": "oral antibiotics + topical agents (isotretinoin clinical effectiveness superior to all other acne treatments)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Bagatin E, Costa CS, da Rocha MAD, et al. Consensus on the use of oral isotretinoin in dermatology - Brazilian Society of Dermatology. An Bras Dermatol 2020.",
+            "doi_pmid": "10.1016/j.abd.2020.09.001; PMC7772596",
+            "url": "https://citations.gxl.ai/papers/PMC7772596#L37",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read directly L37: oral isotretinoin clinical effectiveness superior to other acne treatments; a single course leads to cure in two-thirds of patients (recurrences milder, manageable with topicals). Verified [OK] in paperclip repo wave-dermatology. Second source PMC12458061 L13: 'most effective systemic treatment for moderate to severe acne vulgaris'.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": { "key_toxicities": ["teratogenicity (iPLEDGE REMS)", "mucocutaneous dryness/cheilitis", "dyslipidemia", "transaminase elevation"], "discontinuation_rate": null },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Bagatin E, et al. Consensus on the use of oral isotretinoin in dermatology - Brazilian Society of Dermatology. An Bras Dermatol 2020 (indicated for severe conglobata/nodular-cystic acne and resistant moderate acne).",
+            "doi_pmid": "10.1016/j.abd.2020.09.001; PMC7772596",
+            "url": "https://citations.gxl.ai/papers/PMC7772596#L23,L37,L38",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Lin L, Lin W, Zheng Y, Cai H. Effectiveness and safety of different dosing regimens of isotretinoin for acne vulgaris: a systematic review (15 RCTs). Postepy Dermatol Alergol 2025.",
+            "doi_pmid": "10.5114/ada.2025.153322; PMC12458061",
+            "url": "https://citations.gxl.ai/papers/PMC12458061#L13",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "isotretinoin",
+            "brand": "generic",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": null,
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 13 marketed isotretinoin ANDAs. Retrieved 2026-06-23.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22isotretinoin%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 13,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": "2002-11-08",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: isotretinoin 13 ANDAs, no shortage. Retrieved 2026-06-23.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22isotretinoin%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "adapalene",
+            "brand": "generic (+ benzoyl peroxide)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": null,
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: adapalene 18 ANDAs, benzoyl peroxide 25 ANDAs (topical generic combination for mild-moderate acne). Retrieved 2026-06-23.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adapalene%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 18,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: adapalene 18 ANDAs; benzoyl peroxide 25 ANDAs; tretinoin 26 ANDAs; clindamycin 62 ANDAs; doxycycline 65 ANDAs - all generic topical/oral acne agents. Retrieved 2026-06-23.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22benzoyl%20peroxide%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "SAME as frontier - oral isotretinoin (generic) for severe disease; generic topical retinoid + benzoyl peroxide +/- generic antibiotic for mild-moderate",
+        "efficacy": {
+          "endpoint": "cure / prolonged remission after a single treatment course",
+          "value": 67,
+          "ci": null,
+          "comparator": "identical to frontier - the standard of care IS generic isotretinoin",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Bagatin E, et al. Consensus on oral isotretinoin - Brazilian Society of Dermatology. An Bras Dermatol 2020 (single course cures two-thirds; effectiveness superior to other treatments).",
+            "doi_pmid": "10.1016/j.abd.2020.09.001; PMC7772596",
+            "url": "https://citations.gxl.ai/papers/PMC7772596#L37",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Frontier and generic_best are the same molecule (generic isotretinoin), so efficacy is identical and R=1 by construction. Generic-availability confirmed via openFDA (13 ANDAs, no shortage).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": { "key_toxicities": ["teratogenicity (iPLEDGE REMS)", "mucocutaneous dryness", "dyslipidemia"], "discontinuation_rate": null },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Bagatin E, et al. Consensus on oral isotretinoin - Brazilian Society of Dermatology. An Bras Dermatol 2020.",
+            "doi_pmid": "10.1016/j.abd.2020.09.001; PMC7772596",
+            "url": "https://citations.gxl.ai/papers/PMC7772596#L37",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "self (same molecule)",
+        "endpoint": "cure / prolonged remission",
+        "notes": "The single most effective acne therapy - oral isotretinoin, near-curative for severe/nodulocystic acne (single course cures ~two-thirds of patients) - is fully generic (13 marketed ANDAs, no shortage, first generic ~2002). The frontier standard of care is therefore ITSELF entirely generic, so generic_best == frontier_soc and R = 1 (NEGLIGIBLE) by construction; there is no manufactured gap. Mild-moderate acne is likewise managed entirely with generic topical retinoids + benzoyl peroxide +/- generic antibiotics."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Bagatin E, Costa CS, da Rocha MAD, et al. Consensus on the use of oral isotretinoin in dermatology - Brazilian Society of Dermatology. An Bras Dermatol 2020.",
+          "doi_pmid": "10.1016/j.abd.2020.09.001; PMC7772596",
+          "url": "https://citations.gxl.ai/papers/PMC7772596#L23,L37,L38",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

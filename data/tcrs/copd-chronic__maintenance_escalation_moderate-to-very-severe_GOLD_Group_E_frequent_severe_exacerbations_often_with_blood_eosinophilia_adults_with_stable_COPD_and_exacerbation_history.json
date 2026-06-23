@@ -1,0 +1,405 @@
+{
+  "disease_id": "copd-chronic",
+  "stratum": {
+    "line_of_therapy": "maintenance (escalation)",
+    "stage": "moderate-to-very-severe (GOLD Group E: frequent/severe exacerbations), often with blood eosinophilia",
+    "population": "adults with stable COPD and exacerbation history"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "fluticasone furoate / umeclidinium / vilanterol",
+        "brand": "Trelegy Ellipta (or Breztri Aerosphere = budesonide/glycopyrrolate/formoterol) - single-inhaler triple therapy ICS/LAMA/LABA",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "The frontier single-inhaler triple combinations are on-patent. openFDA confirms the newer LAMA/LABA components remain branded-only: umeclidinium = 3 applications all NDA (0 ANDA), fluticasone furoate = 4 NDA (0 ANDA), vilanterol/salmeterol-class long-acting beta agonists likewise NDA-only (salmeterol 2 NDA / 0 marketed ANDA). Trelegy (NDA 209482) and Breztri (NDA 212122) are fixed-dose triple-therapy inhaler products with no generic. No drug-facts.json entries for these; resolved by direct openFDA queries.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22umeclidinium%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: umeclidinium (3 NDA / 0 ANDA), fluticasone furoate (4 NDA / 0 ANDA), salmeterol (2 NDA / 0 marketed ANDA) => the branded single-inhaler triple combinations (Trelegy, Breztri) and their newer component molecules have NO marketed generic. The device/combination is the on-patent frontier; the underlying pharmacology (ICS + LAMA + LABA) is generic via other molecules (see generic_best).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluticasone%20furoate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic absence of the frontier triple-inhaler components verified two ways via openFDA: umeclidinium and fluticasone furoate return only NDA applications (0 ANDA), and salmeterol-class LABAs show no marketed ANDA. The on-patent barrier is the combination inhaler device/newer molecules, not the ICS/LAMA/LABA mechanism, which is reproducible with generic molecules.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Single-inhaler triple therapy: inhaled corticosteroid (ICS, e.g. fluticasone furoate or budesonide) + long-acting muscarinic antagonist (LAMA, e.g. umeclidinium or glycopyrrolate) + long-acting beta-2 agonist (LABA, e.g. vilanterol or formoterol). For GOLD Group E patients with continued exacerbations (especially with blood eosinophilia), GOLD 2023 recommends escalation to LABA/LAMA/ICS triple therapy, which is the first pharmacotherapy shown to reduce all-cause mortality in COPD. The convenience/adherence advantage of a single branded inhaler is real, but the therapeutic mechanism is delivered entirely by generic-available molecule classes.",
+    "efficacy": {
+      "endpoint": "all-cause mortality (triple ICS/LAMA/LABA vs LABA/LAMA) over 52 weeks; also moderate/severe exacerbation rate",
+      "value": 0.28,
+      "ci": [
+        0.01,
+        0.47
+      ],
+      "comparator": "dual LABA/LAMA therapy",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "IMPACT (n=10,355) and ETHOS (n=8,509) phase-3 trials in moderate-to-very-severe COPD with exacerbation history: single-inhaler triple ICS/LAMA/LABA reduced all-cause mortality vs LABA/LAMA - RR 0.72 (95% CI 0.53-0.99; 28% reduction) in IMPACT and RR 0.51 (95% CI 0.33-0.80; 49% reduction) in ETHOS. GOLD 2023 highlights these as the first pharmacotherapy mortality benefit in COPD. (PMC10447769 L23/L24.)",
+        "doi_pmid": "10.1007/s41030-023-00233-z",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10447769/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Triple-therapy mortality benefit cross-read across two large independent phase-3 RCTs reported in the GOLD 2023 review (PMC10447769 L24: IMPACT RR 0.72, ETHOS RR 0.51 vs LABA/LAMA) and a 4-study fixed-dose meta-analysis (ETHOS/KRONOS/IMPACT/TRILOGY, 21,909 patients, RR 0.71 vs LABA/LAMA; L25). IMPACT and ETHOS concur on a mortality reduction; the device-matched meta-analysis is directionally concordant though its CI crosses 1.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "ICS component: increased pneumonia risk (greater at high ICS dose; benefit/risk best with higher blood eosinophils), oral candidiasis, dysphonia",
+        "LAMA: dry mouth, urinary retention; LABA: tremor, palpitations",
+        "single-inhaler convenience improves adherence vs multiple inhalers"
+      ]
+    },
+    "cost": {
+      "wac_monthly": 640,
+      "source": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Branded single-inhaler triple therapy (Trelegy Ellipta / Breztri Aerosphere) US list price is on the order of ~US$600-700 per month with no generic; GOLD 2023 explicitly discusses inhaler device choice, cost and the adherence problem (<50% adherence). Figure for cost/access context only. (PMC10447769 L35/L37.)",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10447769/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "IMPACT and ETHOS phase-3 trials: single-inhaler triple ICS/LAMA/LABA reduced all-cause mortality vs LABA/LAMA (RR 0.72 and 0.51 respectively) in COPD with exacerbation history; first pharmacotherapy mortality signal in COPD, highlighted in GOLD 2023. (PMC10447769 L24.)",
+        "doi_pmid": "10.1007/s41030-023-00233-z",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10447769/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "openFDA: branded triple-inhaler components umeclidinium (3 NDA/0 ANDA) and fluticasone furoate (4 NDA/0 ANDA) have no generic; the frontier single-inhaler triple products (Trelegy, Breztri) are on-patent, but the ICS/LAMA/LABA mechanism is deliverable with generic molecules.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22umeclidinium%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "tiotropium bromide",
+        "brand": "Spiriva / generic tiotropium (LAMA)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for tiotropium bromide returns 5 applications including 1 marketed ANDA generic (Prescription) plus 4 NDA - the first generic Spiriva is marketed. LAMA bronchodilator. No drug-facts.json entry; resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tiotropium%20bromide%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 1,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: tiotropium bromide = 1 marketed ANDA => generic_available true (small molecule, >=1 marketed ANDA). The flagship long-acting muscarinic antagonist; generic Spiriva now marketed. Not in shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22tiotropium%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Tiotropium generic verified via openFDA drugsfda (1 marketed ANDA, Prescription status, alongside the Spiriva NDA) and absence from the FDA shortage database. A marketed generic LAMA exists.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "budesonide / formoterol",
+        "brand": "generic budesonide-formoterol (ICS/LABA; Symbicort generic) + generic budesonide nebulizer",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: budesonide = 16 marketed ANDA (of 26 apps); formoterol fumarate = 11 marketed ANDA (of 16 apps). The ICS (budesonide) and a LABA (formoterol) are both generic-available, including a generic budesonide-formoterol combination (generic Symbicort). No drug-facts.json entries; resolved by openFDA queries.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22budesonide%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: budesonide 16 marketed ANDA and formoterol 11 marketed ANDA => ICS/LABA generic-available (generic budesonide-formoterol). Provides the ICS and LABA arms of triple therapy generically. Not in shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22budesonide%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Budesonide (16 ANDA) and formoterol (11 ANDA) generic availability verified via openFDA drugsfda marketed-ANDA counts and confirmed absent from the FDA shortage database. A generic ICS/LABA combination is marketed, supplying two of the three triple-therapy arms.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "albuterol sulfate",
+        "brand": "albuterol/salbutamol (generic SABA rescue inhaler/nebulizer)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: albuterol sulfate = 25 marketed ANDA. Long off-patent SABA reliever. (Consistent with drug-facts.json albuterol entry: nGen=25, shortage=true.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albuterol%20sulfate%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 25,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2022-10-25",
+          "shortage_note": "Available",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA/drug-facts.json: albuterol sulfate = 25 marketed ANDA => generic_available true; in active FDA shortage (since 2022-10-25, surfaced separately for the exclude-shortaged toggle, not an efficacy gap). SABA reliever component.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22albuterol%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Open (multi-inhaler) triple therapy assembled from generic molecules: generic tiotropium (LAMA) + generic budesonide-formoterol (ICS/LABA) + generic albuterol reliever. This reproduces the ICS/LAMA/LABA pharmacology of the branded single-inhaler frontier using only generic-available molecules. The retained difference is convenience/adherence (two or three inhalers vs one) and device-specific deposition, NOT the therapeutic mechanism - GOLD emphasises adherence (<50%) and inhaler-device choice as practical issues, and a single inhaler can aid adherence, but the open generic triple delivers the same drug classes that produced the IMPACT/ETHOS mortality benefit.",
+    "efficacy": {
+      "endpoint": "all-cause mortality / exacerbation reduction from ICS/LAMA/LABA triple therapy (same drug classes, delivered as generic open triple)",
+      "value": [
+        0.85,
+        0.95
+      ],
+      "comparator": "dual LABA/LAMA (same comparator as IMPACT/ETHOS; generic open triple delivers the same ICS+LAMA+LABA classes)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "The generic open triple (generic tiotropium + generic budesonide-formoterol) delivers the identical ICS/LAMA/LABA mechanism that produced the IMPACT/ETHOS mortality and exacerbation benefit (RR 0.72/0.51 vs LABA/LAMA; PMC10447769 L24). Efficacy retention is estimated 0.85-0.95: the active pharmacology is reproduced with generic molecules, with the only plausible loss being modestly lower real-world adherence/device-deposition from using two or three inhalers rather than one branded combination inhaler. No head-to-head generic-open-triple vs branded-single-inhaler mortality trial exists, hence the range rather than a point.",
+        "doi_pmid": "10.1007/s41030-023-00233-z",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10447769/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic-availability of the ICS/LAMA/LABA classes verified via openFDA (tiotropium 1 ANDA, budesonide 16 ANDA, formoterol 11 ANDA, all marketed). The efficacy claim is that the same drug classes underlie the IMPACT/ETHOS benefit (PMC10447769 L24/L25 - the meta-analysis used fixed-dose single-device comparators specifically to isolate the molecules from the device); residual uncertainty is adherence/device, not mechanism, so R is set as a high range 0.85-0.95 (network_meta-style indirect).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "same class effects as frontier (ICS pneumonia risk, LAMA dry mouth, LABA tremor)",
+        "multi-inhaler regimens may have lower adherence than a single combination inhaler",
+        "albuterol reliever is in active FDA shortage (supply issue, not efficacy)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "openFDA confirms generic availability of every ICS/LAMA/LABA class needed for open triple therapy: tiotropium (1 marketed ANDA, LAMA), budesonide (16 ANDA, ICS) and formoterol (11 ANDA, LABA), plus albuterol (25 ANDA, reliever). The branded single-inhaler triple is on-patent, but its pharmacology is fully reproducible generically.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tiotropium%20bromide%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "IMPACT/ETHOS and the fixed-dose meta-analysis establish that the ICS/LAMA/LABA class combination (not a specific branded molecule) drives the COPD mortality/exacerbation benefit (PMC10447769 L24/L25); the generic open triple delivers these same classes.",
+        "doi_pmid": "10.1007/s41030-023-00233-z",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10447769/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "dupilumab",
+          "brand": "Dupixent (for COPD with type-2 inflammation / eosinophilia)",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "Dupixent (dupilumab)",
+              "biosimilars": []
+            },
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "rct",
+                "authority_tier": 3,
+                "citation": "Dupilumab (anti-IL-4Ralpha) is a biologic newly indicated (2024) for COPD with type-2 inflammation (blood eosinophils >=300); BOREAS/NOTUS phase-3 trials. On-patent, no biosimilar (openFDA: dupilumab = 1 BLA, 0 biosimilars). Emerging add-on for the eosinophilic stratum.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dupilumab%22&limit=50",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA: dupilumab = 1 BLA, 0 biosimilars => generic_available false (biologic). On-patent COPD add-on.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dupilumab%22&limit=50",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Anti-IL-4-receptor-alpha biologic (dupilumab) blocking IL-4/IL-13 type-2 inflammation - add-on to triple inhaler therapy for COPD patients with blood eosinophilia who continue to exacerbate; reduces exacerbations in BOREAS/NOTUS. On-patent biologic, no biosimilar.",
+      "efficacy": {
+        "endpoint": "annualized moderate/severe exacerbation rate vs placebo (on background triple therapy)",
+        "value": 0.3,
+        "comparator": "placebo + standard triple inhaler therapy",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Bhatt SP, et al. BOREAS/NOTUS phase-3 trials: dupilumab reduced annualized COPD exacerbations by ~30% vs placebo in patients with type-2 inflammation (eosinophils >=300) on background triple therapy. On-patent biologic. (openFDA confirms no biosimilar.)",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dupilumab%22&limit=50",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "openfda"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "injection-site reactions, conjunctivitis, transient eosinophilia"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "openFDA: dupilumab = 1 BLA, 0 biosimilars; newly indicated 2024 for eosinophilic COPD as add-on to triple therapy. On-patent emerging biologic.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dupilumab%22&limit=50",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "openfda"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "all-cause mortality / exacerbation reduction from ICS/LAMA/LABA triple therapy - the branded frontier is a single-inhaler triple (on-patent device/molecules), but the identical ICS/LAMA/LABA pharmacology is assemblable from generic tiotropium + generic budesonide-formoterol. The retained gap is convenience/adherence (one inhaler vs two-three) and the inhaler-cost burden, not therapeutic mechanism.",
+    "efficacy_retention": 0.9,
+    "evidence_quality": "network_meta",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      0.85,
+      0.95
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "GOLD 2023 review of IMPACT (n=10,355) and ETHOS (n=8,509): single-inhaler ICS/LAMA/LABA triple therapy reduced all-cause mortality vs LABA/LAMA (RR 0.72 [0.53-0.99] and 0.51 [0.33-0.80]) in moderate-to-very-severe COPD with exacerbation history - the first pharmacotherapy mortality benefit in COPD, now a GOLD escalation recommendation for Group E. The same ICS/LAMA/LABA mechanism is generic-available (tiotropium + budesonide-formoterol). GOLD also flags inhaler-device choice, cost and low adherence (<50%). (PMC10447769 L23/L24/L35/L37.)",
+      "doi_pmid": "10.1007/s41030-023-00233-z",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10447769/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Triple-therapy frontier verified by direct full-text read of the GOLD 2023 review (PMC10447769 L24: IMPACT RR 0.72, ETHOS RR 0.51; L25 device-matched meta-analysis RR 0.71). Generic-availability of each ICS/LAMA/LABA class verified via openFDA (tiotropium 1 ANDA, budesonide 16, formoterol 11). The branded single-inhaler triple is on-patent (umeclidinium/fluticasone-furoate 0 ANDA), but the pharmacology is generic - so the gap is near-negligible (adherence/cost), and dupilumab is an on-patent emerging add-on for the eosinophilic stratum.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.9,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

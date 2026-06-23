@@ -1,0 +1,463 @@
+{
+  "disease_id": "chronic-lymphocytic-leukemia",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "without del(17p)/TP53 mutation (fit, treatment-naive)",
+    "stage": "symptomatic, requiring treatment",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "ibrutinib",
+        "brand": "Imbruvica",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:ibrutinib returns NDAs only and 0 ANDAs — on-patent, no generic. Covalent Bruton tyrosine kinase (BTK) inhibitor. (Acalabrutinib and zanubrutinib, the preferred 2nd-gen covalent BTK inhibitors, are likewise on-patent: 0 ANDAs each.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ibrutinib%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: ibrutinib 0 ANDAs (on-patent). Modern frontier increasingly favors 2nd-generation covalent BTK inhibitors acalabrutinib/zanubrutinib (better tolerability, fewer cardiac/bleeding events) or the time-limited BTK+BCL2 combination — all on-patent (acalabrutinib 0 ANDAs, zanubrutinib 0 ANDAs, venetoclax 0 ANDAs, obinutuzumab no biosimilar).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acalabrutinib%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "On-patent status (0 ANDAs/biosimilars) verified by separate openFDA drugsfda queries for ibrutinib, acalabrutinib, zanubrutinib, venetoclax and obinutuzumab; corroborated by E1912 (PMC9283968) which positions BTKi-based therapy as the new frontier over chemoimmunotherapy.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "rituximab",
+        "brand": "Rituxan",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Rituxan (rituximab)",
+            "biosimilars": [
+              "Truxima (rituximab-abbs)",
+              "Ruxience (rituximab-pvvr)",
+              "Riabni (rituximab-arrx)"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:rituximab returns reference Rituxan (BLA103705, Genentech) plus 3 licensed biosimilars: Truxima (Celltrion BLA761088), Ruxience (Pfizer BLA761103) and Riabni (Amgen BLA761140). Rituximab is biosimilar-available. Anti-CD20 mAb. In the frontier IR regimen rituximab is the on-patent-free component; the BTK inhibitor drives the frontier benefit.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: 3 marketed rituximab biosimilars (Truxima, Ruxience, Riabni). Rituximab is therefore generic-available (biologic via biosimilar).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Three rituximab biosimilars (Celltrion Truxima, Pfizer Ruxience, Amgen Riabni) enumerated directly from the openFDA drugsfda BLA listing; FDA Purple Book lists the same biosimilars.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Covalent Bruton tyrosine kinase (BTK) inhibitor (ibrutinib) +/- anti-CD20 monoclonal antibody (rituximab); continuous oral targeted therapy. Modern guideline-preferred frontier favors 2nd-generation covalent BTK inhibitors (acalabrutinib, zanubrutinib) or time-limited venetoclax (BCL2 inhibitor) + obinutuzumab. All targeted agents are markedly more effective and less toxic than chemoimmunotherapy.",
+    "efficacy": {
+      "endpoint": "6-year progression-free survival",
+      "value": 72.6,
+      "comparator": "FCR chemoimmunotherapy (fludarabine + cyclophosphamide + rituximab)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Shanafelt TD, Wang XV, Hanson CA, et al. Long-term outcomes for ibrutinib-rituximab and chemoimmunotherapy in CLL: updated results of the E1912 trial. Blood 2022;140:112-120 — first-line ibrutinib+rituximab (IR) vs FCR: PFS markedly superior (initial PFS HR ~0.35; 6-year PFS 72.6% IR vs 43.3% FCR), with a small but significant OS advantage and less grade>=3 toxicity (73.0% vs 83.5%). FLAIR independently confirmed PFS HR 0.44 for IR vs FCR.",
+        "doi_pmid": "PMC9283968",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9283968/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "E1912 6-year PFS 72.6% (IR) vs 43.3% (FCR), PFS HR ~0.35 and grade>=3 AE 73.0% vs 83.5% read directly from PMC9283968 L22, L36, L50, L59; independently confirmed by the FLAIR trial PFS HR 0.44 (cited in the same paper, L55).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "ibrutinib: atrial fibrillation, hypertension, bleeding, infections, arthralgia",
+        "rituximab: infusion reactions, hypogammaglobulinemia, hepatitis B reactivation",
+        "(2nd-gen BTKi acalabrutinib/zanubrutinib have fewer cardiac/bleeding events)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "NCCN Clinical Practice Guidelines in Oncology — Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma: for first-line treatment, preferred regimens are targeted therapy — a covalent BTK inhibitor (acalabrutinib, zanubrutinib, or ibrutinib) or venetoclax + obinutuzumab — for essentially all patients, including those without del(17p)/TP53 aberration; chemoimmunotherapy (FCR, bendamustine-rituximab) is no longer a preferred first-line option and is reserved for select fit IGHV-mutated patients or where targeted agents are unavailable.",
+        "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1478",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "NCCN preference for BTKi/venetoclax targeted therapy over chemoimmunotherapy first-line is corroborated by the E1912 randomized trial (PMC9283968 L59,L62) showing superior PFS, OS and tolerability of ibrutinib-based therapy vs FCR.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Shanafelt TD, et al. E1912 long-term results. Blood 2022;140:112 (PMC9283968) — ibrutinib-rituximab established targeted therapy as the preferred first-line approach over FCR, with superior PFS (6-year 72.6% vs 43.3%) and OS in fit treatment-naive CLL.",
+        "doi_pmid": "PMC9283968",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9283968/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "fludarabine",
+        "brand": "fludarabine phosphate (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:fludarabine returns 4 ANDA applications (all in the generic record) — generic-available. Purine analog antimetabolite.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fludarabine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: fludarabine 4 marketed ANDAs; generic-available, off-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fludarabine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "cyclophosphamide",
+        "brand": "cyclophosphamide (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:cyclophosphamide returns 18 applications including 11 ANDAs — generic-available. Alkylating agent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyclophosphamide%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: cyclophosphamide 11 marketed ANDAs; generic-available, off-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyclophosphamide%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "rituximab",
+        "brand": "rituximab biosimilar (Truxima / Ruxience / Riabni)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Rituxan (rituximab)",
+            "biosimilars": [
+              "Truxima (rituximab-abbs)",
+              "Ruxience (rituximab-pvvr)",
+              "Riabni (rituximab-arrx)"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: 3 marketed rituximab biosimilars (Truxima, Ruxience, Riabni). Biosimilar-available anti-CD20 mAb forming the immunotherapy component of generic FCR.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: 3 marketed rituximab biosimilars (Truxima/Ruxience/Riabni); generic-available (biologic via biosimilar).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Three rituximab biosimilars enumerated from openFDA BLA listing (Celltrion/Pfizer/Amgen); FDA Purple Book concurs.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "FCR chemoimmunotherapy assembled entirely from generic molecules: purine analog (fludarabine) + alkylator (cyclophosphamide) + anti-CD20 mAb (rituximab biosimilar). The previous gold-standard first-line regimen for fit patients; still produces durable remissions (and possible functional cure plateaus) in IGHV-mutated CLL, but is markedly less effective and more toxic than targeted BTKi/venetoclax therapy. (Generic chlorambucil +/- obinutuzumab is an alternative for unfit patients, but chlorambucil monotherapy is substantially weaker and obinutuzumab is on-patent.)",
+    "efficacy": {
+      "endpoint": "6-year progression-free survival",
+      "value": 43.3,
+      "comparator": "head-to-head vs ibrutinib-rituximab (frontier) in E1912",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Shanafelt TD, et al. E1912 (Blood 2022;140:112, PMC9283968): FCR 6-year PFS 43.3% vs ibrutinib-rituximab 72.6% (PFS HR ~0.35 favoring IR), with FCR also carrying more grade>=3 toxicity (83.5% vs 73.0%) and early treatment-related deaths. FCR retains roughly 0.60 of the frontier's 6-year disease control (43.3/72.6); a plateau in IGHV-mutated patients preserves some long-term benefit.",
+        "doi_pmid": "PMC9283968",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9283968/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "FCR vs IR 6-year PFS (43.3% vs 72.6%) and HR ~0.35 read directly from PMC9283968 L50, L59; the FCR PFS plateau in IGHV-mutated CLL and the 6-year FCR PFS matching CLL-8/CLL-10 are noted at L53, L59.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myelosuppression (prolonged neutropenia, infections)",
+        "treatment-related secondary myeloid neoplasms / MDS-AML (fludarabine-cyclophosphamide)",
+        "tumor lysis, autoimmune cytopenias",
+        "rituximab infusion reactions, hepatitis B reactivation",
+        "early treatment-related mortality in older/less-fit patients"
+      ]
+    },
+    "cost": {
+      "source": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "All three FCR components are generic/biosimilar (fludarabine, cyclophosphamide, rituximab biosimilar), making FCR a low-cost time-limited (6-cycle) regimen versus continuous on-patent BTK inhibitors costing >USD 10,000/month. Qualitative cost claim; the load-bearing point is that the generic regimen exists and is far cheaper but therapeutically inferior.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9283968/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Shanafelt TD, et al. E1912 long-term results. Blood 2022;140:112 (PMC9283968 L50,L59) — FCR (the most effective chemoimmunotherapy regimen) gave 6-year PFS 43.3%, significantly inferior to ibrutinib-rituximab (72.6%); FCR is fully generic-assemblable (fludarabine, cyclophosphamide, rituximab biosimilar).",
+        "doi_pmid": "PMC9283968",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9283968/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "NCCN Guidelines — CLL/SLL: FCR and bendamustine-rituximab remain recognized (non-preferred) chemoimmunotherapy options, principally for fit IGHV-mutated patients without del(17p)/TP53 or where targeted agents are unavailable; all components are generic/biosimilar.",
+        "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1478",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "zanubrutinib",
+          "brand": "Brukinsa",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "openFDA: zanubrutinib 0 ANDAs (on-patent), acalabrutinib 0 ANDAs, venetoclax 0 ANDAs, obinutuzumab no biosimilar. 2nd-generation covalent BTK inhibitor / time-limited BCL2-based combinations are the cutting edge of the on-patent frontier.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22zanubrutinib%22&limit=50",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Next-frontier on-patent targeted CLL therapy: 2nd-gen covalent BTKi (acalabrutinib, zanubrutinib), non-covalent BTKi (pirtobrutinib), fixed-duration venetoclax+obinutuzumab or BTKi+venetoclax (MRD-guided, e.g. ERADIC/CLL17), and emerging BTK degraders. All on-patent.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22zanubrutinib%22&limit=50",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "2nd-generation/non-covalent BTK inhibitors (acalabrutinib, zanubrutinib, pirtobrutinib) and fixed-duration MRD-guided BCL2-based combinations (venetoclax + obinutuzumab; ibrutinib/acalabrutinib + venetoclax) — deeper, time-limited responses with improved tolerability; widen the gap over chemoimmunotherapy further. All on-patent.",
+      "efficacy": {
+        "endpoint": "progression-free survival / undetectable MRD (superior to FCR; head-to-head vs FCR in ERADIC)",
+        "value": 0,
+        "comparator": "FCR chemoimmunotherapy",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "ERADIC (FILO group, randomized phase 2) compared MRD-guided ibrutinib+venetoclax vs FCR in intermediate-risk untreated CLL, favoring the targeted combination; listed as emerging context (on-patent agents). Does not change the generic-best (FCR) assemblage.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12770953/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "acalabrutinib/zanubrutinib: headache, fewer cardiac/bleeding events than ibrutinib",
+          "venetoclax: tumor lysis syndrome (ramp-up dosing), neutropenia",
+          "obinutuzumab: infusion-related reactions"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Emerging only — 2nd-gen/non-covalent BTKi and fixed-duration MRD-guided BCL2 combinations (ERADIC, CLL17) extend the targeted-therapy frontier beyond ibrutinib-rituximab; all on-patent, none generic-assemblable.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12770953/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Progression-free survival in fit treatment-naive CLL, head-to-head ibrutinib-rituximab (frontier, on-patent BTKi) vs FCR (generic chemoimmunotherapy) in E1912. FCR 6-year PFS 43.3% vs IR 72.6% (PFS HR ~0.35; FLAIR confirmatory HR 0.44), with FCR also more toxic. Generic FCR retains roughly 0.60 of the frontier's 6-year disease control (43.3/72.6) and a long-term plateau in IGHV-mutated patients, but the targeted frontier is substantially better and far less toxic.",
+    "efficacy_retention": 0.6,
+    "evidence_quality": "head_to_head",
+    "gap_class": "SUBSTANTIAL",
+    "uncertainty": [
+      0.5,
+      0.7
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "NCCN Clinical Practice Guidelines in Oncology — Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma: first-line preferred regimens are covalent BTK inhibitors (acalabrutinib, zanubrutinib, ibrutinib) or venetoclax + obinutuzumab; chemoimmunotherapy (FCR) is non-preferred and reserved for select fit IGHV-mutated patients.",
+      "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1478",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "NCCN first-line targeted-therapy preference corroborated by E1912 (PMC9283968 L59,L62) demonstrating superior PFS/OS/tolerability of ibrutinib-rituximab over FCR.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Shanafelt TD, Wang XV, Hanson CA, et al. Long-term outcomes for ibrutinib-rituximab and chemoimmunotherapy in CLL: updated results of the E1912 trial. Blood 2022;140:112-120 — ibrutinib-rituximab superior to FCR in PFS (6-year 72.6% vs 43.3%) and OS.",
+      "doi_pmid": "PMC9283968",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9283968/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

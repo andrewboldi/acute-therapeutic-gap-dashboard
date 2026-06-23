@@ -1,0 +1,495 @@
+{
+  "disease_id": "tuberculosis",
+  "stratum": {
+    "line_of_therapy": "1L curative",
+    "stage": "drug-susceptible (isoniazid- and rifampin-susceptible)",
+    "population": "adult, HIV-negative"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "rifampin",
+        "brand": "Rifadin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: rifampin is a long-off-patent rifamycin (first marketed 1971); no unexpired innovator patent blocker. 6 ANDA (generic) applications on file (queried 2026-06-23). Drug absent from data/drug-facts.json; resolved directly via openFDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifampin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_note": "openFDA shortages list a Current rifampin shortage entry; handled by the dashboard exclude-shortaged toggle, not by erasing the marketed generic.",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 6 marketed ANDA generics for rifampin; openFDA shortages shows a Current status entry. Generic widely available globally (WHO-prequalified rifampin from multiple makers).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22rifampin%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "isoniazid",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: isoniazid is a long-off-patent antitubercular (in use since 1952); no unexpired innovator patent. 7 ANDA generics on file (queried 2026-06-23).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22isoniazid%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 7,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 7 marketed ANDA generics for isoniazid; no active shortage. WHO-prequalified generic from multiple makers.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22isoniazid%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "pyrazinamide",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: pyrazinamide is a long-off-patent antitubercular; no unexpired innovator patent. 3 ANDA generics on file (queried 2026-06-23).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyrazinamide%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 3 marketed ANDA generics for pyrazinamide; no active shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyrazinamide%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "ethambutol",
+        "brand": "Myambutol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: ethambutol hydrochloride is a long-off-patent antitubercular; no unexpired innovator patent. 2 ANDA generics on file (queried 2026-06-23).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethambutol%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 2 marketed ANDA generics for ethambutol hydrochloride; no active shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethambutol%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Standard 6-month rifampin-based 4-drug short-course chemotherapy (RIPE): 2 months isoniazid + rifampin + pyrazinamide + ethambutol, then 4 months isoniazid + rifampin. All four agents are off-patent generics.",
+    "efficacy": {
+      "endpoint": "Durable cure (treatment success / relapse-free favorable outcome) of drug-susceptible pulmonary TB",
+      "value": 0.95,
+      "comparator": "No effective chemotherapy (untreated TB, historically ~50%+ case fatality)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Nahid P, Dorman SE, Alipanah N, et al. Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016;63(7):e147-e195.",
+        "doi_pmid": "10.1093/cid/ciw376",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6590850/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "drug-induced hepatitis (isoniazid, rifampin, pyrazinamide)",
+        "peripheral neuropathy (isoniazid; mitigated with pyridoxine)",
+        "optic neuritis (ethambutol)",
+        "orange discoloration of secretions and CYP induction / drug interactions (rifampin)",
+        "hyperuricemia (pyrazinamide)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Nahid P, Dorman SE, Alipanah N, et al. Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016;63(7):e147-e195.",
+        "doi_pmid": "10.1093/cid/ciw376",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6590850/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Controlling guideline (ATS/CDC/IDSA): standard 6-month RIPE regimen (2 months HRZE, 4 months HR) is the recommended treatment for drug-susceptible pulmonary TB and achieves cure/relapse-free success in roughly 95% of adherent patients. All four first-line agents (isoniazid, rifampin, pyrazinamide, ethambutol) are off-patent generics confirmed via openFDA (ANDA counts 7/6/3/2 respectively, queried 2026-06-23). Cross-verified (Axiom 7): a more recent GBD 2021 analysis (PMC12825930 L27) confirms DS-TB is defined by isoniazid+rifampin susceptibility and that the rifampin-based regimen is the global standard; WHO consolidated TB guidelines concur. Because the frontier regimen is itself entirely generic, generic_best == frontier_soc and there is no efficacy gap. Status: concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "rifampin",
+        "brand": "Rifadin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: rifampin off-patent, 6 ANDA generics (queried 2026-06-23).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifampin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_note": "Current rifampin shortage entry in openFDA; marketed generic still exists.",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 6 marketed ANDA generics for rifampin.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22rifampin%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "isoniazid",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: isoniazid off-patent, 7 ANDA generics (queried 2026-06-23).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22isoniazid%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 7,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 7 marketed ANDA generics for isoniazid.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22isoniazid%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "pyrazinamide",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: pyrazinamide off-patent, 3 ANDA generics (queried 2026-06-23).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyrazinamide%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 3 marketed ANDA generics for pyrazinamide.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyrazinamide%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "ethambutol",
+        "brand": "Myambutol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: ethambutol off-patent, 2 ANDA generics (queried 2026-06-23).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethambutol%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 2 marketed ANDA generics for ethambutol hydrochloride.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethambutol%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: generic 6-month RIPE short-course chemotherapy. The frontier standard of care for drug-susceptible TB is already composed entirely of generic molecules.",
+    "efficacy": {
+      "endpoint": "Durable cure (treatment success / relapse-free favorable outcome) of drug-susceptible pulmonary TB",
+      "value": 0.95,
+      "comparator": "No effective chemotherapy (untreated TB)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Nahid P, Dorman SE, Alipanah N, et al. Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016;63(7):e147-e195.",
+        "doi_pmid": "10.1093/cid/ciw376",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6590850/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "drug-induced hepatitis",
+        "peripheral neuropathy (isoniazid)",
+        "optic neuritis (ethambutol)",
+        "rifampin drug interactions (CYP induction)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Nahid P, Dorman SE, Alipanah N, et al. Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016;63(7):e147-e195.",
+        "doi_pmid": "10.1093/cid/ciw376",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6590850/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "generic_best is the SAME regimen as frontier_soc — all four RIPE agents are off-patent generics (openFDA ANDA counts 7/6/3/2). Efficacy retention R = 1. Cross-verified (Axiom 7) against openFDA generic availability for each component; guideline and openFDA concur that no on-patent agent is needed for drug-susceptible TB. Status: concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "rifapentine",
+          "brand": "Priftin",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "openFDA drugsfda: rifapentine (Priftin, Sanofi) has 0 ANDA generics on file and an active shortage entry (queried 2026-06-23); used in the 4-month rifapentine-moxifloxacin regimen (Study 31/A5349).",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifapentine%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": true,
+            "shortage_note": "Current rifapentine shortage in openFDA.",
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "openFDA: 0 marketed ANDA generics for rifapentine; Current shortage status.",
+                "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22rifapentine%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "4-month rifapentine + moxifloxacin-based short-course regimen (Study 31/A5349) — non-inferior to standard 6-month RIPE for drug-susceptible TB; shortens therapy by 2 months.",
+      "efficacy": {
+        "endpoint": "Non-inferior cure vs 6-month control at shorter (4-month) duration",
+        "value": null,
+        "comparator": "Standard 6-month RIPE regimen",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Dorman SE, Nahid P, Kurbatova EV, et al. Four-Month Rifapentine Regimens with or without Moxifloxacin for Tuberculosis. N Engl J Med. 2021;384(18):1705-1718.",
+          "doi_pmid": "10.1056/NEJMoa2033400",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11878306/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "hepatotoxicity",
+          "QT prolongation (moxifloxacin)",
+          "drug interactions (rifapentine CYP induction)"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Dorman SE, Nahid P, Kurbatova EV, et al. Four-Month Rifapentine Regimens with or without Moxifloxacin for Tuberculosis. N Engl J Med. 2021;384(18):1705-1718.",
+          "doi_pmid": "10.1056/NEJMoa2033400",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11878306/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Durable relapse-free cure of drug-susceptible pulmonary TB",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Nahid P, Dorman SE, Alipanah N, et al. Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis. Clin Infect Dis. 2016;63(7):e147-e195.",
+      "doi_pmid": "10.1093/cid/ciw376",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6590850/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

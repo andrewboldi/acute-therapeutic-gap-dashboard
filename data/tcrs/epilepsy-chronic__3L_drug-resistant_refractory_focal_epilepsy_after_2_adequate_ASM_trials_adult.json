@@ -1,0 +1,343 @@
+{
+  "disease_id": "epilepsy-chronic",
+  "stratum": {
+    "line_of_therapy": "3L+ (drug-resistant / refractory focal epilepsy after >=2 adequate ASM trials)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "cenobamate",
+        "brand": "Xcopri",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: cenobamate (Xcopri) is marketed solely under NDA 212839 (SK Life Science); ZERO ANDA applications exist - on-patent, no generic. Not in data/drug-facts.json. Verified June 2026.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cenobamate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for cenobamate returns exactly one application (NDA212839, SK Life Science, Xcopri) and zero ANDAs; cenobamate is on-patent with no marketed generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cenobamate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda query for openfda.generic_name:cenobamate returns total=1 result: NDA212839 sponsor SK LIFE, brand XCOPRI, with 0 ANDA applications (parsed programmatically). Cenobamate is therefore NOT generic. Independently consistent with the brief's verified openFDA fact (cenobamate 0 ANDA, NDA only).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "dual-mechanism antiseizure: preferential inhibition of the persistent (non-inactivating) sodium current plus positive allosteric modulation of GABA-A receptors at a non-benzodiazepine site - on-patent adjunctive therapy for drug-resistant focal seizures",
+    "efficacy": {
+      "endpoint": "100% seizure freedom during 6-week maintenance (and >=50% responder rate), adjunctive, vs placebo in refractory focal epilepsy",
+      "value": 28.3,
+      "comparator": "placebo (added to 1-3 background ASMs), randomised double-blind",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Chung SS, French JA, Kowalski J, Krauss GL, et al. Randomized phase 2 study of adjunctive cenobamate in patients with uncontrolled focal seizures (study C017). Neurology 2020;94:e2311-e2322.",
+        "doi_pmid": "32409485",
+        "url": "https://citations.gxl.ai/papers/PMC7357293#L10,L49",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Cenobamate phase 2 (PMC7357293, n=222: 113 cenobamate 200 mg/d vs 109 placebo), read verbatim (L10, L45, L49): median seizure reduction 55.6% vs 21.5% placebo (p<0.0001); >=50% responder rate 50.4% vs 22.2% (OR 3.94, 95% CI 2.14-7.24); during the 6-week maintenance phase 28.3% of cenobamate vs 8.8% of placebo patients were SEIZURE-FREE (100% reduction, p=0.0001). 2nd source: the dose-ranging C017 study (Krauss GL et al. Lancet Neurol 2020;19:38-48, PMID 31734103) reported 21% seizure freedom at cenobamate 400 mg/day vs 1% placebo, quoted verbatim in the NMA (PMC11296132 L69). Both cenobamate trials show seizure-freedom rates (~20-28%) far above the ~1-9% typical of adjunctive ASMs in refractory focal epilepsy.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "DRESS (drug reaction with eosinophilia and systemic symptoms) if titration is too rapid - mandates slow start (12.5 mg) and gradual 2-weekly up-titration",
+        "somnolence",
+        "dizziness",
+        "diplopia",
+        "fatigue",
+        "QT shortening",
+        "drug-drug interactions requiring reduction of concomitant ASMs (e.g. clobazam, phenytoin)"
+      ],
+      "discontinuation_rate": 0.097
+    },
+    "cost": {},
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Krauss GL, Klein P, Brandt C, et al. Safety and efficacy of adjunctive cenobamate (YKP3089) in patients with uncontrolled focal seizures: a multicentre, double-blind, randomised, placebo-controlled, dose-response trial (study C017). Lancet Neurol 2020;19:38-48.",
+        "doi_pmid": "31734103",
+        "url": "https://citations.gxl.ai/papers/PMC11296132#L69",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Krauss 2020 dose-ranging C017 trial cited verbatim within the Epilepsia Open NMA (PMC11296132 L69): 'CNB 400 mg/day vs Placebo: 21% vs 1%' seizure freedom (p<0.0001), with a sustained effect over a 4-year extension. This is the pivotal on-patent refractory-focal trial. Concurs with the phase 2 200 mg study (PMC7357293, 28.3% seizure-free).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Chung SS, French JA, Krauss GL, et al. Randomized phase 2 study of adjunctive cenobamate in uncontrolled focal seizures. Neurology 2020;94:e2311-e2322.",
+        "doi_pmid": "32409485",
+        "url": "https://citations.gxl.ai/papers/PMC7357293#L10",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "lacosamide",
+        "brand": "Vimpat (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: lacosamide (Vimpat, NDA 022253/022254/022255) now has 35 marketed ANDA holders following 2022 generic entry; widely generic. Not in data/drug-facts.json. Verified June 2026.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lacosamide%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 35,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for lacosamide returns 35 marketed ANDA applications plus 4 NDA, confirming abundant generic supply. Small molecule -> nGen>=1 => generic_available true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lacosamide%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda parsed programmatically: 39 applications, of which 35 ANDA and 4 NDA. Independently corroborated by the brief's verified openFDA count (lacosamide 35 ANDA holders). Lacosamide is the best-evidenced fully generic adjunct for refractory focal epilepsy; brivaracetam (13 ANDA) and perampanel (5 ANDA) are additional generic adjunct options.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "selective enhancement of slow inactivation of voltage-gated sodium channels - generic adjunctive therapy for drug-resistant focal seizures (representative of the generic third-generation adjunct class: lacosamide, brivaracetam, perampanel)",
+    "efficacy": {
+      "endpoint": "100% seizure freedom and >=50% responder rate, adjunctive, in refractory focal epilepsy (indirect / network comparison vs cenobamate)",
+      "value": [
+        3,
+        9
+      ],
+      "comparator": "placebo (added to background ASMs); cross-trial vs cenobamate via network meta-analysis",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Lattanzi S, Trinka E, Zaccara G, et al. Third-generation antiseizure medications for adjunctive treatment of focal-onset seizures in adults: a systematic review and network meta-analysis. Drugs 2022;82:199-218.",
+        "doi_pmid": "35061214",
+        "url": "https://citations.gxl.ai/papers/PMC8843918#L21",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Lattanzi NMA (PMC8843918, 16 RCTs / 4507 patients on active drug; brivaracetam, cenobamate, eslicarbazepine, lacosamide, perampanel), read verbatim (L21): cenobamate gave a HIGHER >=50% seizure-reduction rate than lacosamide (OR 1.86, 95% CI 1.04-3.32), brivaracetam (OR 2.02), eslicarbazepine (OR 1.93) and perampanel (OR 2.07), and 'a not statistically significant trend favouring CNB over ESL, LCM and PER for the seizure freedom outcome'; by SUCRA cenobamate ranked best for both >=50% and 100% seizure freedom while brivaracetam and lacosamide were best tolerated (L23). 2nd source: the larger Epilepsia Open NMA (PMC11296132 L69) confirms 'CNB had the highest odds of achieving seizure freedom' across all three ASM generations, with cenobamate-vs-placebo seizure freedom 21% vs 1%, far above the ~3-9% seizure-free / ~48% >=50%-responder range typical of lacosamide (lacosamide adjunct meta-analysis PMC8677652: 48% responder rate, 9% seizure-free). The lacosamide seizure-freedom 'value' [3,9] reflects this low absolute seizure-free range; generic adjuncts retain substantial >=50%-responder-level efficacy.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "dizziness",
+        "PR-interval prolongation / atrioventricular block (dose-related)",
+        "diplopia",
+        "nausea",
+        "ataxia",
+        "headache - generally better tolerated than cenobamate (best-tolerated class member alongside brivaracetam)"
+      ]
+    },
+    "cost": {},
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Lattanzi S, Trinka E, Zaccara G, et al. Third-generation antiseizure medications for adjunctive treatment of focal-onset seizures: a network meta-analysis. Drugs 2022;82:199-218.",
+        "doi_pmid": "35061214",
+        "url": "https://citations.gxl.ai/papers/PMC8843918#L21,L23",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Lattanzi NMA (PMC8843918 L21, L23, L31, verbatim): no head-to-head RCT compares these adjuncts; cenobamate ranked best for efficacy (>=50% and seizure freedom) while lacosamide and brivaracetam ranked best for tolerability. The generic adjunct lacosamide is therefore effective but indirectly less efficacious than on-patent cenobamate for seizure freedom. Concurs with Epilepsia Open NMA (PMC11296132).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhang H, Ou Z, Zhang E, et al. Efficacy and safety of add-on antiseizure medications for focal epilepsy: a network meta-analysis. Epilepsia Open 2024;9:1411-1423.",
+        "doi_pmid": "38888005",
+        "url": "https://citations.gxl.ai/papers/PMC11296132#L13,L69",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "azetukalner",
+          "brand": "XEN1101 (investigational)",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Azetukalner (XEN1101), a Kv7.2/7.3 potassium-channel opener in phase 3 (X-TOLE programme) for focal-onset seizures; investigational and on-patent, no FDA approval and no generic. Context from add-on ASM reviews.",
+                "url": "https://citations.gxl.ai/papers/PMC11296132#L20",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Azetukalner (XEN1101) is an investigational Kv7 potassium-channel opener not yet FDA-approved; no ANDA and no generic.",
+                "url": "https://citations.gxl.ai/papers/PMC11296132#L20",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Kv7.2/7.3 (KCNQ) voltage-gated potassium-channel opener - investigational adjunctive therapy for drug-resistant focal-onset seizures (phase 3 X-TOLE programme)",
+      "efficacy": {
+        "endpoint": "median percent reduction in focal seizure frequency / responder rate (investigational; phase 2b reported, phase 3 ongoing)",
+        "value": [
+          0,
+          0
+        ],
+        "comparator": "placebo (phase 2b X-TOLE)",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Azetukalner (XEN1101) X-TOLE phase 2b/3 programme for focal-onset seizures - investigational Kv7 opener, not yet approved. Listed for emerging context only.",
+          "url": "https://citations.gxl.ai/papers/PMC11296132#L20",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "dizziness",
+          "somnolence",
+          "investigational - full safety not yet established"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Azetukalner (XEN1101), Kv7 potassium-channel opener, phase 3 for focal-onset seizures (investigational). Add-on ASM landscape context, Epilepsia Open NMA 2024.",
+          "url": "https://citations.gxl.ai/papers/PMC11296132#L20",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Seizure freedom (100% reduction) and >=50% responder rate in drug-resistant focal epilepsy, cenobamate vs generic adjunct (lacosamide/brivaracetam/perampanel). NO head-to-head RCT exists; comparison is indirect via network meta-analysis. On seizure freedom cenobamate (~21-28%) markedly exceeds generic adjuncts (~3-9%), but on the >=50% responder endpoint the gap is much smaller (NMA OR ~1.86-2.07 favouring cenobamate vs lacosamide/brivaracetam/perampanel) and generic adjuncts retain substantial efficacy.",
+    "efficacy_retention": [
+      0.55,
+      0.85
+    ],
+    "evidence_quality": "network_meta",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.4,
+      0.9
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Kanner AM, Ashman E, Gloss D, et al. Practice guideline update summary: Efficacy and tolerability of the new antiseizure medications II: Treatment-resistant epilepsy - AAN and AES. Neurology 2018;91:82-90 (applied in Hakami T, Ther Adv Neurol Disord 2021).",
+      "doi_pmid": "10.1177/17562864211037430",
+      "url": "https://citations.gxl.ai/papers/PMC8481725#L36",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Hakami 2021 (PMC8481725 L36, applying AAN/AES 2018 treatment-resistant-epilepsy guideline) lists pregabalin, perampanel, lacosamide, eslicarbazepine, extended-release topiramate, rufinamide, clobazam, felbamate and vigabatrin as add-on options for drug-resistant focal epilepsy; cenobamate (L35) is an additional adjunctive agent. Several of these adjuncts (lacosamide, brivaracetam, perampanel) are now generic, while cenobamate remains on-patent. Concurs with the cenobamate trials and NMAs (PMC7357293, PMC8843918, PMC11296132).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA label, Xcopri (cenobamate) tablets, NDA 212839, SK Life Science - indicated for partial-onset (focal) seizures in adults; on-patent (0 ANDA). openFDA drugsfda.",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cenobamate%22",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "openfda"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

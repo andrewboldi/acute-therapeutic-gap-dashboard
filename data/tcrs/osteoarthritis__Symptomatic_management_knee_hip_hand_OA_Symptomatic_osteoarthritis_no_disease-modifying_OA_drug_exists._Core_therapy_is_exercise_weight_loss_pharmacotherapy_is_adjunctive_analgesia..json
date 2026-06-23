@@ -1,0 +1,296 @@
+{
+  "disease_id": "osteoarthritis",
+  "stratum": {
+    "line_of_therapy": "Symptomatic management (knee/hip/hand OA)",
+    "population": "Symptomatic osteoarthritis; no disease-modifying OA drug exists. Core therapy is exercise + weight loss; pharmacotherapy is adjunctive analgesia."
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "naproxen",
+        "brand": "Naprosyn",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: naproxen, 42 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 42,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: naproxen, 42 ANDA generics (oral and topical NSAIDs all generic).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "acetaminophen",
+        "brand": "Tylenol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: acetaminophen, 117 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetaminophen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 117,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: acetaminophen, 117 ANDA generics. (Weaker analgesic than NSAIDs in OA; adjunct.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetaminophen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "triamcinolone acetonide",
+        "brand": "Kenalog",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: triamcinolone acetonide, 59 ANDA generics (intra-articular corticosteroid).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22triamcinolone%20acetonide%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 59,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: triamcinolone acetonide, 59 ANDA generics. Used for intra-articular injection in knee/hip OA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22triamcinolone%20acetonide%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Adjunct analgesia (oral/topical NSAID + intra-articular corticosteroid) on a core base of exercise + weight loss; definitive treatment for end-stage disease is total joint replacement (procedure). No disease-modifying OA drug exists.",
+    "efficacy": {
+      "endpoint": "Pain/function (WOMAC) symptomatic relief — no structure-modifying therapy available",
+      "value": null,
+      "comparator": "placebo / no pharmacotherapy",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "ACR/AF 2019, OARSI 2019, VA/DoD 2020 OA guidelines (compared in PMC9718349): core = education, weight loss, exercise; topical/oral NSAIDs and intra-articular steroids for symptom relief; no DMOAD.",
+        "doi_pmid": "PMC9718349",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9718349/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "GI bleeding (NSAID)",
+        "renal/cardiovascular risk (NSAID)",
+        "hepatotoxicity (acetaminophen overdose)",
+        "transient post-injection flare (IA steroid)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Non-surgical management of hip and knee OA; comparison of ACR/AF and OARSI 2019 and VA/DoD 2020 guidelines. PMC9718349. All guidelines agree core treatments are education, weight loss and exercise; pharmacotherapy is symptomatic and adjunctive.",
+        "doi_pmid": "PMC9718349",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9718349/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ACR/OARSI/VA-DoD guideline comparison (PMC9718349) and knee-OA nonoperative review (PMC12660514) concur that exercise + weight loss are core first-line, pharmacotherapy is symptomatic adjunct, and no disease-modifying drug exists.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "naproxen",
+        "brand": "Naprosyn",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: naproxen, 42 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 42,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: naproxen, 42 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22naproxen%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "triamcinolone acetonide",
+        "brand": "Kenalog",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: triamcinolone acetonide, 59 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22triamcinolone%20acetonide%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 59,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: triamcinolone acetonide, 59 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22triamcinolone%20acetonide%22&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Adjunct analgesia (generic oral/topical NSAID + generic intra-articular corticosteroid) on core exercise + weight loss; identical to frontier.",
+    "efficacy": {
+      "endpoint": "Pain/function (WOMAC) symptomatic relief",
+      "value": null,
+      "comparator": "placebo / no pharmacotherapy",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Same generic molecules and same procedure (joint replacement) as frontier; OA pharmacotherapy is entirely generic.",
+        "doi_pmid": "PMC9718349",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9718349/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "GI bleeding (NSAID)",
+        "renal/cardiovascular risk (NSAID)",
+        "transient post-injection flare (IA steroid)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "ACR/OARSI/VA-DoD OA guidelines: all OA pharmacotherapy (NSAIDs, IA corticosteroids) is generic; the definitive intervention (total joint replacement) is a procedure. Frontier == generic_best.",
+        "doi_pmid": "PMC9718349",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9718349/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Non-surgical management of hip and knee OA: comparison of ACR/AF and OARSI 2019 and VA/DoD 2020 guidelines. PMC9718349.",
+      "doi_pmid": "PMC9718349",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9718349/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

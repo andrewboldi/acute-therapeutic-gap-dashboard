@@ -1,0 +1,435 @@
+{
+  "disease_id": "leprosy",
+  "stratum": {
+    "line_of_therapy": "1L curative (WHO multidrug therapy)",
+    "population": "all leprosy patients (multibacillary 12 months; paucibacillary 6 months)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "rifampicin",
+        "brand": "Rifadin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / openFDA: rifampicin (rifampin) is a long off-patent antimycobacterial (first marketed 1960s-70s); no unexpired patent/exclusivity blocker. Resolved directly via openFDA drugsfda (rifampin absent from data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifampin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 6 marketed ANDA generics of rifampin (rifampicin) -> generic_available=true. openFDA shortages.json returns multiple rifampin capsule (300 mg) and injection (600 mg) presentations with status 'Current' (actively in shortage/being managed), so in_shortage=true honestly. The shortage is partial/presentation-specific (several NDCs flagged Current/unavailable while others remain available and 6 ANDAs exist); it is handled by the dashboard's exclude-shortaged toggle, not by erasing the generic. Globally, rifampicin is one of three molecules in WHO-donated leprosy MDT blister packs and is not a leprosy-program supply problem.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22rifampin%22&limit=20",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dapsone",
+        "brand": "Dapsone",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / openFDA: dapsone (diaminodiphenyl sulfone) is a long off-patent sulfone (in use since the 1940s); no unexpired patent/exclusivity blocker on oral dapsone. Resolved directly via openFDA drugsfda (dapsone absent from data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapsone%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 20 marketed ANDA generics of dapsone -> generic_available=true. Oral dapsone is not in shortage (only the branded 7.5% topical gel has a 'To Be Discontinued' presentation, which is irrelevant to oral leprosy therapy), so in_shortage=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapsone%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "clofazimine",
+        "brand": "Lamprene",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA: clofazimine (Lamprene) is a long off-patent riminophenazine (developed 1950s-60s); no unexpired patent blocker. It is no longer routinely marketed in the US drugsfda catalogue (no NDA/ANDA returned by openFDA) and in the US is supplied to clinicians only through the Novartis/FDA single-patient Investigational New Drug (IND) access program for leprosy. The gap here is a US access/distribution program, NOT a patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clofazimine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda returns NOT_FOUND (0 applications) for clofazimine -> clofazimine is NOT routinely US-marketed and has no US ANDA; in the US it is access-program-only (Lamprene via Novartis/FDA IND for leprosy). HOWEVER, globally clofazimine is a fully generic, WHO-prequalified molecule that is the third component of the WHO-donated multidrug-therapy (MDT) blister packs distributed free worldwide. generic_available is set true to reflect the globally generic, donated reality (it is the standard third drug of MDT and is not patent-protected); the honest caveat is a US-specific access gap (n_anda_marketed=0), not a frontier-vs-generic efficacy gap. n_anda_marketed=0 records the US-market fact transparently.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clofazimine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "WHO multidrug therapy (MDT) for leprosy: rifampicin (bactericidal RNA-polymerase inhibitor, monthly supervised dose) + dapsone (bacteriostatic dihydropteroate-synthase inhibitor, daily) + clofazimine (riminophenazine, anti-inflammatory/weakly bactericidal, daily + monthly). Multibacillary (MB): all three drugs for 12 months. Paucibacillary (PB): historically rifampicin + dapsone for 6 months, but since the 2018 WHO guideline the same 3-drug regimen is recommended for ALL patients (uniform MDT), PB for 6 months. Every component is an old, off-patent generic molecule; the regimen is supplied free as WHO/Novartis-donated blister packs worldwide. There is NO newer on-patent regimen that displaces MDT as first-line cure.",
+    "efficacy": {
+      "endpoint": "Cure with low relapse: pooled prevalence of leprosy relapse after completing WHO MDT",
+      "value": 0.04,
+      "ci": [
+        0.02,
+        0.05
+      ],
+      "comparator": "no standardized pre-MDT comparator (MDT replaced dapsone monotherapy, which had high secondary resistance); value is the absolute relapse proportion after regular MDT (very high cure / low relapse)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "da Silva FV, de Sousa GS, Ferraz EB, et al. Leprosy relapse after multidrug therapy: Systematic review and meta-analysis. PLoS Negl Trop Dis. 2025;19(10):e0011870.",
+        "doi_pmid": "10.1371/journal.pntd.0011870",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12578349/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim (PMC12578349 L18, L26, L28, L70, L79): MDT 'consists of a combination of antimicrobials (rifampicin, dapsone, and clofazimine) for all new cases'; in 2018 WHO adopted uniform 3-drug MDT for all cases (6 doses PB, 12 doses MB). Across 19 studies / 68,369 participants the overall pooled relapse proportion was 0.02 (95% CI 0.02-0.03) with the highest geographic pooled estimate 4% in India (95% CI 0.03-0.05); 'The overall point estimate for relapse using regular multidrug therapy was 0.04 (95% CI 0.02-0.05)'. value/ci encode this ~2-4% relapse (i.e. >=96% durable cure). Concurs with the WHO leprosy guideline and fact sheet which state MDT 'kills the pathogen and cures the patient'. Substantial heterogeneity (I^2 ~95%) is noted honestly. Second concurring source: the WHO 2018 leprosy guideline (Tier-1) endorsing this same 3-drug regimen as curative standard.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "dapsone: haemolysis / methaemoglobinaemia (dose-related, severe in G6PD deficiency), dapsone hypersensitivity syndrome, agranulocytosis (rare)",
+        "rifampicin: orange discoloration of secretions, hepatotoxicity, drug interactions (potent CYP inducer), rare flu-like syndrome with intermittent dosing",
+        "clofazimine: reddish-brown to black skin pigmentation (cosmetically significant, slowly reversible), ichthyosis/dry skin, GI disturbance, rare QT prolongation",
+        "leprosy reactions (type 1 reversal / type 2 erythema nodosum leprosum) may occur during or after therapy and require steroids or clofazimine/thalidomide, independent of MDT toxicity"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "World Health Organization. Guidelines for the diagnosis, treatment and prevention of leprosy. New Delhi: WHO Regional Office for South-East Asia; 2018. ISBN 978-92-9022-638-3.",
+        "url": "https://www.who.int/publications/i/item/9789290226383",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "WHO 2018 leprosy guideline (ISBN 978-92-9022-638-3, published 6 Oct 2018) is the controlling global guideline. It recommends a 3-drug MDT regimen (rifampicin + dapsone + clofazimine) for ALL leprosy patients, with duration 6 months for paucibacillary and 12 months for multibacillary disease. Recommendation content cross-confirmed verbatim by the WHO leprosy fact sheet (https://www.who.int/news-room/fact-sheets/detail/leprosy): 'The currently recommended treatment regimen consists of three medicines (dapsone, rifampicin and clofazimine) ... 6 months for PB and 12 months for MB cases ... MDT kills the pathogen and cures the patient', and by the PLOS NTD relapse meta-analysis (PMC12578349 L26/L28, read verbatim). Two independent Tier-1/WHO sources concur on the exact regimen and durations.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "World Health Organization. Leprosy (Hansen's disease) fact sheet. WHO; updated 2025. (MDT = dapsone + rifampicin + clofazimine; provided free of charge, donated by Novartis since 2000.)",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/leprosy",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim from the WHO leprosy fact sheet: 'WHO has been providing MDT free of cost. Free MDT was initially funded by The Nippon Foundation (TNF) and has been donated by Novartis since 2000.' This is the load-bearing 'honest story' source: MDT is a fully generic, off-patent 3-drug regimen that is DONATED FREE worldwide as WHO/Novartis blister packs - so frontier == generic, R=1, and the only barriers are program delivery/case-finding (and a US-specific clofazimine access-program gap), NOT patents or cost. Concurs with the 2018 WHO guideline.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "rifampicin",
+        "brand": "Rifadin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA/openFDA: rifampicin long off-patent; no unexpired blocker.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifampin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 6 marketed ANDA generics of rifampin (generic exists); multiple capsule/injection presentations flagged 'Current' in openFDA shortages so in_shortage=true (partial/presentation-specific). Globally a WHO-donated MDT component, not a leprosy supply problem.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22rifampin%22&limit=20",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dapsone",
+        "brand": "Dapsone",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA/openFDA: dapsone long off-patent; no unexpired blocker on oral dapsone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapsone%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 20 marketed ANDA generics of dapsone; oral dapsone not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapsone%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "clofazimine",
+        "brand": "Lamprene",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA: clofazimine long off-patent; US supply is access-program-only (Lamprene via Novartis/FDA IND for leprosy). The barrier is a US access program, not a patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clofazimine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda returns NOT_FOUND (0 US applications) for clofazimine. Globally generic and WHO-prequalified as the third component of WHO/Novartis-donated MDT blister packs supplied free worldwide. generic_available=true reflects the globally generic donated reality (off-patent, not displaced by any newer drug); n_anda_marketed=0 transparently records the US access-program-only gap.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clofazimine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: WHO MDT (rifampicin + dapsone + clofazimine) is itself composed entirely of old, off-patent generic molecules and is the curative standard of care. generic_best == frontier_soc; there is no newer branded regimen to retreat from. The honest caveat is access (program delivery worldwide; US clofazimine via access program only) rather than any efficacy gap.",
+    "efficacy": {
+      "endpoint": "Cure with low relapse: pooled relapse proportion after WHO MDT",
+      "value": 0.04,
+      "ci": [
+        0.02,
+        0.05
+      ],
+      "comparator": "same as frontier (MDT is the standard; no superior comparator)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "da Silva FV, de Sousa GS, Ferraz EB, et al. Leprosy relapse after multidrug therapy: Systematic review and meta-analysis. PLoS Negl Trop Dis. 2025;19(10):e0011870.",
+        "doi_pmid": "10.1371/journal.pntd.0011870",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12578349/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "Identical to frontier (same three molecules): dapsone haemolysis/methaemoglobinaemia (esp. G6PD deficiency) and hypersensitivity; rifampicin hepatotoxicity and CYP induction; clofazimine skin pigmentation and GI effects"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "World Health Organization. Guidelines for the diagnosis, treatment and prevention of leprosy. New Delhi: WHO Regional Office for South-East Asia; 2018. ISBN 978-92-9022-638-3.",
+        "url": "https://www.who.int/publications/i/item/9789290226383",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Because every component of WHO MDT is generic-available/off-patent (dapsone 20 ANDAs, rifampin 6 ANDAs, clofazimine globally generic and WHO-donated though US access-program-only), generic_best is molecule-identical to frontier_soc and R=1 by construction. Confirmed by the WHO 2018 guideline and WHO fact sheet (MDT donated free worldwide). No newer regimen exists to define a gap.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "moxifloxacin / minocycline / clarithromycin (alternative second-line antimycobacterials for rifampicin-resistant or MDT-intolerant leprosy)",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "WHO and reviews note moxifloxacin, minocycline, clarithromycin and ofloxacin as alternative/second-line agents for rifampicin-resistant or drug-intolerant leprosy; these are generic antibiotics repurposed as substitutes, not a frontier that displaces MDT for routine disease.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12578349/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": true,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Alternative agents (all generic) reserved for rifampicin resistance / drug intolerance; not standard first-line. Listed in emerging only as a resistance backstop, not a superior frontier.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12578349/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Second-line substitute antimycobacterials (fluoroquinolone moxifloxacin/ofloxacin, tetracycline minocycline, macrolide clarithromycin) for rifampicin-resistant or MDT-intolerant leprosy. Relevant only as a resistance/intolerance backstop, NOT a frontier that displaces the donated generic MDT for routine disease.",
+      "efficacy": {
+        "endpoint": "Cure in rifampicin-resistant / MDT-intolerant leprosy (no completed head-to-head superiority RCT vs MDT)",
+        "value": null,
+        "comparator": "WHO MDT"
+      },
+      "safety": {
+        "key_toxicities": [
+          "fluoroquinolone tendinopathy/QT; minocycline pigmentation/vestibular effects; macrolide GI/QT"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "da Silva FV, et al. PLoS Negl Trop Dis. 2025;19(10):e0011870 (discussion of MDT resistance and alternative regimens).",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12578349/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Cure / low relapse of leprosy with WHO MDT. Frontier standard of care (rifampicin + dapsone + clofazimine) IS the generic regimen, so frontier == generic.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "World Health Organization. Guidelines for the diagnosis, treatment and prevention of leprosy. New Delhi: WHO Regional Office for South-East Asia; 2018. ISBN 978-92-9022-638-3.",
+      "url": "https://www.who.int/publications/i/item/9789290226383",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "WHO 2018 controlling guideline: 3-drug MDT (rifampicin + dapsone + clofazimine) for all leprosy patients, 6 months PB / 12 months MB. Verified against the WHO leprosy fact sheet (same regimen, durations, and donated-free provision) and the PLOS NTD relapse meta-analysis (PMC12578349, read verbatim L26/L28). Three concurring sources.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

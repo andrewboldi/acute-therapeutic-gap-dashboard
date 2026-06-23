@@ -1,0 +1,534 @@
+{
+  "disease_id": "helicobacter-pylori-infection",
+  "node": {
+    "name": "Helicobacter pylori infection",
+    "system": "Infectious",
+    "type": "disease",
+    "chronicity": "acute",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Aumpan N, Mahachai V, Vilaichone RK. Management of Helicobacter pylori infection. JGH Open. 2022;7(1):3-15.",
+      "doi_pmid": "10.1002/jgh3.12843",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9840198/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Read verbatim (PMC9840198 L11): 'Over 1 million new cases of gastric cancer and nearly 800 000 deaths occurred in 2020 making H. pylori-related disease the third leading cause of global cancer deaths.' Those ~800,000 deaths are GASTRIC CANCER deaths (a downstream sequela), not deaths from H. pylori infection itself, which is the treated condition here; H. pylori eradication is not itself a fatal acute illness. To avoid attributing all gastric-cancer mortality to the infection node, mortality=null with the gastric-cancer figure noted in this citation. dalys=null (no clean GBD cause for the infection per se).",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "helicobacter-pylori-infection",
+      "stratum": {
+        "line_of_therapy": "1L eradication",
+        "population": "adult, treatment-naive; high local clarithromycin resistance (>=15%)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "bismuth subsalicylate",
+            "brand": "Pepto-Bismol",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA (bismuth absent from data/drug-facts.json): bismuth subsalicylate is an over-the-counter monograph drug (Pepto-Bismol and many store-brand generics), not patent-protected. Marketed as an OTC commodity; bismuth subcitrate potassium is available in the Rx combination Pylera (2 applications).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bismuth%20subsalicylate%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: bismuth subsalicylate is an OTC monograph commodity available generically without restriction; not counted in the ANDA registry the same way as Rx drugs. Generic availability is unambiguous (ubiquitous store-brand product). No shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bismuth%20subsalicylate%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "tetracycline",
+            "brand": "Sumycin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (tetracycline absent from data/drug-facts.json): off-patent; 7 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tetracycline%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 7,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 7 marketed ANDA generics of tetracycline; no shortage record.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tetracycline%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "metronidazole",
+            "brand": "Flagyl",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (metronidazole absent from data/drug-facts.json): off-patent; 38 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metronidazole%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 38,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 38 marketed ANDA generics of metronidazole. Shortages.json shows a CURRENT shortage of the IV (injection) presentation only; the ORAL metronidazole used in H. pylori quadruple therapy is abundantly available, so in_shortage=false for the relevant oral product.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22metronidazole%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "omeprazole",
+            "brand": "Prilosec",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (omeprazole absent from data/drug-facts.json; pantoprazole present with nGen 23): omeprazole off-patent, 31 marketed ANDA generics. Any generic PPI (omeprazole/pantoprazole/lansoprazole) supplies the acid-suppression component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omeprazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 31,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 31 marketed ANDA generics of omeprazole (and 23 of pantoprazole per data/drug-facts.json). Abundant generic PPI supply.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omeprazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Bismuth quadruple therapy (BQT) x14 days - PPI + bismuth + tetracycline + metronidazole - is the controlling guideline first-line regimen for treatment-naive H. pylori in areas of high (>=15%) clarithromycin resistance (ACG 2017, Maastricht VI, Aumpan 2022). Bismuth has direct anti-H.-pylori action synergistic with metronidazole; metronidazole resistance is overcome by high dose (>=1500 mg/day) and 14-day duration. Every component is an inexpensive generic. (In LOW clarithromycin-resistance areas, generic PPI+amoxicillin+clarithromycin triple therapy is an equally generic first-line alternative.) BQT achieves >90% eradication - there is no on-patent regimen materially superior for routine first-line eradication.",
+        "efficacy": {
+          "endpoint": "H. pylori eradication rate, 14-day bismuth quadruple therapy",
+          "value": [
+            90,
+            96
+          ],
+          "comparator": "standard triple therapy / vonoprazan triple",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Aumpan N, Mahachai V, Vilaichone RK. Management of Helicobacter pylori infection. JGH Open. 2022;7(1):3-15.",
+            "doi_pmid": "10.1002/jgh3.12843",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9840198/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "bismuth: black stools/tongue, harmless; tetracycline: photosensitivity, GI; metronidazole: metallic taste, disulfiram-like reaction with alcohol",
+            "4-drug regimen has higher pill burden than triple/dual therapy"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Chey WD, Leontiadis GI, Howden CW, Moss SF. ACG Clinical Guideline: Treatment of Helicobacter pylori Infection. Am J Gastroenterol. 2017;112(2):212-239.",
+            "doi_pmid": "28071659",
+            "url": "https://journals.lww.com/ajg/fulltext/2017/02000/acg_clinical_guideline__treatment_of_helicobacter.12.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Aumpan N, Mahachai V, Vilaichone RK. Management of Helicobacter pylori infection. JGH Open. 2022;7(1):3-15.",
+            "doi_pmid": "10.1002/jgh3.12843",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9840198/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (PMC9840198 L7, L81, L85): 'In areas of high clarithromycin resistance (>=15%), we recommend 14-day concomitant therapy or 14-day bismuth quadruple therapy (BQT) as first-line regimen.' 'BQT provided high eradication rates of >90% in Taiwan and Europe' (14-day vs 10-day BQT 96% vs 95%). Vonoprazan-based regimens FDA-approved May 2022; PHALCON-HP (US/EU, n=1046) vonoprazan triple 84.7% vs vonoprazan dual 78.5% vs lansoprazole triple 78.8%, with vonoprazan superior only in clarithromycin-RESISTANT strains. Axiom 7: ACG guideline + this review concur BQT is generic first-line >90%.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "bismuth subsalicylate",
+            "brand": "Pepto-Bismol",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: OTC monograph commodity, ubiquitous generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bismuth%20subsalicylate%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: OTC generic, no shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bismuth%20subsalicylate%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "tetracycline",
+            "brand": "Sumycin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: tetracycline off-patent, 7 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tetracycline%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 7,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 7 marketed ANDA generics; no shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tetracycline%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "metronidazole",
+            "brand": "Flagyl",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: metronidazole off-patent, 38 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metronidazole%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 38,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 38 marketed ANDA generics; oral product (used here) not in shortage (only IV presentation flagged).",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22metronidazole%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "omeprazole",
+            "brand": "Prilosec",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: omeprazole off-patent, 31 marketed ANDA generics (pantoprazole 23 per data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omeprazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 31,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 31 marketed ANDA generics; abundant generic PPI supply.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omeprazole%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the controlling-guideline first-line regimen (bismuth quadruple therapy) is composed ENTIRELY of generics, so generic_best == frontier_soc. In low clarithromycin-resistance areas, generic PPI + amoxicillin (51 ANDAs) + clarithromycin (10 ANDAs) triple therapy is an equally all-generic first-line option. No efficacy gap.",
+        "efficacy": {
+          "endpoint": "H. pylori eradication rate, 14-day bismuth quadruple therapy",
+          "value": [
+            90,
+            96
+          ],
+          "comparator": "standard triple / vonoprazan triple",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Aumpan N, et al. JGH Open. 2022;7(1):3-15.",
+            "doi_pmid": "10.1002/jgh3.12843",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9840198/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "see frontier; all generic components with long safety track records"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Chey WD, Leontiadis GI, Howden CW, Moss SF. ACG Clinical Guideline: Treatment of Helicobacter pylori Infection. Am J Gastroenterol. 2017;112(2):212-239.",
+            "doi_pmid": "28071659",
+            "url": "https://journals.lww.com/ajg/fulltext/2017/02000/acg_clinical_guideline__treatment_of_helicobacter.12.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "vonoprazan",
+              "brand": "Voquezna",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA drugsfda (vonoprazan absent from data/drug-facts.json; resolved directly): vonoprazan fumarate returns 3 applications, all NDA, 0 ANDA - i.e. ON-PATENT, no marketed generic. Potassium-competitive acid blocker (P-CAB); FDA-approved for H. pylori (with amoxicillin +/- clarithromycin) in May 2022.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vonoprazan%20fumarate%22&limit=100",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA drugsfda: vonoprazan fumarate 0 ANDA, NDA-only (on-patent). No generic available.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vonoprazan%20fumarate%22&limit=100",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Vonoprazan-based regimens (vonoprazan dual with amoxicillin, or vonoprazan triple with amoxicillin+clarithromycin) are the principal ON-PATENT emerging therapy. P-CAB acid suppression is faster/more potent and CYP2C19-independent vs PPIs. FDA-approved May 2022. Advantage is concentrated in clarithromycin-RESISTANT strains and as a lower-pill-burden dual regimen; in clarithromycin-susceptible disease eradication is similar to generic PPI therapy.",
+          "efficacy": {
+            "endpoint": "H. pylori eradication rate (PHALCON-HP, US/EU, high clarithromycin resistance)",
+            "value": 84.7,
+            "comparator": "lansoprazole triple therapy (78.8%)",
+            "trial_ref": {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Aumpan N, et al. JGH Open. 2022;7(1):3-15 (summarizing PHALCON-HP, Chey et al, Gastroenterology 2022).",
+              "doi_pmid": "10.1002/jgh3.12843",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9840198/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "vonoprazan: generally well tolerated; long-term acid-suppression class effects; on-patent cost"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Aumpan N, et al. JGH Open. 2022;7(1):3-15.",
+              "doi_pmid": "10.1002/jgh3.12843",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9840198/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "H. pylori eradication rate. Frontier standard of care (bismuth quadruple therapy) is composed entirely of generics, so frontier == generic.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          1,
+          1
+        ],
+        "rationale": "The controlling-guideline first-line regimen for treatment-naive H. pylori (bismuth quadruple therapy, or PPI+amoxicillin+clarithromycin triple in low-resistance areas) is entirely generic and achieves >90% eradication. generic_best == frontier_soc, so R = 1 (NEGLIGIBLE). The on-patent emerging option, vonoprazan-based therapy (FDA-approved May 2022), is NOT materially superior for routine first-line eradication in clarithromycin-susceptible disease (PHALCON-HP: vonoprazan triple 84.7% vs lansoprazole triple 78.8%; the advantage is real but modest and concentrated in clarithromycin-resistant strains, where vonoprazan dual 69.6% vs lansoprazole triple 31.9%). Generics fully cover first-line H. pylori eradication; vonoprazan is a convenience/resistant-strain advance placed in emerging.",
+        "verification": {
+          "method": "Axiom 7: frontier == generic confirmed by ACG 2017 guideline (Tier 1) and Aumpan 2022 review (PMC9840198, Tier 4, read verbatim L7/L81/L85), which concur that BQT is generic, >90% effective, and that vonoprazan (on-patent, NDA-only per openFDA) is an emerging not-dramatically-superior option. No conflicting source. R=1 by rule 5.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Chey WD, Leontiadis GI, Howden CW, Moss SF. ACG Clinical Guideline: Treatment of Helicobacter pylori Infection. Am J Gastroenterol. 2017;112(2):212-239.",
+          "doi_pmid": "28071659",
+          "url": "https://journals.lww.com/ajg/fulltext/2017/02000/acg_clinical_guideline__treatment_of_helicobacter.12.aspx",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

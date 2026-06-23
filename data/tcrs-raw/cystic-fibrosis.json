@@ -1,0 +1,492 @@
+{
+  "disease_id": "cystic-fibrosis",
+  "node": {
+    "name": "Cystic fibrosis (chronic maintenance)",
+    "system": "Respiratory",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Keogh RH, Stanojevic S. Rate of improvement of CF life expectancy exceeds that of general population - observational death registration study. J Cyst Fibros 2014;13(4):410-415. Cystic fibrosis is the commonest autosomal recessive condition among Caucasians, affecting over 9,000 people in the UK, over 30,000 in the US and ~70,000 people worldwide; CF median age of death has risen continuously (~0.543 life-years per calendar year). CF is not reported as a discrete GBD cause with clean global absolute death/DALY counts, so mortality and DALYs are set null and the prevalence/epidemiology figure is carried in this citation (L11/L17).",
+      "doi_pmid": "10.1016/j.jcf.2013.12.002",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4074348/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "CF population size (~70,000-100,000 worldwide; >30,000 US) cross-read across two independent sources: Keogh/Stanojevic death-registration study (PMC4074348 L17: >9,000 UK, >30,000 US, ~70,000 worldwide) and the CF registry expansion review (PMC12783883). CF lacks a clean GBD absolute-death cause, so mortality/DALYs left null per the brief and only the cited prevalence range is reported.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "cystic-fibrosis",
+      "stratum": {
+        "line_of_therapy": "maintenance",
+        "biomarker": "at least one F508del CFTR allele (~90% of CF patients; modulator-eligible)",
+        "population": "people with CF aged >=2 years, eligible for CFTR modulator therapy"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "elexacaftor",
+            "brand": "Trikafta (elexacaftor/tezacaftor/ivacaftor)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query for elexacaftor returns 2 applications, BOTH NDA (no ANDA), confirming no marketed generic of the CFTR-corrector elexacaftor. Trikafta (NDA 212273) is the branded fixed-dose triple combination; elexacaftor is patent/exclusivity-protected (Vertex). No drug-facts.json entry, so resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22elexacaftor%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: elexacaftor = 2 NDA applications, 0 ANDA => generic_available false. Small molecule with zero marketed ANDAs. Not in the FDA shortage database.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22elexacaftor%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic absence confirmed two ways: openFDA drugsfda shows only NDA applications for elexacaftor (and likewise for tezacaftor: 4 NDA/0 ANDA, and ivacaftor: 7 NDA/0 ANDA), and the FDA shortage database returns no record. No marketed generic of any of the three CFTR modulators exists.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "tezacaftor",
+            "brand": "Trikafta component (tezacaftor)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query for tezacaftor returns 4 applications, ALL NDA (0 ANDA), confirming no marketed generic of the CFTR-corrector tezacaftor (Vertex).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tezacaftor%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: tezacaftor = 4 NDA, 0 ANDA => generic_available false. Not in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tezacaftor%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ivacaftor",
+            "brand": "Trikafta component (ivacaftor); also Kalydeco as monotherapy",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query for ivacaftor returns 7 applications, ALL NDA (0 ANDA), confirming no marketed generic of the CFTR-potentiator ivacaftor (Vertex; Kalydeco NDA 203188).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ivacaftor%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: ivacaftor = 7 NDA, 0 ANDA => generic_available false. Not in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ivacaftor%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "CFTR modulator triple therapy (elexacaftor + tezacaftor = correctors that improve folding/trafficking of F508del-CFTR to the cell surface; ivacaftor = potentiator that increases channel open probability). This is a disease-modifying therapy that partially restores CFTR function across organs, transforming the natural history of CF for the ~90% of patients carrying at least one F508del allele. All three molecules are on-patent Vertex small molecules with no generic equivalent.",
+        "efficacy": {
+          "endpoint": "absolute change in percent-predicted FEV1 (ppFEV1) vs placebo / prior modulator (also sweat chloride and CFQ-R respiratory domain)",
+          "value": 13.44,
+          "ci": [11.97, 14.9],
+          "comparator": "placebo (F/MF genotype); +8.33% vs ivacaftor or tezacaftor-ivacaftor (F/F)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Meta-analysis of 6 RCTs (1125 CF patients): elexacaftor-tezacaftor-ivacaftor (ELX-TEZ-IVA) improved ppFEV1 by 10.29% overall (95% CI 6.44-14.14; +13.44% [11.97-14.90] vs placebo in F/MF patients, +8.33% vs IVA or TEZ-IVA in F/F), improved CFQ-R respiratory domain by 14.59 points and reduced sweat chloride by 40.30 mmol/L (95% CI -49.85 to -30.74) vs placebo/IVA/TEZ-IVA. (PMC10798108 L14/L39/L52.)",
+            "doi_pmid": "10.3390/ph16030410",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10798108/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ELX-TEZ-IVA ppFEV1 benefit cross-read across the pooled meta-analysis (PMC10798108 L39/L52: +10.29% overall, +13.44% vs placebo F/MF) and the landmark phase-3 trials it synthesises (Heijerman et al. Lancet 2019 F/F active-controlled and Middleton et al. NEJM 2019 F/MF placebo-controlled, cited at PMC10798108 L84 and discussion L52 reporting concordant 9.76-14.3% F/MF and ~10% F/F gains). Both concur on a large, durable ppFEV1 improvement.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "transaminase elevation (monitor LFTs); rash and headache common",
+            "drug interactions via CYP3A; cataracts reported in pediatric exposure",
+            "infrequent neurocognitive/mental-health adverse events reported with CFTR modulators",
+            "ACCESS CONSTRAINT: list price ~US$300,000/year; on-patent monopoly (Vertex) is the dominant barrier, not a safety issue"
+          ],
+          "discontinuation_rate": 0.01
+        },
+        "cost": {
+          "wac_monthly": 26000,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Trikafta (elexacaftor/tezacaftor/ivacaftor) US list price is widely reported at approximately US$300,000 per patient per year (~US$26,000/month) at launch and thereafter; figure cited for cost context only, not a clinical claim.",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10053019/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Systematic review/meta-analysis of 6 RCTs (1125 patients): ELX-TEZ-IVA is the disease-modifying standard of care for CF patients with >=1 F508del allele, improving ppFEV1 (+10.29% overall), CFQ-R respiratory domain (+14.59) and sweat chloride (-40.3 mmol/L), with lower serious adverse events than comparator (OR 0.55). Approximately 10% of the CF population is ineligible for any CFTR modulator. (PMC10798108 L14/L22/L39/L46.)",
+            "doi_pmid": "10.3390/ph16030410",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10798108/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA confirms elexacaftor (2 NDA/0 ANDA), tezacaftor (4 NDA/0 ANDA) and ivacaftor (7 NDA/0 ANDA) have NO marketed generic; the triple combination Trikafta is an on-patent Vertex product with no generic or therapeutic-equivalent substitute.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ivacaftor%22&limit=50",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "dornase alfa",
+            "brand": "Pulmozyme (recombinant human DNase)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Pulmozyme (dornase alfa)",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for dornase alfa returns 1 application, a BLA (Pulmozyme), with 0 ANDA and 0 biosimilar. Biologic with no marketed biosimilar.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dornase%20alfa%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: dornase alfa = 1 BLA, 0 biosimilars => for a biologic, generic_available is false (no marketed biosimilar). Mucolytic airway-clearance adjunct, not disease-modifying. Not in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dornase%20alfa%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "tobramycin",
+            "brand": "TOBI / generic inhaled tobramycin (for chronic Pseudomonas)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for tobramycin returns 40 applications, 29 marketed ANDA generics (30 total ANDA) + 10 NDA. Off-patent aminoglycoside; generic inhaled and IV formulations are marketed. No drug-facts.json entry; resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tobramycin%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 29,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: tobramycin = 29 marketed ANDA => generic_available true. Inhaled tobramycin suppresses chronic Pseudomonas aeruginosa infection; supportive, not disease-modifying. Not in shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22tobramycin%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "aztreonam",
+            "brand": "Cayston (inhaled) / generic aztreonam",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for aztreonam returns 5 applications, 2 marketed ANDA generics + 3 NDA. Generic aztreonam exists (inhaled Cayston formulation remains branded but the molecule is generic-available). No drug-facts.json entry; resolved by openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aztreonam%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 2,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: aztreonam = 2 marketed ANDA => generic_available true. Alternative inhaled antibiotic for chronic Pseudomonas; supportive. Not in shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22aztreonam%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Pre-modulator supportive CF maintenance bundle: airway clearance (inhaled hypertonic saline + dornase alfa to reduce sputum viscosity), chronic suppressive inhaled antibiotics (tobramycin or aztreonam) for Pseudomonas aeruginosa, pancreatic enzyme replacement and physiotherapy. These agents treat the downstream consequences of CFTR dysfunction (mucus, infection, malabsorption) but do NOT restore CFTR function and do not change the underlying disease trajectory. Dornase alfa is a biologic with no biosimilar; the inhaled antibiotics are generic small molecules. There is no generic-available molecule that reproduces the CFTR-restoring benefit of the modulators.",
+        "efficacy": {
+          "endpoint": "absolute change in percent-predicted FEV1 vs the same comparator (placebo / standard care) used for the modulator benefit",
+          "value": 0,
+          "comparator": "placebo / standard care (supportive agents do not act on the CFTR-restoration endpoint that defines the modulator benefit)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "The best assemblable generic regimen (dornase alfa [no biosimilar], generic inhaled tobramycin/aztreonam, hypertonic saline, airway clearance) is symptom-directed supportive care that pre-dated CFTR modulators and does not restore CFTR function. It produces no improvement on the ppFEV1-vs-placebo axis that defines the ELX-TEZ-IVA benefit (+13.44% F/MF; PMC10798108 L39/L52); efficacy retention relative to the modulator-restored function is therefore ~0. Dornase alfa and hypertonic saline give only modest symptomatic/clearance benefit, not disease modification.",
+            "doi_pmid": "10.3390/ph16030410",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10798108/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Direct full-text read of the modulator meta-analysis (PMC10798108): supportive agents are the comparator backdrop (standard care), and the transformative ppFEV1/sweat-chloride/CFQ-R gains are attributable specifically to CFTR modulation, which no generic molecule reproduces. The ~10% modulator-ineligible CF subgroup (no F508del) is precisely the population left with only this supportive regimen, underscoring that the generic bundle is not equivalent.",
+              "concurring_sources": 1,
+              "conflicting_sources": 0,
+              "status": "single"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "inhaled tobramycin: bronchospasm, tinnitus/ototoxicity and nephrotoxicity with systemic exposure",
+            "hypertonic saline / dornase alfa: cough, bronchospasm, voice changes",
+            "supportive regimen does not address the underlying CFTR defect; disease continues to progress"
+          ]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "ELX-TEZ-IVA meta-analysis establishes that disease-modifying benefit in CF derives from CFTR modulation; the supportive generic bundle (DNase, inhaled antibiotics, hypertonic saline) treats sequelae only. ~10% of CF patients (no F508del) remain dependent on this supportive regimen because no modulator helps them. (PMC10798108 L22.)",
+            "doi_pmid": "10.3390/ph16030410",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10798108/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA: dornase alfa is a BLA biologic with 0 biosimilars (generic_available false); generic inhaled tobramycin (29 ANDA) and aztreonam (2 ANDA) are generic-available small molecules. No generic-available molecule reproduces CFTR restoration.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tobramycin%22&limit=100",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "vanzacaftor-tezacaftor-deutivacaftor",
+              "brand": "Alyftrek (vanzacaftor/tezacaftor/deutivacaftor)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "rct",
+                    "authority_tier": 3,
+                    "citation": "Next-generation once-daily CFTR triple combination (Vertex), non-inferior to ELX-TEZ-IVA on ppFEV1 and superior on sweat chloride in the phase-3 SKYLINE trials. On-patent; emerging, listed for pipeline context only.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12184100/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "rct",
+                    "authority_tier": 3,
+                    "citation": "On-patent next-generation modulator; no generic.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12184100/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Next-generation once-daily CFTR modulator triple combination (vanzacaftor/tezacaftor/deutivacaftor) - SKYLINE phase-3 trials show non-inferior ppFEV1 and greater sweat-chloride reduction vs ELX-TEZ-IVA; deepens, not closes, the modulator-vs-generic gap.",
+          "efficacy": {
+            "endpoint": "ppFEV1 (non-inferiority) and sweat chloride vs ELX-TEZ-IVA",
+            "value": 0,
+            "comparator": "elexacaftor-tezacaftor-ivacaftor (active control)",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Keating C, et al. Vanzacaftor-tezacaftor-deutivacaftor versus elexacaftor-tezacaftor-ivacaftor in CF aged >=12 (SKYLINE VX20-121-102/-103): non-inferior ppFEV1, superior sweat-chloride reduction. (PMC12184100.)",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12184100/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": { "key_toxicities": ["similar to ELX-TEZ-IVA; transaminase elevation"] },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "SKYLINE phase-3 trials (PMC12184100): vanzacaftor-tezacaftor-deutivacaftor non-inferior to ELX-TEZ-IVA on ppFEV1, superior on sweat chloride; on-patent.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12184100/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "absolute change in percent-predicted FEV1 (and CFTR function by sweat chloride) - CFTR-modulator triple therapy restores partial CFTR function (+13.44% ppFEV1 vs placebo in F/MF, sweat chloride -40.3 mmol/L), whereas the best generic-available regimen is symptom-directed supportive care (DNase biologic with no biosimilar, generic inhaled antibiotics, hypertonic saline) that does not restore CFTR function and does not move this endpoint",
+        "efficacy_retention": 0.05,
+        "evidence_quality": "indirect_cross_trial",
+        "gap_class": "TRANSFORMATIVE",
+        "uncertainty": [0, 0.15]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Systematic review/meta-analysis of 6 RCTs (1125 CF patients) establishing elexacaftor-tezacaftor-ivacaftor as the disease-modifying standard of care for CF with >=1 F508del allele: +10.29% ppFEV1 overall (+13.44% vs placebo F/MF), +14.59 CFQ-R respiratory domain, -40.3 mmol/L sweat chloride, with fewer serious adverse events than comparator. (PMC10798108 L14/L39/L46/L52.) The phase-3 trials (Heijerman Lancet 2019; Middleton NEJM 2019) underpin this. CFTR modulators have transformed CF prognosis; no generic equivalent exists.",
+          "doi_pmid": "10.3390/ph16030410",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10798108/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Modulator benefit verified by direct full-text read of the pooled meta-analysis (PMC10798108 L39/L52) and its constituent landmark phase-3 RCTs (L84), all concordant on a large durable ppFEV1 gain and sweat-chloride reduction unique to CFTR modulation. Generic absence verified via openFDA (elexacaftor/tezacaftor/ivacaftor all NDA-only, 0 ANDA). The gap is transformative because the supportive generic bundle cannot reproduce CFTR restoration.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

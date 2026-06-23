@@ -1,0 +1,509 @@
+{
+  "disease_id": "rheumatoid-arthritis",
+  "node": {
+    "name": "Rheumatoid arthritis",
+    "system": "Rheumatology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 3060000,
+    "mortality": 38300,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "GBD 2021 Rheumatoid Arthritis Collaborators. Global, regional, and national burden of rheumatoid arthritis, 1990-2020, and projections to 2050: a systematic analysis of the Global Burden of Disease Study 2021. Lancet Rheumatol 2023.",
+      "doi_pmid": "PMC10546867",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10546867/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Read line-numbered full text L9, L43, L48: 17.6M prevalent, 38,300 global deaths, 3,060,000 DALYs in 2020. Cross-checked against GBD 2021 elderly-RA analysis (PMC12037513) reporting concordant rising global burden.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "rheumatoid-arthritis",
+      "stratum": {
+        "line_of_therapy": "First-line DMARD-naive / MTX-responsive",
+        "population": "Active RA, methotrexate-responsive (achieves low disease activity on csDMARD)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "methotrexate",
+            "brand": "Trexall/Rheumatrex",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: methotrexate, 21 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 21,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: methotrexate, 21 ANDA generics (total 26 records, 5 NDA). openFDA shortages: mixed Current/To Be Discontinued records for specific presentations; molecule remains broadly available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Conventional synthetic DMARD (antifolate)",
+        "efficacy": {
+          "endpoint": "ACR20 response at week 24 (treat-to-target, MTX monotherapy arm)",
+          "value": 0.25,
+          "comparator": "untreated/placebo disease activity",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Phase 3 RCT (subcutaneous tocilizumab vs methotrexate). Methotrexate-placebo arm ACR20 25.0% at week 24. JAMA Netw Open 2025.",
+            "doi_pmid": "PMC12090025",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12090025/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["hepatotoxicity", "cytopenias", "stomatitis", "pneumonitis", "teratogenicity"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Fraenkel L, et al. 2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis. Arthritis Care Res 2021. Methotrexate is the strongly recommended anchor first-line DMARD.",
+            "doi_pmid": "PMC8449038",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449038/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ACR 2021 guideline methodology paper plus GBD implications text (PMC10546867 L18) both affirm methotrexate as the cost-effective anchor csDMARD that reduces RA mortality/disability.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "methotrexate",
+            "brand": "Trexall",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: methotrexate, 21 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 21,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: methotrexate, 21 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Conventional synthetic DMARD (antifolate)",
+        "efficacy": {
+          "endpoint": "ACR20 response at week 24 (MTX monotherapy)",
+          "value": 0.25,
+          "comparator": "untreated/placebo disease activity",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Phase 3 RCT methotrexate-placebo arm ACR20 25.0% at week 24. JAMA Netw Open 2025.",
+            "doi_pmid": "PMC12090025",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12090025/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["hepatotoxicity", "cytopenias", "stomatitis", "teratogenicity"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "2021 ACR RA guideline: methotrexate is the recommended anchor first-line therapy. Identical molecule to frontier in MTX-responsive disease.",
+            "doi_pmid": "PMC8449038",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449038/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "In MTX-responsive RA the frontier standard IS generic methotrexate; frontier == generic_best (identical molecule). No gap."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Fraenkel L, et al. 2021 ACR Guideline for the Treatment of Rheumatoid Arthritis. Arthritis Care Res 2021.",
+          "doi_pmid": "PMC8449038",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449038/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "rheumatoid-arthritis",
+      "stratum": {
+        "line_of_therapy": "MTX-refractory / inadequate responder",
+        "population": "Active RA with inadequate response to methotrexate; add biologic or targeted synthetic DMARD"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "methotrexate",
+            "brand": "Trexall",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: methotrexate, 21 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 21,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: methotrexate, 21 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "adalimumab",
+            "brand": "Humira",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Humira (adalimumab)",
+                "biosimilars": ["Amjevita (adalimumab-atto)", "Cyltezo (adalimumab-adbm)", "Hyrimoz (adalimumab-adaz)", "Hadlima (adalimumab-bwwd)", "Yusimry (adalimumab-aqvh)", "Hulio (adalimumab-fkjp)", "Abrilada (adalimumab-afzb)", "Simlandi (adalimumab-ryvk)", "Yuflyma (adalimumab-aaty)", "Idacio (adalimumab-aacf)"]
+              },
+              "cliff_date": "2023-01-31",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: adalimumab 11 BLA records (reference + biosimilars). Multiple adalimumab biosimilars launched in US market beginning January 2023; ~10 marketed by 2024-2025.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adalimumab%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 9,
+              "in_shortage": false,
+              "first_generic_date": "2023-01-31",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Use, Spending, and Prices of Adalimumab Following Biosimilar Competition. PMC11645644. Multiple adalimumab biosimilars (Amjevita first, Jan 2023; ~10 approved, 7 interchangeable by 2025) marketed in US.",
+                  "doi_pmid": "PMC11645644",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645644/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda shows 11 adalimumab BLA records (reference + biosimilars); GoodRx and Center for Biosimilars independently confirm ~10 marketed US adalimumab biosimilars since Jan 2023.",
+                    "concurring_sources": 3,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "csDMARD anchor + anti-TNF biologic",
+        "efficacy": {
+          "endpoint": "ACR20 response at week 24 (biologic + MTX vs MTX, MTX-IR population; tocilizumab+MTX used as anchor)",
+          "value": 0.529,
+          "ci": [0.147, 0.412],
+          "comparator": "methotrexate monotherapy (ACR20 25.0%)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Phase 3 RCT: subcutaneous tocilizumab+MTX ACR20 52.9% vs MTX 25.0% at week 24 (difference 27.9 pp, 95% CI 14.7-41.2). JAMA Netw Open 2025. (Anti-TNF adalimumab+MTX shows similar superiority over MTX in HOPEFUL-1/PREMIER.)",
+            "doi_pmid": "PMC12090025",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12090025/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["serious infection", "injection-site reactions", "TB reactivation", "demyelination (rare)"]
+        },
+        "cost": {
+          "wac_monthly": 6900,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Humira reference WAC ~ $6,900-7,000/month pre-biosimilar; biosimilars priced substantially lower. PMC11645644.",
+            "doi_pmid": "PMC11645644",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645644/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Keystone/HOPEFUL-1: adalimumab+MTX significantly higher ACR20/50/70 and 1.8-2.2 fold clinical remission vs MTX alone in early RA. Mod Rheumatol 2014.",
+            "doi_pmid": "PMC4151516",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4151516/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "HOPEFUL-1 (PMC4151516 L20,L45) and tocilizumab phase 3 (PMC12090025 L60,L63) independently show biologic+MTX superior to MTX alone in MTX-IR/early RA.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "2021 ACR RA guideline: add a biologic (TNF inhibitor) or tsDMARD for MTX-inadequate response.",
+            "doi_pmid": "PMC8449038",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449038/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "methotrexate",
+            "brand": "Trexall",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: methotrexate, 21 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 21,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: methotrexate, 21 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methotrexate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "adalimumab",
+            "brand": "Amjevita (biosimilar, adalimumab-atto)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Humira (adalimumab)",
+                "biosimilars": ["Amjevita", "Cyltezo", "Hyrimoz", "Hadlima", "Yusimry", "Hulio", "Abrilada", "Simlandi", "Yuflyma", "Idacio"]
+              },
+              "cliff_date": "2023-01-31",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: adalimumab 11 BLA records; ~10 biosimilars marketed in US since Jan 2023.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adalimumab%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 9,
+              "in_shortage": false,
+              "first_generic_date": "2023-01-31",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "PMC11645644: multiple adalimumab biosimilars marketed in US following biosimilar competition (2023-2024).",
+                  "doi_pmid": "PMC11645644",
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645644/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "csDMARD anchor + anti-TNF biosimilar",
+        "efficacy": {
+          "endpoint": "ACR20 response at week 24 (biosimilar adalimumab + MTX; bioequivalent to reference)",
+          "value": 0.529,
+          "comparator": "methotrexate monotherapy (ACR20 25.0%)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Adalimumab biosimilars are FDA-approved as therapeutically equivalent to reference Humira; efficacy mirrors reference biologic+MTX (HOPEFUL-1/PREMIER, ACR20 superiority over MTX).",
+            "doi_pmid": "PMC4151516",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4151516/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["serious infection", "injection-site reactions", "TB reactivation"]
+        },
+        "cost": {
+          "generic_price_monthly": 1000,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Adalimumab biosimilars (e.g., Yusimry, Hadlima) priced ~85% below Humira WAC. PMC11645644.",
+            "doi_pmid": "PMC11645644",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645644/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "PMC11645644: adalimumab biosimilars marketed in US, therapeutically equivalent to reference, at substantially reduced cost. Generic-best regimen (MTX + adalimumab biosimilar) is bioequivalent to frontier.",
+            "doi_pmid": "PMC11645644",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645644/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "Adalimumab/infliximab/tocilizumab/rituximab all have marketed US biosimilars (verified openFDA + Center for Biosimilars). A biosimilar is FDA-licensed as having no clinically meaningful difference from the reference, so generic_best (MTX + adalimumab biosimilar) is therapeutically equivalent to frontier (MTX + reference biologic). R=1. The biosimilar toggle is decisive: if biosimilars are EXCLUDED, the only generic option is MTX monotherapy (ACR20 0.25 vs 0.53), collapsing R to ~0.47 (SUBSTANTIAL). NOTE: etanercept biosimilars are FDA-APPROVED but NOT marketed in US until 2029 (Amgen patents), so etanercept is NOT a generic-best option."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Fraenkel L, et al. 2021 ACR Guideline for the Treatment of Rheumatoid Arthritis. Arthritis Care Res 2021.",
+          "doi_pmid": "PMC8449038",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449038/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

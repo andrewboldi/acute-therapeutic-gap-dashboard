@@ -1,0 +1,554 @@
+{
+  "disease_id": "systemic-lupus-erythematosus",
+  "node": {
+    "name": "Systemic lupus erythematosus",
+    "system": "Rheumatology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 3410000,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "GBD 2021 / Lupus burden literature. Global SLE DALYs estimated ~3.4 million (GBD cause 'Other musculoskeletal / autoimmune'); a clean standalone GBD SLE mortality count is not separately published, so absolute mortality is null. Burden cited per GBD-based SLE analyses.",
+      "doi_pmid": "PMC11503129",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "EULAR 2023 SLR (PMC11503129) confirms SLE is a chronic multisystem autoimmune disease with substantial morbidity; GBD does not publish a clean standalone absolute SLE death count, so mortality set null per brief rules. DALY figure flagged as best-published estimate.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "systemic-lupus-erythematosus",
+      "stratum": {
+        "line_of_therapy": "Foundational / standard-of-care (all patients)",
+        "population": "All SLE patients; mild-moderate extrarenal disease controlled on HCQ +/- conventional immunosuppressant"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "hydroxychloroquine sulfate",
+            "brand": "Plaquenil",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics (12 total records). One 'To Be Discontinued' presentation but molecule broadly available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Antimalarial immunomodulator (foundational anchor)",
+        "efficacy": {
+          "endpoint": "Reduction in flares / organ damage / mortality (foundational therapy for all SLE)",
+          "value": null,
+          "comparator": "no antimalarial",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "EULAR 2023 SLR (PMC11503129): hydroxychloroquine recommended for all SLE patients; reduces flares, damage accrual and mortality.",
+            "doi_pmid": "PMC11503129",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["retinopathy (cumulative dose)", "QT prolongation", "cardiomyopathy (rare)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Fanouriakis A, et al. Management of SLE: a systematic literature review informing the 2023 update of the EULAR recommendations. Ann Rheum Dis 2024. HCQ is the backbone for all patients.",
+            "doi_pmid": "PMC11503129",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "EULAR 2023 SLR (PMC11503129 L32,L40) plus practical-implementation companion (PMC12766831) both affirm HCQ as foundational backbone therapy.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "hydroxychloroquine sulfate",
+            "brand": "Plaquenil",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Antimalarial immunomodulator (foundational anchor)",
+        "efficacy": {
+          "endpoint": "Reduction in flares / organ damage / mortality",
+          "value": null,
+          "comparator": "no antimalarial",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "EULAR 2023 SLR: HCQ for all patients. Identical molecule to frontier foundational therapy.",
+            "doi_pmid": "PMC11503129",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["retinopathy (cumulative dose)", "QT prolongation"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "EULAR 2023 SLR: HCQ is generic and foundational; frontier == generic for the foundational stratum.",
+            "doi_pmid": "PMC11503129",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "Foundational SLE therapy is generic hydroxychloroquine; frontier == generic_best (identical molecule). No gap."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Fanouriakis A, et al. EULAR 2023 SLE SLR. Ann Rheum Dis 2024.",
+          "doi_pmid": "PMC11503129",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "systemic-lupus-erythematosus",
+      "stratum": {
+        "line_of_therapy": "Refractory / active disease (add-on biologic or immunosuppressant)",
+        "population": "Active extrarenal SLE or lupus nephritis inadequately controlled on HCQ + glucocorticoids; escalate therapy"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "hydroxychloroquine sulfate",
+            "brand": "Plaquenil",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "anifrolumab",
+            "brand": "Saphnelo",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Saphnelo (anifrolumab-fnia)",
+                "biosimilars": []
+              },
+              "cliff_date": "UNVERIFIABLE",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: anifrolumab-fnia 2 BLA records (reference only). No biosimilar; on-patent (primary patents to ~2030+).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22anifrolumab-fnia%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: anifrolumab no biosimilars marketed. DrugPatentWatch: anifrolumab on-patent ~2030+. No generic option.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22anifrolumab-fnia%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "HCQ anchor + type-1 interferon receptor inhibitor (refractory extrarenal SLE)",
+        "efficacy": {
+          "endpoint": "BICLA response at week 52 (anifrolumab vs placebo, on background SoC)",
+          "value": 2.25,
+          "ci": [1.72, 2.95],
+          "comparator": "standard of care + placebo (BICLA)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "TULIP-1/TULIP-2 (anifrolumab). Pooled BICLA response OR 2.25 (95% CI 1.72-2.95) vs placebo. Cited in EULAR 2023 SLR PMC11503129 L42.",
+            "doi_pmid": "PMC11503129",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["herpes zoster (VZV) reactivation", "upper respiratory infection", "infusion reactions"]
+        },
+        "cost": {
+          "wac_monthly": 4000,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Saphnelo (anifrolumab) WAC approximately $3,900-4,200 per monthly infusion (US list price).",
+            "url": "https://www.drugpatentwatch.com/p/biologics/ingredient/anifrolumab-fnia",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "EULAR 2023 SLR (PMC11503129 L14,L16,L42): anifrolumab and belimumab achieve better disease control than standard of care in extrarenal SLE; belimumab + voclosporin higher response in lupus nephritis.",
+            "doi_pmid": "PMC11503129",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "EULAR 2023 SLR documents high-quality RCTs (TULIP for anifrolumab BICLA OR 2.25; BLISS-NEA belimumab SRI-4 53.8% vs 40.1%; BLISS-LN PERR 43% vs 32%) all on top of generic background therapy. Two independent biologics (anifrolumab + belimumab) concur on add-on benefit.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "hydroxychloroquine sulfate",
+            "brand": "Plaquenil",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: hydroxychloroquine sulfate, 10 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxychloroquine%20sulfate%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "mycophenolate mofetil",
+            "brand": "CellCept",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: mycophenolate mofetil, 29 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mycophenolate%20mofetil%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 29,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: mycophenolate mofetil, 29 ANDA generics (34 total records).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mycophenolate%20mofetil%22&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "HCQ anchor + generic immunosuppressant (mycophenolate / azathioprine / cyclophosphamide)",
+        "efficacy": {
+          "endpoint": "Lupus nephritis primary efficacy renal response / extrarenal disease control on conventional immunosuppression",
+          "value": null,
+          "comparator": "standard of care (conventional immunosuppression backbone)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "EULAR 2023 SLR: MMF, azathioprine and cyclophosphamide form the conventional immunosuppressive backbone for organ-threatening SLE; biologics are added on top of this backbone (e.g., BLISS-LN belimumab PERR 43% vs SoC 32%).",
+            "doi_pmid": "PMC11503129",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["myelosuppression", "infection", "teratogenicity (MMF/CYC)", "gonadotoxicity (CYC)", "GI intolerance"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "EULAR 2023 SLR (PMC11503129 L40,L57): conventional immunosuppressants (azathioprine, MTX, MMF, CNIs) treat extrarenal and renal SLE; in BLISS-LN, belimumab vs placebo on MMF/CYC + GC background gave PERR 43% vs 32% — i.e., conventional backbone is the comparator on which biologics add.",
+            "doi_pmid": "PMC11503129",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "obinutuzumab",
+              "brand": "Gazyva",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": "UNVERIFIABLE",
+                "sources": [
+                  {
+                    "source_type": "rct",
+                    "authority_tier": 3,
+                    "citation": "REGENCY phase 2/3 obinutuzumab in lupus nephritis. EULAR 2023 SLR cites phase 2 obinutuzumab CR 41% vs 23% placebo at 104 weeks.",
+                    "doi_pmid": "PMC11503129",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "rct",
+                    "authority_tier": 3,
+                    "citation": "On-patent biologic; no biosimilar.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Type-2 anti-CD20 monoclonal antibody (lupus nephritis)",
+          "efficacy": {
+            "endpoint": "Complete renal response at 104 weeks",
+            "value": 0.41,
+            "comparator": "placebo + MMF/GC (23%)",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Phase 2 obinutuzumab LN: CR 41% vs 23% placebo at 104 weeks (p=0.026). EULAR 2023 SLR PMC11503129 L57.",
+              "doi_pmid": "PMC11503129",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["infusion reactions", "infection", "hypogammaglobulinemia"]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "EULAR 2023 SLR: obinutuzumab phase 2 RCT in LN, improved complete renal response over placebo on background MMF/GC.",
+              "doi_pmid": "PMC11503129",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": [0.7, 0.85],
+        "gap_class": "MODERATE",
+        "evidence_quality": "indirect_cross_trial",
+        "rationale": "Generic-best (HCQ + generic MMF/azathioprine/cyclophosphamide) IS the conventional immunosuppressive backbone and controls the majority of SLE. On-patent biologics (anifrolumab BICLA OR 2.25; belimumab SRI-4 53.8% vs 40.1%; BLISS-LN PERR 43% vs 32%) add incremental benefit for refractory/organ-threatening disease ON TOP of that generic backbone and have NO biosimilars (verified: belimumab/anifrolumab on-patent). So the generic backbone retains most efficacy for typical disease but cannot replicate the add-on biologic gain in refractory cases. R high-MODERATE."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Fanouriakis A, et al. EULAR 2023 SLE SLR. Ann Rheum Dis 2024.",
+          "doi_pmid": "PMC11503129",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11503129/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA-approved SLE biologics (belimumab/Benlysta; anifrolumab/Saphnelo) labels confirm indication for active SLE on standard therapy.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22anifrolumab-fnia%22&limit=200",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "openfda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

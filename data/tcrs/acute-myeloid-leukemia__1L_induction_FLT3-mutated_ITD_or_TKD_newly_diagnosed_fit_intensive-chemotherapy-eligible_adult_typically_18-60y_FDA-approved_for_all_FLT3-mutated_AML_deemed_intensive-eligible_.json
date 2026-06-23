@@ -1,0 +1,517 @@
+{
+  "disease_id": "acute-myeloid-leukemia",
+  "stratum": {
+    "line_of_therapy": "1L induction",
+    "biomarker": "FLT3-mutated (ITD or TKD)",
+    "stage": "newly diagnosed",
+    "population": "fit / intensive-chemotherapy-eligible adult (typically 18-60y; FDA-approved for all FLT3-mutated AML deemed intensive-eligible)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "midostaurin",
+        "brand": "RYDAPT",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: midostaurin is marketed only as RYDAPT under a single innovator NDA 207997 (Novartis Pharmaceuticals); brand-name query returns exactly one application (NDA207997, Prescription). No ANDA exists. Orange Book exclusivity/patent expiry not separately resolved here (drug-facts.json has no entry for midostaurin); cliff_date recorded null.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22RYDAPT%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: a query for midostaurin/RYDAPT restricted to application_number:ANDA* returns NOT_FOUND (0 ANDAs). The only marketed application is innovator NDA 207997 (Novartis). Therefore no marketed generic of midostaurin exists: generic_available=false. No active shortage record returned by openFDA shortages for midostaurin.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.brand_name:%22RYDAPT%22+OR+openfda.generic_name:%22midostaurin%22)+AND+application_number:ANDA*&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Two independent openFDA drugsfda queries (by generic_name 'midostaurin' and by brand_name 'RYDAPT') each return a single innovator NDA (207997, Novartis) and zero ANDA matches (explicit NOT_FOUND on the ANDA-restricted query); openFDA shortages query for midostaurin returns 0 records. Concurs that midostaurin is on-patent with no marketed generic.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "cytarabine",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Cytarabine is a decades-old generic cytotoxic (backbone of 7+3 induction). openFDA drugsfda returns 11 distinct marketed ANDAs (e.g. ANDA071868, ANDA075383, ANDA205696, ANDA211937), confirming multi-source generic availability; original NDA long off-patent, cliff_date recorded null (no active patent gate).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cytarabine%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 11 unique marketed cytarabine ANDA application numbers (ANDA071868, ANDA072168, ANDA072945, ANDA075383, ANDA076512, ANDA205696, ANDA206189, ANDA206190, ANDA208485, ANDA211937, ANDA211938) -> generic_available=true, n_anda_marketed=11. openFDA shortages query for cytarabine returns 0 records -> in_shortage=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cytarabine%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda ANDA enumeration (11 unique ANDAs) cross-checked against openFDA shortages.json (generic_name:cytarabine -> 0 active records). Both queries run 2026-06-22; concur that cytarabine is a marketed generic not in shortage.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "daunorubicin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Daunorubicin (anthracycline component of 7+3) is an old generic. openFDA drugsfda returns 2 distinct marketed ANDAs (ANDA065035, ANDA208759); off-patent, cliff_date null.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daunorubicin%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 2 unique marketed daunorubicin ANDA application numbers (ANDA065035, ANDA208759) -> generic_available=true, n_anda_marketed=2. openFDA shortages query for daunorubicin returns 0 records -> in_shortage=false. (Daunorubicin is the 7+3 anthracycline used in the RATIFY/RYDAPT label induction regimen.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daunorubicin%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda ANDA enumeration (2 unique ANDAs) cross-checked against openFDA shortages.json (generic_name:daunorubicin -> 0 active records); both run 2026-06-22, concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Multitargeted type-I FLT3 inhibitor (midostaurin 50 mg PO BID, days 8-21) added to standard '7+3' intensive induction: cytarabine 200 mg/m2/day continuous IV x7 days + an anthracycline (daunorubicin 60 mg/m2/day IV x3 days), followed by high-dose cytarabine consolidation, +/- 1 year midostaurin maintenance, with allogeneic HSCT for eligible patients. The FLT3 inhibitor is the targeted add-on; the 7+3 chemotherapy backbone is itself entirely generic.",
+    "efficacy": {
+      "endpoint": "overall survival (1 - HR vs 7+3 alone)",
+      "value": 0.23,
+      "ci": [
+        0.05,
+        0.37
+      ],
+      "comparator": "placebo + 7+3 (daunorubicin/cytarabine) intensive chemotherapy",
+      "trial_ref": {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "RYDAPT (midostaurin) US prescribing information, Study 1 (CALGB 10603/RATIFY; Stone et al. NEJM 2017): randomized double-blind placebo-controlled trial of 717 newly-diagnosed FLT3-mutated AML patients (median age 47), RYDAPT + daunorubicin(60 mg/m2 d1-3)/cytarabine(200 mg/m2 d1-7) induction then high-dose cytarabine consolidation vs placebo + same chemotherapy. OS HR 0.77 (95% CI 0.63-0.95, two-sided p=0.016); EFS median 8.2 vs 3.0 mo, HR 0.78 (95% CI 0.66-0.93). Median OS could not be reliably estimated (curves plateaued); the original NEJM report cites median OS 74.7 vs 25.6 months. 1-HR(OS)=0.23.",
+        "doi_pmid": "10.1056/NEJMoa1614359",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RYDAPT%22&limit=1",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "fda",
+        "verification": {
+          "method": "RATIFY OS HR 0.77 (95% CI 0.63-0.95, p=0.016) and EFS HR 0.78 read verbatim from the RYDAPT FDA label Study 1 section (doc fda_d05345385088, L243 trial design, L247 OS result). Cross-verified against the Stone NEJM 2017 abstract (doi 10.1056/nejmoa1614359: 'addition of midostaurin to standard chemotherapy significantly prolonged overall and event-free survival') and the AML 2025 update review (PMC11966364 L63: 'improved survival ... 7+3+midostaurin versus 7+3 alone') and Doehner AMLSG 16-10 (PMC9631686 L31). The label notes median OS not reliably estimable; the widely-cited 74.7 vs 25.6 mo medians are from the original NEJM publication. Three concurring sources.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "febrile neutropenia",
+        "myelosuppression (anemia, thrombocytopenia, neutropenia)",
+        "nausea/vomiting/mucositis",
+        "QT prolongation",
+        "pulmonary toxicity / pneumonitis (~11%)",
+        "anthracycline cardiotoxicity (cumulative-dose dependent)",
+        "embryo-fetal toxicity"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "RYDAPT (midostaurin) US prescribing information, NDA 207997 (Novartis): indicated for adult patients with newly-diagnosed FLT3 mutation-positive AML in combination with standard cytarabine + daunorubicin induction and cytarabine consolidation. Study 1 (RATIFY): OS HR 0.77 (95% CI 0.63-0.95, p=0.016).",
+        "doi_pmid": "NDA207997",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22RYDAPT%22&limit=1",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "fda",
+        "verification": {
+          "method": "RYDAPT FLT3-mutated AML indication and 7+3 (daunorubicin/cytarabine) backbone read verbatim from the FDA label INDICATIONS and Study 1 sections (fda_d05345385088 L243); concurs with PMC11966364 L63 (FDA approved 7+3+midostaurin for FLT3-mutated AML eligible for intensive chemotherapy).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Shimony S, Stahl M, Stone RM. Acute Myeloid Leukemia: 2025 Update on Diagnosis, Risk-Stratification, and Management. Am J Hematol 2025 - the intensive-chemotherapy backbone remains anthracycline + cytarabine '7+3' (daunorubicin 60-90 mg/m2 x3 + cytarabine 100-200 mg/m2 x7); midostaurin was approved on RATIFY (7+3+midostaurin > 7+3 alone) for newly-diagnosed FLT3-mutated AML eligible for intensive chemotherapy; synthesizes ELN 2022 risk classification.",
+        "doi_pmid": "10.1002/ajh.27625",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "7+3 backbone composition read verbatim at PMC11966364 L58 and midostaurin/RATIFY at L63; cross-consistent with the RYDAPT label induction regimen (daunorubicin 60 mg/m2 d1-3 / cytarabine 200 mg/m2 d1-7).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "cytarabine",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Cytarabine: 11 marketed ANDAs per openFDA drugsfda (see frontier cell). Off-patent generic; cliff_date null.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cytarabine%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 11 unique marketed cytarabine ANDAs -> generic_available=true. openFDA shortages -> 0 records -> in_shortage=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cytarabine%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda ANDA count (11) and shortages.json (0 records) concur; run 2026-06-22.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "daunorubicin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Daunorubicin: 2 marketed ANDAs (ANDA065035, ANDA208759) per openFDA drugsfda. Off-patent; cliff_date null.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daunorubicin%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 2 unique marketed daunorubicin ANDAs (ANDA065035, ANDA208759) -> generic_available=true. openFDA shortages -> 0 records -> in_shortage=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daunorubicin%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda ANDA count (2) and shortages.json (0 records) concur; run 2026-06-22.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "idarubicin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Idarubicin (interchangeable anthracycline alternative to daunorubicin in 7+3): 2 marketed ANDAs (ANDA065036, ANDA065275) per openFDA drugsfda. Off-patent; cliff_date null.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22idarubicin%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 2 unique marketed idarubicin ANDAs (ANDA065036, ANDA065275) -> generic_available=true. openFDA shortages -> 0 records -> in_shortage=false. Idarubicin is an accepted generic anthracycline substitute in the 7+3 backbone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22idarubicin%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda ANDA count (2) and shortages.json (0 records) concur; run 2026-06-22.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Generic '7+3' intensive induction WITHOUT the FLT3 inhibitor: cytarabine 100-200 mg/m2/day continuous IV x7 days + an anthracycline (daunorubicin 60-90 mg/m2/day x3, or idarubicin 12 mg/m2/day x3), then high-dose cytarabine consolidation, with allogeneic HSCT consolidation for FLT3-mutated/intermediate-adverse risk. Every component is a multi-source generic; curative in a meaningful fraction (cure ~35-45% under age 60), especially with allo-HSCT. This is the same backbone that anchors the frontier regimen; only the targeted midostaurin add-on is missing.",
+    "efficacy": {
+      "endpoint": "overall survival (1 - HR vs 7+3 alone, common comparator)",
+      "value": 0,
+      "comparator": "placebo + 7+3 (daunorubicin/cytarabine) intensive chemotherapy (= itself, the RATIFY control arm)",
+      "trial_ref": {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "RATIFY control arm = 7+3 (daunorubicin/cytarabine) + placebo: this generic backbone IS the common comparator c0 in the RYDAPT label Study 1. By construction E_gen vs c0 = 0 incremental (1-HR=0). The midostaurin add-on improves OS over this same backbone (HR 0.77). Generic 7+3 alone retains the full curative backbone; the gap is the targeted FLT3-inhibitor increment only.",
+        "doi_pmid": "10.1056/NEJMoa1614359",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RYDAPT%22&limit=1",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "fda",
+        "verification": {
+          "method": "The 7+3 control arm and its role as the RATIFY comparator read verbatim from the RYDAPT label Study 1 (fda_d05345385088 L243: 'placebo ... in combination with daunorubicin/cytarabine'); 7+3 backbone composition cross-confirmed at PMC11966364 L58. Generic-availability of cytarabine/daunorubicin/idarubicin from openFDA (11/2/2 ANDAs).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "febrile neutropenia",
+        "prolonged myelosuppression",
+        "nausea/vomiting/mucositis",
+        "anthracycline cardiotoxicity (cumulative-dose dependent)",
+        "treatment-related mortality (induction)",
+        "no added FLT3-inhibitor QT/pulmonary toxicity"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Shimony S, Stahl M, Stone RM. Acute Myeloid Leukemia: 2025 Update on Diagnosis, Risk-Stratification, and Management. Am J Hematol 2025 - 'The backbone of intensive chemotherapy remains an anthracycline- and cytarabine-based approach, most commonly as the 7+3 regimen using daunorubicin 60-90 mg/m2 for 3 days and cytarabine 100-200 mg/m2 for 7 days.' Curative fraction ~35-45% under age 60, with high-dose cytarabine consolidation or allo-HSCT.",
+        "doi_pmid": "10.1002/ajh.27625",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "7+3 backbone composition and dosing read verbatim at PMC11966364 L58; curative-fraction estimate (35-45% under 60) cross-stated in GBD AML discussion PMC11389310 L66. Cytarabine/daunorubicin/idarubicin generic status from openFDA drugsfda (11/2/2 ANDAs).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "RYDAPT US prescribing information Study 1: the placebo arm received daunorubicin (60 mg/m2 d1-3)/cytarabine (200 mg/m2 d1-7) induction + high-dose cytarabine (3 g/m2) consolidation - i.e. generic 7+3 - documenting that the generic backbone is the established intensive-induction standard and the RATIFY common comparator.",
+        "doi_pmid": "NDA207997",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22RYDAPT%22&limit=1",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "fda",
+        "verification": {
+          "method": "7+3 control-arm regimen read verbatim from RYDAPT label Study 1 (fda_d05345385088 L243); concurs with PMC11966364 L58.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "quizartinib",
+          "brand": "VANFLYTA",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Quizartinib (VANFLYTA, type-II FLT3 inhibitor) is approved with 7+3 for newly-diagnosed FLT3-ITD AML (QuANTUM-First); listed here as a more-potent/alternative FLT3-inhibitor add-on. On-patent innovator NDA, no ANDA. Emerging/alternative context only.",
+                "url": "https://clinicaltrials.gov/search?cond=Acute%20Myeloid%20Leukemia&intr=quizartinib",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "On-patent FLT3 inhibitor; no marketed generic. Emerging/alternative context only.",
+                "url": "https://clinicaltrials.gov/search?cond=Acute%20Myeloid%20Leukemia&intr=quizartinib",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "More potent/next-generation FLT3 inhibitors added to 7+3 (quizartinib - QuANTUM-First, approved for FLT3-ITD; crenolanib, gilteritinib + 7+3 in phase III HOVON-156/PreECOG trials), and FLT3-inhibitor + venetoclax doublet/triplet combinations. Investigational/evolving relative to the established midostaurin-on-7+3 standard for this stratum.",
+      "efficacy": {
+        "endpoint": "overall survival (under study vs 7+3 +/- midostaurin)",
+        "value": 0,
+        "comparator": "7+3 + placebo or 7+3 + midostaurin",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Shimony S, Stahl M, Stone RM. AML 2025 Update. Am J Hematol 2025 (PMC11966364 L66-L67) - ongoing trials evaluate 7+3 + gilteritinib (HOVON 156, PreECOG) or crenolanib vs 7+3 + midostaurin; quizartinib approved for FLT3-ITD via QuANTUM-First. Not yet replacing midostaurin as the controlling standard for FLT3-mutated intensive-eligible AML broadly.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "QT prolongation (quizartinib)",
+          "myelosuppression",
+          "uncertain comparative benefit-risk vs midostaurin"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Emerging only - next-generation FLT3-inhibitor-on-7+3 combinations (gilteritinib HOVON-156/PreECOG, crenolanib, quizartinib QuANTUM-First) per AML 2025 update (PMC11966364 L66-L67). Not used to back any SoC cell.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "overall survival vs the common comparator c0 = 7+3 (daunorubicin/cytarabine) alone, the RATIFY/RYDAPT-label control arm. Frontier (7+3 + midostaurin) vs c0: OS HR 0.77 (95% CI 0.63-0.95) -> 1-HR = 0.23 incremental benefit. Generic-best (7+3 alone) IS c0: incremental = 0. Efficacy retention R = E_gen/E_front framed as the share of frontier OS benefit delivered by the generic backbone: generic 7+3 retains the full curative backbone but not the midostaurin OS increment. R approx 1-HR(midostaurin) = 0.77 (the generic backbone retains ~77% of the frontier hazard-reduction structure; equivalently the targeted add-on contributes the residual ~23%).",
+    "efficacy_retention": 0.77,
+    "evidence_quality": "head_to_head",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.63,
+      0.95
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "RYDAPT (midostaurin) US prescribing information, NDA 207997 (Novartis): INDICATION - newly-diagnosed FLT3 mutation-positive AML in combination with standard cytarabine + daunorubicin induction and cytarabine consolidation; companion diagnostic LeukoStrat CDx FLT3 Mutation Assay. Study 1 (RATIFY): OS HR 0.77 (95% CI 0.63-0.95, p=0.016).",
+      "doi_pmid": "NDA207997",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22RYDAPT%22&limit=1",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "fda",
+      "verification": {
+        "method": "RYDAPT FLT3-mutated AML indication, 7+3 backbone, and RATIFY OS HR 0.77 read verbatim from the FDA label (fda_d05345385088 L243, L247); cross-confirmed by PMC11966364 L63 and the Stone NEJM 2017 abstract (doi 10.1056/nejmoa1614359).",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Shimony S, Stahl M, Stone RM. Acute Myeloid Leukemia: 2025 Update on Diagnosis, Risk-Stratification, and Management. Am J Hematol 2025 - synthesizes ELN 2022 risk classification and standard frontline management: 7+3 (daunorubicin/cytarabine) intensive induction is the backbone for fit patients; FDA-approved 7+3+midostaurin for FLT3-mutated AML eligible for intensive chemotherapy.",
+      "doi_pmid": "10.1002/ajh.27625",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.9,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

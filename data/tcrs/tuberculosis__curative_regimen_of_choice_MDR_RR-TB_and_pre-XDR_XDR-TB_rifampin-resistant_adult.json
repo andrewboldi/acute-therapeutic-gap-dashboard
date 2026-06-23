@@ -1,0 +1,415 @@
+{
+  "disease_id": "tuberculosis",
+  "stratum": {
+    "line_of_therapy": "curative (regimen of choice)",
+    "stage": "MDR/RR-TB and pre-XDR/XDR-TB (rifampin-resistant)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "bedaquiline",
+        "brand": "Sirturo",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: bedaquiline fumarate is marketed only as innovator NDA204384 (Janssen, Sirturo) with 0 ANDA generics on file (queried 2026-06-23). No US generic; on-patent diarylquinoline. Drug absent from data/drug-facts.json; resolved directly via openFDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bedaquiline%20fumarate%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 0 marketed ANDA generics for bedaquiline (innovator NDA204384 only). Generic versions emerging in some high-burden markets via licensing/Global Drug Facility but no US ANDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bedaquiline%20fumarate%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "pretomanid",
+        "brand": "Pretomanid (TB Alliance)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: pretomanid is a nitroimidazooxazine approved as innovator NDA (TB Alliance/Mylan, 2019) with 0 ANDA generics on file (queried 2026-06-23). On-patent; no US generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pretomanid%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 0 marketed ANDA generics for pretomanid (innovator NDA only).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pretomanid%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "linezolid",
+        "brand": "Zyvox",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: linezolid is off-patent (innovator Zyvox now generic); 16 ANDA generics on file (queried 2026-06-23).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linezolid%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 16 marketed ANDA generics for linezolid; no active shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linezolid%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "moxifloxacin",
+        "brand": "Avelox",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: moxifloxacin hydrochloride is off-patent; 6 ANDA generics on file (queried 2026-06-23). Added to BPaL as BPaLM for MDR/RR-TB.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22moxifloxacin%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 6 marketed ANDA generics for moxifloxacin hydrochloride; no active shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22moxifloxacin%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "6-month all-oral BPaLM regimen: bedaquiline (diarylquinoline ATP-synthase inhibitor) + pretomanid (nitroimidazooxazine) + linezolid (oxazolidinone) + moxifloxacin (fluoroquinolone). WHO regimen of choice for MDR/RR-TB since 2022. Two of four components (bedaquiline, pretomanid) are on-patent with no US generic.",
+    "efficacy": {
+      "endpoint": "Treatment success (favorable outcome) in MDR/RR-TB / pre-XDR-TB",
+      "value": [
+        0.89,
+        0.98
+      ],
+      "comparator": "Older 9-20 month injectable-based second-line regimens (historical programmatic success)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "BPaLM for multidrug- or rifampin-resistant tuberculosis: a systematic review. 2024.",
+        "doi_pmid": "PMC11665299",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11665299/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myelosuppression and peripheral/optic neuropathy (linezolid, dose-related)",
+        "QT prolongation (bedaquiline, moxifloxacin)",
+        "hepatotoxicity",
+        "requires active drug-safety monitoring (aDSM)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Operational research on the 6-month BPaL regimen for MDR/RR-TB in the Philippines: treatment success of 98%. 2025.",
+        "doi_pmid": "PMC12554217",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12554217/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim (PMC12554217 L18): 'In May 2022, WHO recommended ... 6 months, BPaL (bedaquiline, pretomanid, linezolid) ... based on the Nix-TB trial ... which achieved 90% favorable outcome among 109 highly drug-resistant TB patients ... In December 2022, WHO recommended BPaL with or without moxifloxacin (BPaLM/BPaL) as the regimen of choice for eligible MDR/RR-TB patients ... based on the ZeNix and TB-PRACTECAL clinical trials.' L41: operational BPaL achieved 98% (94/96) treatment success. L18 also documents the prior programmatic ceiling: shorter 9-month all-oral regimens raised treatment success from 42% (2010) to 79% (2021), and pre-XDR programmatic success was historically as low as 22% (L60). Frontier-defining agents bedaquiline (NDA204384) and pretomanid (NDA) confirmed on-patent with 0 ANDA generics via openFDA (2026-06-23). Cross-verified (Axiom 7) against the BPaLM systematic review (PMC11665299) which found BPaLM improved effectiveness and safety vs standard care, and Nix-TB (Conradie et al, NEJM 2020, 90% favorable). Status: concur.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "BPaLM for multidrug- or rifampin-resistant tuberculosis: a systematic review. 2024.",
+        "doi_pmid": "PMC11665299",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11665299/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Systematic review concluding BPaLM demonstrated improved effectiveness and safety vs mixed standard-of-care bedaquiline-containing regimens for MDR/RR-TB. Together with the Philippine operational cohort (98% TSR), Indonesian cohort, Nix-TB (90%), ZeNix and TB-PRACTECAL, supports the 89-98% favorable-outcome range. Status: concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "linezolid",
+        "brand": "Zyvox",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: linezolid off-patent, 16 ANDA generics (queried 2026-06-23).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linezolid%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 16 marketed ANDA generics for linezolid.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linezolid%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "moxifloxacin",
+        "brand": "Avelox",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: moxifloxacin off-patent, 6 ANDA generics (queried 2026-06-23).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22moxifloxacin%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 6 marketed ANDA generics for moxifloxacin hydrochloride.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22moxifloxacin%20hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "levofloxacin",
+        "brand": "Levaquin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: levofloxacin off-patent, 19 ANDA generics (queried 2026-06-23). Fluoroquinolone backbone of older all-oral MDR-TB regimens.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levofloxacin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 19,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 19 marketed ANDA generics for levofloxacin.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levofloxacin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic-only second-line MDR-TB chemotherapy: a longer (9-20 month) all-oral regimen built around generic later-generation fluoroquinolone (levofloxacin or moxifloxacin) + linezolid + companion generics (e.g., clofazimine, cycloserine, ethionamide). Excludes the on-patent core agents bedaquiline and pretomanid, so it cannot reproduce the 6-month BPaLM regimen; it reverts to the pre-2022 longer-regimen efficacy/toxicity profile.",
+    "efficacy": {
+      "endpoint": "Treatment success (favorable outcome) in MDR/RR-TB with generic-only longer regimen (no bedaquiline/pretomanid)",
+      "value": [
+        0.5,
+        0.7
+      ],
+      "comparator": "Older 9-20 month injectable-based / fluoroquinolone-based second-line regimens",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Operational research on the 6-month BPaL regimen for MDR/RR-TB in the Philippines (documents historical programmatic MDR/pre-XDR treatment success of 22-79% with pre-BPaL regimens). 2025.",
+        "doi_pmid": "PMC12554217",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12554217/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "longer treatment duration (9-20 months) with higher pill burden",
+        "myelosuppression/neuropathy (linezolid)",
+        "QT prolongation (fluoroquinolone, clofazimine)",
+        "historically higher loss-to-follow-up and worse success than BPaLM"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Operational research on the 6-month BPaL regimen for MDR/RR-TB in the Philippines. 2025.",
+        "doi_pmid": "PMC12554217",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12554217/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "The generic-only regimen excludes on-patent bedaquiline and pretomanid (both 0 US ANDA, openFDA 2026-06-23), so it reverts to pre-BPaLM longer all-oral/injectable second-line therapy. PMC12554217 L18/L60 read verbatim documents that programmatic MDR/RR-TB success with these older regimens ranged from as low as 22% (pre-XDR) up to ~79% (9-month all-oral, 2021), versus the 98% achieved with BPaL. Generic backbone agents (linezolid 16, moxifloxacin 6, levofloxacin 19 ANDAs) are confirmed generic via openFDA. The generic-assemblable regimen retains roughly 0.5-0.7 of the favorable-outcome fraction of BPaLM (network/indirect comparison across programmatic cohorts, not head-to-head), defining a SUBSTANTIAL gap driven specifically by the loss of the two on-patent core agents. Cross-verified (Axiom 7) against the BPaLM systematic review (PMC11665299: BPaLM improved effectiveness vs standard care). Status: concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Treatment success (favorable outcome) in MDR/RR-TB: 6-month BPaLM (frontier) vs generic-only longer second-line regimen",
+    "efficacy_retention": [
+      0.55,
+      0.75
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "SUBSTANTIAL",
+    "uncertainty": [
+      0.5,
+      0.8
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "BPaLM for multidrug- or rifampin-resistant tuberculosis: a systematic review (summarizing WHO 2022 regimen-of-choice recommendation based on ZeNix and TB-PRACTECAL). 2024.",
+      "doi_pmid": "PMC11665299",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11665299/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Operational research on the 6-month BPaL regimen for MDR/RR-TB in the Philippines (cites WHO BPaLM/BPaL regimen-of-choice recommendation, May/Dec 2022). 2025.",
+      "doi_pmid": "PMC12554217",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12554217/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

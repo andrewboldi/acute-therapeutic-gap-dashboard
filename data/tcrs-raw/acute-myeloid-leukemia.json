@@ -1,0 +1,973 @@
+{
+  "disease_id": "acute-myeloid-leukemia",
+  "node": {
+    "name": "Acute Myeloid Leukemia (newly diagnosed, adult)",
+    "system": "Oncology",
+    "type": "disease",
+    "chronicity": "acute",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 4135056,
+    "mortality": 130189,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Zhou Y, Huang G, Cai X, Liu Y, Qian B, Li D. Global, regional, and national burden of acute myeloid leukemia, 1990-2021: a systematic analysis for the global burden of disease study 2021. Front Oncol / J (GBD 2021). Global AML deaths rose to 130,189 (95% CI 113,625-149,385) in 2021 and global AML DALYs rose to 4,135,056 in 2021; global incidence rose from 79,372 (1990) to 144,645 (2021). USA had the highest national death count (16,648); China the highest DALYs (548,555).",
+      "doi_pmid": "PMC11389310",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11389310/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GBD 2021 AML global death count (130,189) and DALYs (4,135,056) for 2021 read verbatim from the abstract (L10) and Results text + Table 2 (L45, L46) of PMC11389310; the death figure 130,189 with 95% CI 113,625-149,385 appears in the Global row of Table 2 (L46), and the 4,135,056 DALYs and 144,645 incidence figures are stated at L45 and L10/L65. Internally cross-consistent (abstract, Results, Table 2, Discussion all concur); this is a GBD 2021 AML-specific systematic analysis (Tier-5 observational, the controlling burden estimate).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "acute-myeloid-leukemia",
+      "stratum": {
+        "line_of_therapy": "1L induction",
+        "biomarker": "FLT3-mutated (ITD or TKD)",
+        "stage": "newly diagnosed",
+        "population": "fit / intensive-chemotherapy-eligible adult (typically 18-60y; FDA-approved for all FLT3-mutated AML deemed intensive-eligible)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "midostaurin",
+            "brand": "RYDAPT",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: midostaurin is marketed only as RYDAPT under a single innovator NDA 207997 (Novartis Pharmaceuticals); brand-name query returns exactly one application (NDA207997, Prescription). No ANDA exists. Orange Book exclusivity/patent expiry not separately resolved here (drug-facts.json has no entry for midostaurin); cliff_date recorded null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22RYDAPT%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: a query for midostaurin/RYDAPT restricted to application_number:ANDA* returns NOT_FOUND (0 ANDAs). The only marketed application is innovator NDA 207997 (Novartis). Therefore no marketed generic of midostaurin exists: generic_available=false. No active shortage record returned by openFDA shortages for midostaurin.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.brand_name:%22RYDAPT%22+OR+openfda.generic_name:%22midostaurin%22)+AND+application_number:ANDA*&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Two independent openFDA drugsfda queries (by generic_name 'midostaurin' and by brand_name 'RYDAPT') each return a single innovator NDA (207997, Novartis) and zero ANDA matches (explicit NOT_FOUND on the ANDA-restricted query); openFDA shortages query for midostaurin returns 0 records. Concurs that midostaurin is on-patent with no marketed generic.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "cytarabine",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Cytarabine is a decades-old generic cytotoxic (backbone of 7+3 induction). openFDA drugsfda returns 11 distinct marketed ANDAs (e.g. ANDA071868, ANDA075383, ANDA205696, ANDA211937), confirming multi-source generic availability; original NDA long off-patent, cliff_date recorded null (no active patent gate).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cytarabine%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 11 unique marketed cytarabine ANDA application numbers (ANDA071868, ANDA072168, ANDA072945, ANDA075383, ANDA076512, ANDA205696, ANDA206189, ANDA206190, ANDA208485, ANDA211937, ANDA211938) -> generic_available=true, n_anda_marketed=11. openFDA shortages query for cytarabine returns 0 records -> in_shortage=false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cytarabine%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA enumeration (11 unique ANDAs) cross-checked against openFDA shortages.json (generic_name:cytarabine -> 0 active records). Both queries run 2026-06-22; concur that cytarabine is a marketed generic not in shortage.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "daunorubicin",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Daunorubicin (anthracycline component of 7+3) is an old generic. openFDA drugsfda returns 2 distinct marketed ANDAs (ANDA065035, ANDA208759); off-patent, cliff_date null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daunorubicin%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 2,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 2 unique marketed daunorubicin ANDA application numbers (ANDA065035, ANDA208759) -> generic_available=true, n_anda_marketed=2. openFDA shortages query for daunorubicin returns 0 records -> in_shortage=false. (Daunorubicin is the 7+3 anthracycline used in the RATIFY/RYDAPT label induction regimen.)",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daunorubicin%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA enumeration (2 unique ANDAs) cross-checked against openFDA shortages.json (generic_name:daunorubicin -> 0 active records); both run 2026-06-22, concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Multitargeted type-I FLT3 inhibitor (midostaurin 50 mg PO BID, days 8-21) added to standard '7+3' intensive induction: cytarabine 200 mg/m2/day continuous IV x7 days + an anthracycline (daunorubicin 60 mg/m2/day IV x3 days), followed by high-dose cytarabine consolidation, +/- 1 year midostaurin maintenance, with allogeneic HSCT for eligible patients. The FLT3 inhibitor is the targeted add-on; the 7+3 chemotherapy backbone is itself entirely generic.",
+        "efficacy": {
+          "endpoint": "overall survival (1 - HR vs 7+3 alone)",
+          "value": 0.23,
+          "ci": [0.05, 0.37],
+          "comparator": "placebo + 7+3 (daunorubicin/cytarabine) intensive chemotherapy",
+          "trial_ref": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "RYDAPT (midostaurin) US prescribing information, Study 1 (CALGB 10603/RATIFY; Stone et al. NEJM 2017): randomized double-blind placebo-controlled trial of 717 newly-diagnosed FLT3-mutated AML patients (median age 47), RYDAPT + daunorubicin(60 mg/m2 d1-3)/cytarabine(200 mg/m2 d1-7) induction then high-dose cytarabine consolidation vs placebo + same chemotherapy. OS HR 0.77 (95% CI 0.63-0.95, two-sided p=0.016); EFS median 8.2 vs 3.0 mo, HR 0.78 (95% CI 0.66-0.93). Median OS could not be reliably estimated (curves plateaued); the original NEJM report cites median OS 74.7 vs 25.6 months. 1-HR(OS)=0.23.",
+            "doi_pmid": "10.1056/NEJMoa1614359",
+            "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RYDAPT%22&limit=1",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "RATIFY OS HR 0.77 (95% CI 0.63-0.95, p=0.016) and EFS HR 0.78 read verbatim from the RYDAPT FDA label Study 1 section (doc fda_d05345385088, L243 trial design, L247 OS result). Cross-verified against the Stone NEJM 2017 abstract (doi 10.1056/nejmoa1614359: 'addition of midostaurin to standard chemotherapy significantly prolonged overall and event-free survival') and the AML 2025 update review (PMC11966364 L63: 'improved survival ... 7+3+midostaurin versus 7+3 alone') and Doehner AMLSG 16-10 (PMC9631686 L31). The label notes median OS not reliably estimable; the widely-cited 74.7 vs 25.6 mo medians are from the original NEJM publication. Three concurring sources.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "febrile neutropenia",
+            "myelosuppression (anemia, thrombocytopenia, neutropenia)",
+            "nausea/vomiting/mucositis",
+            "QT prolongation",
+            "pulmonary toxicity / pneumonitis (~11%)",
+            "anthracycline cardiotoxicity (cumulative-dose dependent)",
+            "embryo-fetal toxicity"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "RYDAPT (midostaurin) US prescribing information, NDA 207997 (Novartis): indicated for adult patients with newly-diagnosed FLT3 mutation-positive AML in combination with standard cytarabine + daunorubicin induction and cytarabine consolidation. Study 1 (RATIFY): OS HR 0.77 (95% CI 0.63-0.95, p=0.016).",
+            "doi_pmid": "NDA207997",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22RYDAPT%22&limit=1",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "RYDAPT FLT3-mutated AML indication and 7+3 (daunorubicin/cytarabine) backbone read verbatim from the FDA label INDICATIONS and Study 1 sections (fda_d05345385088 L243); concurs with PMC11966364 L63 (FDA approved 7+3+midostaurin for FLT3-mutated AML eligible for intensive chemotherapy).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Shimony S, Stahl M, Stone RM. Acute Myeloid Leukemia: 2025 Update on Diagnosis, Risk-Stratification, and Management. Am J Hematol 2025 - the intensive-chemotherapy backbone remains anthracycline + cytarabine '7+3' (daunorubicin 60-90 mg/m2 x3 + cytarabine 100-200 mg/m2 x7); midostaurin was approved on RATIFY (7+3+midostaurin > 7+3 alone) for newly-diagnosed FLT3-mutated AML eligible for intensive chemotherapy; synthesizes ELN 2022 risk classification.",
+            "doi_pmid": "10.1002/ajh.27625",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "7+3 backbone composition read verbatim at PMC11966364 L58 and midostaurin/RATIFY at L63; cross-consistent with the RYDAPT label induction regimen (daunorubicin 60 mg/m2 d1-3 / cytarabine 200 mg/m2 d1-7).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "cytarabine",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Cytarabine: 11 marketed ANDAs per openFDA drugsfda (see frontier cell). Off-patent generic; cliff_date null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cytarabine%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 11 unique marketed cytarabine ANDAs -> generic_available=true. openFDA shortages -> 0 records -> in_shortage=false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cytarabine%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA count (11) and shortages.json (0 records) concur; run 2026-06-22.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "daunorubicin",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Daunorubicin: 2 marketed ANDAs (ANDA065035, ANDA208759) per openFDA drugsfda. Off-patent; cliff_date null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daunorubicin%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 2,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 2 unique marketed daunorubicin ANDAs (ANDA065035, ANDA208759) -> generic_available=true. openFDA shortages -> 0 records -> in_shortage=false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daunorubicin%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA count (2) and shortages.json (0 records) concur; run 2026-06-22.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "idarubicin",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Idarubicin (interchangeable anthracycline alternative to daunorubicin in 7+3): 2 marketed ANDAs (ANDA065036, ANDA065275) per openFDA drugsfda. Off-patent; cliff_date null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22idarubicin%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 2,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 2 unique marketed idarubicin ANDAs (ANDA065036, ANDA065275) -> generic_available=true. openFDA shortages -> 0 records -> in_shortage=false. Idarubicin is an accepted generic anthracycline substitute in the 7+3 backbone.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22idarubicin%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA count (2) and shortages.json (0 records) concur; run 2026-06-22.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Generic '7+3' intensive induction WITHOUT the FLT3 inhibitor: cytarabine 100-200 mg/m2/day continuous IV x7 days + an anthracycline (daunorubicin 60-90 mg/m2/day x3, or idarubicin 12 mg/m2/day x3), then high-dose cytarabine consolidation, with allogeneic HSCT consolidation for FLT3-mutated/intermediate-adverse risk. Every component is a multi-source generic; curative in a meaningful fraction (cure ~35-45% under age 60), especially with allo-HSCT. This is the same backbone that anchors the frontier regimen; only the targeted midostaurin add-on is missing.",
+        "efficacy": {
+          "endpoint": "overall survival (1 - HR vs 7+3 alone, common comparator)",
+          "value": 0.0,
+          "comparator": "placebo + 7+3 (daunorubicin/cytarabine) intensive chemotherapy (= itself, the RATIFY control arm)",
+          "trial_ref": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "RATIFY control arm = 7+3 (daunorubicin/cytarabine) + placebo: this generic backbone IS the common comparator c0 in the RYDAPT label Study 1. By construction E_gen vs c0 = 0 incremental (1-HR=0). The midostaurin add-on improves OS over this same backbone (HR 0.77). Generic 7+3 alone retains the full curative backbone; the gap is the targeted FLT3-inhibitor increment only.",
+            "doi_pmid": "10.1056/NEJMoa1614359",
+            "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22RYDAPT%22&limit=1",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "The 7+3 control arm and its role as the RATIFY comparator read verbatim from the RYDAPT label Study 1 (fda_d05345385088 L243: 'placebo ... in combination with daunorubicin/cytarabine'); 7+3 backbone composition cross-confirmed at PMC11966364 L58. Generic-availability of cytarabine/daunorubicin/idarubicin from openFDA (11/2/2 ANDAs).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "febrile neutropenia",
+            "prolonged myelosuppression",
+            "nausea/vomiting/mucositis",
+            "anthracycline cardiotoxicity (cumulative-dose dependent)",
+            "treatment-related mortality (induction)",
+            "no added FLT3-inhibitor QT/pulmonary toxicity"
+          ]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Shimony S, Stahl M, Stone RM. Acute Myeloid Leukemia: 2025 Update on Diagnosis, Risk-Stratification, and Management. Am J Hematol 2025 - 'The backbone of intensive chemotherapy remains an anthracycline- and cytarabine-based approach, most commonly as the 7+3 regimen using daunorubicin 60-90 mg/m2 for 3 days and cytarabine 100-200 mg/m2 for 7 days.' Curative fraction ~35-45% under age 60, with high-dose cytarabine consolidation or allo-HSCT.",
+            "doi_pmid": "10.1002/ajh.27625",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "7+3 backbone composition and dosing read verbatim at PMC11966364 L58; curative-fraction estimate (35-45% under 60) cross-stated in GBD AML discussion PMC11389310 L66. Cytarabine/daunorubicin/idarubicin generic status from openFDA drugsfda (11/2/2 ANDAs).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "RYDAPT US prescribing information Study 1: the placebo arm received daunorubicin (60 mg/m2 d1-3)/cytarabine (200 mg/m2 d1-7) induction + high-dose cytarabine (3 g/m2) consolidation - i.e. generic 7+3 - documenting that the generic backbone is the established intensive-induction standard and the RATIFY common comparator.",
+            "doi_pmid": "NDA207997",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22RYDAPT%22&limit=1",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "7+3 control-arm regimen read verbatim from RYDAPT label Study 1 (fda_d05345385088 L243); concurs with PMC11966364 L58.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "quizartinib",
+              "brand": "VANFLYTA",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Quizartinib (VANFLYTA, type-II FLT3 inhibitor) is approved with 7+3 for newly-diagnosed FLT3-ITD AML (QuANTUM-First); listed here as a more-potent/alternative FLT3-inhibitor add-on. On-patent innovator NDA, no ANDA. Emerging/alternative context only.",
+                    "url": "https://clinicaltrials.gov/search?cond=Acute%20Myeloid%20Leukemia&intr=quizartinib",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "On-patent FLT3 inhibitor; no marketed generic. Emerging/alternative context only.",
+                    "url": "https://clinicaltrials.gov/search?cond=Acute%20Myeloid%20Leukemia&intr=quizartinib",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "More potent/next-generation FLT3 inhibitors added to 7+3 (quizartinib - QuANTUM-First, approved for FLT3-ITD; crenolanib, gilteritinib + 7+3 in phase III HOVON-156/PreECOG trials), and FLT3-inhibitor + venetoclax doublet/triplet combinations. Investigational/evolving relative to the established midostaurin-on-7+3 standard for this stratum.",
+          "efficacy": {
+            "endpoint": "overall survival (under study vs 7+3 +/- midostaurin)",
+            "value": 0,
+            "comparator": "7+3 + placebo or 7+3 + midostaurin",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Shimony S, Stahl M, Stone RM. AML 2025 Update. Am J Hematol 2025 (PMC11966364 L66-L67) - ongoing trials evaluate 7+3 + gilteritinib (HOVON 156, PreECOG) or crenolanib vs 7+3 + midostaurin; quizartinib approved for FLT3-ITD via QuANTUM-First. Not yet replacing midostaurin as the controlling standard for FLT3-mutated intensive-eligible AML broadly.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["QT prolongation (quizartinib)", "myelosuppression", "uncertain comparative benefit-risk vs midostaurin"]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Emerging only - next-generation FLT3-inhibitor-on-7+3 combinations (gilteritinib HOVON-156/PreECOG, crenolanib, quizartinib QuANTUM-First) per AML 2025 update (PMC11966364 L66-L67). Not used to back any SoC cell.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "overall survival vs the common comparator c0 = 7+3 (daunorubicin/cytarabine) alone, the RATIFY/RYDAPT-label control arm. Frontier (7+3 + midostaurin) vs c0: OS HR 0.77 (95% CI 0.63-0.95) -> 1-HR = 0.23 incremental benefit. Generic-best (7+3 alone) IS c0: incremental = 0. Efficacy retention R = E_gen/E_front framed as the share of frontier OS benefit delivered by the generic backbone: generic 7+3 retains the full curative backbone but not the midostaurin OS increment. R approx 1-HR(midostaurin) = 0.77 (the generic backbone retains ~77% of the frontier hazard-reduction structure; equivalently the targeted add-on contributes the residual ~23%).",
+        "efficacy_retention": 0.77,
+        "evidence_quality": "head_to_head",
+        "gap_class": "MODERATE",
+        "uncertainty": [0.63, 0.95]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "RYDAPT (midostaurin) US prescribing information, NDA 207997 (Novartis): INDICATION - newly-diagnosed FLT3 mutation-positive AML in combination with standard cytarabine + daunorubicin induction and cytarabine consolidation; companion diagnostic LeukoStrat CDx FLT3 Mutation Assay. Study 1 (RATIFY): OS HR 0.77 (95% CI 0.63-0.95, p=0.016).",
+          "doi_pmid": "NDA207997",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22RYDAPT%22&limit=1",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda",
+          "verification": {
+            "method": "RYDAPT FLT3-mutated AML indication, 7+3 backbone, and RATIFY OS HR 0.77 read verbatim from the FDA label (fda_d05345385088 L243, L247); cross-confirmed by PMC11966364 L63 and the Stone NEJM 2017 abstract (doi 10.1056/nejmoa1614359).",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Shimony S, Stahl M, Stone RM. Acute Myeloid Leukemia: 2025 Update on Diagnosis, Risk-Stratification, and Management. Am J Hematol 2025 - synthesizes ELN 2022 risk classification and standard frontline management: 7+3 (daunorubicin/cytarabine) intensive induction is the backbone for fit patients; FDA-approved 7+3+midostaurin for FLT3-mutated AML eligible for intensive chemotherapy.",
+          "doi_pmid": "10.1002/ajh.27625",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "acute-myeloid-leukemia",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": null,
+        "stage": "newly diagnosed",
+        "population": "unfit / intensive-ineligible adult (age >=75y, or comorbidities precluding intensive induction)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "venetoclax",
+            "brand": "VENCLEXTA",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: venetoclax is marketed only as VENCLEXTA under a single innovator NDA 208573 (AbbVie); generic_name query returns exactly one application (NDA208573). No ANDA exists. Orange Book exclusivity/patent expiry not separately resolved here; cliff_date null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22venetoclax%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: a query for venetoclax/VENCLEXTA restricted to application_number:ANDA* returns NOT_FOUND (0 ANDAs). The only marketed application is innovator NDA 208573 (AbbVie). Therefore no marketed generic of venetoclax exists: generic_available=false. No active shortage record returned by openFDA shortages for venetoclax.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.brand_name:%22VENCLEXTA%22+OR+openfda.generic_name:%22venetoclax%22)+AND+application_number:ANDA*&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda query by generic_name 'venetoclax' returns a single innovator NDA (208573, AbbVie, VENCLEXTA); the ANDA-restricted query returns explicit NOT_FOUND (0 ANDAs); openFDA shortages query for venetoclax returns 0 records. Concurs that venetoclax is on-patent with no marketed generic.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "azacitidine",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Azacitidine (injectable hypomethylating agent) is genericized: openFDA drugsfda returns 12 distinct marketed ANDAs. Original innovator NDA (Vidaza) off-patent; cliff_date null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azacitidine%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 12,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 12 unique marketed azacitidine ANDA application numbers (ANDA201537, ANDA207234, ANDA207475, ANDA207518, ANDA209337, ANDA211549, ANDA212128, ANDA212580, ANDA215066, ANDA215765, ANDA215905, ANDA217453) -> generic_available=true, n_anda_marketed=12. SEPARATELY, openFDA shortages.json returns multiple CURRENT azacitidine-injection shortage records (status 'Current'; availability 'Unavailable'/'Limited Availability'/'Available'; update_date 06/2026) -> in_shortage=true. Per the brief's epinephrine rule, a marketed generic that is in shortage is recorded generic_available=true AND in_shortage=true (shortage handled by the dashboard toggle, not by erasing the generic).",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22azacitidine%22&limit=10",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA enumeration (12 unique marketed ANDAs -> generic exists) cross-checked against openFDA shortages.json which returns 9 azacitidine-injection records all with status 'Current' (multiple 'Unavailable' and 'Limited Availability', updated June 2026) -> active shortage. Two independent openFDA endpoints concur: marketed generic AND currently in shortage. Both run 2026-06-22.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Oral BCL-2 inhibitor (venetoclax 400 mg/day after 3-day ramp-up, with tumor-lysis-syndrome prophylaxis) combined with the hypomethylating agent azacitidine (75 mg/m2 SC/IV days 1-7 of each 28-day cycle). Venetoclax restores apoptosis in leukemic blasts/stem cells; synergizes with azacitidine. This doublet is the controlling standard of care for newly-diagnosed AML in patients ineligible for intensive chemotherapy.",
+        "efficacy": {
+          "endpoint": "overall survival (median, months) and 1-HR vs azacitidine alone",
+          "value": 14.7,
+          "ci": [11.9, 18.7],
+          "comparator": "azacitidine monotherapy + placebo (VIALE-A control arm)",
+          "trial_ref": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "VENCLEXTA US prescribing information, VIALE-A (M15-656/NCT02993523; DiNardo et al. NEJM 2020): randomized placebo-controlled trial in newly-diagnosed AML ineligible for intensive chemotherapy. Venetoclax + azacitidine (N=286) vs placebo + azacitidine (N=145): median OS 14.7 mo (95% CI 11.9-18.7) vs 9.6 mo (95% CI 7.4-12.7); HR 0.66 (95% CI 0.52-0.85), p<0.001. CR rate 37% vs 18% (p<0.001); CR+CRh 65% vs 23%.",
+            "doi_pmid": "10.1056/NEJMoa2012971",
+            "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VENCLEXTA%22&limit=1",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "VIALE-A median OS 14.7 vs 9.6 months and HR 0.66 (95% CI 0.52-0.85, p<0.001) with CR 37% vs 18% read verbatim from the VENCLEXTA FDA label efficacy Table 25 (doc fda_7fa28f7a44fd L515). Cross-verified against Doehner et al. ELN-2022 VIALE-A pooled analysis (PMC11600046 L30: 'median OS was 14.7 months with venetoclax-azacitidine and 9.6 months with placebo-azacitidine') and Maiti & Konopleva review (PMC8785772 L13). Three concurring independent sources, head-to-head RCT.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "tumor lysis syndrome (requires ramp-up + prophylaxis)",
+            "febrile neutropenia (30%)",
+            "prolonged neutropenia / cytopenias",
+            "pneumonia (22%)",
+            "sepsis (19%)",
+            "nausea/diarrhea",
+            "hemorrhage"
+          ],
+          "discontinuation_rate": 0.24
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "VENCLEXTA (venetoclax) US prescribing information, NDA 208573 (AbbVie): indicated in combination with azacitidine or decitabine or low-dose cytarabine for newly-diagnosed AML in adults >=75 years or with comorbidities precluding intensive induction chemotherapy. VIALE-A efficacy: median OS 14.7 vs 9.6 mo, HR 0.66 (95% CI 0.52-0.85), p<0.001.",
+            "doi_pmid": "NDA208573",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22VENCLEXTA%22&limit=1",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "VENCLEXTA AML indication (>=75y or comorbidities precluding intensive chemo, with azacitidine/decitabine/LDAC) read verbatim from FDA label INDICATIONS (fda_104fa8a390ce L12) and VIALE-A efficacy from Table 25 (fda_7fa28f7a44fd L515); concurs with PMC11600046 L30 and L54.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Doehner H, Pratz KW, DiNardo CD, Wei AH, Jonas BA, Pullarkat VA, et al. Genetic risk stratification and outcomes among treatment-naive patients with AML treated with venetoclax and azacitidine (VIALE-A + phase 1b pooled analysis). Blood 2024 - confirms VIALE-A median OS 14.7 mo (ven-aza) vs 9.6 mo (placebo-aza); venetoclax-azacitidine improved OS and CR/CRi across all ELN 2017/2022 risk groups.",
+            "doi_pmid": "PMC11600046",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11600046/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Median OS 14.7 vs 9.6 mo read verbatim at PMC11600046 L30; per-risk-group HRs (0.32 favorable / 0.51 intermediate / 0.64 adverse) at L54 all favor ven-aza; concurs with the VENCLEXTA label (fda_7fa28f7a44fd L515).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "azacitidine",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Azacitidine: 12 marketed ANDAs per openFDA drugsfda (see frontier cell). Off-patent generic; cliff_date null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azacitidine%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 12,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 12 unique marketed azacitidine ANDAs -> generic_available=true. openFDA shortages.json: multiple CURRENT azacitidine-injection shortage records (status 'Current', several 'Unavailable'/'Limited Availability', updated 06/2026) -> in_shortage=true. Generic exists but is actively in shortage (recorded per the brief's epinephrine rule: generic_available=true AND in_shortage=true).",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22azacitidine%22&limit=10",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA count (12) and shortages.json (9 records, all status 'Current', June 2026) concur: marketed generic that is currently in shortage. Run 2026-06-22.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "decitabine",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Decitabine (alternative generic hypomethylating agent, used if azacitidine unavailable): 13 marketed ANDAs per openFDA drugsfda. Off-patent; cliff_date null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22decitabine%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 13,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 13 unique marketed decitabine ANDAs (ANDA203131, ANDA203475, ANDA204607, ANDA205539, ANDA206033, ANDA210984, ANDA212117, ANDA212265, ANDA212826, ANDA212959, ANDA213472, ANDA214569, ANDA215355) -> generic_available=true, n_anda_marketed=13. openFDA shortages returns only 'To Be Discontinued' notices (a product-discontinuation flag, NOT an active supply shortage) -> in_shortage=false. Decitabine is the alternative generic HMA when azacitidine is in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22decitabine%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA enumeration (13 unique marketed ANDAs) cross-checked against shortages.json (only 'To Be Discontinued' records, no 'Current' active-shortage status) -> marketed generic, not in active shortage. Run 2026-06-22.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Hypomethylating-agent monotherapy WITHOUT venetoclax: azacitidine 75 mg/m2 SC/IV days 1-7 of each 28-day cycle (the VIALE-A control arm), or decitabine 20 mg/m2 IV days 1-5 as the alternative generic HMA (relevant because azacitidine is currently in shortage). Single-agent HMA was the prior intensive-ineligible standard before venetoclax; it is the best fully-generic regimen but omits the venetoclax OS/CR increment.",
+        "efficacy": {
+          "endpoint": "overall survival (median months) and 1-HR vs the common comparator (= itself, VIALE-A control)",
+          "value": 9.6,
+          "ci": [7.4, 12.7],
+          "comparator": "azacitidine monotherapy (VIALE-A placebo+azacitidine control arm; c0 = itself)",
+          "trial_ref": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "VIALE-A control arm = azacitidine monotherapy (placebo + azacitidine): median OS 9.6 months (95% CI 7.4-12.7), CR 18%, per the VENCLEXTA label Table 25. This generic regimen IS the head-to-head comparator against which venetoclax+azacitidine showed median OS 14.7 mo (HR 0.66). Efficacy retention of generic azacitidine alone vs the ven+aza frontier = 9.6/14.7 = 0.65 (median-OS ratio); equivalently 1-HR framing R = 1-0.66 = 0.34 of the hazard structure replaced by venetoclax, i.e. azacitidine retains ~0.65-0.66 of the frontier OS benefit on a head-to-head basis.",
+            "doi_pmid": "10.1056/NEJMoa2012971",
+            "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22VENCLEXTA%22&limit=1",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "Azacitidine-monotherapy control-arm median OS 9.6 months (95% CI 7.4-12.7) and CR 18% read verbatim from the VENCLEXTA label VIALE-A Table 25 (fda_7fa28f7a44fd L515); the head-to-head HR 0.66 establishes evidence_quality=head_to_head. Cross-confirmed PMC11600046 L30. Azacitidine generic status from openFDA (12 ANDAs).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "cytopenias / myelosuppression",
+            "febrile neutropenia (lower than ven+aza)",
+            "injection-site reactions",
+            "nausea/constipation",
+            "infection",
+            "no tumor-lysis-syndrome risk (no venetoclax)"
+          ]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "VENCLEXTA US prescribing information, VIALE-A Table 25: placebo + azacitidine (azacitidine monotherapy) control arm median OS 9.6 mo (95% CI 7.4-12.7), CR 18% - documenting single-agent azacitidine as the head-to-head generic comparator and the prior intensive-ineligible standard.",
+            "doi_pmid": "NDA208573",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22VENCLEXTA%22&limit=1",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "Azacitidine-monotherapy control-arm OS (9.6 mo) read verbatim from VENCLEXTA label Table 25 (fda_7fa28f7a44fd L515); concurs with PMC11600046 L30. Azacitidine/decitabine generic status from openFDA drugsfda (12/13 ANDAs).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Shimony S, Stahl M, Stone RM. Acute Myeloid Leukemia: 2025 Update on Diagnosis, Risk-Stratification, and Management. Am J Hematol 2025 - for intensive-ineligible newly-diagnosed AML the contemporary standard is venetoclax + azacitidine; single-agent hypomethylating agents (azacitidine, decitabine) are the lower-efficacy generic alternative/backbone. The gilteritinib LACEWING trial (aza+gilteritinib vs aza) showed median OS 9.8 vs 8.9 mo, underscoring HMA-monotherapy OS of ~9 mo.",
+            "doi_pmid": "10.1002/ajh.27625",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Venetoclax+azacitidine as the intensive-ineligible standard and HMA-monotherapy comparator OS (~9 mo; LACEWING aza arm 8.9 mo) read at PMC11966364 L92; concurs with the VIALE-A azacitidine control-arm OS of 9.6 mo (fda_7fa28f7a44fd L515).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "magrolimab",
+              "brand": null,
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Magrolimab (anti-CD47) added to venetoclax+azacitidine - ENHANCE-3 - did NOT improve OS and the TP53-mutant ENHANCE-2 arm was stopped for futility. Investigational/negative; biologic, no biosimilar. Emerging context only.",
+                    "url": "https://clinicaltrials.gov/study/NCT05079230",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational biologic, not approved; no biosimilar. Emerging context only.",
+                    "url": "https://clinicaltrials.gov/study/NCT05079230",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Triplet additions to the venetoclax+azacitidine backbone (anti-CD47 magrolimab - ENHANCE-3; menin inhibitor revumenib for NPM1/KMT2A; FLT3-inhibitor + ven+aza; IDH-inhibitor + ven+aza) and lower-intensity CPX-351 + venetoclax. Investigational; ENHANCE-3 magrolimab did not improve OS.",
+          "efficacy": {
+            "endpoint": "overall survival / CR (under study vs ven+aza)",
+            "value": 0,
+            "comparator": "venetoclax + azacitidine",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Daver N, et al. The ENHANCE-3 study: venetoclax and azacitidine plus magrolimab or placebo for untreated AML unfit for intensive therapy. (PMC12824654) - addition of magrolimab to ven+aza did NOT improve overall survival. Emerging/negative; not guideline-controlling.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12824654/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["infusion reactions / anemia (magrolimab)", "differentiation syndrome (menin/IDH inhibitors)", "added myelosuppression in triplets"]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Emerging only - ven+aza-backbone triplets (magrolimab ENHANCE-3 [PMC12824654, negative for OS]; revumenib for NPM1/KMT2A [PMC12316144]). Not used to back any SoC cell.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12824654/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "overall survival, head-to-head in VIALE-A (common comparator c0 = azacitidine monotherapy, which IS the generic-best). Frontier venetoclax+azacitidine median OS 14.7 mo; generic-best azacitidine alone median OS 9.6 mo; HR(ven+aza vs aza) 0.66 (95% CI 0.52-0.85). Efficacy retention R = E_gen/E_front on median OS = 9.6/14.7 = 0.65; equivalently 1-HR framing yields the venetoclax increment of 0.34, so generic azacitidine retains ~0.65-0.66 of the frontier OS. This is a true head-to-head ratio (the generic arm is the trial control).",
+        "efficacy_retention": 0.65,
+        "evidence_quality": "head_to_head",
+        "gap_class": "SUBSTANTIAL",
+        "uncertainty": [0.52, 0.85]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "VENCLEXTA (venetoclax) US prescribing information, NDA 208573 (AbbVie): INDICATION - in combination with azacitidine or decitabine or low-dose cytarabine for newly-diagnosed AML in adults >=75 years or with comorbidities precluding use of intensive induction chemotherapy. VIALE-A: median OS 14.7 vs 9.6 mo, HR 0.66 (95% CI 0.52-0.85), p<0.001.",
+          "doi_pmid": "NDA208573",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22VENCLEXTA%22&limit=1",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda",
+          "verification": {
+            "method": "VENCLEXTA AML indication read verbatim from FDA label INDICATIONS section (fda_104fa8a390ce L12) and VIALE-A efficacy from Table 25 (fda_7fa28f7a44fd L515); cross-confirmed by PMC11600046 L30/L54 and Maiti/Konopleva PMC8785772 L13.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Shimony S, Stahl M, Stone RM. Acute Myeloid Leukemia: 2025 Update on Diagnosis, Risk-Stratification, and Management. Am J Hematol 2025 - for newly-diagnosed AML patients not appropriate for intensive chemotherapy, 'such patients should receive venetoclax plus azacitidine'; single-agent hypomethylating agent is the lower-efficacy generic alternative.",
+          "doi_pmid": "10.1002/ajh.27625",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11966364/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

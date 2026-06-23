@@ -107,9 +107,14 @@ const EfficacyProfileZ = z.object({
 });
 
 const SafetyProfileZ = z.object({
-  key_toxicities: z.array(z.string()),
+  key_toxicities: z.array(z.string()).default([]),
   discontinuation_rate: nn(z.number()),
 });
+// A regimen's safety may be omitted (esp. emerging) → default to empty.
+const SafetyOrDefaultZ = z.preprocess(
+  (v) => (v && typeof v === "object" ? v : { key_toxicities: [] }),
+  SafetyProfileZ,
+);
 
 const CostEstimateZ = nn(
   z.object({
@@ -123,7 +128,7 @@ const RegimenZ = z.object({
   drugs: z.array(DrugComponentZ),
   mechanism_class: z.string(),
   efficacy: EfficacyProfileZ,
-  safety: SafetyProfileZ,
+  safety: SafetyOrDefaultZ,
   cost: CostEstimateZ,
   status: z.enum(["approved", "guideline_preferred", "investigational"]),
   evidence: z.array(EvidenceRefZ),
@@ -141,9 +146,9 @@ const GapMetricsZ = z.preprocess(
   (v) => {
     if (v && typeof v === "object" && !Array.isArray(v)) {
       const g = v as Record<string, unknown>;
-      const alias = g.endpoint ?? g.primary_endpoint;
-      if (g.endpoint_compared == null && alias != null) {
-        return { ...g, endpoint_compared: alias };
+      if (g.endpoint_compared == null) {
+        const alias = g.endpoint ?? g.primary_endpoint ?? g.endpoint_name ?? g.comparator_endpoint;
+        return { ...g, endpoint_compared: alias ?? "comparative outcome" };
       }
     }
     return v;
