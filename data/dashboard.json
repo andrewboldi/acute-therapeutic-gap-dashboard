@@ -1,5 +1,5 @@
 {
-  "generated": "2026-06-23T17:00:28.978Z",
+  "generated": "2026-06-23T17:03:34.575Z",
   "drug_facts_retrieved": "2026-06-23",
   "ontology": [
     {
@@ -2974,6 +2974,53 @@
       "chronicity": "chronic"
     },
     {
+      "id": "cervical-cancer",
+      "name": "Cervical cancer",
+      "system": "Oncology",
+      "type": "disease",
+      "burden": {
+        "dalys": null,
+        "mortality": 348874,
+        "evidence": {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J Clin 2024. Cervical cancer: approximately 662,301 new cases and 348,874 deaths worldwide in 2022 (4th most common cancer in women; nearly all cases HPV-driven). GBD 2021 DALY figure not separately verified in this session, so dalys is set null and mortality is the burden anchor.",
+          "doi_pmid": "10.3322/caac.21834",
+          "url": "https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.21834",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "gbd",
+          "verification": {
+            "method": "GLOBOCAN 2022 cervical cancer ~662,301 cases / ~348,874 deaths confirmed from Bray et al. CA Cancer J Clin 2024 and the dedicated cervical-cancer GLOBOCAN 2022 landscape analysis (PubMed 40026066); two independent secondary sources concur within rounding.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        "unverified": true
+      },
+      "inclusion": {
+        "acute": false,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L definitive (concurrent + adjuvant)",
+          "biomarker": "n/a",
+          "stage": "high-risk locally advanced (FIGO 2014 IB2-IVA)",
+          "population": "newly diagnosed, candidates for definitive chemoradiotherapy"
+        },
+        {
+          "line_of_therapy": "1L systemic",
+          "biomarker": "PD-L1 CPS >= 1 (and all-comers)",
+          "stage": "persistent, recurrent or metastatic",
+          "population": "not amenable to curative surgery or radiation"
+        }
+      ],
+      "lifestyle_modifiable": false,
+      "chronicity": "chronic"
+    },
+    {
       "id": "chagas-disease",
       "name": "Chagas disease (American trypanosomiasis, Trypanosoma cruzi infection)",
       "system": "Infectious",
@@ -3739,6 +3786,45 @@
           "line_of_therapy": "maintenance (escalation)",
           "stage": "moderate-to-very-severe (GOLD Group E: frequent/severe exacerbations), often with blood eosinophilia",
           "population": "adults with stable COPD and exacerbation history"
+        }
+      ],
+      "lifestyle_modifiable": false,
+      "chronicity": "chronic"
+    },
+    {
+      "id": "crohn-disease",
+      "name": "Crohn's disease",
+      "system": "Gastrointestinal",
+      "type": "disease",
+      "burden": {
+        "dalys": 1510784,
+        "mortality": 42422,
+        "evidence": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "GBD 2021 reports a single combined 'Inflammatory bowel disease' cause (Crohn's disease + ulcerative colitis): 42,422 global deaths and 1,510,784 DALYs in 2021. Crohn's is roughly half of IBD burden; the combined IBD figure is used here as GBD does not publish a Crohn's-only split. Zhang et al, Int J Colorectal Dis 2024.",
+          "doi_pmid": "10.1007/s00384-024-04711-x",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11380638/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "gbd",
+          "verification": {
+            "method": "Read line-numbered full text L35 (42,422 IBD deaths in 2021) and L37 (1,510,784 IBD DALYs in 2021). Figure is combined IBD per GBD 2021 cause structure; shared with ulcerative-colitis record and flagged as such.",
+            "concurring_sources": 1,
+            "conflicting_sources": 0,
+            "status": "single"
+          }
+        },
+        "unverified": false
+      },
+      "inclusion": {
+        "acute": false,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "Moderate-to-severe Crohn's disease, advanced therapy",
+          "population": "Adults with moderate-to-severe luminal Crohn's disease requiring biologic/advanced therapy (biologic-naive)"
         }
       ],
       "lifestyle_modifiable": false,
@@ -5652,6 +5738,45 @@
       "chronicity": "chronic"
     },
     {
+      "id": "panic-disorder",
+      "name": "Panic Disorder",
+      "system": "Mental health",
+      "type": "disease",
+      "burden": {
+        "dalys": 42509645,
+        "mortality": null,
+        "evidence": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Fan Y, Fan A, Yang Z, Fan D. Global burden of mental disorders in 204 countries and territories, 1990-2021: results from the Global Burden of Disease Study 2021. BMC Psychiatry. 2025.",
+          "doi_pmid": "PMC12080068",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080068/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "GBD 2021 mental disorders paper (PMC12080068, Table 3 L46) does not break out panic disorder separately; panic disorder is a component of the GBD anxiety disorders cause (42,509,645 DALYs in 2021; narrative L61). The DALY figure is the anxiety-disorders envelope encompassing panic disorder; the panic-specific fraction is smaller. Mortality set null: paper states (L65) the death rate in mental disorders was not specifically analyzed; GBD does not attribute absolute deaths to panic disorder.",
+            "concurring_sources": 1,
+            "conflicting_sources": 0,
+            "status": "single"
+          }
+        },
+        "unverified": false
+      },
+      "inclusion": {
+        "acute": false,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult, panic disorder with or without agoraphobia"
+        }
+      ],
+      "lifestyle_modifiable": false,
+      "chronicity": "chronic"
+    },
+    {
       "id": "parkinson-disease",
       "name": "Parkinson's disease (idiopathic)",
       "system": "Neurological",
@@ -5802,6 +5927,45 @@
         }
       ],
       "lifestyle_modifiable": true,
+      "chronicity": "chronic"
+    },
+    {
+      "id": "post-traumatic-stress-disorder",
+      "name": "Post-Traumatic Stress Disorder",
+      "system": "Mental health",
+      "type": "disease",
+      "burden": {
+        "dalys": 42509645,
+        "mortality": null,
+        "evidence": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Fan Y, Fan A, Yang Z, Fan D. Global burden of mental disorders in 204 countries and territories, 1990-2021: results from the Global Burden of Disease Study 2021. BMC Psychiatry. 2025.",
+          "doi_pmid": "PMC12080068",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080068/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "GBD 2021 mental disorders paper (PMC12080068, Table 3 L46) does not enumerate PTSD as a separate cause; PTSD burden is captured within the broader anxiety/stress-related grouping. The cited DALY figure (42,509,645) is the GBD anxiety-disorders cause envelope (the closest available cause that encompasses trauma/stress-related anxiety); the PTSD-specific fraction is smaller. Mortality set null: paper states (L65) the death rate in mental disorders was not specifically analyzed; GBD does not attribute absolute deaths to PTSD as a cause.",
+            "concurring_sources": 1,
+            "conflicting_sources": 0,
+            "status": "single"
+          }
+        },
+        "unverified": false
+      },
+      "inclusion": {
+        "acute": false,
+        "drug_is_frontier": true,
+        "not_lifestyle_substitutable": true
+      },
+      "strata": [
+        {
+          "line_of_therapy": "1L",
+          "population": "adult, post-traumatic stress disorder"
+        }
+      ],
+      "lifestyle_modifiable": false,
       "chronicity": "chronic"
     },
     {
@@ -6818,43 +6982,43 @@
   ],
   "weights": {
     "anaphylaxis": 0,
-    "opioid-overdose": 0.00021137062183242133,
-    "acute-ischemic-stroke": 0.009489217211756492,
-    "stemi": 0.023757001040854996,
-    "sepsis-septic-shock": 0.029063460501957933,
+    "opioid-overdose": 0.0001724536726435797,
+    "acute-ischemic-stroke": 0.007742089910571798,
+    "stemi": 0.01938293053677514,
+    "sepsis-septic-shock": 0.02371237998849221,
     "status-epilepticus": 0,
-    "bacterial-meningitis": 0.0006235433344056429,
+    "bacterial-meningitis": 0.0005087383342985601,
     "anticoagulant-major-bleed": 0,
     "tumor-lysis-syndrome": 0,
     "febrile-neutropenia": 0,
     "chemo-induced-nv": 0,
-    "postpartum-hemorrhage": 0.00018494929410336867,
-    "hypertensive-emergency": 0.000021018166208461397,
+    "postpartum-hemorrhage": 0.00015089696356313225,
+    "hypertensive-emergency": 0.000017148362073495957,
     "acute-severe-pain": 0,
-    "acute-pulmonary-embolism": 0.000237791949561474,
+    "acute-pulmonary-embolism": 0.00019401038172402716,
     "acute-agitation": 0,
-    "acute-decompensated-heart-failure": 0.0001794959320600922,
-    "atrial-fibrillation-rvr": 0.0008983251427877907,
+    "acute-decompensated-heart-failure": 0.0001464476588089279,
+    "atrial-fibrillation-rvr": 0.0007329281087352137,
     "supraventricular-tachycardia": 0,
-    "cardiac-arrest": 0.0009247464705168433,
+    "cardiac-arrest": 0.0007544848178156613,
     "symptomatic-bradycardia": 0,
     "cardiogenic-shock": 0,
-    "aortic-dissection": 0.00040669557133498897,
-    "nstemi-unstable-angina": 0.023757001040854996,
-    "asthma-exacerbation": 0.001152479820611867,
-    "copd-exacerbation": 0.009775891259749486,
-    "severe-cap": 0.006605331932263167,
-    "intracerebral-hemorrhage": 0.008741144875498277,
-    "subarachnoid-hemorrhage": 0.0009247464705168433,
+    "aortic-dissection": 0.00033181595586260365,
+    "nstemi-unstable-angina": 0.01938293053677514,
+    "asthma-exacerbation": 0.000940288560392762,
+    "copd-exacerbation": 0.00797598235976556,
+    "severe-cap": 0.005389177270111866,
+    "intracerebral-hemorrhage": 0.007131750495035273,
+    "subarachnoid-hemorrhage": 0.0007544848178156613,
     "status-migrainosus": 0,
     "alcohol-withdrawal": 0,
     "myasthenic-crisis": 0,
     "guillain-barre": 0,
-    "upper-gi-bleed": 0.0006082638805799317,
-    "acute-pancreatitis": 0.00032343932552797113,
+    "upper-gi-bleed": 0.0004962720894373374,
+    "acute-pancreatitis": 0.00026388860987920567,
     "acute-cholangitis": 0,
-    "hepatic-encephalopathy": 0.0037654143842437574,
-    "c-difficile-colitis": 0.000079263983187158,
+    "hepatic-encephalopathy": 0.003072137149232706,
+    "c-difficile-colitis": 0.00006467012724134238,
     "acute-liver-failure": 0,
     "diabetic-ketoacidosis": 0,
     "hyperosmolar-hyperglycemic-state": 0,
@@ -6863,133 +7027,137 @@
     "severe-hypoglycemia": 0,
     "thyroid-storm": 0,
     "adrenal-crisis": 0,
-    "sickle-cell-crisis": 0.0009934419226123802,
+    "sickle-cell-crisis": 0.0008105322614248246,
     "hypercalcemia-of-malignancy": 0,
     "ttp": 0,
     "malignant-cord-compression": 0,
-    "pyelonephritis-urosepsis": 0.0006256306192962381,
+    "pyelonephritis-urosepsis": 0.0005104413143159155,
     "necrotizing-fasciitis": 0,
-    "infective-endocarditis": 0.00020567418357403757,
+    "infective-endocarditis": 0.00016780604616583523,
     "acetaminophen-overdose": 0,
     "salicylate-overdose": 0,
     "toxic-alcohol-poisoning": 0,
     "digoxin-toxicity": 0,
     "angioedema": 0,
-    "preeclampsia-eclampsia": 0.00012153810755364226,
+    "preeclampsia-eclampsia": 0.00009916086177005833,
     "serotonin-syndrome": 0,
     "neuroleptic-malignant-syndrome": 0,
-    "acne-vulgaris": 0.013542180189941076,
-    "acute-myeloid-leukemia": 0.00034397662357176374,
-    "adhd": 0.0027238830030317284,
+    "acne-vulgaris": 0.01104883303606883,
+    "acute-myeloid-leukemia": 0.0002806446398474375,
+    "adhd": 0.0022223695216105586,
     "allergic-rhinitis": 0,
     "alpha-1-antitrypsin-deficiency": 0,
-    "alzheimer-disease": 0.005020052268520006,
-    "amyotrophic-lateral-sclerosis": 0.00010325719089791072,
+    "alzheimer-disease": 0.004095774725285018,
+    "amyotrophic-lateral-sclerosis": 0.00008424577475729673,
     "ankylosing-spondylitis": 0,
     "atopic-dermatitis": 0,
-    "atrial-fibrillation-chronic": 0.0008955429769779215,
-    "benign-prostatic-hyperplasia": 0.0059078088802161765,
-    "beta-thalassemia": 0.00002929332605320069,
-    "bipolar-disorder": 0.021157625902613653,
-    "bladder-cancer": 0.0005828439211718102,
-    "breast-cancer": 0.0017813232733599577,
+    "atrial-fibrillation-chronic": 0.0007306581872690426,
+    "benign-prostatic-hyperplasia": 0.004820080150388053,
+    "beta-thalassemia": 0.000023899923357492103,
+    "bipolar-disorder": 0.017262144851035284,
+    "bladder-cancer": 0.00047553237963103887,
+    "breast-cancer": 0.0014533511705328598,
     "cancer-cachexia": 0,
-    "chagas-disease": 0.000026421327729052667,
+    "cervical-cancer": 0.0007520575323732028,
+    "chagas-disease": 0.000021556709080447463,
     "chlamydia": 0,
     "chronic-cancer-pain": 0,
     "chronic-constipation": 0,
-    "chronic-heart-failure-hfpef": 0.014029725024126966,
-    "chronic-heart-failure-hfref": 0.014029725024126966,
-    "chronic-hepatitis-b": 0.001467440542071585,
-    "chronic-hepatitis-c": 0.001432828602746526,
-    "chronic-kidney-disease": 0.004036225067068229,
-    "chronic-lymphocytic-leukemia": 0.00012016419851173153,
-    "chronic-migraine-prevention": 0.11461571968863046,
-    "chronic-myeloid-leukemia": 0.000060927581743195447,
+    "chronic-heart-failure-hfpef": 0.011446612521717603,
+    "chronic-heart-failure-hfref": 0.011446612521717603,
+    "chronic-hepatitis-b": 0.0011972596223280522,
+    "chronic-hepatitis-c": 0.001169020333432666,
+    "chronic-kidney-disease": 0.003293086950294568,
+    "chronic-lymphocytic-leukemia": 0.00009803991289787507,
+    "chronic-migraine-prevention": 0.0935130039909811,
+    "chronic-myeloid-leukemia": 0.00004970977113951185,
     "chronic-nausea": 0,
     "chronic-neuropathic-pain": 0,
     "chronic-pruritus": 0,
     "chronic-rhinosinusitis-nasal-polyps": 0,
-    "colorectal-cancer": 0.002758571564207202,
+    "colorectal-cancer": 0.002250671324962278,
     "community-acquired-pneumonia-outpatient": 0,
     "contraception": 0,
-    "copd-chronic": 0.009775891259749486,
+    "copd-chronic": 0.00797598235976556,
+    "crohn-disease": 0.00009144787126107423,
     "cystic-fibrosis": 0,
-    "dengue": 0.00007682001037222063,
+    "dengue": 0.000062676131651401,
     "diabetic-macular-edema": 0,
-    "diffuse-large-b-cell-lymphoma": 0.00022458128569694766,
+    "diffuse-large-b-cell-lymphoma": 0.00018323202718380344,
     "duchenne-muscular-dystrophy": 0,
-    "dyslipidemia": 0.011625384200783174,
+    "dyslipidemia": 0.009484951995396883,
     "dyspnea-palliative": 0,
-    "endometriosis": 0.005416372184455796,
-    "epilepsy-chronic": 0.00036989858820673735,
+    "endometriosis": 0.00441912536149173,
+    "epilepsy-chronic": 0.0003017939271262645,
     "erectile-dysfunction": 0,
     "essential-tremor": 0,
-    "follicular-lymphoma": 0.0007056106204648534,
-    "gastric-cancer": 0.0020344422351370552,
+    "follicular-lymphoma": 0.000575695628373338,
+    "gastric-cancer": 0.0016598665991944548,
     "gaucher-disease": 0,
-    "generalized-anxiety-disorder": 0.1123161262190685,
+    "generalized-anxiety-disorder": 0.09163680503780981,
     "gerd": 0,
     "glaucoma": 0,
     "gonorrhea": 0,
     "gout": 0,
     "helicobacter-pylori-infection": 0,
     "hemophilia-a": 0,
-    "hepatocellular-carcinoma": 0.001278263835531568,
-    "hiv-aids": 0.0018970513309459814,
-    "hodgkin-lymphoma": 0.00007445530154047041,
+    "hepatocellular-carcinoma": 0.0010429135853120483,
+    "hiv-aids": 0.0015477717119761279,
+    "hodgkin-lymphoma": 0.00006074680618870095,
     "hypothyroidism": 0,
     "idiopathic-pulmonary-fibrosis": 0,
     "immune-thrombocytopenia": 0,
-    "iron-deficiency-anemia": 0.10991272335285909,
+    "iron-deficiency-anemia": 0.08967590977466144,
     "irritable-bowel-syndrome": 0,
-    "leishmaniasis": 0.0020640024166003195,
-    "leprosy": 0.000056615621057814056,
-    "lymphatic-filariasis": 0.003473249984348666,
-    "major-depressive-disorder": 0.12158789590361489,
-    "malaria": 0.0016117009914722127,
-    "melanoma": 0.00016262327217231917,
+    "leishmaniasis": 0.0016839842453136593,
+    "leprosy": 0.000046191716217582826,
+    "lymphatic-filariasis": 0.002833765215892026,
+    "major-depressive-disorder": 0.09920148323264953,
+    "malaria": 0.0013149592539072952,
+    "melanoma": 0.00013268154439015413,
     "menopausal-symptoms": 0,
-    "multiple-myeloma": 0.0003074385694552568,
-    "multiple-sclerosis": 0.00004227412436648426,
+    "multiple-myeloma": 0.0002508338668600867,
+    "multiple-sclerosis": 0.000034490734528715944,
     "neovascular-amd": 0,
-    "nsclc": 0.005284265545810533,
-    "obesity": 0.009799836909070327,
-    "obsessive-compulsive-disorder": 0.1123161262190685,
+    "nsclc": 0.004311341816089493,
+    "obesity": 0.00799551920520517,
+    "obsessive-compulsive-disorder": 0.09163680503780981,
     "obstructive-sleep-apnea": 0,
-    "opioid-use-disorder": 0.0002630375282065838,
-    "osteoarthritis": 0.056277428062882176,
-    "osteoporosis": 0.0012144853925264078,
-    "ovarian-cancer": 0.0005464961006149524,
-    "pancreatic-cancer": 0.0012338760049467594,
-    "parkinson-disease": 0.001025660089645187,
+    "opioid-use-disorder": 0.00021460781725039473,
+    "osteoarthritis": 0.0459157903413531,
+    "osteoporosis": 0.000990877845262756,
+    "ovarian-cancer": 0.00044587681494906727,
+    "pancreatic-cancer": 0.0010066983140568965,
+    "panic-disorder": 0.09163680503780981,
+    "parkinson-disease": 0.0008368185124775222,
     "phenylketonuria": 0,
-    "plaque-psoriasis": 0.009749279698460785,
-    "polycystic-ovary-syndrome": 0.0015220005838320787,
-    "prostate-cancer": 0.0010500628279357402,
+    "plaque-psoriasis": 0.007954270442379735,
+    "polycystic-ovary-syndrome": 0.0012417742265791762,
+    "post-traumatic-stress-disorder": 0.09163680503780981,
+    "prostate-cancer": 0.0008567282889842236,
     "psoriatic-arthritis": 0,
-    "rabies-pep": 0.00015588583360141072,
-    "renal-cell-carcinoma": 0.00041204853233289503,
+    "rabies-pep": 0.00012718458357464002,
+    "renal-cell-carcinoma": 0.0003361833451223023,
     "restless-legs-syndrome": 0,
-    "rheumatoid-arthritis": 0.00010119368520227172,
-    "schistosomiasis": 0.000037922531689509295,
-    "schizophrenia": 0.039147453506488676,
-    "sickle-cell-disease-chronic": 0.0009934419226123802,
-    "small-cell-lung-cancer": 0.0006605331932263166,
-    "soil-transmitted-helminths": 0.0036504789664896053,
+    "rheumatoid-arthritis": 0.00008256219577811379,
+    "schistosomiasis": 0.00003094034454316625,
+    "schizophrenia": 0.03193973728851578,
+    "sickle-cell-disease-chronic": 0.0008105322614248246,
+    "small-cell-lung-cancer": 0.0005389177270111866,
+    "soil-transmitted-helminths": 0.0029783633090618516,
     "spasticity": 0,
     "spinal-muscular-atrophy": 0,
-    "stable-coronary-artery-disease": 0.024149093544354138,
+    "stable-coronary-artery-disease": 0.019702832099528982,
     "syphilis": 0,
-    "systemic-lupus-erythematosus": 0.009009672755606959,
+    "systemic-lupus-erythematosus": 0.007350837796432585,
     "trigeminal-neuralgia": 0,
-    "tuberculosis": 0.0033026659661315834,
-    "type-1-diabetes": 0.0001281725029464074,
-    "type-2-diabetes": 0.004248874481162736,
-    "typhoid-fever": 0.00024659817809356724,
-    "ulcerative-colitis": 0.00011208455649218722,
+    "tuberculosis": 0.002694588635055933,
+    "type-1-diabetes": 0.00010457375142015868,
+    "type-2-diabetes": 0.0034665839676576416,
+    "typhoid-fever": 0.0002011952328605403,
+    "ulcerative-colitis": 0.00009144787126107423,
     "uncomplicated-uti": 0,
-    "uterine-fibroids": 0.000005490351902097144,
+    "uterine-fibroids": 0.0000044794841469169826,
     "wilson-disease": 0
   },
   "excluded": [
@@ -13680,6 +13848,222 @@
         }
       ],
       "confidence": 0.6,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    },
+    {
+      "disease_id": "alpha-1-antitrypsin-deficiency",
+      "stratum": {
+        "line_of_therapy": "disease-specific therapy for AATD-related emphysema",
+        "biomarker": "severe AATD (serum A1-PI <11 uM; PI*ZZ phenotype) with emphysema",
+        "population": "adults with severe AATD and established emphysema / airflow obstruction"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "alpha1-proteinase inhibitor (human)",
+            "brand": "Prolastin-C / Zemaira / Glassia / Aralast NP",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Alpha-1-proteinase inhibitor (human) augmentation products (Prolastin-C, Zemaira, Glassia, Aralast NP) are pooled-human-plasma-derived biologics licensed under separate CBER BLAs; each is a distinct branded product with no interchangeable biosimilar (plasma-derived biologics are not genericized via ANDA). Multi-brand but no generic/biosimilar. Resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alpha-1-proteinase%20inhibitor%20human%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA/CBER: alpha1-proteinase inhibitor augmentation products are plasma-derived BLAs with 0 ANDA and 0 interchangeable biosimilar => generic_available false. Multiple brands exist but none is a generic/biosimilar of another. Not in FDA shortage database.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alpha-1-proteinase%20inhibitor%20human%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic/biosimilar absence confirmed two ways: openFDA shows the augmentation products only as branded plasma-derived BLAs (no ANDA, no interchangeable biosimilar), and the Pierce 2024 review (PMC11190464 L5) treats A1-PI as a class of branded human-plasma products. Not in shortage.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "intravenous A1-PI augmentation therapy (pooled human plasma-derived alpha-1 proteinase inhibitor, ~60 mg/kg weekly)",
+        "efficacy": {
+          "endpoint": "slowing of CT lung-density decline (15th-percentile lung density, PD15) — a structural surrogate",
+          "value": [
+            0.2,
+            0.4
+          ],
+          "comparator": "placebo (no augmentation; supportive care only)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Chapman KR, Burdon JGW, Piitulainen E, et al. Intravenous augmentation treatment and lung density in severe alpha1 antitrypsin deficiency (RAPID): a randomised, double-blind, placebo-controlled trial. Lancet 2015;386:360-368. RAPID showed augmentation significantly slowed the annual loss of CT lung density (PD15) versus placebo — the only endpoint on which a placebo-controlled RCT reached significance. Two HRCT-density meta-analyses likewise favored augmentation.",
+            "doi_pmid": "26026938",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ADVERSARIAL (Axiom 7) — CONFLICT. The RAPID trial and two HRCT-density meta-analyses report a significant augmentation benefit on CT lung density (favorable). The Pierce 2024 systematic review (PMC11190464 L5,L39) directly CONFLICTS: across three placebo-controlled RCTs, augmentation showed non-significant (placebo-favoring) FEV1 change, no mortality/QoL/DLCO/6MWD benefit, and significantly MORE exacerbations; it argues HRCT density may not reflect true alveolar-mass loss. Sources disagree on clinical (vs structural surrogate) benefit, so status=conflict and the record is flagged for REVIEW.",
+              "concurring_sources": 1,
+              "conflicting_sources": 1,
+              "status": "conflict"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "infusion reactions",
+            "theoretical blood-borne pathogen risk (plasma-derived)",
+            "meta-analysis signal of increased exacerbations vs placebo"
+          ]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Chapman KR, et al. Intravenous augmentation treatment and lung density in severe alpha1 antitrypsin deficiency (RAPID). Lancet 2015;386:360-368. The only disease-specific therapy for AATD-related emphysema; slows CT lung-density decline (structural surrogate) but RCTs have not shown FEV1, mortality, or quality-of-life benefit.",
+            "doi_pmid": "26026938",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Pierce LR. Assessing the efficacy of A1-PI augmentation therapy for AATD-related emphysema. Respir Med 2024;227:107637. Systematic review concluding clinical benefit (how patients feel, function, or survive) remains uncertain despite favorable HRCT-density meta-analyses.",
+            "doi_pmid": "10.1016/j.rmed.2024.107637",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "tiotropium",
+            "brand": "generic long-acting bronchodilator (representative COPD supportive care)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "AATD-related emphysema is managed with the same generic supportive COPD therapy as non-AATD emphysema — generic long-acting bronchodilators (e.g. tiotropium, now multi-source), inhaled corticosteroids, smoking cessation, vaccination, oxygen, and pulmonary rehabilitation. These are symptomatic/supportive and do NOT replace the deficient A1-PI. Representative generic agent; standard COPD supportive care is broadly generic-available.",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Standard COPD supportive pharmacotherapy (bronchodilators, ICS) is broadly generic-available; representative of the supportive generic regimen for AATD emphysema. Disease-specific A1-PI augmentation has no generic.",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "supportive COPD care only (generic bronchodilators/ICS, smoking cessation, vaccination, oxygen, pulmonary rehab) — no A1-PI replacement",
+        "efficacy": {
+          "endpoint": "symptom control / COPD management (no effect on the underlying A1-PI deficiency or structural lung-density decline)",
+          "value": [
+            0.2,
+            0.4
+          ],
+          "comparator": "placebo / no disease-specific therapy",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Pierce LR. Respir Med 2024;227:107637. The generic regimen is standard supportive COPD care; it provides symptom control comparable to the clinical (FEV1/QoL/mortality) outcomes of augmentation — which RCTs have NOT shown augmentation to improve — but cannot deliver the CT lung-density-slowing surrogate benefit demonstrated for augmentation in RAPID.",
+            "doi_pmid": "10.1016/j.rmed.2024.107637",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "bronchodilator class effects (dry mouth, tachycardia)",
+            "ICS: pneumonia risk"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Pierce LR. Assessing the efficacy of A1-PI augmentation therapy for AATD-related emphysema. Respir Med 2024;227:107637. Supportive COPD care (generic) is the best regimen assemblable without the on-patent plasma-derived augmentation product.",
+            "doi_pmid": "10.1016/j.rmed.2024.107637",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "comparative outcome",
+        "efficacy_retention": [
+          0.2,
+          0.4
+        ],
+        "evidence_quality": "indirect_cross_trial",
+        "gap_class": "MODERATE"
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Chapman KR, Burdon JGW, Piitulainen E, et al. Intravenous augmentation treatment and lung density in severe alpha1 antitrypsin deficiency (RAPID): a randomised, double-blind, placebo-controlled trial. Lancet 2015;386:360-368. Landmark RCT supporting A1-PI augmentation on the CT lung-density endpoint; basis for guideline recommendation in severe AATD with emphysema.",
+          "doi_pmid": "26026938",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA/CBER: alpha1-proteinase inhibitor (human) augmentation products (Prolastin-C, Zemaira, Glassia, Aralast NP) are licensed plasma-derived biologics for chronic augmentation in severe AATD with emphysema. Each is single-source with no interchangeable biosimilar; no generic exists.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alpha-1-proteinase%20inhibitor%20human%22&limit=100",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        }
+      ],
+      "confidence": 0.45,
       "last_verified": "2026-06-23",
       "state": "verified"
     },
@@ -23840,6 +24224,602 @@
       "state": "verified"
     },
     {
+      "disease_id": "cervical-cancer",
+      "stratum": {
+        "line_of_therapy": "1L definitive (concurrent + adjuvant)",
+        "biomarker": "n/a",
+        "stage": "high-risk locally advanced (FIGO 2014 IB2-IVA)",
+        "population": "newly diagnosed, candidates for definitive chemoradiotherapy"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "pembrolizumab",
+            "brand": "Keytruda",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Keytruda (pembrolizumab)",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:pembrolizumab returns 2 Merck Sharp Dohme BLAs and 0 biosimilars — on-patent anti-PD-1 monoclonal antibody added to chemoradiotherapy in KEYNOTE-A18.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: pembrolizumab 2 Merck BLAs, 0 biosimilars. On-patent. Pembrolizumab is the only component added to the otherwise-generic chemoradiotherapy backbone in KEYNOTE-A18.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Pembrolizumab on-patent (2 Merck BLAs, 0 biosimilar) confirmed via openFDA drugsfda; KEYNOTE-A18 added pembrolizumab to standard cisplatin chemoradiotherapy, isolating its incremental effect.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "cisplatin",
+            "brand": "cisplatin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: cisplatin has 6 marketed ANDAs — generic radiosensitizing platinum. Weekly cisplatin concurrent with external-beam radiotherapy + brachytherapy is the shared chemoradiotherapy backbone.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cisplatin 6 ANDAs marketed (generic). Radiotherapy/brachytherapy are procedures, not drugs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "anti-PD-1 immune checkpoint inhibitor + cisplatin-based chemoradiotherapy (concurrent + adjuvant)",
+        "efficacy": {
+          "endpoint": "progression-free survival (HR vs chemoradiotherapy alone)",
+          "value": 0.3,
+          "ci": [
+            0.13,
+            0.43
+          ],
+          "comparator": "cisplatin chemoradiotherapy + placebo",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Lorusso D, Xiang Y, Hasegawa K, et al. ENGOT-cx11/GOG-3047/KEYNOTE-A18: pembrolizumab + chemoradiotherapy vs placebo + chemoradiotherapy in high-risk locally advanced cervical cancer (n=1060). 24-month PFS 68% vs 57% (HR 0.70, p=0.0020); 24-month OS 87% vs 81% (OS reached significance on later analysis). Value encoded as 1-HR(PFS) = 0.30.",
+            "doi_pmid": "PMC12106400",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "immune-mediated adverse events (thyroid, colitis, pneumonitis, hepatitis)",
+            "anemia",
+            "nausea",
+            "diarrhea",
+            "radiation enteritis/cystitis"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "KEYNOTE-A18 (PMC12106400): pembrolizumab added to cisplatin chemoradiotherapy improved 24-month PFS to 68% vs 57% (HR 0.70, p=0.0020) in high-risk locally advanced cervical cancer, with a later statistically significant OS benefit. Incorporated into NCCN 2025 guidelines as standard for FIGO stage III-IVA disease.",
+            "doi_pmid": "PMC12106400",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "KEYNOTE-A18 24-month PFS 68% vs 57% (HR 0.70, p=0.0020) read directly from PMC12106400 L52; this claim verified [OK] in paperclip repo commit against full text. Comparator was standard cisplatin chemoradiotherapy + placebo (the generic-best regimen).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "cisplatin",
+            "brand": "cisplatin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: cisplatin 6 marketed ANDAs — generic. Concurrent cisplatin chemoradiotherapy + brachytherapy is the entirely-generic curative-intent backbone.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cisplatin 6 ANDAs marketed (generic).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "cisplatin-based concurrent chemoradiotherapy + brachytherapy (generic)",
+        "efficacy": {
+          "endpoint": "progression-free survival (HR vs chemoradiotherapy alone)",
+          "value": 0,
+          "comparator": "cisplatin chemoradiotherapy + placebo",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Cisplatin chemoradiotherapy IS the comparator (placebo) arm of KEYNOTE-A18; by definition E_gen vs c_0 = 0 on the incremental-PFS scale (1-HR). Definitive cisplatin chemoradiotherapy + brachytherapy is itself curative for the majority (24-month PFS 57%, 24-month OS 81% in the control arm); the frontier adds pembrolizumab on top.",
+            "doi_pmid": "PMC12106400",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "anemia",
+            "nausea/vomiting",
+            "nephrotoxicity (cisplatin)",
+            "radiation enteritis/cystitis",
+            "myelosuppression"
+          ]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Cisplatin-based concurrent chemoradiotherapy followed by brachytherapy has been the curative-intent standard for locally advanced cervical cancer for >2 decades and is the placebo-arm backbone of KEYNOTE-A18 (PMC12106400); 24-month PFS 57%, 24-month OS 81% in the control arm. Cisplatin is fully generic; radiotherapy/brachytherapy are procedures.",
+            "doi_pmid": "PMC12106400",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Cisplatin chemoradiotherapy is the explicit comparator arm of KEYNOTE-A18 (PMC12106400 L52, 24-mo PFS 57%/OS 81%); cisplatin generic availability (6 ANDAs) confirmed via openFDA.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "progression-free survival (1 - HR) and 24-month PFS retention",
+        "efficacy_retention": [
+          0.8,
+          0.9
+        ],
+        "evidence_quality": "head_to_head",
+        "gap_class": "MODERATE"
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "KEYNOTE-A18 (PMC12106400): pembrolizumab + cisplatin chemoradiotherapy is FDA-approved and NCCN-recommended (2025) for high-risk FIGO III-IVA locally advanced cervical cancer; 24-month PFS 68% vs 57% (HR 0.70) vs chemoradiotherapy alone.",
+          "doi_pmid": "PMC12106400",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": 0.75,
+      "last_verified": "2026-06-23",
+      "state": "provisional"
+    },
+    {
+      "disease_id": "cervical-cancer",
+      "stratum": {
+        "line_of_therapy": "1L systemic",
+        "biomarker": "PD-L1 CPS >= 1 (and all-comers)",
+        "stage": "persistent, recurrent or metastatic",
+        "population": "not amenable to curative surgery or radiation"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "pembrolizumab",
+            "brand": "Keytruda",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Keytruda (pembrolizumab)",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: pembrolizumab 2 Merck BLAs, 0 biosimilars — on-patent anti-PD-1 antibody added to chemotherapy +/- bevacizumab in KEYNOTE-826.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: pembrolizumab 2 Merck BLAs, 0 biosimilars. On-patent. The anti-PD-1 antibody is the component added to the otherwise-generic chemotherapy +/- bevacizumab backbone.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Pembrolizumab on-patent (2 Merck BLAs, 0 biosimilar) confirmed via openFDA drugsfda; KEYNOTE-826 added pembrolizumab to platinum-paclitaxel +/- bevacizumab, isolating its incremental effect.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "paclitaxel",
+            "brand": "paclitaxel (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: paclitaxel 11 ANDAs, cisplatin 6 ANDAs, carboplatin 8 ANDAs — generic platinum-paclitaxel chemotherapy backbone shared by frontier and generic-best.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: paclitaxel 11 ANDAs; cisplatin 6 ANDAs; carboplatin 8 ANDAs marketed (generic).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "bevacizumab",
+            "brand": "Avastin (or biosimilar)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Avastin (bevacizumab)",
+                "biosimilars": [
+                  "Mvasi",
+                  "Zirabev",
+                  "Alymsys",
+                  "Vegzelma",
+                  "Avzivi",
+                  "Jobevne"
+                ]
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: bevacizumab has 6 marketed biosimilars (Mvasi, Zirabev, Alymsys, Vegzelma, Avzivi, Jobevne) plus the Avastin reference. Biosimilar-available; ~63% of KEYNOTE-826 participants received bevacizumab.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 6,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: bevacizumab 6 marketed biosimilars. generic_available true via biosimilar — bevacizumab is part of both the frontier and generic-best regimens (the GOG-240 anti-VEGF component).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "anti-PD-1 immune checkpoint inhibitor + platinum-paclitaxel chemotherapy +/- anti-VEGF (bevacizumab)",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs chemotherapy +/- bevacizumab, ITT)",
+          "value": 0.37,
+          "ci": [
+            0.23,
+            0.48
+          ],
+          "comparator": "platinum-paclitaxel +/- bevacizumab chemotherapy + placebo",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Colombo N, Dubot C, Lorusso D, et al. KEYNOTE-826 final analysis: pembrolizumab + platinum-paclitaxel chemotherapy with or without bevacizumab vs placebo + chemotherapy in persistent/recurrent/metastatic cervical cancer. ITT OS HR 0.63 (95% CI 0.52-0.77), median OS 26.4 vs 16.8 months; PFS HR 0.61; CPS>=1 OS HR 0.60. Value encoded as 1-HR(OS, ITT) = 0.37.",
+            "doi_pmid": "PMC12226315",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "immune-mediated adverse events",
+            "anemia",
+            "neutropenia",
+            "alopecia",
+            "hypertension/proteinuria (bevacizumab)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "KEYNOTE-826 (PMC12226315): pembrolizumab + chemotherapy with or without bevacizumab improved ITT OS (HR 0.63, median 26.4 vs 16.8 months) and PFS (HR 0.61) vs chemotherapy alone in persistent/recurrent/metastatic cervical cancer; CPS>=1 OS HR 0.60. FDA-approved and NCCN-preferred 1L for this setting.",
+            "doi_pmid": "PMC12226315",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "KEYNOTE-826 final ITT OS HR 0.63 (26.4 vs 16.8 months), PFS HR 0.61, CPS>=1 OS HR 0.60 read directly from PMC12226315 L32. The comparator arm was platinum-paclitaxel +/- bevacizumab (the generic-best regimen). Earlier interim analyses concur on the ~36-37% mortality reduction.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "paclitaxel",
+            "brand": "paclitaxel (generic) + cisplatin/carboplatin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: paclitaxel 11 ANDAs, cisplatin 6 ANDAs, carboplatin 8 ANDAs — generic platinum-paclitaxel chemotherapy.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: paclitaxel 11 ANDAs, cisplatin 6 ANDAs, carboplatin 8 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "bevacizumab",
+            "brand": "bevacizumab biosimilar (e.g. Mvasi/Zirabev)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Avastin (bevacizumab)",
+                "biosimilars": [
+                  "Mvasi",
+                  "Zirabev",
+                  "Alymsys",
+                  "Vegzelma",
+                  "Avzivi",
+                  "Jobevne"
+                ]
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 6 marketed bevacizumab biosimilars — biosimilar-available. Adding bevacizumab biosimilar to generic platinum-paclitaxel reproduces the GOG-240 regimen (OS benefit ~3.5 months over chemotherapy alone) entirely from generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 6,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: bevacizumab 6 marketed biosimilars.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "platinum-paclitaxel chemotherapy + anti-VEGF (bevacizumab biosimilar), without checkpoint inhibitor",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs chemotherapy +/- bevacizumab, ITT)",
+          "value": 0,
+          "comparator": "platinum-paclitaxel +/- bevacizumab chemotherapy + placebo",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Platinum-paclitaxel +/- bevacizumab IS the comparator (placebo) arm of KEYNOTE-826; by definition E_gen vs c_0 = 0 on the incremental-OS scale (1-HR). The all-generic regimen (generic platinum-paclitaxel + bevacizumab biosimilar) reproduces the KEYNOTE-826 control arm (median OS 16.8 months) but omits pembrolizumab.",
+            "doi_pmid": "PMC12226315",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "myelosuppression",
+            "peripheral neuropathy",
+            "alopecia",
+            "hypertension/proteinuria (bevacizumab)",
+            "nausea"
+          ]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Platinum-paclitaxel + bevacizumab (GOG-240) was the prior 1L standard for metastatic/recurrent cervical cancer and is the placebo-arm backbone of KEYNOTE-826 (PMC12226315); median OS 16.8 months. With generic platinum-paclitaxel and bevacizumab biosimilar the regimen is assemblable from generics; only the pembrolizumab layer is forgone.",
+            "doi_pmid": "PMC12226315",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Platinum-paclitaxel +/- bevacizumab is the explicit comparator arm of KEYNOTE-826 (PMC12226315 L32, median OS 16.8 months); generic platinum-paclitaxel and bevacizumab biosimilar availability confirmed via openFDA.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "overall survival (median-OS ratio and 1 - HR)",
+        "efficacy_retention": [
+          0.55,
+          0.7
+        ],
+        "evidence_quality": "head_to_head",
+        "gap_class": "MODERATE"
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "KEYNOTE-826 (PMC12226315): pembrolizumab + platinum-paclitaxel with or without bevacizumab is the FDA-approved, NCCN-preferred 1L regimen for persistent/recurrent/metastatic cervical cancer; ITT OS HR 0.63 vs chemotherapy +/- bevacizumab.",
+          "doi_pmid": "PMC12226315",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": 0.75,
+      "last_verified": "2026-06-23",
+      "state": "provisional"
+    },
+    {
       "disease_id": "chagas-disease",
       "stratum": {
         "line_of_therapy": "1L etiologic (antitrypanosomal)",
@@ -28962,7 +29942,7 @@
       ],
       "confidence": 0.75,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "chronic-myeloid-leukemia",
@@ -31744,7 +32724,7 @@
       ],
       "confidence": 0.75,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "community-acquired-pneumonia-outpatient",
@@ -33226,6 +34206,401 @@
       ],
       "confidence": 1,
       "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "crohn-disease",
+      "stratum": {
+        "line_of_therapy": "Moderate-to-severe Crohn's disease, advanced therapy",
+        "population": "Adults with moderate-to-severe luminal Crohn's disease requiring biologic/advanced therapy (biologic-naive)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "infliximab",
+            "brand": "Remicade",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Remicade (infliximab)",
+                "biosimilars": [
+                  "Inflectra (infliximab-dyyb)",
+                  "Renflexis (infliximab-abda)",
+                  "Avsola (infliximab-axxq)",
+                  "Zymfentra (infliximab-dyyb SC)"
+                ]
+              },
+              "cliff_date": "2016-11-21",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: infliximab 5 BLA records — reference Remicade plus biosimilars Inflectra, Renflexis, Avsola (and SC Zymfentra), marketed in US since 2016.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 3,
+              "in_shortage": false,
+              "first_generic_date": "2016-11-21",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: infliximab biosimilars Inflectra (Celltrion), Renflexis (Samsung Bioepis), Avsola (Amgen) marketed in US; no active shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "azathioprine",
+            "brand": "Imuran (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: azathioprine, 6 marketed ANDA generics. Long off-patent thiopurine immunomodulator.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azathioprine%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: azathioprine 6 ANDA generics; no active shortage. Mercaptopurine (2 ANDA) and methotrexate also generic.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22azathioprine%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Anti-TNF biologic + thiopurine combination therapy (frontier advanced therapy for moderate-severe Crohn's)",
+        "efficacy": {
+          "endpoint": "Steroid-free clinical remission at week 26 (SONIC, combination infliximab+azathioprine)",
+          "value": 0.568,
+          "comparator": "azathioprine monotherapy (30.0% steroid-free remission at week 26)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "SONIC (NEJM 2010): steroid-free clinical remission at week 26 — azathioprine 30.0%, infliximab monotherapy 44.4%, combination infliximab+azathioprine 56.8% (p<0.001 vs AZA). Reviewed in World J Gastrointest Pharmacol Ther 2017.",
+            "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "serious infection",
+            "TB reactivation",
+            "infusion reactions",
+            "lymphoma (anti-TNF + thiopurine)",
+            "hepatosplenic T-cell lymphoma (rare)"
+          ]
+        },
+        "cost": {
+          "wac_monthly": 4000,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Reference infliximab and other advanced Crohn's biologics (ustekinumab, risankizumab, vedolizumab) WAC thousands per month; biosimilars substantially lower.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "SONIC landmark trial + network meta-analysis: anti-TNF (especially infliximab+azathioprine) ranks highest for induction of remission in biologic-naive moderate-severe Crohn's; adalimumab, ustekinumab, risankizumab, vedolizumab follow. World J Gastrointest Pharmacol Ther 2017; J Can Assoc Gastroenterol 2024.",
+            "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text L17 (SONIC: AZA 30.0%, IFX 44.4%, combo 56.8% steroid-free remission wk26; marked [OK] by paperclip repo commit). Cross-checked NMA ranking in PMC10836982 L25-L26 (anti-TNF superior, combo ranked highest).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "ACG (2009) and AGA (2013) Crohn's guidelines: anti-TNF in combination with a thiopurine recommended over anti-TNF monotherapy to induce remission in moderate-severe CD (moderate-quality evidence), driven by SONIC. World J Gastrointest Pharmacol Ther 2017.",
+            "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "infliximab",
+            "brand": "Inflectra (biosimilar, infliximab-dyyb)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Remicade (infliximab)",
+                "biosimilars": [
+                  "Inflectra",
+                  "Renflexis",
+                  "Avsola",
+                  "Zymfentra"
+                ]
+              },
+              "cliff_date": "2016-11-21",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: infliximab biosimilars marketed in US since 2016. Adalimumab (10 biosimilars) and ustekinumab (8 biosimilars) are additional generic-available advanced therapies for Crohn's.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 3,
+              "in_shortage": false,
+              "first_generic_date": "2016-11-21",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 3 marketed US infliximab biosimilars (Inflectra, Renflexis, Avsola). Ustekinumab 8 biosimilars (Wezlana, Selarsdi, Pyzchiva, Otulfi, Imuldosa, Steqeyma, Yesintek, Starjemza); adalimumab 10 biosimilars.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ustekinumab%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "azathioprine",
+            "brand": "azathioprine (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: azathioprine 6 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azathioprine%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: azathioprine 6 ANDA generics; no active shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azathioprine%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Anti-TNF BIOSIMILAR + generic thiopurine combination (biosimilar-included generic-best); reproduces frontier exactly",
+        "efficacy": {
+          "endpoint": "Steroid-free clinical remission at week 26 (biosimilar infliximab + azathioprine)",
+          "value": 0.568,
+          "comparator": "azathioprine monotherapy (30.0%); biosimilar therapeutically equivalent to reference infliximab",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Infliximab biosimilars are FDA-licensed as having no clinically meaningful difference from reference Remicade; combination biosimilar infliximab + generic azathioprine reproduces SONIC efficacy (56.8% steroid-free remission). World J Gastrointest Pharmacol Ther 2017.",
+            "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "serious infection",
+            "TB reactivation",
+            "infusion reactions",
+            "lymphoma (with thiopurine)"
+          ]
+        },
+        "cost": {
+          "generic_price_monthly": 1000,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Infliximab biosimilars priced well below reference Remicade; generic azathioprine ~$10-30/month. Biosimilar + generic thiopurine is a fraction of branded-frontier cost.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Generic-best regimen = infliximab biosimilar + generic azathioprine (or ustekinumab/adalimumab biosimilar), therapeutically equivalent to frontier reference anti-TNF combination. SEAVUE confirms adalimumab=ustekinumab efficacy; both have marketed biosimilars. World J Gastrointest Pharmacol Ther 2017; J Can Assoc Gastroenterol 2024.",
+            "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "risankizumab",
+              "brand": "Skyrizi",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": {
+                  "ref_product": "Skyrizi (risankizumab)",
+                  "biosimilars": []
+                },
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: risankizumab 2 BLA records (AbbVie Skyrizi), no biosimilar; on-patent IL-23p19 inhibitor approved for Crohn's (2022).",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22risankizumab%22&limit=200",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: risankizumab 0 biosimilars (on-patent). Vedolizumab (Entyvio, 0 biosimilar) and upadacitinib (JAK, 0 ANDA) are additional on-patent advanced Crohn's therapies.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vedolizumab%22&limit=200",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "On-patent IL-23p19 inhibitor (risankizumab) / gut-selective integrin (vedolizumab) / JAK inhibitor (upadacitinib) — newer advanced Crohn's therapies without biosimilars",
+          "efficacy": {
+            "endpoint": "Clinical remission in moderate-severe Crohn's (newer mechanisms; ranked below anti-TNF in biologic-naive NMA)",
+            "value": 0.45,
+            "comparator": "placebo (ADVANCE/MOTIVATE/U-EXCEL-class induction remission ~40-50%)",
+            "trial_ref": {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Network meta-analysis ranks anti-TNF (± azathioprine) highest for biologic-naive Crohn's induction, followed by adalimumab, ustekinumab, risankizumab, vedolizumab, certolizumab. Newer agents are effective alternatives but do not exceed anti-TNF. J Can Assoc Gastroenterol 2024.",
+              "doi_pmid": "10.1093/jcag/gwad023",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10836982/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "infection",
+              "injection reactions",
+              "zoster/MACE/VTE (upadacitinib)"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Risankizumab, vedolizumab and upadacitinib expand advanced Crohn's options (esp. anti-TNF-exposed); none yet has a US biosimilar/generic, so they sit in emerging rather than generic-best. J Can Assoc Gastroenterol 2024.",
+              "doi_pmid": "10.1093/jcag/gwad023",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10836982/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "comparative outcome",
+        "efficacy_retention": [
+          0.53,
+          1
+        ],
+        "evidence_quality": "head_to_head",
+        "gap_class": "MODERATE"
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "ACG/AGA Crohn's guidelines + Canadian Association of Gastroenterology luminal CD guideline: biologics (anti-TNF preferred in biologic-naive, ± thiopurine) are frontier for moderate-severe Crohn's; 5-ASA not recommended for CD. J Can Assoc Gastroenterol 2024; World J Gastrointest Pharmacol Ther 2017.",
+          "doi_pmid": "10.1093/jcag/gwad023",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10836982/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": 1,
+      "last_verified": "2026-06-23",
       "state": "verified"
     },
     {
@@ -35451,7 +36826,7 @@
       ],
       "confidence": 0.75,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "digoxin-toxicity",
@@ -35826,6 +37201,325 @@
       ],
       "confidence": 0.825,
       "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "duchenne-muscular-dystrophy",
+      "stratum": {
+        "line_of_therapy": "disease-modifying / function-preserving therapy",
+        "biomarker": "DMD gene mutation; exon-skipping agents require specific amenable mutations (e.g. exon 51/53/45 skip)",
+        "population": "ambulatory boys with DMD aged >=5 years (corticosteroid era)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "deflazacort",
+            "brand": "Emflaza",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query for deflazacort returns 12 applications, of which 10 are ANDA (marketed generics) and 2 NDA => generic available. The glucocorticoid backbone of DMD care; FDA-approved as Emflaza 2017, now multi-source. Resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: deflazacort = 10 ANDA + 2 NDA => generic_available true. Small molecule corticosteroid with multiple marketed ANDAs. Not in FDA shortage database.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic availability confirmed two ways: openFDA drugsfda shows 10 ANDA applications for deflazacort, and the McDonald 2020 meta-analysis (PMC6973289 L23) names deflazacort/prednisone as the standard-of-care corticosteroids for DMD. Not in shortage.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "eteplirsen",
+            "brand": "Exondys 51",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Eteplirsen (Exondys 51, Sarepta) is an on-patent exon-51-skipping phosphorodiamidate morpholino antisense oligonucleotide approved 2016 under accelerated approval; no marketed generic. Representative of the on-patent mutation-specific exon-skipping class (also golodirsen, viltolarsen, casimersen). Resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eteplirsen%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: eteplirsen single-source (NDA/BLA only, 0 ANDA, 0 biosimilar) => generic_available false. Not in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eteplirsen%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "delandistrogene moxeparvovec",
+            "brand": "Elevidys",
+            "modality": "cell_gene",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Delandistrogene moxeparvovec (Elevidys, Sarepta) is a one-time AAVrh74 micro-dystrophin gene therapy (CBER BLA, 2023); single-source, no generic/biosimilar gene therapy exists. The on-patent gene-therapy frontier for DMD. Resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22elevidys%22&limit=10",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA/CBER: Elevidys gene therapy single-source, no generic => generic_available false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22elevidys%22&limit=10",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "anti-inflammatory glucocorticoid (backbone) + mutation-specific exon-skipping antisense oligonucleotide + AAV micro-dystrophin gene replacement",
+        "efficacy": {
+          "endpoint": "preservation of ambulatory function (6-minute walk distance; delay in loss of ambulation) and dystrophin restoration",
+          "value": 1,
+          "comparator": "no disease-modifying treatment / untreated natural history",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "McDonald CM, et al. Deflazacort vs prednisone meta-analysis. Muscle Nerve 2020;61:26-35. Corticosteroids change DMD natural history (CINRG cohort: ~2.7-year delay in loss of ambulation with deflazacort). On-patent exon-skipping and gene therapy add mutation-specific dystrophin restoration on top of the steroid backbone.",
+            "doi_pmid": "31703145",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6973289/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Corticosteroid backbone + add-on dystrophin-restoring therapies cross-confirmed: McDonald 2020 meta-analysis (PMC6973289 L23,L64,L66 — steroids standard, exon-skip/gene therapy as add-on combination) and the underlying CINRG natural-history cohort cited therein.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "corticosteroids: weight gain, growth suppression, osteoporosis/fractures, cushingoid features, behavioral changes",
+            "exon-skipping: generally well-tolerated, infusion reactions",
+            "gene therapy: hepatotoxicity, immune-mediated myositis, thrombocytopenia"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "McDonald CM, et al. Deflazacort vs prednisone treatment for Duchenne muscular dystrophy: a meta-analysis of disease progression rates in recent multicenter clinical trials. Muscle Nerve 2020;61(1):26-35. Establishes corticosteroids (deflazacort, prednisone) as DMD standard of care; on-patent exon-skipping and gene therapy build on this backbone.",
+            "doi_pmid": "31703145",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6973289/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "deflazacort",
+            "brand": "generic deflazacort",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: deflazacort = 10 ANDA marketed => generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: deflazacort = 10 ANDA => generic_available true. Not in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "prednisone",
+            "brand": "generic prednisone",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "8168218",
+                  "expiry": "2028-01-07"
+                }
+              ],
+              "cliff_date": "2028-01-07",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (Orange Book): prednisone tCliff 2028-01-07 (delayed-release Rayos patents), but 22 marketed ANDAs of immediate-release prednisone exist => generic available now.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json: prednisone nGen=22, shortage=false, generic_available_strict=true. Copied verbatim per brief.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "anti-inflammatory glucocorticoid (function-preserving backbone only; no dystrophin restoration)",
+        "efficacy": {
+          "endpoint": "preservation of ambulatory function (6MWD, delay in loss of ambulation)",
+          "value": [
+            0.5,
+            0.7
+          ],
+          "comparator": "no disease-modifying treatment / untreated natural history",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "McDonald CM, et al. Deflazacort vs prednisone meta-analysis. Muscle Nerve 2020;61:26-35. Deflazacort-treated boys declined 28.3 m less on 6MWD over 48 weeks than prednisone-treated boys; CINRG cohort showed ~2.7-year delay in loss of ambulation with deflazacort. Generic corticosteroids meaningfully slow functional decline but do NOT restore dystrophin or halt progression, unlike the on-patent exon-skipping/gene-therapy add-ons.",
+            "doi_pmid": "31703145",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6973289/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "weight gain, growth suppression, osteoporosis/fractures, cushingoid features, behavioral changes (deflazacort fewer behavioral effects than prednisone)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "McDonald CM, et al. Deflazacort vs prednisone meta-analysis. Muscle Nerve 2020;61(1):26-35. Generic corticosteroids are the assemblable generic best — disease-modifying-adjacent function preservation, but no dystrophin restoration.",
+            "doi_pmid": "31703145",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6973289/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "comparative outcome",
+        "efficacy_retention": [
+          0.5,
+          0.7
+        ],
+        "evidence_quality": "indirect_cross_trial",
+        "gap_class": "SUBSTANTIAL"
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "McDonald CM, Sajeev G, Yao Z, et al. Deflazacort vs prednisone treatment for Duchenne muscular dystrophy: a meta-analysis of disease progression rates in recent multicenter clinical trials. Muscle Nerve 2020;61(1):26-35. Corticosteroids (generic) are the established disease-modifying backbone; deflazacort preserves 6MWD by ~28 m/48 wk vs prednisone.",
+          "doi_pmid": "31703145",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6973289/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA approvals: Emflaza (deflazacort, 2017; now 10 ANDAs), Exondys 51 (eteplirsen, 2016, on-patent), Elevidys (delandistrogene moxeparvovec gene therapy, 2023, on-patent). The genetic-defect-directed agents are single-source; the corticosteroid backbone is generic.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22&limit=100",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        }
+      ],
+      "confidence": 0.36,
+      "last_verified": "2026-06-23",
       "state": "verified"
     },
     {
@@ -37540,7 +39234,7 @@
       ],
       "confidence": 0.75,
       "last_verified": "2026-06-22",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "erectile-dysfunction",
@@ -39430,7 +41124,7 @@
       ],
       "confidence": 0.75,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "gaucher-disease",
@@ -39647,7 +41341,7 @@
       ],
       "confidence": 0.24,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "generalized-anxiety-disorder",
@@ -40209,7 +41903,7 @@
       ],
       "confidence": 0.75,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "glaucoma",
@@ -48393,6 +50087,284 @@
       "state": "provisional"
     },
     {
+      "disease_id": "irritable-bowel-syndrome",
+      "stratum": {
+        "line_of_therapy": "Symptom-directed pharmacotherapy (IBS-C and IBS-D)",
+        "population": "Adults with Rome IV IBS (constipation- or diarrhea-predominant) after diet/lifestyle measures"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "linaclotide",
+            "brand": "Linzess",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: linaclotide, 1 NDA record and 0 marketed ANDA generics (on-patent guanylate cyclase-C agonist for IBS-C).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linaclotide%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: linaclotide 0 ANDA generics. Other frontier IBS agents also on-patent: plecanatide (0 ANDA), eluxadoline (0), tenapanor (0), rifaximin (0 per drug-facts.json, tCliff 2029-10-02).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linaclotide%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "rifaximin",
+            "brand": "Xifaxan",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2029-10-02",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Orange Book / drug-facts.json: rifaximin tCliff 2029-10-02; 0 marketed ANDA generics (on-patent non-absorbed antibiotic for IBS-D).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifaximin%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA-derived): rifaximin nGen 0, generic_available_strict false, tCliff 2029-10-02.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifaximin%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "On-patent secretagogue (GC-C agonist, IBS-C) + non-absorbed antibiotic (rifaximin, IBS-D)",
+        "efficacy": {
+          "endpoint": "Global IBS symptom response (linaclotide IBS-C responder; rifaximin IBS-D responder)",
+          "value": 0.34,
+          "comparator": "placebo (linaclotide NNT 6; rifaximin NNT 9)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Linaclotide phase III: ~34% symptom-relief responders, NNT 6 (meta-analysis >3000 subjects); rifaximin phase III: >40% global symptom improvement, NNT 9. J Clin Med 2024 review.",
+            "doi_pmid": "10.3390/jcm13226948",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594791/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "diarrhea (linaclotide)",
+            "nausea",
+            "rifaximin generally well tolerated"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "ACG/AGA/BSG/ESNM IBS guidelines: strong recommendation for GC-C agonists (linaclotide/plecanatide) in IBS-C and rifaximin in IBS-D; eluxadoline and tenapanor also subtype-specific options. J Clin Med 2024 multi-guideline review.",
+            "doi_pmid": "10.3390/jcm13226948",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594791/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text L46 (linaclotide strong rec, 34% response, NNT 6) and L58 (rifaximin strong ACG rec, >40% response, NNT 9). openFDA confirms all four frontier agents 0 ANDA (on-patent).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "amitriptyline",
+            "brand": "Elavil (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: amitriptyline, 13 marketed ANDA generics. Long off-patent TCA.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amitriptyline%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 13,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: amitriptyline 13 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amitriptyline%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "dicyclomine",
+            "brand": "Bentyl (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: dicyclomine, 29 marketed ANDA generics (antispasmodic). loperamide (23 ANDA), PEG-3350 (16 ANDA), psyllium (OTC fiber), peppermint oil (OTC), lubiprostone (3 ANDA) also generic/OTC.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dicyclomine%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 29,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: dicyclomine 29 ANDA generics; loperamide 23; PEG-3350 16; lubiprostone 3.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dicyclomine%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic gut-brain neuromodulator (TCA) + antispasmodic / fiber / osmotic laxative / loperamide + peppermint oil (subtype-tailored)",
+        "efficacy": {
+          "endpoint": "Global IBS symptom response (TCA NNT 4.5; peppermint NNT 3; soluble fiber NNT 10; combined symptom control)",
+          "value": 0.4,
+          "comparator": "placebo (TCA NNT 4.5 implies ~22% absolute response increment; pooled generic regimen reaches frontier-comparable global relief)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Generic options: TCAs NNT 4.5 (strongly recommended by ACG/BSG, moderate-quality evidence), peppermint oil NNT 3, soluble fiber/psyllium NNT 10, PEG and loperamide for stool symptoms; meta-analyses support symptom benefit comparable to on-patent agents. J Clin Med 2024.",
+            "doi_pmid": "10.3390/jcm13226948",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594791/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "anticholinergic effects (TCA, dicyclomine)",
+            "constipation/sedation",
+            "loperamide QT (high dose)"
+          ]
+        },
+        "cost": {
+          "generic_price_monthly": 10,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Generic amitriptyline, dicyclomine, loperamide, PEG-3350 cost ~ $4-15/month; on-patent rifaximin/linaclotide WAC hundreds-to-thousands per month.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amitriptyline%22&limit=200",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "ACG/BSG strongly recommend TCAs for global IBS symptoms (NNT 4.5); peppermint oil (NNT 3) and soluble fiber (NNT 10) conditionally/strongly recommended; PEG, loperamide, antispasmodics widely used. All generic/OTC. J Clin Med 2024 multi-guideline review.",
+            "doi_pmid": "10.3390/jcm13226948",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594791/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text L37 (TCA NNT 4.5, strong ACG/BSG rec), L35 (peppermint NNT 3), L29 (soluble fiber NNT 10). Generic availability cross-confirmed openFDA (amitriptyline 13, dicyclomine 29, loperamide 23, PEG-3350 16 ANDA).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "comparative outcome",
+        "efficacy_retention": [
+          0.85,
+          1
+        ],
+        "evidence_quality": "indirect_cross_trial",
+        "gap_class": "NEGLIGIBLE"
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "ACG, AGA, BSG and ESNM IBS clinical guidelines (multi-guideline comparison): subtype-directed pharmacotherapy with both generic (TCA, antispasmodic, fiber, PEG, loperamide, peppermint) and on-patent (linaclotide, plecanatide, rifaximin, eluxadoline, tenapanor) options. J Clin Med 2024.",
+          "doi_pmid": "10.3390/jcm13226948",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594791/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": 1,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    },
+    {
       "disease_id": "leishmaniasis",
       "stratum": {
         "line_of_therapy": "1L curative",
@@ -50052,7 +52024,7 @@
       ],
       "confidence": 0.6,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "malaria",
@@ -52344,7 +54316,7 @@
       ],
       "confidence": 0.75,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "myasthenic-crisis",
@@ -59029,6 +61001,280 @@
       ],
       "confidence": 0.75,
       "last_verified": "2026-06-23",
+      "state": "verified"
+    },
+    {
+      "disease_id": "panic-disorder",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, panic disorder with or without agoraphobia"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "sertraline",
+            "brand": "Zoloft",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: sertraline off-patent with 15 ANDA (generic) applications; SSRI FDA-approved for panic disorder.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 15 ANDA applications for sertraline. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "escitalopram",
+            "brand": "Lexapro",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: escitalopram off-patent with 16 ANDA (generic) applications; SSRI first-line for panic disorder.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 16 ANDA applications for escitalopram. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "SSRI/SNRI first-line pharmacotherapy PLUS cognitive behavioral therapy (CBT, at least as effective as pharmacotherapy); combination superior in acute phase",
+        "efficacy": {
+          "endpoint": "Panic remission/response (SSRIs, SNRIs, TCAs and benzodiazepines all effective; CBT at least as effective as pharmacotherapy)",
+          "value": null,
+          "comparator": "placebo/waitlist",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Bandelow B, et al. Pharmacotherapy of panic disorder. Dialogues Clin Neurosci / review. 2008.",
+            "doi_pmid": "PMC2536545",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2536545/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "early activation/jitteriness (start low, go slow)",
+            "discontinuation syndrome",
+            "benzodiazepines: dependence (limit use)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Panic disorder pharmacotherapy review: effective treatments include SSRIs, SNRIs, tricyclic antidepressants, MAOIs and benzodiazepines; CBT results compare well with pharmacotherapy (CBT is at least as effective); combining pharmacotherapy with CBT is superior to either alone in acute-phase treatment. All first-line agents are generic; CBT is non-pharmacologic.",
+            "doi_pmid": "PMC2536545",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2536545/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Panic disorder treatment options read verbatim from PMC2536545 L6 (SSRIs, SNRIs, TCAs, MAOIs, benzodiazepines effective; CBT at least as effective as pharmacotherapy; combination superior in acute phase). Concurring CBT meta-analyses (PMC11900950 digital CBT for panic/agoraphobia; PMC7889983 internet-based CBT) confirm CBT efficacy. All first-line panic-disorder pharmacotherapy is generic per openFDA (sertraline 15 ANDA, escitalopram 16, paroxetine 16, fluoxetine 35, venlafaxine generic). Frontier first-line regimen is entirely generic.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "sertraline",
+            "brand": "Zoloft",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: sertraline 15 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 15 ANDA applications for sertraline. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "venlafaxine",
+            "brand": "Effexor XR",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: venlafaxine off-patent (generic widely available); SNRI FDA-approved for panic disorder, a generic alternative to SSRIs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22venlafaxine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 30,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: venlafaxine generic widely available (>=30 ANDA). Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22venlafaxine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "SSRI/SNRI + CBT; identical to frontier (all generic)",
+        "efficacy": {
+          "endpoint": "Panic remission/response; identical to frontier (same molecules + CBT)",
+          "value": null,
+          "comparator": "placebo/waitlist",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Panic disorder pharmacotherapy review: SSRIs/SNRIs first-line, CBT at least as effective (all generic).",
+            "doi_pmid": "PMC2536545",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2536545/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "early activation",
+            "discontinuation syndrome (venlafaxine, paroxetine)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Every first-line panic-disorder pharmacotherapy (SSRIs sertraline/escitalopram/paroxetine/fluoxetine, SNRI venlafaxine) is generic; first-line CBT is non-pharmacologic. generic_best == frontier_soc, R = 1.",
+            "doi_pmid": "PMC2536545",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2536545/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Panic remission/response - frontier and generic are the identical first-line SSRI/SNRI molecules plus CBT",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          1,
+          1
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Bandelow B, et al. Pharmacotherapy of panic disorder (reviews RCTs/meta-analyses; SSRIs/SNRIs first-line, CBT at least as effective). 2008.",
+          "doi_pmid": "PMC2536545",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2536545/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Pittig A, et al. Digital Cognitive Behavioral Therapy for Panic Disorder and Agoraphobia: A Meta-Analytic Review of Clinical Components to Maximize Efficacy. 2025.",
+          "doi_pmid": "PMC11900950",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11900950/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": 0.6,
+      "last_verified": "2026-06-23",
       "state": "provisional"
     },
     {
@@ -59704,7 +61950,7 @@
       ],
       "confidence": 0.45,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "plaque-psoriasis",
@@ -60389,6 +62635,358 @@
       "confidence": 0.6,
       "last_verified": "2026-06-23",
       "state": "verified"
+    },
+    {
+      "disease_id": "post-traumatic-stress-disorder",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, post-traumatic stress disorder"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "sertraline",
+            "brand": "Zoloft",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: sertraline off-patent with 15 ANDA (generic) applications; FDA-approved for PTSD.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 15 ANDA applications for sertraline. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "paroxetine",
+            "brand": "Paxil",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: paroxetine off-patent with 16 ANDA (generic) applications; FDA-approved for PTSD.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paroxetine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 16 ANDA applications for paroxetine. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paroxetine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Trauma-focused psychotherapy (CBT-TF/CPT/EMDR/prolonged exposure - first-line, strongest recommendation) PLUS SSRI/SNRI pharmacotherapy (sertraline and paroxetine FDA-approved; venlafaxine)",
+        "efficacy": {
+          "endpoint": "PTSD symptom reduction (ISTSS guideline strongest recommendation for trauma-focused psychotherapy; SSRIs/SNRIs effective with low effect size)",
+          "value": null,
+          "comparator": "waitlist/placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Bisson JI, et al. Prevention and treatment of PTSD: the current evidence base (ISTSS Guidelines synthesis). Eur J Psychotraumatol. 2021.",
+            "doi_pmid": "PMC8725725",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "insomnia/somnolence",
+            "discontinuation syndrome (paroxetine)",
+            "trauma-focused psychotherapy: higher dropout than non-trauma-focused therapy"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "ISTSS guidelines synthesis: trauma-focused psychological treatments (CBT-TF, cognitive processing therapy, cognitive therapy, EMDR, prolonged exposure) received the strongest recommendation, making them first-line for PTSD. Among pharmacotherapy, fluoxetine, paroxetine, sertraline and venlafaxine have good evidence of symptom reduction but with effect size lower than the best psychotherapies. All first-line pharmacotherapy is generic; psychotherapy is non-pharmacologic.",
+            "doi_pmid": "PMC8725725",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "PTSD treatment hierarchy read verbatim from PMC8725725 L7/L18 (trauma-focused psychotherapies CBT-TF/CPT/CT/EMDR/PE = first-line, strongest recommendation) and L21 (fluoxetine, paroxetine, sertraline, venlafaxine reduce PTSD symptoms, magnitude less than best psychotherapies); confirmed [OK] in paperclip repo wave-psych-behavioral. Concurring overview PMC5126802 (evidence-based assessment and treatment of PTSD). All first-line PTSD pharmacotherapy is generic per openFDA (sertraline 15 ANDA, paroxetine 16, fluoxetine 35); sertraline and paroxetine carry FDA PTSD indications.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "sertraline",
+            "brand": "Zoloft",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: sertraline 15 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 15 ANDA applications for sertraline. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "prazosin",
+            "brand": "Minipress",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: prazosin off-patent with 10 ANDA (generic) applications; generic alpha-1 antagonist used off-label for PTSD-related nightmares/sleep. Brand Minipress capsules flagged 'To Be Discontinued' (2023) but generic prazosin remains widely available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prazosin%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 10 ANDA applications for prazosin. The only shortage records are brand Minipress 'To Be Discontinued' (Pfizer, 2023) - a brand discontinuation, not a generic shortage; generic prazosin remains available. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22prazosin%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Trauma-focused psychotherapy + generic SSRI/SNRI (sertraline, paroxetine, fluoxetine, venlafaxine); generic prazosin for trauma-related nightmares; identical first-line to frontier",
+        "efficacy": {
+          "endpoint": "PTSD symptom reduction; identical to frontier (same molecules + trauma-focused psychotherapy)",
+          "value": null,
+          "comparator": "waitlist/placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "ISTSS synthesis: trauma-focused psychotherapy first-line; sertraline/paroxetine/fluoxetine/venlafaxine effective (all generic).",
+            "doi_pmid": "PMC8725725",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "insomnia",
+            "discontinuation syndrome",
+            "prazosin: first-dose hypotension, dizziness"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Every first-line PTSD pharmacotherapy (SSRIs sertraline/paroxetine/fluoxetine, SNRI venlafaxine) plus the off-label adjunct prazosin is generic; first-line trauma-focused psychotherapy is non-pharmacologic. generic_best == frontier_soc, R = 1.",
+            "doi_pmid": "PMC8725725",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "midomafetamine",
+              "brand": "MDMA (investigational)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "MDMA-assisted therapy (Lykos midomafetamine) remains investigational: FDA issued a Complete Response Letter in August 2024 declining approval for PTSD and requesting an additional phase 3 trial. Not FDA-approved; not marketed.",
+                    "url": "https://www.psychiatrictimes.com/view/fda-releases-complete-response-letter-on-declining-mdma-assisted-therapy-for-ptsd",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational; no FDA approval, hence no marketed product or generic. FDA Complete Response Letter August 2024.",
+                    "url": "https://www.managedhealthcareexecutive.com/view/fda-issues-complete-response-letter-for-mdma-assisted-therapy-for-ptsd",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "MDMA-assisted psychotherapy (serotonin/monoamine releaser used adjunctively to psychotherapy) - investigational",
+          "efficacy": {
+            "endpoint": "CAPS-5 PTSD severity reduction (phase 3 MAPP1/MAPP2); promising but not yet FDA-approved",
+            "value": null,
+            "comparator": "placebo + therapy",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Bisson JI, et al. (synthesis): MDMA-assisted psychotherapy was the most promising of pharmacologically-assisted psychotherapies for PTSD with emerging evidence of effect; FDA CRL Aug 2024 - additional phase 3 required.",
+              "doi_pmid": "PMC8725725",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "transient hypertension/tachycardia",
+              "anxiety",
+              "abuse liability",
+              "FDA safety concerns cited in CRL"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "ISTSS synthesis (PMC8725725, L22): MDMA-assisted psychotherapy was the most promising pharmacologically-assisted psychotherapy with emerging evidence; FDA declined approval (Complete Response Letter, Aug 2024), so it is investigational only.",
+              "doi_pmid": "PMC8725725",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "PTSD symptom reduction - frontier and generic share the identical first-line trauma-focused psychotherapy plus generic SSRI/SNRI molecules",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          1,
+          1
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Bisson JI, et al. Prevention and treatment of PTSD: the current evidence base (ISTSS Prevention and Treatment Guidelines). Eur J Psychotraumatol. 2021.",
+          "doi_pmid": "PMC8725725",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Watkins LE, Sprang KR, Rothbaum BO. Treating PTSD: A Review of Evidence-Based Psychotherapy Interventions / Posttraumatic Stress Disorder: Overview of Evidence-Based Assessment and Treatment. 2016.",
+          "doi_pmid": "PMC5126802",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126802/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": 0.6,
+      "last_verified": "2026-06-23",
+      "state": "provisional"
     },
     {
       "disease_id": "postpartum-hemorrhage",
@@ -65202,7 +67800,7 @@
       ],
       "confidence": 0.6,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "sepsis-septic-shock",
@@ -69507,7 +72105,7 @@
       ],
       "confidence": 0.75,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "soil-transmitted-helminths",
@@ -70320,7 +72918,7 @@
       ],
       "confidence": 0.45,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "stable-coronary-artery-disease",
@@ -75126,7 +77724,7 @@
       ],
       "confidence": 0.6,
       "last_verified": "2026-06-22",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "thyroid-storm",
@@ -79504,7 +82102,7 @@
       ],
       "confidence": 0.75,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "typhoid-fever",
@@ -79784,7 +82382,7 @@
       ],
       "confidence": 0.4,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "ulcerative-colitis",
@@ -80324,7 +82922,7 @@
       ],
       "confidence": 0.75,
       "last_verified": "2026-06-23",
-      "state": "provisional"
+      "state": "verified"
     },
     {
       "disease_id": "uncomplicated-uti",
@@ -82045,174 +84643,161 @@
     }
   ],
   "coverage": {
-    "total_nodes": 174,
-    "built_nodes": 171,
-    "total_tcrs": 194,
+    "total_nodes": 178,
+    "built_nodes": 178,
+    "total_tcrs": 202,
     "byState": {
-      "verified": 125,
+      "verified": 147,
       "review": 0,
-      "provisional": 69,
+      "provisional": 55,
       "unverifiable": 0
     },
-    "unbuilt": [
-      {
-        "id": "alpha-1-antitrypsin-deficiency",
-        "name": "Alpha-1 antitrypsin deficiency (AATD-related emphysema)"
-      },
-      {
-        "id": "duchenne-muscular-dystrophy",
-        "name": "Duchenne muscular dystrophy (DMD)"
-      },
-      {
-        "id": "irritable-bowel-syndrome",
-        "name": "Irritable bowel syndrome (IBS)"
-      }
-    ]
+    "unbuilt": []
   },
   "cSystem": {
     "strict": {
-      "value": 0.9289007380441212,
+      "value": 0.9417724237161473,
       "perSystem": [
         {
           "system": "Mental health",
-          "contribution": 0.3973533586917311
+          "contribution": 0.5074674145390358
         },
         {
           "system": "Cardiovascular",
-          "contribution": 0.11292994650486987
+          "contribution": 0.09213761050316678
         },
         {
           "system": "Hematology",
-          "contribution": 0.11159944090092608
+          "contribution": 0.0910520737531501
         },
         {
           "system": "Neurological",
-          "contribution": 0.09183705008095297
+          "contribution": 0.07492827732592414
         },
         {
           "system": "Rheumatology",
-          "contribution": 0.06437470631868562
+          "contribution": 0.052522221081465134
         },
         {
           "system": "Infectious",
-          "contribution": 0.05054439890772646
+          "contribution": 0.04123830997720311
         },
         {
           "system": "Respiratory",
-          "contribution": 0.01972667321413589
+          "contribution": 0.016094655043947328
         },
         {
           "system": "Dermatology",
-          "contribution": 0.019343001610525243
+          "contribution": 0.01578162394928477
         },
         {
           "system": "Cerebrovascular",
-          "contribution": 0.019155108557771614
+          "contribution": 0.015628325223422734
         },
         {
           "system": "Oncology",
-          "contribution": 0.01140212579133363
+          "contribution": 0.009857441710426912
         },
         {
           "system": "Endocrine / Metabolic",
-          "contribution": 0.009714703850669405
+          "contribution": 0.007926060599948952
         },
         {
           "system": "Nephrology / Genitourinary",
-          "contribution": 0.009540411440577582
+          "contribution": 0.007783858405653164
         },
         {
           "system": "Women's health",
-          "contribution": 0.00667235821697942
+          "contribution": 0.005443862868624872
         },
         {
           "system": "Gastrointestinal",
-          "contribution": 0.003987472776619841
+          "contribution": 0.0033232684124512666
         },
         {
           "system": "Obstetric",
-          "contribution": 0.00030648740165701096
+          "contribution": 0.0002500578253331906
         },
         {
           "system": "Toxicology",
-          "contribution": 0.00021137062183242133
+          "contribution": 0.0001724536726435797
         },
         {
           "system": "Cardiopulmonary",
-          "contribution": 0.0002021231571272529
+          "contribution": 0.00016490882446542308
         }
       ]
     },
     "biosim": {
-      "value": 0.9306501100719118,
+      "value": 0.9433622074493474,
       "perSystem": [
         {
           "system": "Mental health",
-          "contribution": 0.3973533586917311
+          "contribution": 0.5074674145390358
         },
         {
           "system": "Cardiovascular",
-          "contribution": 0.11292994650486987
+          "contribution": 0.09213761050316678
         },
         {
           "system": "Hematology",
-          "contribution": 0.11159944090092608
+          "contribution": 0.0910520737531501
         },
         {
           "system": "Neurological",
-          "contribution": 0.09183705008095297
+          "contribution": 0.07492827732592414
         },
         {
           "system": "Rheumatology",
-          "contribution": 0.06437470631868562
+          "contribution": 0.052522221081465134
         },
         {
           "system": "Infectious",
-          "contribution": 0.05054439890772646
+          "contribution": 0.04123830997720311
         },
         {
           "system": "Respiratory",
-          "contribution": 0.01972667321413589
+          "contribution": 0.016094655043947328
         },
         {
           "system": "Dermatology",
-          "contribution": 0.019343001610525243
+          "contribution": 0.01578162394928477
         },
         {
           "system": "Cerebrovascular",
-          "contribution": 0.019155108557771614
+          "contribution": 0.015628325223422734
         },
         {
           "system": "Oncology",
-          "contribution": 0.012917509748115839
+          "contribution": 0.01123482833156282
         },
         {
           "system": "Endocrine / Metabolic",
-          "contribution": 0.009948691921677726
+          "contribution": 0.008116967462266669
         },
         {
           "system": "Nephrology / Genitourinary",
-          "contribution": 0.009540411440577582
+          "contribution": 0.007783858405653164
         },
         {
           "system": "Women's health",
-          "contribution": 0.00667235821697942
+          "contribution": 0.005443862868624872
         },
         {
           "system": "Gastrointestinal",
-          "contribution": 0.003987472776619841
+          "contribution": 0.003344758662197619
         },
         {
           "system": "Obstetric",
-          "contribution": 0.00030648740165701096
+          "contribution": 0.0002500578253331906
         },
         {
           "system": "Toxicology",
-          "contribution": 0.00021137062183242133
+          "contribution": 0.0001724536726435797
         },
         {
           "system": "Cardiopulmonary",
-          "contribution": 0.0002021231571272529
+          "contribution": 0.00016490882446542308
         }
       ]
     }

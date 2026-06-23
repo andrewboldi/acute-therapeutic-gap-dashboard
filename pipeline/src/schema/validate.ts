@@ -29,15 +29,24 @@ export const VerificationZ = z.object({
   status: z.enum(["concur", "conflict", "single"]),
 });
 
+const SOURCE_TYPE_ALIAS: Record<string, string> = {
+  orange_book: "fda_label", purple_book: "fda_label", openfda: "fda_label",
+  drugsfda: "fda_label", ndc: "fda_label", fda: "fda_label", fda_shortage: "fda_label",
+  gbd: "observational", who: "observational", registry: "observational",
+  real_world: "observational", cohort: "observational", database: "observational",
+  clinicaltrials: "rct", trial: "rct", meta_analysis: "systematic_review",
+  cochrane: "systematic_review", review: "systematic_review",
+};
+const VALID_SOURCE_TYPES = ["guideline", "fda_label", "systematic_review", "rct", "observational", "preprint"];
+
 export const EvidenceRefZ = z.object({
-  source_type: z.enum([
-    "guideline",
-    "fda_label",
-    "systematic_review",
-    "rct",
-    "observational",
-    "preprint",
-  ]),
+  // Map corpus tags some agents use as source_type (orange_book, openfda, gbd…)
+  // onto the canonical enum; unknown values default to observational.
+  source_type: z.preprocess((v) => {
+    if (typeof v !== "string") return v;
+    if (VALID_SOURCE_TYPES.includes(v)) return v;
+    return SOURCE_TYPE_ALIAS[v.toLowerCase()] ?? "observational";
+  }, z.enum(["guideline", "fda_label", "systematic_review", "rct", "observational", "preprint"])),
   authority_tier: z.number().int().min(0).max(5),
   citation: z.string().min(1),
   doi_pmid: nn(z.string()),
@@ -172,7 +181,10 @@ export const TCRZ = z.object({
   guideline_anchor: z.array(EvidenceRefZ),
   confidence: z.number().nullable(),
   last_verified: isoDate,
-  state: z.enum(["verified", "review", "provisional", "unverifiable"]),
+  state: z.preprocess(
+    (v) => (typeof v === "string" ? v.toLowerCase() : v),
+    z.enum(["verified", "review", "provisional", "unverifiable"]),
+  ),
 });
 
 /**

@@ -1,0 +1,346 @@
+{
+  "disease_id": "cervical-cancer",
+  "stratum": {
+    "line_of_therapy": "1L systemic",
+    "biomarker": "PD-L1 CPS >= 1 (and all-comers)",
+    "stage": "persistent, recurrent or metastatic",
+    "population": "not amenable to curative surgery or radiation"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "pembrolizumab",
+        "brand": "Keytruda",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Keytruda (pembrolizumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: pembrolizumab 2 Merck BLAs, 0 biosimilars — on-patent anti-PD-1 antibody added to chemotherapy +/- bevacizumab in KEYNOTE-826.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pembrolizumab 2 Merck BLAs, 0 biosimilars. On-patent. The anti-PD-1 antibody is the component added to the otherwise-generic chemotherapy +/- bevacizumab backbone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Pembrolizumab on-patent (2 Merck BLAs, 0 biosimilar) confirmed via openFDA drugsfda; KEYNOTE-826 added pembrolizumab to platinum-paclitaxel +/- bevacizumab, isolating its incremental effect.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "paclitaxel",
+        "brand": "paclitaxel (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: paclitaxel 11 ANDAs, cisplatin 6 ANDAs, carboplatin 8 ANDAs — generic platinum-paclitaxel chemotherapy backbone shared by frontier and generic-best.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: paclitaxel 11 ANDAs; cisplatin 6 ANDAs; carboplatin 8 ANDAs marketed (generic).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "bevacizumab",
+        "brand": "Avastin (or biosimilar)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Avastin (bevacizumab)",
+            "biosimilars": [
+              "Mvasi",
+              "Zirabev",
+              "Alymsys",
+              "Vegzelma",
+              "Avzivi",
+              "Jobevne"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: bevacizumab has 6 marketed biosimilars (Mvasi, Zirabev, Alymsys, Vegzelma, Avzivi, Jobevne) plus the Avastin reference. Biosimilar-available; ~63% of KEYNOTE-826 participants received bevacizumab.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 6,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: bevacizumab 6 marketed biosimilars. generic_available true via biosimilar — bevacizumab is part of both the frontier and generic-best regimens (the GOG-240 anti-VEGF component).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "anti-PD-1 immune checkpoint inhibitor + platinum-paclitaxel chemotherapy +/- anti-VEGF (bevacizumab)",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs chemotherapy +/- bevacizumab, ITT)",
+      "value": 0.37,
+      "ci": [
+        0.23,
+        0.48
+      ],
+      "comparator": "platinum-paclitaxel +/- bevacizumab chemotherapy + placebo",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Colombo N, Dubot C, Lorusso D, et al. KEYNOTE-826 final analysis: pembrolizumab + platinum-paclitaxel chemotherapy with or without bevacizumab vs placebo + chemotherapy in persistent/recurrent/metastatic cervical cancer. ITT OS HR 0.63 (95% CI 0.52-0.77), median OS 26.4 vs 16.8 months; PFS HR 0.61; CPS>=1 OS HR 0.60. Value encoded as 1-HR(OS, ITT) = 0.37.",
+        "doi_pmid": "PMC12226315",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "immune-mediated adverse events",
+        "anemia",
+        "neutropenia",
+        "alopecia",
+        "hypertension/proteinuria (bevacizumab)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "KEYNOTE-826 (PMC12226315): pembrolizumab + chemotherapy with or without bevacizumab improved ITT OS (HR 0.63, median 26.4 vs 16.8 months) and PFS (HR 0.61) vs chemotherapy alone in persistent/recurrent/metastatic cervical cancer; CPS>=1 OS HR 0.60. FDA-approved and NCCN-preferred 1L for this setting.",
+        "doi_pmid": "PMC12226315",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "KEYNOTE-826 final ITT OS HR 0.63 (26.4 vs 16.8 months), PFS HR 0.61, CPS>=1 OS HR 0.60 read directly from PMC12226315 L32. The comparator arm was platinum-paclitaxel +/- bevacizumab (the generic-best regimen). Earlier interim analyses concur on the ~36-37% mortality reduction.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "paclitaxel",
+        "brand": "paclitaxel (generic) + cisplatin/carboplatin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: paclitaxel 11 ANDAs, cisplatin 6 ANDAs, carboplatin 8 ANDAs — generic platinum-paclitaxel chemotherapy.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: paclitaxel 11 ANDAs, cisplatin 6 ANDAs, carboplatin 8 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "bevacizumab",
+        "brand": "bevacizumab biosimilar (e.g. Mvasi/Zirabev)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Avastin (bevacizumab)",
+            "biosimilars": [
+              "Mvasi",
+              "Zirabev",
+              "Alymsys",
+              "Vegzelma",
+              "Avzivi",
+              "Jobevne"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 6 marketed bevacizumab biosimilars — biosimilar-available. Adding bevacizumab biosimilar to generic platinum-paclitaxel reproduces the GOG-240 regimen (OS benefit ~3.5 months over chemotherapy alone) entirely from generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 6,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: bevacizumab 6 marketed biosimilars.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "platinum-paclitaxel chemotherapy + anti-VEGF (bevacizumab biosimilar), without checkpoint inhibitor",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs chemotherapy +/- bevacizumab, ITT)",
+      "value": 0,
+      "comparator": "platinum-paclitaxel +/- bevacizumab chemotherapy + placebo",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Platinum-paclitaxel +/- bevacizumab IS the comparator (placebo) arm of KEYNOTE-826; by definition E_gen vs c_0 = 0 on the incremental-OS scale (1-HR). The all-generic regimen (generic platinum-paclitaxel + bevacizumab biosimilar) reproduces the KEYNOTE-826 control arm (median OS 16.8 months) but omits pembrolizumab.",
+        "doi_pmid": "PMC12226315",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myelosuppression",
+        "peripheral neuropathy",
+        "alopecia",
+        "hypertension/proteinuria (bevacizumab)",
+        "nausea"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Platinum-paclitaxel + bevacizumab (GOG-240) was the prior 1L standard for metastatic/recurrent cervical cancer and is the placebo-arm backbone of KEYNOTE-826 (PMC12226315); median OS 16.8 months. With generic platinum-paclitaxel and bevacizumab biosimilar the regimen is assemblable from generics; only the pembrolizumab layer is forgone.",
+        "doi_pmid": "PMC12226315",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Platinum-paclitaxel +/- bevacizumab is the explicit comparator arm of KEYNOTE-826 (PMC12226315 L32, median OS 16.8 months); generic platinum-paclitaxel and bevacizumab biosimilar availability confirmed via openFDA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "overall survival (median-OS ratio and 1 - HR)",
+    "efficacy_retention": [
+      0.55,
+      0.7
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "KEYNOTE-826 (PMC12226315): pembrolizumab + platinum-paclitaxel with or without bevacizumab is the FDA-approved, NCCN-preferred 1L regimen for persistent/recurrent/metastatic cervical cancer; ITT OS HR 0.63 vs chemotherapy +/- bevacizumab.",
+      "doi_pmid": "PMC12226315",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

@@ -1,0 +1,361 @@
+{
+  "disease_id": "post-traumatic-stress-disorder",
+  "node": {
+    "name": "Post-Traumatic Stress Disorder",
+    "system": "Mental health",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 42509645,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Fan Y, Fan A, Yang Z, Fan D. Global burden of mental disorders in 204 countries and territories, 1990-2021: results from the Global Burden of Disease Study 2021. BMC Psychiatry. 2025.",
+      "doi_pmid": "PMC12080068",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080068/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBD 2021 mental disorders paper (PMC12080068, Table 3 L46) does not enumerate PTSD as a separate cause; PTSD burden is captured within the broader anxiety/stress-related grouping. The cited DALY figure (42,509,645) is the GBD anxiety-disorders cause envelope (the closest available cause that encompasses trauma/stress-related anxiety); the PTSD-specific fraction is smaller. Mortality set null: paper states (L65) the death rate in mental disorders was not specifically analyzed; GBD does not attribute absolute deaths to PTSD as a cause.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "post-traumatic-stress-disorder",
+      "stratum": { "line_of_therapy": "1L", "population": "adult, post-traumatic stress disorder" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "sertraline",
+            "brand": "Zoloft",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: sertraline off-patent with 15 ANDA (generic) applications; FDA-approved for PTSD.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 15 ANDA applications for sertraline. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "paroxetine",
+            "brand": "Paxil",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: paroxetine off-patent with 16 ANDA (generic) applications; FDA-approved for PTSD.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paroxetine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 16 ANDA applications for paroxetine. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paroxetine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Trauma-focused psychotherapy (CBT-TF/CPT/EMDR/prolonged exposure - first-line, strongest recommendation) PLUS SSRI/SNRI pharmacotherapy (sertraline and paroxetine FDA-approved; venlafaxine)",
+        "efficacy": {
+          "endpoint": "PTSD symptom reduction (ISTSS guideline strongest recommendation for trauma-focused psychotherapy; SSRIs/SNRIs effective with low effect size)",
+          "value": "UNVERIFIABLE",
+          "comparator": "waitlist/placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Bisson JI, et al. Prevention and treatment of PTSD: the current evidence base (ISTSS Guidelines synthesis). Eur J Psychotraumatol. 2021.",
+            "doi_pmid": "PMC8725725",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia/somnolence", "discontinuation syndrome (paroxetine)", "trauma-focused psychotherapy: higher dropout than non-trauma-focused therapy"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "ISTSS guidelines synthesis: trauma-focused psychological treatments (CBT-TF, cognitive processing therapy, cognitive therapy, EMDR, prolonged exposure) received the strongest recommendation, making them first-line for PTSD. Among pharmacotherapy, fluoxetine, paroxetine, sertraline and venlafaxine have good evidence of symptom reduction but with effect size lower than the best psychotherapies. All first-line pharmacotherapy is generic; psychotherapy is non-pharmacologic.",
+            "doi_pmid": "PMC8725725",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "PTSD treatment hierarchy read verbatim from PMC8725725 L7/L18 (trauma-focused psychotherapies CBT-TF/CPT/CT/EMDR/PE = first-line, strongest recommendation) and L21 (fluoxetine, paroxetine, sertraline, venlafaxine reduce PTSD symptoms, magnitude less than best psychotherapies); confirmed [OK] in paperclip repo wave-psych-behavioral. Concurring overview PMC5126802 (evidence-based assessment and treatment of PTSD). All first-line PTSD pharmacotherapy is generic per openFDA (sertraline 15 ANDA, paroxetine 16, fluoxetine 35); sertraline and paroxetine carry FDA PTSD indications.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "sertraline",
+            "brand": "Zoloft",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: sertraline 15 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 15 ANDA applications for sertraline. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "prazosin",
+            "brand": "Minipress",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: prazosin off-patent with 10 ANDA (generic) applications; generic alpha-1 antagonist used off-label for PTSD-related nightmares/sleep. Brand Minipress capsules flagged 'To Be Discontinued' (2023) but generic prazosin remains widely available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prazosin%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 10 ANDA applications for prazosin. The only shortage records are brand Minipress 'To Be Discontinued' (Pfizer, 2023) - a brand discontinuation, not a generic shortage; generic prazosin remains available. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22prazosin%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Trauma-focused psychotherapy + generic SSRI/SNRI (sertraline, paroxetine, fluoxetine, venlafaxine); generic prazosin for trauma-related nightmares; identical first-line to frontier",
+        "efficacy": {
+          "endpoint": "PTSD symptom reduction; identical to frontier (same molecules + trauma-focused psychotherapy)",
+          "value": "UNVERIFIABLE",
+          "comparator": "waitlist/placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "ISTSS synthesis: trauma-focused psychotherapy first-line; sertraline/paroxetine/fluoxetine/venlafaxine effective (all generic).",
+            "doi_pmid": "PMC8725725",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia", "discontinuation syndrome", "prazosin: first-dose hypotension, dizziness"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Every first-line PTSD pharmacotherapy (SSRIs sertraline/paroxetine/fluoxetine, SNRI venlafaxine) plus the off-label adjunct prazosin is generic; first-line trauma-focused psychotherapy is non-pharmacologic. generic_best == frontier_soc, R = 1.",
+            "doi_pmid": "PMC8725725",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "midomafetamine",
+              "brand": "MDMA (investigational)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "MDMA-assisted therapy (Lykos midomafetamine) remains investigational: FDA issued a Complete Response Letter in August 2024 declining approval for PTSD and requesting an additional phase 3 trial. Not FDA-approved; not marketed.",
+                    "url": "https://www.psychiatrictimes.com/view/fda-releases-complete-response-letter-on-declining-mdma-assisted-therapy-for-ptsd",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Investigational; no FDA approval, hence no marketed product or generic. FDA Complete Response Letter August 2024.",
+                    "url": "https://www.managedhealthcareexecutive.com/view/fda-issues-complete-response-letter-for-mdma-assisted-therapy-for-ptsd",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "MDMA-assisted psychotherapy (serotonin/monoamine releaser used adjunctively to psychotherapy) - investigational",
+          "efficacy": {
+            "endpoint": "CAPS-5 PTSD severity reduction (phase 3 MAPP1/MAPP2); promising but not yet FDA-approved",
+            "value": "UNVERIFIABLE",
+            "comparator": "placebo + therapy",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Bisson JI, et al. (synthesis): MDMA-assisted psychotherapy was the most promising of pharmacologically-assisted psychotherapies for PTSD with emerging evidence of effect; FDA CRL Aug 2024 - additional phase 3 required.",
+              "doi_pmid": "PMC8725725",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["transient hypertension/tachycardia", "anxiety", "abuse liability", "FDA safety concerns cited in CRL"]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "ISTSS synthesis (PMC8725725, L22): MDMA-assisted psychotherapy was the most promising pharmacologically-assisted psychotherapy with emerging evidence; FDA declined approval (Complete Response Letter, Aug 2024), so it is investigational only.",
+              "doi_pmid": "PMC8725725",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "PTSD symptom reduction - frontier and generic share the identical first-line trauma-focused psychotherapy plus generic SSRI/SNRI molecules",
+        "efficacy_retention": 1,
+        "uncertainty": [1, 1],
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "PTSD standard of care is entirely generic. First-line is trauma-focused psychotherapy (CBT-TF, CPT, EMDR, prolonged exposure - non-pharmacologic, strongest ISTSS recommendation); first-line pharmacotherapy is generic SSRIs (sertraline and paroxetine are FDA-approved for PTSD; fluoxetine) and SNRI venlafaxine, with generic prazosin for trauma-related nightmares. MDMA-assisted psychotherapy is promising but investigational (FDA CRL Aug 2024) and sits in emerging only. Frontier == generic, so efficacy retention R = 1."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Bisson JI, et al. Prevention and treatment of PTSD: the current evidence base (ISTSS Prevention and Treatment Guidelines). Eur J Psychotraumatol. 2021.",
+          "doi_pmid": "PMC8725725",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8725725/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Watkins LE, Sprang KR, Rothbaum BO. Treating PTSD: A Review of Evidence-Based Psychotherapy Interventions / Posttraumatic Stress Disorder: Overview of Evidence-Based Assessment and Treatment. 2016.",
+          "doi_pmid": "PMC5126802",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126802/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

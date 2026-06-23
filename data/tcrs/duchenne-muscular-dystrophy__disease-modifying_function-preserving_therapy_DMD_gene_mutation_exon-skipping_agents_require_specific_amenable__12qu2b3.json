@@ -1,0 +1,319 @@
+{
+  "disease_id": "duchenne-muscular-dystrophy",
+  "stratum": {
+    "line_of_therapy": "disease-modifying / function-preserving therapy",
+    "biomarker": "DMD gene mutation; exon-skipping agents require specific amenable mutations (e.g. exon 51/53/45 skip)",
+    "population": "ambulatory boys with DMD aged >=5 years (corticosteroid era)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "deflazacort",
+        "brand": "Emflaza",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query for deflazacort returns 12 applications, of which 10 are ANDA (marketed generics) and 2 NDA => generic available. The glucocorticoid backbone of DMD care; FDA-approved as Emflaza 2017, now multi-source. Resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 10,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: deflazacort = 10 ANDA + 2 NDA => generic_available true. Small molecule corticosteroid with multiple marketed ANDAs. Not in FDA shortage database.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic availability confirmed two ways: openFDA drugsfda shows 10 ANDA applications for deflazacort, and the McDonald 2020 meta-analysis (PMC6973289 L23) names deflazacort/prednisone as the standard-of-care corticosteroids for DMD. Not in shortage.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "eteplirsen",
+        "brand": "Exondys 51",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Eteplirsen (Exondys 51, Sarepta) is an on-patent exon-51-skipping phosphorodiamidate morpholino antisense oligonucleotide approved 2016 under accelerated approval; no marketed generic. Representative of the on-patent mutation-specific exon-skipping class (also golodirsen, viltolarsen, casimersen). Resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eteplirsen%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: eteplirsen single-source (NDA/BLA only, 0 ANDA, 0 biosimilar) => generic_available false. Not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eteplirsen%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "delandistrogene moxeparvovec",
+        "brand": "Elevidys",
+        "modality": "cell_gene",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Delandistrogene moxeparvovec (Elevidys, Sarepta) is a one-time AAVrh74 micro-dystrophin gene therapy (CBER BLA, 2023); single-source, no generic/biosimilar gene therapy exists. The on-patent gene-therapy frontier for DMD. Resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22elevidys%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA/CBER: Elevidys gene therapy single-source, no generic => generic_available false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22elevidys%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "anti-inflammatory glucocorticoid (backbone) + mutation-specific exon-skipping antisense oligonucleotide + AAV micro-dystrophin gene replacement",
+    "efficacy": {
+      "endpoint": "preservation of ambulatory function (6-minute walk distance; delay in loss of ambulation) and dystrophin restoration",
+      "value": 1,
+      "comparator": "no disease-modifying treatment / untreated natural history",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "McDonald CM, et al. Deflazacort vs prednisone meta-analysis. Muscle Nerve 2020;61:26-35. Corticosteroids change DMD natural history (CINRG cohort: ~2.7-year delay in loss of ambulation with deflazacort). On-patent exon-skipping and gene therapy add mutation-specific dystrophin restoration on top of the steroid backbone.",
+        "doi_pmid": "31703145",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6973289/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Corticosteroid backbone + add-on dystrophin-restoring therapies cross-confirmed: McDonald 2020 meta-analysis (PMC6973289 L23,L64,L66 — steroids standard, exon-skip/gene therapy as add-on combination) and the underlying CINRG natural-history cohort cited therein.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "corticosteroids: weight gain, growth suppression, osteoporosis/fractures, cushingoid features, behavioral changes",
+        "exon-skipping: generally well-tolerated, infusion reactions",
+        "gene therapy: hepatotoxicity, immune-mediated myositis, thrombocytopenia"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "McDonald CM, et al. Deflazacort vs prednisone treatment for Duchenne muscular dystrophy: a meta-analysis of disease progression rates in recent multicenter clinical trials. Muscle Nerve 2020;61(1):26-35. Establishes corticosteroids (deflazacort, prednisone) as DMD standard of care; on-patent exon-skipping and gene therapy build on this backbone.",
+        "doi_pmid": "31703145",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6973289/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "deflazacort",
+        "brand": "generic deflazacort",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: deflazacort = 10 ANDA marketed => generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 10,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: deflazacort = 10 ANDA => generic_available true. Not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "prednisone",
+        "brand": "generic prednisone",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8168218",
+              "expiry": "2028-01-07"
+            }
+          ],
+          "cliff_date": "2028-01-07",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "drug-facts.json (Orange Book): prednisone tCliff 2028-01-07 (delayed-release Rayos patents), but 22 marketed ANDAs of immediate-release prednisone exist => generic available now.",
+              "url": "https://api.fda.gov/drug/drugsfda.json",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 22,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "drug-facts.json: prednisone nGen=22, shortage=false, generic_available_strict=true. Copied verbatim per brief.",
+              "url": "https://api.fda.gov/drug/drugsfda.json",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "anti-inflammatory glucocorticoid (function-preserving backbone only; no dystrophin restoration)",
+    "efficacy": {
+      "endpoint": "preservation of ambulatory function (6MWD, delay in loss of ambulation)",
+      "value": [
+        0.5,
+        0.7
+      ],
+      "comparator": "no disease-modifying treatment / untreated natural history",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "McDonald CM, et al. Deflazacort vs prednisone meta-analysis. Muscle Nerve 2020;61:26-35. Deflazacort-treated boys declined 28.3 m less on 6MWD over 48 weeks than prednisone-treated boys; CINRG cohort showed ~2.7-year delay in loss of ambulation with deflazacort. Generic corticosteroids meaningfully slow functional decline but do NOT restore dystrophin or halt progression, unlike the on-patent exon-skipping/gene-therapy add-ons.",
+        "doi_pmid": "31703145",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6973289/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "weight gain, growth suppression, osteoporosis/fractures, cushingoid features, behavioral changes (deflazacort fewer behavioral effects than prednisone)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "McDonald CM, et al. Deflazacort vs prednisone meta-analysis. Muscle Nerve 2020;61(1):26-35. Generic corticosteroids are the assemblable generic best — disease-modifying-adjacent function preservation, but no dystrophin restoration.",
+        "doi_pmid": "31703145",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6973289/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": [
+      0.5,
+      0.7
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "SUBSTANTIAL"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "McDonald CM, Sajeev G, Yao Z, et al. Deflazacort vs prednisone treatment for Duchenne muscular dystrophy: a meta-analysis of disease progression rates in recent multicenter clinical trials. Muscle Nerve 2020;61(1):26-35. Corticosteroids (generic) are the established disease-modifying backbone; deflazacort preserves 6MWD by ~28 m/48 wk vs prednisone.",
+      "doi_pmid": "31703145",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6973289/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA approvals: Emflaza (deflazacort, 2017; now 10 ANDAs), Exondys 51 (eteplirsen, 2016, on-patent), Elevidys (delandistrogene moxeparvovec gene therapy, 2023, on-patent). The genetic-defect-directed agents are single-source; the corticosteroid backbone is generic.",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deflazacort%22&limit=100",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "openfda"
+    }
+  ],
+  "confidence": 0.36,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

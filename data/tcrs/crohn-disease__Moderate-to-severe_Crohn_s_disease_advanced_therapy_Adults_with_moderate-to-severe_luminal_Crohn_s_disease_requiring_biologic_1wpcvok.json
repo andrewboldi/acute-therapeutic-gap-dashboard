@@ -1,0 +1,395 @@
+{
+  "disease_id": "crohn-disease",
+  "stratum": {
+    "line_of_therapy": "Moderate-to-severe Crohn's disease, advanced therapy",
+    "population": "Adults with moderate-to-severe luminal Crohn's disease requiring biologic/advanced therapy (biologic-naive)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "infliximab",
+        "brand": "Remicade",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Remicade (infliximab)",
+            "biosimilars": [
+              "Inflectra (infliximab-dyyb)",
+              "Renflexis (infliximab-abda)",
+              "Avsola (infliximab-axxq)",
+              "Zymfentra (infliximab-dyyb SC)"
+            ]
+          },
+          "cliff_date": "2016-11-21",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: infliximab 5 BLA records — reference Remicade plus biosimilars Inflectra, Renflexis, Avsola (and SC Zymfentra), marketed in US since 2016.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "first_generic_date": "2016-11-21",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: infliximab biosimilars Inflectra (Celltrion), Renflexis (Samsung Bioepis), Avsola (Amgen) marketed in US; no active shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "azathioprine",
+        "brand": "Imuran (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: azathioprine, 6 marketed ANDA generics. Long off-patent thiopurine immunomodulator.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azathioprine%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: azathioprine 6 ANDA generics; no active shortage. Mercaptopurine (2 ANDA) and methotrexate also generic.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22azathioprine%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Anti-TNF biologic + thiopurine combination therapy (frontier advanced therapy for moderate-severe Crohn's)",
+    "efficacy": {
+      "endpoint": "Steroid-free clinical remission at week 26 (SONIC, combination infliximab+azathioprine)",
+      "value": 0.568,
+      "comparator": "azathioprine monotherapy (30.0% steroid-free remission at week 26)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "SONIC (NEJM 2010): steroid-free clinical remission at week 26 — azathioprine 30.0%, infliximab monotherapy 44.4%, combination infliximab+azathioprine 56.8% (p<0.001 vs AZA). Reviewed in World J Gastrointest Pharmacol Ther 2017.",
+        "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "serious infection",
+        "TB reactivation",
+        "infusion reactions",
+        "lymphoma (anti-TNF + thiopurine)",
+        "hepatosplenic T-cell lymphoma (rare)"
+      ]
+    },
+    "cost": {
+      "wac_monthly": 4000,
+      "source": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Reference infliximab and other advanced Crohn's biologics (ustekinumab, risankizumab, vedolizumab) WAC thousands per month; biosimilars substantially lower.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "SONIC landmark trial + network meta-analysis: anti-TNF (especially infliximab+azathioprine) ranks highest for induction of remission in biologic-naive moderate-severe Crohn's; adalimumab, ustekinumab, risankizumab, vedolizumab follow. World J Gastrointest Pharmacol Ther 2017; J Can Assoc Gastroenterol 2024.",
+        "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read full text L17 (SONIC: AZA 30.0%, IFX 44.4%, combo 56.8% steroid-free remission wk26; marked [OK] by paperclip repo commit). Cross-checked NMA ranking in PMC10836982 L25-L26 (anti-TNF superior, combo ranked highest).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "ACG (2009) and AGA (2013) Crohn's guidelines: anti-TNF in combination with a thiopurine recommended over anti-TNF monotherapy to induce remission in moderate-severe CD (moderate-quality evidence), driven by SONIC. World J Gastrointest Pharmacol Ther 2017.",
+        "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "infliximab",
+        "brand": "Inflectra (biosimilar, infliximab-dyyb)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Remicade (infliximab)",
+            "biosimilars": [
+              "Inflectra",
+              "Renflexis",
+              "Avsola",
+              "Zymfentra"
+            ]
+          },
+          "cliff_date": "2016-11-21",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: infliximab biosimilars marketed in US since 2016. Adalimumab (10 biosimilars) and ustekinumab (8 biosimilars) are additional generic-available advanced therapies for Crohn's.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "first_generic_date": "2016-11-21",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 3 marketed US infliximab biosimilars (Inflectra, Renflexis, Avsola). Ustekinumab 8 biosimilars (Wezlana, Selarsdi, Pyzchiva, Otulfi, Imuldosa, Steqeyma, Yesintek, Starjemza); adalimumab 10 biosimilars.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ustekinumab%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "azathioprine",
+        "brand": "azathioprine (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: azathioprine 6 ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azathioprine%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: azathioprine 6 ANDA generics; no active shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azathioprine%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Anti-TNF BIOSIMILAR + generic thiopurine combination (biosimilar-included generic-best); reproduces frontier exactly",
+    "efficacy": {
+      "endpoint": "Steroid-free clinical remission at week 26 (biosimilar infliximab + azathioprine)",
+      "value": 0.568,
+      "comparator": "azathioprine monotherapy (30.0%); biosimilar therapeutically equivalent to reference infliximab",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Infliximab biosimilars are FDA-licensed as having no clinically meaningful difference from reference Remicade; combination biosimilar infliximab + generic azathioprine reproduces SONIC efficacy (56.8% steroid-free remission). World J Gastrointest Pharmacol Ther 2017.",
+        "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "serious infection",
+        "TB reactivation",
+        "infusion reactions",
+        "lymphoma (with thiopurine)"
+      ]
+    },
+    "cost": {
+      "generic_price_monthly": 1000,
+      "source": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Infliximab biosimilars priced well below reference Remicade; generic azathioprine ~$10-30/month. Biosimilar + generic thiopurine is a fraction of branded-frontier cost.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Generic-best regimen = infliximab biosimilar + generic azathioprine (or ustekinumab/adalimumab biosimilar), therapeutically equivalent to frontier reference anti-TNF combination. SEAVUE confirms adalimumab=ustekinumab efficacy; both have marketed biosimilars. World J Gastrointest Pharmacol Ther 2017; J Can Assoc Gastroenterol 2024.",
+        "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "risankizumab",
+          "brand": "Skyrizi",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "Skyrizi (risankizumab)",
+              "biosimilars": []
+            },
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: risankizumab 2 BLA records (AbbVie Skyrizi), no biosimilar; on-patent IL-23p19 inhibitor approved for Crohn's (2022).",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22risankizumab%22&limit=200",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: risankizumab 0 biosimilars (on-patent). Vedolizumab (Entyvio, 0 biosimilar) and upadacitinib (JAK, 0 ANDA) are additional on-patent advanced Crohn's therapies.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vedolizumab%22&limit=200",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "On-patent IL-23p19 inhibitor (risankizumab) / gut-selective integrin (vedolizumab) / JAK inhibitor (upadacitinib) — newer advanced Crohn's therapies without biosimilars",
+      "efficacy": {
+        "endpoint": "Clinical remission in moderate-severe Crohn's (newer mechanisms; ranked below anti-TNF in biologic-naive NMA)",
+        "value": 0.45,
+        "comparator": "placebo (ADVANCE/MOTIVATE/U-EXCEL-class induction remission ~40-50%)",
+        "trial_ref": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Network meta-analysis ranks anti-TNF (± azathioprine) highest for biologic-naive Crohn's induction, followed by adalimumab, ustekinumab, risankizumab, vedolizumab, certolizumab. Newer agents are effective alternatives but do not exceed anti-TNF. J Can Assoc Gastroenterol 2024.",
+          "doi_pmid": "10.1093/jcag/gwad023",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10836982/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "infection",
+          "injection reactions",
+          "zoster/MACE/VTE (upadacitinib)"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Risankizumab, vedolizumab and upadacitinib expand advanced Crohn's options (esp. anti-TNF-exposed); none yet has a US biosimilar/generic, so they sit in emerging rather than generic-best. J Can Assoc Gastroenterol 2024.",
+          "doi_pmid": "10.1093/jcag/gwad023",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10836982/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": [
+      0.53,
+      1
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "ACG/AGA Crohn's guidelines + Canadian Association of Gastroenterology luminal CD guideline: biologics (anti-TNF preferred in biologic-naive, ± thiopurine) are frontier for moderate-severe Crohn's; 5-ASA not recommended for CD. J Can Assoc Gastroenterol 2024; World J Gastrointest Pharmacol Ther 2017.",
+      "doi_pmid": "10.1093/jcag/gwad023",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10836982/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

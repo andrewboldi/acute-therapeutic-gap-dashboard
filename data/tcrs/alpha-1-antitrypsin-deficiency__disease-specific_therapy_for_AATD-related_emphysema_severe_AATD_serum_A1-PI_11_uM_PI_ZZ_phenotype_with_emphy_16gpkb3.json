@@ -1,0 +1,216 @@
+{
+  "disease_id": "alpha-1-antitrypsin-deficiency",
+  "stratum": {
+    "line_of_therapy": "disease-specific therapy for AATD-related emphysema",
+    "biomarker": "severe AATD (serum A1-PI <11 uM; PI*ZZ phenotype) with emphysema",
+    "population": "adults with severe AATD and established emphysema / airflow obstruction"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "alpha1-proteinase inhibitor (human)",
+        "brand": "Prolastin-C / Zemaira / Glassia / Aralast NP",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Alpha-1-proteinase inhibitor (human) augmentation products (Prolastin-C, Zemaira, Glassia, Aralast NP) are pooled-human-plasma-derived biologics licensed under separate CBER BLAs; each is a distinct branded product with no interchangeable biosimilar (plasma-derived biologics are not genericized via ANDA). Multi-brand but no generic/biosimilar. Resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alpha-1-proteinase%20inhibitor%20human%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA/CBER: alpha1-proteinase inhibitor augmentation products are plasma-derived BLAs with 0 ANDA and 0 interchangeable biosimilar => generic_available false. Multiple brands exist but none is a generic/biosimilar of another. Not in FDA shortage database.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alpha-1-proteinase%20inhibitor%20human%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic/biosimilar absence confirmed two ways: openFDA shows the augmentation products only as branded plasma-derived BLAs (no ANDA, no interchangeable biosimilar), and the Pierce 2024 review (PMC11190464 L5) treats A1-PI as a class of branded human-plasma products. Not in shortage.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "intravenous A1-PI augmentation therapy (pooled human plasma-derived alpha-1 proteinase inhibitor, ~60 mg/kg weekly)",
+    "efficacy": {
+      "endpoint": "slowing of CT lung-density decline (15th-percentile lung density, PD15) — a structural surrogate",
+      "value": [
+        0.2,
+        0.4
+      ],
+      "comparator": "placebo (no augmentation; supportive care only)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Chapman KR, Burdon JGW, Piitulainen E, et al. Intravenous augmentation treatment and lung density in severe alpha1 antitrypsin deficiency (RAPID): a randomised, double-blind, placebo-controlled trial. Lancet 2015;386:360-368. RAPID showed augmentation significantly slowed the annual loss of CT lung density (PD15) versus placebo — the only endpoint on which a placebo-controlled RCT reached significance. Two HRCT-density meta-analyses likewise favored augmentation.",
+        "doi_pmid": "26026938",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ADVERSARIAL (Axiom 7) — CONFLICT. The RAPID trial and two HRCT-density meta-analyses report a significant augmentation benefit on CT lung density (favorable). The Pierce 2024 systematic review (PMC11190464 L5,L39) directly CONFLICTS: across three placebo-controlled RCTs, augmentation showed non-significant (placebo-favoring) FEV1 change, no mortality/QoL/DLCO/6MWD benefit, and significantly MORE exacerbations; it argues HRCT density may not reflect true alveolar-mass loss. Sources disagree on clinical (vs structural surrogate) benefit, so status=conflict and the record is flagged for REVIEW.",
+          "concurring_sources": 1,
+          "conflicting_sources": 1,
+          "status": "conflict"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "infusion reactions",
+        "theoretical blood-borne pathogen risk (plasma-derived)",
+        "meta-analysis signal of increased exacerbations vs placebo"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Chapman KR, et al. Intravenous augmentation treatment and lung density in severe alpha1 antitrypsin deficiency (RAPID). Lancet 2015;386:360-368. The only disease-specific therapy for AATD-related emphysema; slows CT lung-density decline (structural surrogate) but RCTs have not shown FEV1, mortality, or quality-of-life benefit.",
+        "doi_pmid": "26026938",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Pierce LR. Assessing the efficacy of A1-PI augmentation therapy for AATD-related emphysema. Respir Med 2024;227:107637. Systematic review concluding clinical benefit (how patients feel, function, or survive) remains uncertain despite favorable HRCT-density meta-analyses.",
+        "doi_pmid": "10.1016/j.rmed.2024.107637",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "tiotropium",
+        "brand": "generic long-acting bronchodilator (representative COPD supportive care)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "AATD-related emphysema is managed with the same generic supportive COPD therapy as non-AATD emphysema — generic long-acting bronchodilators (e.g. tiotropium, now multi-source), inhaled corticosteroids, smoking cessation, vaccination, oxygen, and pulmonary rehabilitation. These are symptomatic/supportive and do NOT replace the deficient A1-PI. Representative generic agent; standard COPD supportive care is broadly generic-available.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Standard COPD supportive pharmacotherapy (bronchodilators, ICS) is broadly generic-available; representative of the supportive generic regimen for AATD emphysema. Disease-specific A1-PI augmentation has no generic.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "supportive COPD care only (generic bronchodilators/ICS, smoking cessation, vaccination, oxygen, pulmonary rehab) — no A1-PI replacement",
+    "efficacy": {
+      "endpoint": "symptom control / COPD management (no effect on the underlying A1-PI deficiency or structural lung-density decline)",
+      "value": [
+        0.2,
+        0.4
+      ],
+      "comparator": "placebo / no disease-specific therapy",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Pierce LR. Respir Med 2024;227:107637. The generic regimen is standard supportive COPD care; it provides symptom control comparable to the clinical (FEV1/QoL/mortality) outcomes of augmentation — which RCTs have NOT shown augmentation to improve — but cannot deliver the CT lung-density-slowing surrogate benefit demonstrated for augmentation in RAPID.",
+        "doi_pmid": "10.1016/j.rmed.2024.107637",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "bronchodilator class effects (dry mouth, tachycardia)",
+        "ICS: pneumonia risk"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Pierce LR. Assessing the efficacy of A1-PI augmentation therapy for AATD-related emphysema. Respir Med 2024;227:107637. Supportive COPD care (generic) is the best regimen assemblable without the on-patent plasma-derived augmentation product.",
+        "doi_pmid": "10.1016/j.rmed.2024.107637",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": [
+      0.2,
+      0.4
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Chapman KR, Burdon JGW, Piitulainen E, et al. Intravenous augmentation treatment and lung density in severe alpha1 antitrypsin deficiency (RAPID): a randomised, double-blind, placebo-controlled trial. Lancet 2015;386:360-368. Landmark RCT supporting A1-PI augmentation on the CT lung-density endpoint; basis for guideline recommendation in severe AATD with emphysema.",
+      "doi_pmid": "26026938",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11190464/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA/CBER: alpha1-proteinase inhibitor (human) augmentation products (Prolastin-C, Zemaira, Glassia, Aralast NP) are licensed plasma-derived biologics for chronic augmentation in severe AATD with emphysema. Each is single-source with no interchangeable biosimilar; no generic exists.",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alpha-1-proteinase%20inhibitor%20human%22&limit=100",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "openfda"
+    }
+  ],
+  "confidence": 0.45,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

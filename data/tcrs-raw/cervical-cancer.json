@@ -1,0 +1,593 @@
+{
+  "disease_id": "cervical-cancer",
+  "node": {
+    "name": "Cervical cancer",
+    "system": "Oncology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": 348874,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J Clin 2024. Cervical cancer: approximately 662,301 new cases and 348,874 deaths worldwide in 2022 (4th most common cancer in women; nearly all cases HPV-driven). GBD 2021 DALY figure not separately verified in this session, so dalys is set null and mortality is the burden anchor.",
+      "doi_pmid": "10.3322/caac.21834",
+      "url": "https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.21834",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GLOBOCAN 2022 cervical cancer ~662,301 cases / ~348,874 deaths confirmed from Bray et al. CA Cancer J Clin 2024 and the dedicated cervical-cancer GLOBOCAN 2022 landscape analysis (PubMed 40026066); two independent secondary sources concur within rounding.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "cervical-cancer",
+      "stratum": {
+        "line_of_therapy": "1L definitive (concurrent + adjuvant)",
+        "biomarker": "n/a",
+        "stage": "high-risk locally advanced (FIGO 2014 IB2-IVA)",
+        "population": "newly diagnosed, candidates for definitive chemoradiotherapy"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "pembrolizumab",
+            "brand": "Keytruda",
+            "modality": "biologic",
+            "patent_status": {
+              "purple_book": {
+                "ref_product": "Keytruda (pembrolizumab)",
+                "biosimilars": []
+              },
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:pembrolizumab returns 2 Merck Sharp Dohme BLAs and 0 biosimilars — on-patent anti-PD-1 monoclonal antibody added to chemoradiotherapy in KEYNOTE-A18.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: pembrolizumab 2 Merck BLAs, 0 biosimilars. On-patent. Pembrolizumab is the only component added to the otherwise-generic chemoradiotherapy backbone in KEYNOTE-A18.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Pembrolizumab on-patent (2 Merck BLAs, 0 biosimilar) confirmed via openFDA drugsfda; KEYNOTE-A18 added pembrolizumab to standard cisplatin chemoradiotherapy, isolating its incremental effect.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "cisplatin",
+            "brand": "cisplatin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: cisplatin has 6 marketed ANDAs — generic radiosensitizing platinum. Weekly cisplatin concurrent with external-beam radiotherapy + brachytherapy is the shared chemoradiotherapy backbone.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cisplatin 6 ANDAs marketed (generic). Radiotherapy/brachytherapy are procedures, not drugs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "anti-PD-1 immune checkpoint inhibitor + cisplatin-based chemoradiotherapy (concurrent + adjuvant)",
+        "efficacy": {
+          "endpoint": "progression-free survival (HR vs chemoradiotherapy alone)",
+          "value": 0.30,
+          "ci": [0.13, 0.43],
+          "comparator": "cisplatin chemoradiotherapy + placebo",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Lorusso D, Xiang Y, Hasegawa K, et al. ENGOT-cx11/GOG-3047/KEYNOTE-A18: pembrolizumab + chemoradiotherapy vs placebo + chemoradiotherapy in high-risk locally advanced cervical cancer (n=1060). 24-month PFS 68% vs 57% (HR 0.70, p=0.0020); 24-month OS 87% vs 81% (OS reached significance on later analysis). Value encoded as 1-HR(PFS) = 0.30.",
+            "doi_pmid": "PMC12106400",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["immune-mediated adverse events (thyroid, colitis, pneumonitis, hepatitis)", "anemia", "nausea", "diarrhea", "radiation enteritis/cystitis"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "KEYNOTE-A18 (PMC12106400): pembrolizumab added to cisplatin chemoradiotherapy improved 24-month PFS to 68% vs 57% (HR 0.70, p=0.0020) in high-risk locally advanced cervical cancer, with a later statistically significant OS benefit. Incorporated into NCCN 2025 guidelines as standard for FIGO stage III-IVA disease.",
+            "doi_pmid": "PMC12106400",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "KEYNOTE-A18 24-month PFS 68% vs 57% (HR 0.70, p=0.0020) read directly from PMC12106400 L52; this claim verified [OK] in paperclip repo commit against full text. Comparator was standard cisplatin chemoradiotherapy + placebo (the generic-best regimen).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "cisplatin",
+            "brand": "cisplatin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: cisplatin 6 marketed ANDAs — generic. Concurrent cisplatin chemoradiotherapy + brachytherapy is the entirely-generic curative-intent backbone.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cisplatin 6 ANDAs marketed (generic).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "cisplatin-based concurrent chemoradiotherapy + brachytherapy (generic)",
+        "efficacy": {
+          "endpoint": "progression-free survival (HR vs chemoradiotherapy alone)",
+          "value": 0,
+          "comparator": "cisplatin chemoradiotherapy + placebo",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Cisplatin chemoradiotherapy IS the comparator (placebo) arm of KEYNOTE-A18; by definition E_gen vs c_0 = 0 on the incremental-PFS scale (1-HR). Definitive cisplatin chemoradiotherapy + brachytherapy is itself curative for the majority (24-month PFS 57%, 24-month OS 81% in the control arm); the frontier adds pembrolizumab on top.",
+            "doi_pmid": "PMC12106400",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["anemia", "nausea/vomiting", "nephrotoxicity (cisplatin)", "radiation enteritis/cystitis", "myelosuppression"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Cisplatin-based concurrent chemoradiotherapy followed by brachytherapy has been the curative-intent standard for locally advanced cervical cancer for >2 decades and is the placebo-arm backbone of KEYNOTE-A18 (PMC12106400); 24-month PFS 57%, 24-month OS 81% in the control arm. Cisplatin is fully generic; radiotherapy/brachytherapy are procedures.",
+            "doi_pmid": "PMC12106400",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Cisplatin chemoradiotherapy is the explicit comparator arm of KEYNOTE-A18 (PMC12106400 L52, 24-mo PFS 57%/OS 81%); cisplatin generic availability (6 ANDAs) confirmed via openFDA.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": [0.80, 0.90],
+        "gap_class": "MODERATE",
+        "common_comparator": "cisplatin chemoradiotherapy + brachytherapy",
+        "endpoint": "progression-free survival (1 - HR) and 24-month PFS retention",
+        "evidence_quality": "head_to_head",
+        "rationale": "The curative-intent frontier for locally advanced cervical cancer is almost entirely generic: cisplatin chemoradiotherapy plus brachytherapy. The single on-patent addition is the anti-PD-1 antibody pembrolizumab. KEYNOTE-A18 randomized exactly this contrast: adding pembrolizumab raised 24-month PFS from 57% to 68% (HR 0.70) and produced a later significant OS gain. On the incremental-PFS scale R=0, but on an absolute 24-month-PFS basis the generic chemoradiotherapy retains 57/68 ~ 0.84 of frontier disease control (and 81/87 ~ 0.93 of 24-month OS). Encoded R interval 0.80-0.90. Classed MODERATE (near NEGLIGIBLE): definitive cisplatin chemoradiotherapy is curative for the majority and captures the overwhelming share of benefit; pembrolizumab adds a real but incremental ~11-percentage-point PFS improvement that the generic regimen forgoes.",
+        "verification": {
+          "method": "Head-to-head: KEYNOTE-A18 randomized pembrolizumab+chemoradiotherapy vs chemoradiotherapy+placebo (PMC12106400 L52), the exact frontier-vs-generic contrast. 24-month PFS 68% vs 57% (HR 0.70, p=0.0020) read directly and independently [OK]-verified in the paperclip repo.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "KEYNOTE-A18 (PMC12106400): pembrolizumab + cisplatin chemoradiotherapy is FDA-approved and NCCN-recommended (2025) for high-risk FIGO III-IVA locally advanced cervical cancer; 24-month PFS 68% vs 57% (HR 0.70) vs chemoradiotherapy alone.",
+          "doi_pmid": "PMC12106400",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    },
+    {
+      "disease_id": "cervical-cancer",
+      "stratum": {
+        "line_of_therapy": "1L systemic",
+        "biomarker": "PD-L1 CPS >= 1 (and all-comers)",
+        "stage": "persistent, recurrent or metastatic",
+        "population": "not amenable to curative surgery or radiation"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "pembrolizumab",
+            "brand": "Keytruda",
+            "modality": "biologic",
+            "patent_status": {
+              "purple_book": {
+                "ref_product": "Keytruda (pembrolizumab)",
+                "biosimilars": []
+              },
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: pembrolizumab 2 Merck BLAs, 0 biosimilars — on-patent anti-PD-1 antibody added to chemotherapy +/- bevacizumab in KEYNOTE-826.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: pembrolizumab 2 Merck BLAs, 0 biosimilars. On-patent. The anti-PD-1 antibody is the component added to the otherwise-generic chemotherapy +/- bevacizumab backbone.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Pembrolizumab on-patent (2 Merck BLAs, 0 biosimilar) confirmed via openFDA drugsfda; KEYNOTE-826 added pembrolizumab to platinum-paclitaxel +/- bevacizumab, isolating its incremental effect.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "paclitaxel",
+            "brand": "paclitaxel (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: paclitaxel 11 ANDAs, cisplatin 6 ANDAs, carboplatin 8 ANDAs — generic platinum-paclitaxel chemotherapy backbone shared by frontier and generic-best.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: paclitaxel 11 ANDAs; cisplatin 6 ANDAs; carboplatin 8 ANDAs marketed (generic).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "bevacizumab",
+            "brand": "Avastin (or biosimilar)",
+            "modality": "biologic",
+            "patent_status": {
+              "purple_book": {
+                "ref_product": "Avastin (bevacizumab)",
+                "biosimilars": ["Mvasi", "Zirabev", "Alymsys", "Vegzelma", "Avzivi", "Jobevne"]
+              },
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: bevacizumab has 6 marketed biosimilars (Mvasi, Zirabev, Alymsys, Vegzelma, Avzivi, Jobevne) plus the Avastin reference. Biosimilar-available; ~63% of KEYNOTE-826 participants received bevacizumab.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 6,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: bevacizumab 6 marketed biosimilars. generic_available true via biosimilar — bevacizumab is part of both the frontier and generic-best regimens (the GOG-240 anti-VEGF component).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "anti-PD-1 immune checkpoint inhibitor + platinum-paclitaxel chemotherapy +/- anti-VEGF (bevacizumab)",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs chemotherapy +/- bevacizumab, ITT)",
+          "value": 0.37,
+          "ci": [0.23, 0.48],
+          "comparator": "platinum-paclitaxel +/- bevacizumab chemotherapy + placebo",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Colombo N, Dubot C, Lorusso D, et al. KEYNOTE-826 final analysis: pembrolizumab + platinum-paclitaxel chemotherapy with or without bevacizumab vs placebo + chemotherapy in persistent/recurrent/metastatic cervical cancer. ITT OS HR 0.63 (95% CI 0.52-0.77), median OS 26.4 vs 16.8 months; PFS HR 0.61; CPS>=1 OS HR 0.60. Value encoded as 1-HR(OS, ITT) = 0.37.",
+            "doi_pmid": "PMC12226315",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["immune-mediated adverse events", "anemia", "neutropenia", "alopecia", "hypertension/proteinuria (bevacizumab)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "KEYNOTE-826 (PMC12226315): pembrolizumab + chemotherapy with or without bevacizumab improved ITT OS (HR 0.63, median 26.4 vs 16.8 months) and PFS (HR 0.61) vs chemotherapy alone in persistent/recurrent/metastatic cervical cancer; CPS>=1 OS HR 0.60. FDA-approved and NCCN-preferred 1L for this setting.",
+            "doi_pmid": "PMC12226315",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "KEYNOTE-826 final ITT OS HR 0.63 (26.4 vs 16.8 months), PFS HR 0.61, CPS>=1 OS HR 0.60 read directly from PMC12226315 L32. The comparator arm was platinum-paclitaxel +/- bevacizumab (the generic-best regimen). Earlier interim analyses concur on the ~36-37% mortality reduction.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "paclitaxel",
+            "brand": "paclitaxel (generic) + cisplatin/carboplatin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: paclitaxel 11 ANDAs, cisplatin 6 ANDAs, carboplatin 8 ANDAs — generic platinum-paclitaxel chemotherapy.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: paclitaxel 11 ANDAs, cisplatin 6 ANDAs, carboplatin 8 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "bevacizumab",
+            "brand": "bevacizumab biosimilar (e.g. Mvasi/Zirabev)",
+            "modality": "biologic",
+            "patent_status": {
+              "purple_book": {
+                "ref_product": "Avastin (bevacizumab)",
+                "biosimilars": ["Mvasi", "Zirabev", "Alymsys", "Vegzelma", "Avzivi", "Jobevne"]
+              },
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 6 marketed bevacizumab biosimilars — biosimilar-available. Adding bevacizumab biosimilar to generic platinum-paclitaxel reproduces the GOG-240 regimen (OS benefit ~3.5 months over chemotherapy alone) entirely from generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 6,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: bevacizumab 6 marketed biosimilars.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "platinum-paclitaxel chemotherapy + anti-VEGF (bevacizumab biosimilar), without checkpoint inhibitor",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs chemotherapy +/- bevacizumab, ITT)",
+          "value": 0,
+          "comparator": "platinum-paclitaxel +/- bevacizumab chemotherapy + placebo",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Platinum-paclitaxel +/- bevacizumab IS the comparator (placebo) arm of KEYNOTE-826; by definition E_gen vs c_0 = 0 on the incremental-OS scale (1-HR). The all-generic regimen (generic platinum-paclitaxel + bevacizumab biosimilar) reproduces the KEYNOTE-826 control arm (median OS 16.8 months) but omits pembrolizumab.",
+            "doi_pmid": "PMC12226315",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["myelosuppression", "peripheral neuropathy", "alopecia", "hypertension/proteinuria (bevacizumab)", "nausea"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Platinum-paclitaxel + bevacizumab (GOG-240) was the prior 1L standard for metastatic/recurrent cervical cancer and is the placebo-arm backbone of KEYNOTE-826 (PMC12226315); median OS 16.8 months. With generic platinum-paclitaxel and bevacizumab biosimilar the regimen is assemblable from generics; only the pembrolizumab layer is forgone.",
+            "doi_pmid": "PMC12226315",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Platinum-paclitaxel +/- bevacizumab is the explicit comparator arm of KEYNOTE-826 (PMC12226315 L32, median OS 16.8 months); generic platinum-paclitaxel and bevacizumab biosimilar availability confirmed via openFDA.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": [0.55, 0.70],
+        "gap_class": "MODERATE",
+        "common_comparator": "platinum-paclitaxel +/- bevacizumab chemotherapy",
+        "endpoint": "overall survival (median-OS ratio and 1 - HR)",
+        "evidence_quality": "head_to_head",
+        "rationale": "The metastatic/recurrent cervical-cancer backbone — platinum-paclitaxel plus bevacizumab — is already fully generic (generic platinum-paclitaxel + bevacizumab biosimilar). The only on-patent component is pembrolizumab. KEYNOTE-826 randomized exactly this contrast: adding pembrolizumab improved ITT median OS from 16.8 to 26.4 months (OS HR 0.63; CPS>=1 OS HR 0.60). On the incremental-OS scale R=0, but on an absolute median-OS basis the generic regimen retains 16.8/26.4 ~ 0.64 of frontier survival. Encoded R interval 0.55-0.70. Classed MODERATE: the generic chemo+anti-VEGF backbone (itself incorporating the GOG-240 bevacizumab survival gain) remains active and delivers the majority of survival, while the checkpoint-inhibitor increment — though substantial (~10-month median-OS gain) — is the forgone component.",
+        "verification": {
+          "method": "Head-to-head: KEYNOTE-826 randomized pembrolizumab+chemo+/-bevacizumab vs chemo+/-bevacizumab+placebo (PMC12226315 L32), the exact frontier-vs-generic contrast. ITT OS HR 0.63 (26.4 vs 16.8 months), PFS HR 0.61 read directly; East Asia subgroup and interim analyses concur on the magnitude.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "KEYNOTE-826 (PMC12226315): pembrolizumab + platinum-paclitaxel with or without bevacizumab is the FDA-approved, NCCN-preferred 1L regimen for persistent/recurrent/metastatic cervical cancer; ITT OS HR 0.63 vs chemotherapy +/- bevacizumab.",
+          "doi_pmid": "PMC12226315",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12226315/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

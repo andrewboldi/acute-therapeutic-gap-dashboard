@@ -1,0 +1,289 @@
+{
+  "disease_id": "panic-disorder",
+  "node": {
+    "name": "Panic Disorder",
+    "system": "Mental health",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 42509645,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Fan Y, Fan A, Yang Z, Fan D. Global burden of mental disorders in 204 countries and territories, 1990-2021: results from the Global Burden of Disease Study 2021. BMC Psychiatry. 2025.",
+      "doi_pmid": "PMC12080068",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080068/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBD 2021 mental disorders paper (PMC12080068, Table 3 L46) does not break out panic disorder separately; panic disorder is a component of the GBD anxiety disorders cause (42,509,645 DALYs in 2021; narrative L61). The DALY figure is the anxiety-disorders envelope encompassing panic disorder; the panic-specific fraction is smaller. Mortality set null: paper states (L65) the death rate in mental disorders was not specifically analyzed; GBD does not attribute absolute deaths to panic disorder.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "panic-disorder",
+      "stratum": { "line_of_therapy": "1L", "population": "adult, panic disorder with or without agoraphobia" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "sertraline",
+            "brand": "Zoloft",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: sertraline off-patent with 15 ANDA (generic) applications; SSRI FDA-approved for panic disorder.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 15 ANDA applications for sertraline. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "escitalopram",
+            "brand": "Lexapro",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: escitalopram off-patent with 16 ANDA (generic) applications; SSRI first-line for panic disorder.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 16 ANDA applications for escitalopram. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "SSRI/SNRI first-line pharmacotherapy PLUS cognitive behavioral therapy (CBT, at least as effective as pharmacotherapy); combination superior in acute phase",
+        "efficacy": {
+          "endpoint": "Panic remission/response (SSRIs, SNRIs, TCAs and benzodiazepines all effective; CBT at least as effective as pharmacotherapy)",
+          "value": "UNVERIFIABLE",
+          "comparator": "placebo/waitlist",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Bandelow B, et al. Pharmacotherapy of panic disorder. Dialogues Clin Neurosci / review. 2008.",
+            "doi_pmid": "PMC2536545",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2536545/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["nausea", "sexual dysfunction", "early activation/jitteriness (start low, go slow)", "discontinuation syndrome", "benzodiazepines: dependence (limit use)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Panic disorder pharmacotherapy review: effective treatments include SSRIs, SNRIs, tricyclic antidepressants, MAOIs and benzodiazepines; CBT results compare well with pharmacotherapy (CBT is at least as effective); combining pharmacotherapy with CBT is superior to either alone in acute-phase treatment. All first-line agents are generic; CBT is non-pharmacologic.",
+            "doi_pmid": "PMC2536545",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2536545/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Panic disorder treatment options read verbatim from PMC2536545 L6 (SSRIs, SNRIs, TCAs, MAOIs, benzodiazepines effective; CBT at least as effective as pharmacotherapy; combination superior in acute phase). Concurring CBT meta-analyses (PMC11900950 digital CBT for panic/agoraphobia; PMC7889983 internet-based CBT) confirm CBT efficacy. All first-line panic-disorder pharmacotherapy is generic per openFDA (sertraline 15 ANDA, escitalopram 16, paroxetine 16, fluoxetine 35, venlafaxine generic). Frontier first-line regimen is entirely generic.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "sertraline",
+            "brand": "Zoloft",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: sertraline 15 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 15 ANDA applications for sertraline. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "venlafaxine",
+            "brand": "Effexor XR",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: venlafaxine off-patent (generic widely available); SNRI FDA-approved for panic disorder, a generic alternative to SSRIs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22venlafaxine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 30,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: venlafaxine generic widely available (>=30 ANDA). Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22venlafaxine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "SSRI/SNRI + CBT; identical to frontier (all generic)",
+        "efficacy": {
+          "endpoint": "Panic remission/response; identical to frontier (same molecules + CBT)",
+          "value": "UNVERIFIABLE",
+          "comparator": "placebo/waitlist",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Panic disorder pharmacotherapy review: SSRIs/SNRIs first-line, CBT at least as effective (all generic).",
+            "doi_pmid": "PMC2536545",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2536545/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["nausea", "sexual dysfunction", "early activation", "discontinuation syndrome (venlafaxine, paroxetine)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Every first-line panic-disorder pharmacotherapy (SSRIs sertraline/escitalopram/paroxetine/fluoxetine, SNRI venlafaxine) is generic; first-line CBT is non-pharmacologic. generic_best == frontier_soc, R = 1.",
+            "doi_pmid": "PMC2536545",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2536545/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Panic remission/response - frontier and generic are the identical first-line SSRI/SNRI molecules plus CBT",
+        "efficacy_retention": 1,
+        "uncertainty": [1, 1],
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "Panic disorder treatment is entirely generic. First-line pharmacotherapy is SSRIs (sertraline, escitalopram, paroxetine, fluoxetine - all generic) and the SNRI venlafaxine, combined with CBT (a non-pharmacologic first-line psychotherapy at least as effective as medication, with combination superior in the acute phase). Frontier == generic, so efficacy retention R = 1."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Bandelow B, et al. Pharmacotherapy of panic disorder (reviews RCTs/meta-analyses; SSRIs/SNRIs first-line, CBT at least as effective). 2008.",
+          "doi_pmid": "PMC2536545",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2536545/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Pittig A, et al. Digital Cognitive Behavioral Therapy for Panic Disorder and Agoraphobia: A Meta-Analytic Review of Clinical Components to Maximize Efficacy. 2025.",
+          "doi_pmid": "PMC11900950",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11900950/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

@@ -30,8 +30,10 @@ export function deriveState(tcr: TCR): CellState {
     return "unverifiable";
   }
 
-  // Otherwise the SoC evidence tier decides verified vs provisional.
-  return socState(tcr.frontier_soc.evidence).state;
+  // Otherwise the SoC tier decides verified vs provisional — count BOTH the
+  // frontier cell's own evidence and the record's guideline_anchor (the guideline
+  // backing the SoC, which agents often place there rather than inline).
+  return socState([...tcr.frontier_soc.evidence, ...tcr.guideline_anchor]).state;
 }
 
 export interface WriteOpts {

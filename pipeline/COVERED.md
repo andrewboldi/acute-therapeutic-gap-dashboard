@@ -37,6 +37,7 @@
 - cancer-cachexia
 - cardiac-arrest
 - cardiogenic-shock
+- cervical-cancer
 - chagas-disease
 - chemo-induced-nv
 - chlamydia
@@ -59,6 +60,7 @@
 - contraception
 - copd-chronic
 - copd-exacerbation
+- crohn-disease
 - cystic-fibrosis
 - dengue
 - diabetic-ketoacidosis
@@ -124,10 +126,12 @@
 - osteoporosis
 - ovarian-cancer
 - pancreatic-cancer
+- panic-disorder
 - parkinson-disease
 - phenylketonuria
 - plaque-psoriasis
 - polycystic-ovary-syndrome
+- post-traumatic-stress-disorder
 - postpartum-hemorrhage
 - preeclampsia-eclampsia
 - prostate-cancer

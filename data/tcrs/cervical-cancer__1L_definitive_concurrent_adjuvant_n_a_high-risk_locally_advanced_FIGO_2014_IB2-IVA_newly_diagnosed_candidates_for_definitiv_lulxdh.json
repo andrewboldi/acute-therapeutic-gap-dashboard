@@ -1,0 +1,250 @@
+{
+  "disease_id": "cervical-cancer",
+  "stratum": {
+    "line_of_therapy": "1L definitive (concurrent + adjuvant)",
+    "biomarker": "n/a",
+    "stage": "high-risk locally advanced (FIGO 2014 IB2-IVA)",
+    "population": "newly diagnosed, candidates for definitive chemoradiotherapy"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "pembrolizumab",
+        "brand": "Keytruda",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Keytruda (pembrolizumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:pembrolizumab returns 2 Merck Sharp Dohme BLAs and 0 biosimilars — on-patent anti-PD-1 monoclonal antibody added to chemoradiotherapy in KEYNOTE-A18.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pembrolizumab 2 Merck BLAs, 0 biosimilars. On-patent. Pembrolizumab is the only component added to the otherwise-generic chemoradiotherapy backbone in KEYNOTE-A18.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Pembrolizumab on-patent (2 Merck BLAs, 0 biosimilar) confirmed via openFDA drugsfda; KEYNOTE-A18 added pembrolizumab to standard cisplatin chemoradiotherapy, isolating its incremental effect.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "cisplatin",
+        "brand": "cisplatin (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: cisplatin has 6 marketed ANDAs — generic radiosensitizing platinum. Weekly cisplatin concurrent with external-beam radiotherapy + brachytherapy is the shared chemoradiotherapy backbone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: cisplatin 6 ANDAs marketed (generic). Radiotherapy/brachytherapy are procedures, not drugs.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "anti-PD-1 immune checkpoint inhibitor + cisplatin-based chemoradiotherapy (concurrent + adjuvant)",
+    "efficacy": {
+      "endpoint": "progression-free survival (HR vs chemoradiotherapy alone)",
+      "value": 0.3,
+      "ci": [
+        0.13,
+        0.43
+      ],
+      "comparator": "cisplatin chemoradiotherapy + placebo",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Lorusso D, Xiang Y, Hasegawa K, et al. ENGOT-cx11/GOG-3047/KEYNOTE-A18: pembrolizumab + chemoradiotherapy vs placebo + chemoradiotherapy in high-risk locally advanced cervical cancer (n=1060). 24-month PFS 68% vs 57% (HR 0.70, p=0.0020); 24-month OS 87% vs 81% (OS reached significance on later analysis). Value encoded as 1-HR(PFS) = 0.30.",
+        "doi_pmid": "PMC12106400",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "immune-mediated adverse events (thyroid, colitis, pneumonitis, hepatitis)",
+        "anemia",
+        "nausea",
+        "diarrhea",
+        "radiation enteritis/cystitis"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "KEYNOTE-A18 (PMC12106400): pembrolizumab added to cisplatin chemoradiotherapy improved 24-month PFS to 68% vs 57% (HR 0.70, p=0.0020) in high-risk locally advanced cervical cancer, with a later statistically significant OS benefit. Incorporated into NCCN 2025 guidelines as standard for FIGO stage III-IVA disease.",
+        "doi_pmid": "PMC12106400",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "KEYNOTE-A18 24-month PFS 68% vs 57% (HR 0.70, p=0.0020) read directly from PMC12106400 L52; this claim verified [OK] in paperclip repo commit against full text. Comparator was standard cisplatin chemoradiotherapy + placebo (the generic-best regimen).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "cisplatin",
+        "brand": "cisplatin (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: cisplatin 6 marketed ANDAs — generic. Concurrent cisplatin chemoradiotherapy + brachytherapy is the entirely-generic curative-intent backbone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: cisplatin 6 ANDAs marketed (generic).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "cisplatin-based concurrent chemoradiotherapy + brachytherapy (generic)",
+    "efficacy": {
+      "endpoint": "progression-free survival (HR vs chemoradiotherapy alone)",
+      "value": 0,
+      "comparator": "cisplatin chemoradiotherapy + placebo",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Cisplatin chemoradiotherapy IS the comparator (placebo) arm of KEYNOTE-A18; by definition E_gen vs c_0 = 0 on the incremental-PFS scale (1-HR). Definitive cisplatin chemoradiotherapy + brachytherapy is itself curative for the majority (24-month PFS 57%, 24-month OS 81% in the control arm); the frontier adds pembrolizumab on top.",
+        "doi_pmid": "PMC12106400",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "anemia",
+        "nausea/vomiting",
+        "nephrotoxicity (cisplatin)",
+        "radiation enteritis/cystitis",
+        "myelosuppression"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Cisplatin-based concurrent chemoradiotherapy followed by brachytherapy has been the curative-intent standard for locally advanced cervical cancer for >2 decades and is the placebo-arm backbone of KEYNOTE-A18 (PMC12106400); 24-month PFS 57%, 24-month OS 81% in the control arm. Cisplatin is fully generic; radiotherapy/brachytherapy are procedures.",
+        "doi_pmid": "PMC12106400",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Cisplatin chemoradiotherapy is the explicit comparator arm of KEYNOTE-A18 (PMC12106400 L52, 24-mo PFS 57%/OS 81%); cisplatin generic availability (6 ANDAs) confirmed via openFDA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "progression-free survival (1 - HR) and 24-month PFS retention",
+    "efficacy_retention": [
+      0.8,
+      0.9
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "KEYNOTE-A18 (PMC12106400): pembrolizumab + cisplatin chemoradiotherapy is FDA-approved and NCCN-recommended (2025) for high-risk FIGO III-IVA locally advanced cervical cancer; 24-month PFS 68% vs 57% (HR 0.70) vs chemoradiotherapy alone.",
+      "doi_pmid": "PMC12106400",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12106400/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}
