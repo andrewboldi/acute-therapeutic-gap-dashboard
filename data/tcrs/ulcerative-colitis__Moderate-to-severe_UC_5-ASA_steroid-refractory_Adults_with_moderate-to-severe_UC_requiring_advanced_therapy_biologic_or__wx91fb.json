@@ -1,0 +1,345 @@
+{
+  "disease_id": "ulcerative-colitis",
+  "stratum": {
+    "line_of_therapy": "Moderate-to-severe UC (5-ASA/steroid-refractory)",
+    "population": "Adults with moderate-to-severe UC requiring advanced therapy (biologic or oral small molecule)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "infliximab",
+        "brand": "Remicade",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Remicade (infliximab)",
+            "biosimilars": [
+              "Inflectra (infliximab-dyyb)",
+              "Renflexis (infliximab-abda)",
+              "Avsola (infliximab-axxq)",
+              "Zymfentra (infliximab-dyyb SC)"
+            ]
+          },
+          "cliff_date": "2016-11-21",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: infliximab 5 BLA records — reference Remicade plus marketed biosimilars Inflectra, Renflexis, Avsola (and SC Zymfentra). Biosimilars marketed in US since 2016.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "first_generic_date": "2016-11-21",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: infliximab biosimilars Inflectra (Celltrion), Renflexis (Samsung Bioepis), Avsola (Amgen) marketed in US; no active shortage. Confirmed via second sponsor query (Celltrion Inflectra/Zymfentra).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Anti-TNF biologic (reference) — frontier advanced therapy; on-patent alternatives include vedolizumab, mirikizumab, ustekinumab, JAK inhibitors and S1P modulators",
+    "efficacy": {
+      "endpoint": "Steroid-free clinical remission (anti-TNF advanced therapy; UC SUCCESS combination IFX+AZA at week 16)",
+      "value": 0.397,
+      "comparator": "infliximab monotherapy (UC SUCCESS); biologic-naive moderate-severe UC",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "UC SUCCESS: infliximab+azathioprine steroid-free remission 39.7% at week 16 vs infliximab monotherapy; complete mucosal healing 29.5% vs 11.7% (p=0.006). World J Gastrointest Pharmacol Ther 2017 review.",
+        "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "serious infection",
+        "TB reactivation",
+        "infusion reactions",
+        "lymphoma (with thiopurine)"
+      ]
+    },
+    "cost": {
+      "wac_monthly": 4000,
+      "source": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Reference infliximab/advanced UC biologics WAC thousands per month; biosimilars substantially lower.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "UC SUCCESS trial: combination infliximab+azathioprine superior to monotherapy for steroid-free remission and mucosal healing in biologic-naive moderate-severe UC. Anti-TNF is established frontier advanced therapy. World J Gastrointest Pharmacol Ther 2017.",
+        "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read full text L19 (UC SUCCESS combo 39.7% vs IFX mono; complete mucosal healing 29.5% vs 11.7%, p=0.006). Infliximab biosimilar availability cross-confirmed openFDA (Inflectra/Renflexis/Avsola).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "infliximab",
+        "brand": "Inflectra (biosimilar, infliximab-dyyb)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Remicade (infliximab)",
+            "biosimilars": [
+              "Inflectra",
+              "Renflexis",
+              "Avsola",
+              "Zymfentra"
+            ]
+          },
+          "cliff_date": "2016-11-21",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: infliximab biosimilars marketed in US since 2016 (Inflectra, Renflexis, Avsola).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "first_generic_date": "2016-11-21",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 3 marketed US infliximab biosimilars. Ustekinumab also has 8 marketed biosimilars (Wezlana, Selarsdi, Pyzchiva, etc.) as an alternative generic-available advanced therapy.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "tofacitinib",
+        "brand": "Xeljanz (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: tofacitinib 20 marketed ANDA generics (23 total records). JAK inhibitor approved for moderate-severe UC, now generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tofacitinib%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: tofacitinib 20 ANDA generics. Oral JAK inhibitor; OCTAVE trials established efficacy in moderate-severe UC.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tofacitinib%22&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Anti-TNF biosimilar (infliximab) ± thiopurine, OR generic oral JAK inhibitor (tofacitinib) — both generic-available advanced therapies",
+    "efficacy": {
+      "endpoint": "Steroid-free clinical remission in moderate-severe UC (bioequivalent biosimilar / approved JAK)",
+      "value": 0.397,
+      "comparator": "infliximab monotherapy (UC SUCCESS); biosimilar therapeutically equivalent to reference",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Infliximab biosimilars are FDA-licensed as having no clinically meaningful difference from reference Remicade; efficacy mirrors reference anti-TNF (UC SUCCESS 39.7% steroid-free remission). Tofacitinib (generic JAK) independently efficacious per OCTAVE. World J Gastrointest Pharmacol Ther 2017.",
+        "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "serious infection",
+        "TB reactivation (anti-TNF)",
+        "herpes zoster / VTE / MACE (tofacitinib)"
+      ]
+    },
+    "cost": {
+      "generic_price_monthly": 1200,
+      "source": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Infliximab biosimilars priced well below reference Remicade; generic tofacitinib substantially cheaper than branded Xeljanz.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Generic-best advanced UC regimen = infliximab biosimilar (± thiopurine) or generic tofacitinib, both therapeutically equivalent / approved for moderate-severe UC; matches frontier anti-TNF efficacy when biosimilars are included. World J Gastrointest Pharmacol Ther 2017.",
+        "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "mirikizumab",
+          "brand": "Omvoh",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "Omvoh (mirikizumab)",
+              "biosimilars": []
+            },
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: mirikizumab 1 BLA record (Eli Lilly Omvoh), no biosimilar; on-patent IL-23p19 inhibitor approved for UC (2023).",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mirikizumab%22&limit=200",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: mirikizumab 0 biosimilars (on-patent). Other on-patent advanced UC agents: vedolizumab (Entyvio, 0 biosimilar), ozanimod, etrasimod, upadacitinib (0 ANDA).",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mirikizumab%22&limit=200",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "On-patent IL-23p19 inhibitor / gut-selective integrin (vedolizumab) / S1P modulators (ozanimod, etrasimod) / upadacitinib — newer advanced UC therapies without biosimilars",
+      "efficacy": {
+        "endpoint": "Clinical remission in moderate-severe UC (newer mechanisms)",
+        "value": 0.24,
+        "comparator": "placebo (LUCENT/True North-class induction remission ~20-27%)",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Mirikizumab, ozanimod, etrasimod, upadacitinib and vedolizumab are on-patent advanced therapies for moderate-severe UC with induction remission rates in the ~20-27% range vs placebo. Reviewed in IBD combination-therapy review 2017 (context) and current UC trials.",
+          "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "infection",
+          "injection reactions",
+          "bradycardia/macular edema (S1P)",
+          "zoster/MACE (JAK)"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Newer on-patent UC advanced therapies (mirikizumab, vedolizumab, ozanimod, etrasimod, upadacitinib) expand options for refractory disease; none yet has a US biosimilar/generic.",
+          "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "ACG/AGA UC guidelines: anti-TNF (infliximab), vedolizumab, ustekinumab, JAK inhibitors (tofacitinib/upadacitinib) and S1P modulators recommended for moderate-severe UC. Combination IFX+thiopurine superior (UC SUCCESS). World J Gastrointest Pharmacol Ther 2017.",
+      "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

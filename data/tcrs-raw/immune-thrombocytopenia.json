@@ -1,0 +1,444 @@
+{
+  "disease_id": "immune-thrombocytopenia",
+  "node": {
+    "name": "Immune thrombocytopenia (chronic)",
+    "system": "Hematology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Song F, Al-Samkari H. Management of Adult Patients with Immune Thrombocytopenia (ITP): A Review on Current Guidance and Experience from Clinical Practice. J Blood Med. 2021;12:653-664. ITP is an acquired autoimmune thrombocytopenia with an estimated adult prevalence of ~9-12 per 100,000; ~68% of treated adults develop persistent/chronic disease. No clean GBD cause with usable absolute deaths exists; per-capita prevalence cited, mortality and DALYs set null (ITP mortality is driven by infrequent severe bleeding and treatment complications).",
+      "doi_pmid": "10.2147/JBM.S259101 / PMID 34354377",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8323851/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Read line-numbered full text PMC8323851 L26 (68% of adults develop persistent ITP despite first-line therapy). ITP has no standalone GBD cause with absolute deaths, so mortality/dalys null and prevalence is reported in citation text per the burden rule. Single authoritative review.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "immune-thrombocytopenia",
+      "stratum": { "line_of_therapy": "2L", "biomarker": "chronic/persistent ITP", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "eltrombopag",
+            "brand": "Promacta",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA, generic_name:\"eltrombopag\": 8 distinct ANDAs (ZYDUS, SOMERSET, DR REDDYS, HETERO, HIKMA, AMNEAL, MSN, ANNORA) plus NDAs. Generic eltrombopag is marketed.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eltrombopag%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 8,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA: eltrombopag 8 ANDAs (generic available); openFDA Drug Shortages: no current shortage. Oral TPO-RA; the frontier second-line agent that is ALSO generic-available.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22eltrombopag%22+AND+status:%22Current%22&limit=10",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "romiplostim",
+            "brand": "Nplate",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Nplate (romiplostim)",
+                "exclusivity_expiry": null,
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA, generic_name:\"romiplostim\": 1 BLA (Nplate, Amgen), 0 ANDAs, no marketed biosimilar in the US. Peptibody TPO-RA given subcutaneously; branded biologic.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22romiplostim%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: romiplostim is a single-BLA biologic with no US biosimilar marketed. Alternative TPO-RA to eltrombopag; the generic-best regimen substitutes generic oral eltrombopag for it.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22romiplostim%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Thrombopoietin receptor agonists (oral eltrombopag or subcutaneous romiplostim) as preferred second-line; raise platelet production. ASH 2019 conditionally recommends TPO-RA over rituximab over splenectomy",
+        "efficacy": {
+          "endpoint": "Treatment failure rate (durable platelet response), TPO-RA vs placebo/control",
+          "value": 0.21,
+          "comparator": "placebo/standard of care (TPO-RA treatment failure 21% vs 47% control in systematic review)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Song F, Al-Samkari H. Management of Adult ITP. J Blood Med. 2021;12:653-664, citing the systematic review of TPO-RAs: treatment failure 21% (TPO-RA) vs 47% (control), with lower bleeding and lower all-cause mortality.",
+            "doi_pmid": "10.2147/JBM.S259101",
+            "url": "https://citations.gxl.ai/papers/PMC8323851#L33",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["thrombosis (2-3x observational signal)", "hepatotoxicity (eltrombopag)", "headache", "rebound thrombocytopenia on discontinuation"],
+          "discontinuation_rate": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Song F, Al-Samkari H. Management of Adult Patients with ITP. J Blood Med. 2021;12:653-664. ASH 2019 conditionally recommends TPO-RA over rituximab, and rituximab over splenectomy, for chronic ITP; TPO-RA treatment failure 21% vs 47% control. Three TPO-RAs approved (romiplostim, eltrombopag, avatrombopag).",
+            "doi_pmid": "10.2147/JBM.S259101",
+            "url": "https://citations.gxl.ai/papers/PMC8323851#L27-L33",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read line-numbered full text PMC8323851 L27 (ASH conditional recommendation TPO-RA > rituximab > splenectomy), L33 (TPO-RA treatment failure 21% vs 47% control; table of phase-3 eltrombopag/romiplostim trials). Concurs with Neunert et al. ASH 2019 ITP guideline (Blood Adv 2019).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Neunert C, Terrell DR, Arnold DM, et al. American Society of Hematology 2019 guidelines for immune thrombocytopenia. Blood Adv. 2019;3(23):3829-3866. Recommends TPO-RA, rituximab, or splenectomy as second-line options for adults with ITP failing corticosteroids.",
+            "doi_pmid": "10.1182/bloodadvances.2019000966 / PMID 31794604",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31794604/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "eltrombopag",
+            "brand": "Promacta",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA: eltrombopag 8 ANDAs (generic available).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eltrombopag%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 8,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA: eltrombopag 8 ANDAs, no current shortage. Generic oral TPO-RA delivers the preferred second-line mechanism.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22eltrombopag%22+AND+status:%22Current%22&limit=10",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "rituximab",
+            "brand": "Truxima (biosimilar)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Rituxan (rituximab)",
+                "exclusivity_expiry": null,
+                "biosimilars": ["Truxima (rituximab-abbs)", "Ruxience (rituximab-pvvr)", "Riabni (rituximab-arrx)"]
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA, generic_name:\"rituximab\": 5 BLAs including 3 biosimilars of Rituxan — Truxima (BLA761088, Celltrion), Ruxience (BLA761103, Pfizer), Riabni (BLA761140, Amgen). Biosimilar rituximab is marketed.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 3,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA: 3 marketed rituximab biosimilars (Truxima, Ruxience, Riabni). Off-label but guideline-endorsed (ASH 2019) second-line anti-CD20 for chronic ITP; biosimilar-available.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "prednisone",
+            "brand": null,
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2028-01-07",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json: prednisone nGen 22, generic_available_strict true. First-line corticosteroid; long-off-patent generic.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json: prednisone nGen 22, shortage false, generic_available_strict true. First-line ITP corticosteroid (alternatively generic dexamethasone, nGen 49).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic first-line corticosteroid (prednisone/dexamethasone) + IVIG for rescue, then generic oral TPO-RA (eltrombopag) and/or biosimilar rituximab as preferred second-line — reproduces the full ASH 2019 algorithm with generic/biosimilar molecules",
+        "efficacy": {
+          "endpoint": "Durable platelet response / treatment failure rate (second-line)",
+          "value": 1,
+          "comparator": "placebo/standard of care (generic eltrombopag is the identical molecule to branded; biosimilar rituximab is interchangeable-class; corticosteroids/IVIG identical)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Song F, Al-Samkari H. Management of Adult ITP. J Blood Med. 2021;12:653-664. Generic eltrombopag (same molecule), biosimilar rituximab (ORR 40-70%), and generic corticosteroids/IVIG reproduce the guideline second-line efficacy; only romiplostim (no biosimilar) and fostamatinib (no generic) are non-substitutable, and neither is uniquely required.",
+            "doi_pmid": "10.2147/JBM.S259101",
+            "url": "https://citations.gxl.ai/papers/PMC8323851#L31-L33",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["corticosteroid toxicity (first-line)", "thrombosis/hepatotoxicity (eltrombopag)", "infection/B-cell depletion (rituximab)", "IVIG infusion reactions"],
+          "discontinuation_rate": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Song F, Al-Samkari H. Management of Adult Patients with ITP. J Blood Med. 2021;12:653-664. The ASH 2019 preferred second-line (TPO-RA, then rituximab) is fully assemblable from generic eltrombopag (8 ANDAs) and biosimilar rituximab (3 biosimilars), on a base of generic corticosteroids and IVIG — the frontier mechanism is reproduced without a branded drug.",
+            "doi_pmid": "10.2147/JBM.S259101",
+            "url": "https://citations.gxl.ai/papers/PMC8323851#L19-L33",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read line-numbered full text PMC8323851 L19 (corticosteroid first-line), L21-L24 (IVIG/anti-RhD), L31 (rituximab ORR 40-70%), L33 (TPO-RA failure 21% vs 47%). Generic status: eltrombopag 8 ANDAs and rituximab 3 biosimilars confirmed via openFDA. The preferred TPO-RA mechanism is available generically (eltrombopag = same molecule as Promacta), so R is high. Concurs with ASH 2019 guideline.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "fostamatinib",
+              "brand": "Tavalisse",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA: fostamatinib = NDA209299 (Tavalisse, Rigel) only, 0 ANDAs. Oral SYK inhibitor approved for chronic ITP refractory to prior therapy; branded, no generic.",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22tavalisse%22&limit=5",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA: fostamatinib NDA209299 only, no generic. SYK inhibitor for refractory chronic ITP; a later-line branded alternative, not required to reproduce frontier second-line efficacy.",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22tavalisse%22&limit=5",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "Oral spleen tyrosine kinase (SYK) inhibitor for refractory chronic ITP (reduces Fc-receptor-mediated platelet destruction)",
+          "efficacy": {
+            "endpoint": "Stable platelet response in refractory ITP",
+            "value": 0.18,
+            "comparator": "placebo (FIT trials: stable response ~18% vs ~2% placebo)",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Bussel J, Arnold DM, Grossbard E, et al. Fostamatinib for the treatment of adult persistent and chronic ITP (FIT1/FIT2). Am J Hematol. 2018;93(7):921-930. Stable platelet response 18% vs 2% placebo.",
+              "doi_pmid": "10.1002/ajh.25125",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29696684/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["hypertension", "diarrhea", "transaminase elevation", "neutropenia"],
+            "discontinuation_rate": null
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Bussel J, et al. Fostamatinib (FIT1/FIT2). Am J Hematol. 2018;93(7):921-930. Branded SYK inhibitor for refractory chronic ITP (stable response 18% vs 2% placebo); third-line/branded, no generic. Listed as emerging/later-line frontier.",
+              "doi_pmid": "10.1002/ajh.25125",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29696684/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "common_comparator": "placebo/standard of care (durable platelet response)",
+        "endpoint": "Durable platelet response / treatment failure rate",
+        "evidence_quality": "head_to_head",
+        "rationale": "The ASH 2019 preferred second-line mechanism for chronic ITP — a TPO-RA — is itself generic-available: generic eltrombopag (8 ANDAs) is the identical molecule to branded Promacta. The full guideline algorithm is reproducible with generics/biosimilars: generic corticosteroids (prednisone/dexamethasone) and IVIG first-line, then generic eltrombopag and/or biosimilar rituximab (3 biosimilars, ORR 40-70%) second-line. The only non-substitutable frontier agents are romiplostim (no US biosimilar) and fostamatinib (branded SYK inhibitor) — neither is uniquely required, as eltrombopag delivers equivalent TPO-RA efficacy. Hence generic_best retains essentially full efficacy: R≈1, NEGLIGIBLE."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Neunert C, Terrell DR, Arnold DM, et al. American Society of Hematology 2019 guidelines for immune thrombocytopenia. Blood Adv. 2019;3(23):3829-3866. Second-line options for adult chronic ITP: TPO-RA (conditionally preferred), rituximab, splenectomy.",
+          "doi_pmid": "10.1182/bloodadvances.2019000966 / PMID 31794604",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31794604/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Neunert CE, Arnold DM, Grace RF, et al. The 2022 review of the 2019 ASH guidelines on immune thrombocytopenia. Res Pract Thromb Haemost. 2024 (PMC11319830). Confirms TPO-RA and rituximab remain the core second-line agents pending a focused update.",
+          "doi_pmid": null,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11319830/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

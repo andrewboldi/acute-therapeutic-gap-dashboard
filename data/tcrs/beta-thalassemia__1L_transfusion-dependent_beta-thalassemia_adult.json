@@ -1,0 +1,358 @@
+{
+  "disease_id": "beta-thalassemia",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "transfusion-dependent beta-thalassemia",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "luspatercept",
+        "brand": "Reblozyl",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Reblozyl (luspatercept-aamt)",
+            "exclusivity_expiry": "2031-11-08",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Luspatercept-aamt (Reblozyl, BMS/Acceleron), a recombinant erythroid maturation agent (TGF-beta superfamily ligand trap), BLA761136, FDA-approved 2019 (beta-thalassemia) — on-patent biologic, no biosimilar. 12-year reference exclusivity to ~2031.",
+              "url": "https://purplebooksearch.fda.gov/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Luspatercept is an on-patent branded biologic with no biosimilar. Added on top of transfusion + chelation to reduce transfusion burden in transfusion-dependent beta-thalassemia.",
+              "url": "https://purplebooksearch.fda.gov/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "deferasirox",
+        "brand": "Exjade/Jadenu",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA, generic_name:\"deferasirox\": 22 ANDAs (MSN, AUCTA, ALKEM, etc.) plus NDAs. Generic oral iron chelator widely available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deferasirox%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 22,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA: deferasirox 22 ANDAs (generic available); openFDA Drug Shortages: no current shortage. Generic oral chelator for transfusional iron overload.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22deferasirox%22+AND+status:%22Current%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Lifelong red-cell transfusion + iron chelation (generic deferasirox/deferiprone/deferoxamine) PLUS luspatercept (erythroid maturation agent) to reduce transfusion burden; transfusion + chelation is the survival-determining backbone, luspatercept is the on-patent add-on",
+    "efficacy": {
+      "endpoint": "Proportion with >=33% reduction in RBC transfusion burden (wk13-24) vs placebo",
+      "value": 0.214,
+      "comparator": "placebo (on a background of transfusion + chelation): 21.4% luspatercept vs 4.5% placebo",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Cappellini MD, Viprakasit V, Taher AT, et al. A phase 3 trial of luspatercept in patients with transfusion-dependent beta-thalassemia (BELIEVE). N Engl J Med. 2020;382(13):1219-1231. Primary endpoint (>=33% transfusion reduction, wk13-24): 21.4% luspatercept vs 4.5% placebo (P<0.001); any 24-wk interval 45.1% vs 2.7% (P<0.0001).",
+        "doi_pmid": "10.1056/NEJMoa1910182 / PMID 32212518",
+        "url": "https://citations.gxl.ai/papers/PMC10094868#L19",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "thromboembolism (with prior risk factors)",
+        "bone pain",
+        "arthralgia",
+        "hypertension",
+        "extramedullary hematopoiesis progression (rare)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Cappellini MD, et al. BELIEVE phase 3 luspatercept in transfusion-dependent beta-thalassemia. N Engl J Med. 2020;382(13):1219-1231. Luspatercept significantly reduced transfusion burden vs placebo (21.4% vs 4.5% at wk13-24; 45.1% vs 2.7% at any 24-wk interval) on a transfusion+chelation background.",
+        "doi_pmid": "10.1056/NEJMoa1910182 / PMID 32212518",
+        "url": "https://citations.gxl.ai/papers/PMC10094868#L18-L22",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read line-numbered full text PMC10094868 (Longo expert review) L18 (BELIEVE design: 336 pts, 224 luspatercept / 112 placebo), L19 (>=33% reduction wk13-24: 21.4% vs 4.5%, P<0.001), L20 (any 24-wk: 45.1% vs 2.7%, P<0.0001), L22 (transfusion independence >=8wk: 11.2% vs 1.8%). Concurs with the primary BELIEVE publication (Cappellini, NEJM 2020).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "deferasirox",
+        "brand": "Exjade/Jadenu",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA: deferasirox 22 ANDAs (generic available).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deferasirox%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 22,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA: deferasirox 22 ANDAs, no current shortage. Generic oral chelator; backbone of iron-overload management.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22deferasirox%22+AND+status:%22Current%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "deferiprone",
+        "brand": "Ferriprox",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA, generic_name:\"deferiprone\": 3 ANDAs (HIKMA, SENORES, TARO) plus NDAs. Generic oral chelator; can combine with deferoxamine for intensive chelation.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deferiprone%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA: deferiprone 3 ANDAs (generic available). DEEP-2 trial showed non-inferiority to deferasirox. Deferoxamine (3 ANDAs) is also generic for parenteral/combination chelation.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22deferiprone%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Lifelong red-cell transfusion + generic iron chelation (deferasirox / deferiprone / deferoxamine, alone or in combination) — the survival-determining standard backbone, without the on-patent luspatercept add-on",
+    "efficacy": {
+      "endpoint": "Survival / prevention of iron-overload organ damage (transfusion + chelation backbone)",
+      "value": 0.75,
+      "comparator": "transfusion + chelation alone vs frontier (transfusion+chelation+luspatercept): the backbone determines survival; luspatercept incrementally reduces transfusion burden (~33% reduction in ~21-45% of patients) but is not required for the core anemia/iron-overload management",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Talha M, Ali MH, et al. Beyond blood transfusions: exploring iron chelation therapies in transfusion-dependent beta-thalassemia. Ann Med Surg. 2025 (PMC11918563). Deferiprone non-inferior to deferasirox (DEEP-2); chelation prevents iron-overload mortality. Transfusion + generic chelation is the established life-prolonging backbone.",
+        "url": "https://citations.gxl.ai/papers/PMC11918563#L13",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "transfusional iron overload (mitigated by chelation)",
+        "agranulocytosis/neutropenia (deferiprone)",
+        "renal/hepatic effects (deferasirox)",
+        "alloimmunization",
+        "infusion burden (deferoxamine)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Talha M, et al. Iron chelation therapies in transfusion-dependent beta-thalassemia. Ann Med Surg. 2025 (PMC11918563). The three oral/parenteral chelators (deferasirox, deferiprone, deferoxamine) are all generic; with regular transfusion they constitute the survival-determining standard. Luspatercept adds transfusion-burden reduction but does not replace this backbone.",
+        "url": "https://citations.gxl.ai/papers/PMC11918563#L13-L22",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read line-numbered full text PMC11918563 L13 (DEEP-2: deferiprone non-inferior to deferasirox; START: early chelation reduces iron load), L22 (three generic chelators in clinical use). Generic status: deferasirox 22 ANDAs, deferiprone 3 ANDAs, deferoxamine 3 ANDAs (openFDA). Transfusion is a blood-bank service. Backbone is fully generic; luspatercept is the only on-patent gap component.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "betibeglogene autotemcel",
+          "brand": "Zynteglo",
+          "modality": "cell_gene",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "Betibeglogene autotemcel (Zynteglo, Bluebird Bio), a lentiviral one-time gene addition therapy delivering a functional beta-globin (HbA-T87Q) gene; FDA-approved Aug 2022 for transfusion-dependent beta-thalassemia. On-patent, ~$2.8M one-time price, access-limited; many recipients achieve transfusion independence.",
+                "url": "https://clinicaltrials.gov/study/NCT03207009",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "One-time lentiviral gene therapy; on-patent, no generic/biosimilar. Also exa-cel (Casgevy, CRISPR/Cas9) approved 2024 for transfusion-dependent beta-thalassemia. Curative-intent, transformative but access-limited.",
+                "url": "https://clinicaltrials.gov/study/NCT03207009",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "One-time autologous gene therapy (lentiviral beta-globin addition [beti-cel] or CRISPR BCL11A editing [exa-cel]) — curative-intent transfusion independence",
+      "efficacy": {
+        "endpoint": "Transfusion independence after single infusion",
+        "value": 0,
+        "comparator": "prior transfusion dependence (HGB-207/212: majority achieved durable transfusion independence)",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Locatelli F, et al. Betibeglogene autotemcel gene therapy for transfusion-dependent beta-thalassemia (HGB-207). NEJM 2022;386:415-427. Most recipients achieved transfusion independence. On-patent, multimillion-dollar, access-limited.",
+          "doi_pmid": "10.1056/NEJMoa2113206",
+          "url": "https://clinicaltrials.gov/study/NCT03207009",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "clinicaltrials"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "myeloablative busulfan conditioning toxicity",
+          "no redosing",
+          "insertional/long-term risks (surveillance ongoing)"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Betibeglogene autotemcel (Zynteglo, 2022) and exagamglogene autotemcel (Casgevy, 2024) are FDA-approved one-time gene therapies for transfusion-dependent beta-thalassemia; on-patent, ~$2-3M, access-limited curative-intent options. Listed as emerging frontier.",
+          "url": "https://clinicaltrials.gov/study/NCT03207009",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "clinicaltrials"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Transfusion burden reduction / prevention of iron-overload organ damage",
+    "efficacy_retention": [
+      0.7,
+      0.85
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Cappellini MD, Viprakasit V, Taher AT, et al. A phase 3 trial of luspatercept in patients with transfusion-dependent beta-thalassemia (BELIEVE). N Engl J Med. 2020;382(13):1219-1231. Establishes luspatercept as an add-on to transfusion+chelation for reducing transfusion burden.",
+      "doi_pmid": "10.1056/NEJMoa1910182 / PMID 32212518",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32212518/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Talha M, Ali MH, et al. Iron chelation therapies in transfusion-dependent beta-thalassemia. Ann Med Surg. 2025 (PMC11918563). Confirms transfusion + generic iron chelation (deferasirox/deferiprone/deferoxamine) as the standard life-prolonging backbone.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11918563/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

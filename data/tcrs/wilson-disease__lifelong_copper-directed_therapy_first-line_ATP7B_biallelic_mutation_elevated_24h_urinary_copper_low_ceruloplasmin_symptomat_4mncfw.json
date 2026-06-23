@@ -1,0 +1,415 @@
+{
+  "disease_id": "wilson-disease",
+  "stratum": {
+    "line_of_therapy": "lifelong copper-directed therapy (first-line)",
+    "biomarker": "ATP7B biallelic mutation; elevated 24h urinary copper / low ceruloplasmin",
+    "population": "symptomatic (hepatic and/or neurologic) and asymptomatic patients with Wilson disease"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "penicillamine",
+        "brand": "Cuprimine / Depen",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query for penicillamine returns 11 applications, of which 9 are ANDA (marketed generics) and 2 NDA => robust generic availability. Copper chelator; not in drug-facts.json, resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22penicillamine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: penicillamine = 9 ANDA + 2 NDA => generic_available true. Small molecule with multiple marketed ANDAs. Not in FDA shortage database.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22penicillamine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic availability confirmed two ways: openFDA drugsfda shows 9 ANDA applications for penicillamine, and the AASLD 2022 guidance (PMC10187853 L40) names D-penicillamine as a long-established first-line oral chelator. Not in the FDA shortage database.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "trientine",
+        "brand": "Syprine (trientine hydrochloride) / Cuvrior (trientine tetrahydrochloride)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query for trientine returns 8 applications, of which 6 are ANDA and 2 NDA; for 'trientine hydrochloride' 6 ANDA + 1 NDA => generic trientine hydrochloride (Syprine reference) is available. Copper chelator; resolved by direct openFDA query. (The newer salt trientine tetrahydrochloride / Cuvrior, approved 2022, is separately branded.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trientine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: trientine hydrochloride = 6 ANDA + 1 NDA => generic_available true. Multiple marketed ANDAs of the Syprine reference. Not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trientine%20hydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic availability confirmed two ways: openFDA drugsfda shows 6 ANDA applications for trientine hydrochloride, and AASLD 2022 guidance (PMC10187853 L40) names trientine as a first-line chelator (often better tolerated than penicillamine). Not in shortage.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "zinc",
+        "brand": "Galzin (zinc acetate); generic zinc sulfate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: zinc acetate (Galzin, the FDA-approved Wilson-disease salt) returns 1 NDA / 0 ANDA, BUT zinc sulfate returns 6 ANDA (16 marketed prescription ANDA products) => generic zinc salt is widely available for the metallothionein-induction mechanism. Resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22zinc%20sulfate%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: zinc sulfate = 6 ANDA applications (16 marketed prescription ANDA products) => generic_available true for the zinc mechanism. The branded Wilson-disease salt zinc acetate (Galzin) is single-source (1 NDA), but generic zinc sulfate delivers the same copper-absorption-blocking mechanism. Not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22zinc%20sulfate%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "copper chelation (penicillamine, trientine) + intestinal copper-absorption blockade (zinc-induced metallothionein), plus low-copper diet",
+    "efficacy": {
+      "endpoint": "maintenance of non-ceruloplasmin (labile) copper within target and clinical/biochemical stability",
+      "value": 1,
+      "comparator": "untreated Wilson disease (progressive liver failure and/or neurologic deterioration)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Schilsky ML, Czlonkowska A, Zuin M, et al. Trientine tetrahydrochloride versus penicillamine for maintenance therapy in Wilson disease (CHELATE): a randomised, open-label, non-inferiority, phase 3 trial. Lancet Gastroenterol Hepatol 2022;7:1092-1102. CHELATE demonstrated non-inferiority of trientine to penicillamine for maintaining non-ceruloplasmin copper — establishing that the generic chelators are interchangeably effective first-line therapy.",
+        "doi_pmid": "36183738",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10187853/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Efficacy of generic chelators cross-confirmed: AASLD 2022 Practice Guidance summary (PMC10187853 L40 — penicillamine/trientine/zinc all first-line; early treatment normalizes life expectancy) and the head-to-head CHELATE phase 3 trial (Schilsky 2022, PMID 36183738) showing trientine non-inferior to penicillamine.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "penicillamine: paradoxical early neurologic worsening, hypersensitivity, marrow suppression, proteinuria (discontinuation in ~30%)",
+        "trientine: better tolerated, sideroblastic anemia",
+        "zinc: gastric intolerance on empty stomach"
+      ],
+      "discontinuation_rate": 0.3
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "AASLD 2022 Practice Guidance on Wilson Disease (summarized in Alkhouri N, et al. Hepatol Commun 2023;7:e0150). Initial treatment of symptomatic WD is a chelating agent (D-penicillamine or trientine); zinc is recommended first-line for asymptomatic patients and as maintenance; all combined with a low-copper diet (<0.9 mg/day). Every first-line agent is a marketed generic.",
+        "doi_pmid": "10.1097/HC9.0000000000000150",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10187853/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "penicillamine",
+        "brand": "generic penicillamine",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: penicillamine = 9 ANDA marketed => generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22penicillamine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: penicillamine = 9 ANDA => generic_available true. Not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22penicillamine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "trientine",
+        "brand": "generic trientine hydrochloride",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: trientine hydrochloride = 6 ANDA marketed => generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trientine%20hydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: trientine hydrochloride = 6 ANDA => generic_available true. Not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trientine%20hydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "zinc",
+        "brand": "generic zinc sulfate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: zinc sulfate = 6 ANDA (16 marketed prescription products) => generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22zinc%20sulfate%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: zinc sulfate = 6 ANDA => generic_available true. Not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22zinc%20sulfate%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "copper chelation + zinc-induced metallothionein absorption blockade + low-copper diet (identical to frontier)",
+    "efficacy": {
+      "endpoint": "maintenance of non-ceruloplasmin (labile) copper within target and clinical/biochemical stability",
+      "value": 1,
+      "comparator": "untreated Wilson disease",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Schilsky ML, et al. CHELATE: trientine tetrahydrochloride vs penicillamine, phase 3 non-inferiority. Lancet Gastroenterol Hepatol 2022;7:1092-1102. The generic chelators ARE the standard of care; trientine non-inferior to penicillamine.",
+        "doi_pmid": "36183738",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10187853/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (these are the same molecules)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "AASLD 2022 Practice Guidance on Wilson Disease (Alkhouri N, et al. Hepatol Commun 2023;7:e0150, L40). First-line copper-directed therapy is penicillamine, trientine, or zinc — all marketed generics — so the generic-best regimen is identical to the frontier standard of care.",
+        "doi_pmid": "10.1097/HC9.0000000000000150",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10187853/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "bis-choline tetrathiomolybdate",
+          "brand": "ALXN1840 (WTX101)",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "AASLD 2022 guidance summary notes ALXN1840 (bis-choline tetrathiomolybdate) and gene therapies VTX-801 / UX701 as investigational novel therapies for Wilson disease (PMC10187853 L42).",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10187853/",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Investigational; not FDA-approved.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10187853/",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "high-affinity copper-binding (tetrathiomolybdate) / AAV gene therapy",
+      "efficacy": {
+        "endpoint": "non-ceruloplasmin copper control (investigational)",
+        "value": 0,
+        "comparator": "standard chelation"
+      },
+      "safety": {
+        "key_toxicities": []
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "AASLD 2022 guidance summary, novel therapies section (PMC10187853 L42).",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10187853/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "AASLD 2022 Practice Guidance on Wilson Disease, summarized in Alkhouri N, Gonzalez-Peralta RP, Medici V. Hepatol Commun 2023;7(6):e0150 (L40). Lifelong copper-directed pharmacotherapy with a chelating agent (D-penicillamine or trientine) for symptomatic disease and zinc first-line for asymptomatic patients, plus low-copper diet.",
+      "doi_pmid": "10.1097/HC9.0000000000000150",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10187853/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Schilsky ML, et al. Trientine tetrahydrochloride versus penicillamine for maintenance therapy in Wilson disease (CHELATE). Lancet Gastroenterol Hepatol 2022;7:1092-1102. Head-to-head phase 3 establishing non-inferiority of the two generic chelators.",
+      "doi_pmid": "36183738",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10187853/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

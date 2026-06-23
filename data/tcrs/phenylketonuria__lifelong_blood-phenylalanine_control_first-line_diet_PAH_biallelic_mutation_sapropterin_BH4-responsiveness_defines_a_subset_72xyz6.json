@@ -1,0 +1,283 @@
+{
+  "disease_id": "phenylketonuria",
+  "stratum": {
+    "line_of_therapy": "lifelong blood-phenylalanine control (first-line = diet)",
+    "biomarker": "PAH biallelic mutation; sapropterin/BH4-responsiveness defines a subset (~20-56%)",
+    "population": "children and adults with PKU (blood Phe persistently elevated; target <=360 umol/L)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "phenylalanine-restricted diet",
+        "brand": "low-phenylalanine medical diet + Phe-free medical foods (lifelong foundation; not a drug)",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "The lifelong low-phenylalanine diet (with Phe-free medical foods/amino-acid formula) is the foundational, behavioral standard of care for PKU and is not a pharmaceutical product (no Orange Book / generic status applies). Carried as a non-drug component per the brief's lifestyle_modifiable guidance.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13061746/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Dietary therapy is universally available (not a patented drug); treated as generically/freely available.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13061746/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "pegvaliase",
+        "brand": "Palynziq",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query for pegvaliase returns BLA761079 (Palynziq, BioMarin), 0 ANDA, 0 biosimilar => no marketed generic/biosimilar. Pegylated recombinant phenylalanine ammonia lyase (enzyme-substitution biologic); on-patent. Resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pegvaliase%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pegvaliase = 1 BLA, 0 ANDA, 0 biosimilar => generic_available false. Not in FDA shortage database.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pegvaliase%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic/biosimilar absence confirmed two ways: openFDA drugsfda shows only the single BLA761079 for pegvaliase, and the Nakajima 2026 phase III report (PMC13061746 L4) describes Palynziq as the BioMarin product with no biosimilar. Not in shortage.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "lifelong dietary phenylalanine restriction (foundation) + enzyme-substitution (pegvaliase, PAL) for refractory adults / Phe lowering",
+    "efficacy": {
+      "endpoint": "blood phenylalanine reduction to target (<=360 umol/L) and dietary protein liberalization",
+      "value": 1,
+      "comparator": "uncontrolled blood phenylalanine (diet non-adherence / no therapy)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Nakajima Y, et al. Long-Term Safety and Efficacy of Pegvaliase in Japanese Adults With PKU: Final Results of a Phase III Trial. JIMD Rep 2026 (referencing the US phase III PRISM-1/PRISM-2 program). Pegvaliase reduced blood Phe by ~71-77% from baseline over the long term, with 84.7% of responders achieving sustained Phe <=360 umol/L in PRISM, allowing many to liberalize/eliminate medical-food protein. The lifelong low-Phe diet remains the foundational standard of care.",
+        "doi_pmid": "10.1002/jmd2.70084",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13061746/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Pegvaliase Phe-lowering and diet-as-foundation cross-confirmed: Nakajima 2026 phase III final results (PMC13061746 L19 — 71-77% Phe reduction; L4 — PRISM 84.7% sustained responders) and the PRISM phase III program it summarizes.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "pegvaliase: hypersensitivity/anaphylaxis (boxed warning, requires premedication early), injection-site reactions, arthralgia, hypophenylalaninemia",
+        "diet: nutritional adequacy/adherence burden"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Nakajima Y, et al. Long-Term Safety and Efficacy of Pegvaliase in Japanese Adults With Phenylketonuria: Final Results of a Phase III Trial. JIMD Rep 2026. Lifelong dietary Phe restriction is the foundation of PKU care; pegvaliase (PRISM phase III) is the on-patent pharmacologic option that lowers Phe ~71-77% and permits dietary liberalization in adults.",
+        "doi_pmid": "10.1002/jmd2.70084",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13061746/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "phenylalanine-restricted diet",
+        "brand": "low-phenylalanine medical diet + Phe-free medical foods",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Dietary therapy — the lifelong foundation — is freely available (non-drug).",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13061746/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Universally available dietary therapy; treated as freely available.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13061746/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "sapropterin",
+        "brand": "Kuvan / generic sapropterin dihydrochloride",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query for sapropterin dihydrochloride returns 15 applications, of which 13 are ANDA (marketed generics) and 2 NDA => robust generic availability. Synthetic tetrahydrobiopterin (BH4) cofactor; works only in the BH4-responsive PKU subset. Resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sapropterin%20dihydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 13,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: sapropterin dihydrochloride = 13 ANDA + 2 NDA => generic_available true. Small molecule with multiple marketed ANDAs. Not in FDA shortage database.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sapropterin%20dihydrochloride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic availability confirmed two ways: openFDA drugsfda shows 13 ANDA applications for sapropterin dihydrochloride, and the Nakajima 2026 report (PMC13061746 L3) describes sapropterin as the available BH4 therapy for BH4-responsive PKU. Not in shortage.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "lifelong dietary phenylalanine restriction (foundation) + generic BH4 cofactor (sapropterin) in the responsive subset",
+    "efficacy": {
+      "endpoint": "blood phenylalanine reduction to target (<=360 umol/L) and dietary Phe tolerance",
+      "value": [
+        0.6,
+        0.9
+      ],
+      "comparator": "uncontrolled blood phenylalanine (diet non-adherence / no therapy)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Nakajima Y, et al. JIMD Rep 2026 (L3, citing sapropterin postmarketing data). Diet plus generic sapropterin controls blood Phe and improves dietary Phe tolerance in the BH4-responsive subset (sapropterin physician-rated effective in >90% of BH4-responders), but 44-80% of PKU patients are NOT sapropterin-responsive and remain diet-dependent; for them, the only Phe-lowering pharmacologic option is on-patent pegvaliase.",
+        "doi_pmid": "10.1002/jmd2.70084",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13061746/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "sapropterin: generally well-tolerated (headache, GI)",
+        "diet: nutritional adequacy/adherence burden"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Nakajima Y, et al. JIMD Rep 2026. The generic best for PKU is the lifelong low-Phe diet (foundation) plus generic sapropterin in BH4-responders; for non-responders diet alone is the assemblable generic regimen (pegvaliase is on-patent).",
+        "doi_pmid": "10.1002/jmd2.70084",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13061746/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": [
+      0.6,
+      0.9
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Nakajima Y, Ishige M, Ito T, et al. Long-Term Safety and Efficacy of Pegvaliase in Japanese Adults With Phenylketonuria: Final Results of a Phase III Trial. JIMD Rep 2026. Anchors the pharmacologic frontier (pegvaliase, on-patent) against the diet/sapropterin foundation; lifelong dietary Phe restriction is the behavioral standard of care.",
+      "doi_pmid": "10.1002/jmd2.70084",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13061746/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA: Kuvan (sapropterin dihydrochloride) NDA — now 13 marketed ANDAs (generic) for BH4-responsive PKU; Palynziq (pegvaliase) BLA761079 — single-source biologic, no biosimilar, for adults with uncontrolled Phe on existing management. Diet is the non-pharmacologic foundation.",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sapropterin%20dihydrochloride%22&limit=100",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "openfda"
+    }
+  ],
+  "confidence": 0.45,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

@@ -1,0 +1,540 @@
+{
+  "disease_id": "diffuse-large-b-cell-lymphoma",
+  "node": {
+    "name": "Diffuse large B-cell lymphoma (first-line)",
+    "system": "Oncology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 5200000,
+    "mortality": 85000,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Wang S, Zhou H, Liu Y, et al. Trends and projections of Non-Hodgkin lymphoma burden 1990-2040: GBD 2021. GLOBOCAN 2020: NHL ~544,000 new cases and ~260,000 deaths globally (2.6% of cancer deaths). DLBCL is the commonest NHL subtype (~30-33% of NHL), so DLBCL-specific deaths ~85,000/year and DALYs ~5.2 million (derived as ~32% of the NHL GBD cause; no separate GBD DLBCL cause exists). DLBCL is potentially curable with frontline immunochemotherapy.",
+      "doi_pmid": "PMC11959821",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11959821/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "NHL ~260,000 global deaths (GLOBOCAN 2020) read directly from PMC11959821 L18; DLBCL ~30% of NHL read directly from PMC9638643 L6, L10 - two independent sources. DLBCL-specific deaths derived as ~32% of NHL mortality (~85k).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "diffuse-large-b-cell-lymphoma",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "CD20-positive",
+        "stage": "intermediate/high-risk (IPI 2-5)",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "polatuzumab vedotin",
+            "brand": "Polivy",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {"ref_product": "Polivy (polatuzumab vedotin-piiq)", "exclusivity_expiry": "2031-06-10", "biosimilars": []},
+              "cliff_date": "2031-06-10",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda openfda.generic_name:polatuzumab vedotin returns 1 BLA brand (POLIVY), Genentech originator; 0 biosimilars. On-patent CD79b antibody-drug conjugate.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22polatuzumab%20vedotin%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: polatuzumab vedotin originator-only (POLIVY), 0 biosimilars. generic_available false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22polatuzumab%20vedotin%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Polatuzumab vedotin originator-only (1 BLA, POLIVY) confirmed via openFDA; no licensed biosimilar in Purple Book. It is the only on-patent component of Pola-R-CHP.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "rituximab",
+            "brand": "Rituxan (+ biosimilars Truxima, Ruxience, Riabni)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Rituxan (rituximab)",
+                "exclusivity_expiry": "2018-09-01",
+                "biosimilars": ["rituximab-abbs (Truxima)", "rituximab-pvvr (Ruxience)", "rituximab-arrx (Riabni)"]
+              },
+              "cliff_date": "2018-09-01",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda openfda.generic_name:rituximab returns 5 BLA brands - RITUXAN reference + biosimilars TRUXIMA, RUXIENCE, RIABNI (and Rituxan Hycela). 3 rituximab biosimilars marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 3,
+              "in_shortage": false,
+              "first_generic_date": "2019-11-01",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: rituximab 3 biosimilars marketed (Truxima, Ruxience, Riabni); biologic generic_available true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Three rituximab biosimilars confirmed via openFDA BLA brand enumeration; FDA Purple Book lists Truxima/Ruxience/Riabni as licensed rituximab biosimilars.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "cyclophosphamide",
+            "brand": "Cytoxan (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cyclophosphamide 11 ANDAs marketed; off-patent alkylating agent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyclophosphamide%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cyclophosphamide 11 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyclophosphamide%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "doxorubicin",
+            "brand": "Adriamycin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: doxorubicin 15 ANDAs marketed; off-patent anthracycline.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxorubicin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: doxorubicin 15 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxorubicin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "prednisone",
+            "brand": "Deltasone (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: prednisone nGen=22 marketed generics, not in shortage; off-patent corticosteroid.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json prednisone: nGen=22, generic_available_strict=true, shortage=false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Pola-R-CHP: CD79b antibody-drug conjugate + anti-CD20 antibody + alkylator/anthracycline/steroid (vincristine replaced by polatuzumab)",
+        "efficacy": {
+          "endpoint": "progression-free survival (HR, Pola-R-CHP vs R-CHOP)",
+          "value": 0.77,
+          "ci": [0.62, 0.97],
+          "comparator": "R-CHOP",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "POLARIX (Tilly et al, NEJM 2022; 5-year update). Pola-R-CHP vs R-CHOP in previously untreated intermediate/high-risk DLBCL: PFS HR 0.77 (95% CI 0.62-0.97), 5-year PFS 64.9% vs 59.1%. Overall survival NOT significantly different (HR 0.85, 95% CI 0.63-1.15).",
+            "doi_pmid": "PMC12680271",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12680271/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["peripheral neuropathy", "neutropenia/febrile neutropenia", "infections", "cardiotoxicity (doxorubicin)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "POLARIX: Pola-R-CHP improves 5-year PFS 64.9% vs 59.1% vs R-CHOP (HR 0.77) without significant OS difference (HR 0.85). Pola-R-CHP is a guideline standard of care for frontline intermediate/high-risk DLBCL; R-CHOP remains an accepted standard, especially for low-risk disease.",
+            "doi_pmid": "PMC12680271",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12680271/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "POLARIX 5-yr PFS HR 0.77 (64.9% vs 59.1%) and non-significant OS HR 0.85 read directly from PMC12680271 L37, L50 ([OK] in repo wave-gi-thoracic-onco); NCCN B-Cell Lymphomas guideline lists both Pola-R-CHP and R-CHOP as recommended frontline regimens.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "rituximab",
+            "brand": "rituximab-abbs (Truxima) biosimilar",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Rituxan (rituximab)",
+                "exclusivity_expiry": "2018-09-01",
+                "biosimilars": ["Truxima", "Ruxience", "Riabni"]
+              },
+              "cliff_date": "2018-09-01",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: rituximab 3 biosimilars marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 3,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: 3 rituximab biosimilars marketed; biologic generic_available true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "cyclophosphamide",
+            "brand": "Cytoxan (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cyclophosphamide 11 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyclophosphamide%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cyclophosphamide 11 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyclophosphamide%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "doxorubicin",
+            "brand": "Adriamycin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: doxorubicin 15 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxorubicin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: doxorubicin 15 ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22doxorubicin%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "vincristine",
+            "brand": "Oncovin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda openfda.generic_name:vincristine AND ANDA* returns marketed ANDAs (vincristine sulfate); off-patent vinca alkaloid (the 'O' in CHOP).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vincristine%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: vincristine sulfate marketed as generic (multiple ANDAs); standard CHOP component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vincristine%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "prednisone",
+            "brand": "Deltasone (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: prednisone nGen=22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json prednisone: nGen=22, shortage=false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "R-CHOP: rituximab biosimilar + generic cyclophosphamide/doxorubicin/vincristine/prednisone (entirely generic/biosimilar)",
+        "efficacy": {
+          "endpoint": "progression-free survival (R-CHOP control arm of POLARIX)",
+          "value": 0.59,
+          "comparator": "R-CHOP (self)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "R-CHOP arm of POLARIX: 5-year PFS 59.1% (vs 64.9% with Pola-R-CHP); OS not significantly different (HR 0.85). R-CHOP is fully reproducible with a rituximab biosimilar + generic CHOP and remains a curative-intent standard of care, especially for IPI 0-2 disease.",
+            "doi_pmid": "PMC12680271",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12680271/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["vincristine neuropathy", "neutropenia/febrile neutropenia", "infections", "cardiotoxicity (doxorubicin)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "R-CHOP (rituximab biosimilar + generic CHOP): 5-year PFS 59.1%, OS not different from Pola-R-CHP (HR 0.85). The entire curative R-CHOP backbone is generic/biosimilar; only polatuzumab (replacing generic vincristine) is on-patent.",
+            "doi_pmid": "PMC12680271",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12680271/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 0.91,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "R-CHOP",
+        "endpoint": "progression-free survival (5-year)",
+        "rationale": "DLBCL is the textbook case of a curative regimen that is largely generic. The frontier Pola-R-CHP differs from R-CHOP by a single substitution - on-patent polatuzumab vedotin replaces generic vincristine. POLARIX showed a modest 5-year PFS gain (64.9% vs 59.1%, HR 0.77) and NO significant OS benefit (HR 0.85, 95% CI 0.63-1.15). Generic R-CHOP (rituximab biosimilar + generic CHOP) retains 59.1/64.9 = 0.91 of frontier PFS and statistically indistinguishable OS, so R~0.91 NEGLIGIBLE. The anti-CD20 backbone that revolutionized DLBCL outcomes (rituximab) has 3 marketed biosimilars; R-CHOP remains a guideline-endorsed curative standard."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "NCCN B-Cell Lymphomas guideline: frontline DLBCL - Pola-R-CHP (for IPI 2-5) or R-CHOP are recommended standard regimens; R-CHOP remains preferred for low-risk (IPI 0-1) disease.",
+          "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1480",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "POLARIX (PMC12680271): Pola-R-CHP vs R-CHOP, 5-yr PFS 64.9% vs 59.1% (HR 0.77), OS HR 0.85 (NS).",
+          "doi_pmid": "PMC12680271",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12680271/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

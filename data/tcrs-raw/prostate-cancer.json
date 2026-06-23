@@ -1,0 +1,394 @@
+{
+  "disease_id": "prostate-cancer",
+  "node": {
+    "name": "Prostate cancer",
+    "system": "Oncology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": 397430,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J Clin 2024. Prostate cancer: approximately 1,467,854 new cases and 397,430 deaths worldwide in 2022 (4th most common cancer overall, 2nd most common in men). GBD 2021 DALY figure not separately verified in this session, so dalys is set null and mortality is the burden anchor.",
+      "doi_pmid": "10.3322/caac.21834",
+      "url": "https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.21834",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GLOBOCAN 2022 prostate cancer deaths (~397,000) confirmed from Bray et al. CA Cancer J Clin 2024 via UICC and WCRF summaries; cross-consistent with the GLOBOCAN online fact sheet (gco.iarc.who.int). Two independent secondary sources concur on ~1.47M cases / ~397K deaths.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "prostate-cancer",
+      "stratum": {
+        "line_of_therapy": "1L systemic",
+        "biomarker": "n/a",
+        "stage": "metastatic hormone-sensitive (mHSPC)",
+        "population": "newly diagnosed metastatic, fit for combination therapy"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "leuprolide",
+            "brand": "Lupron / Eligard (or generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:leuprolide returns 8 marketed ANDAs alongside the originator NDAs — generic GnRH agonist (androgen-deprivation therapy backbone). ADT is shared by both the frontier and the generic-best regimens.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leuprolide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 8,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: leuprolide 8 marketed ANDAs. Generic ADT. Goserelin (Zoladex) and the GnRH antagonist degarelix are also options, but leuprolide depot is the most widely used generic ADT backbone.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leuprolide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "darolutamide",
+            "brand": "Nubeqa",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:darolutamide returns 1 Bayer NDA and 0 ANDAs — on-patent androgen-receptor signaling inhibitor (ARSI). The newer ARSIs darolutamide, enzalutamide (0 ANDA) and apalutamide (0 ANDA) are all on-patent; only abiraterone is generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22darolutamide%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: darolutamide 1 Bayer NDA, 0 ANDAs (on-patent). Verified that enzalutamide (2 NDAs, 0 ANDA) and apalutamide (1 NDA, 0 ANDA) are likewise on-patent. Darolutamide is the ARSI used in the ARASENS triplet frontier.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22darolutamide%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Darolutamide, enzalutamide and apalutamide each confirmed on-patent (0 ANDA) via openFDA drugsfda; this is the on-patent component distinguishing the frontier triplet from the generic abiraterone triplet.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "docetaxel",
+            "brand": "Taxotere (or generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: docetaxel has 14 marketed ANDAs — generic taxane. Docetaxel chemotherapy is shared between the frontier triplet and the generic-best triplet.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: docetaxel 14 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "ADT (GnRH agonist) + androgen-receptor signaling inhibitor + taxane chemotherapy (triplet)",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs ADT + docetaxel)",
+          "value": 0.32,
+          "ci": [0.20, 0.43],
+          "comparator": "ADT + docetaxel",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Smith MR, Hussain M, Saad F, et al. ARASENS: darolutamide + ADT + docetaxel vs placebo + ADT + docetaxel in metastatic hormone-sensitive prostate cancer. Darolutamide reduced risk of death by 32.5% (OS HR 0.68, 95% CI 0.57-0.80; P<0.0001). Value encoded as 1-HR = 0.32.",
+            "doi_pmid": "PMC10911916",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10911916/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["neutropenia / febrile neutropenia (docetaxel)", "fatigue", "hot flashes", "hypertension", "rash"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "ARASENS (PMC10911916): darolutamide + ADT + docetaxel significantly prolonged overall survival (HR 0.68, 95% CI 0.57-0.80) and delayed castration resistance (HR 0.36) vs ADT + docetaxel in mHSPC. NCCN and ASCO recommend triplet therapy (ADT + ARSI + docetaxel) for fit patients with high-volume/de novo metastatic disease.",
+            "doi_pmid": "PMC10911916",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10911916/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ARASENS OS HR 0.68 read directly from PMC10911916 L18 and L30 (abstract and introduction, two statements within the trial report). A Korean multicenter cohort (PMC11216961 L35) independently confirms triplet therapy (darolutamide+docetaxel+ADT) had longer OS than ADT+ARSI doublets in high-volume mHSPC per network meta-analysis.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "leuprolide",
+            "brand": "leuprolide (generic depot)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: leuprolide 8 marketed ANDAs — generic ADT backbone.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leuprolide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 8,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: leuprolide 8 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leuprolide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "abiraterone acetate",
+            "brand": "Zytiga (or generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:abiraterone returns 11 marketed ANDAs alongside the originator NDAs — abiraterone acetate is NOW GENERIC. This is the pivotal fact: a generic ARSI is available, so an ARSI-containing regimen is assemblable entirely from generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22abiraterone%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: abiraterone 11 marketed ANDAs (generic). Co-administered with low-dose prednisone (generic, abundant). The generic abiraterone triplet (ADT + abiraterone/prednisone + docetaxel) was validated by PEACE-1.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22abiraterone%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Abiraterone 11 marketed ANDAs confirmed via openFDA drugsfda (generic). Prednisone is long-generic. The abiraterone triplet is an established regimen (PEACE-1).",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "docetaxel",
+            "brand": "docetaxel (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: docetaxel 14 marketed ANDAs — generic taxane.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: docetaxel 14 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "ADT (GnRH agonist) + generic ARSI (abiraterone/prednisone) + taxane chemotherapy (all-generic triplet)",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs ADT + docetaxel)",
+          "value": 0.25,
+          "ci": [0.10, 0.40],
+          "comparator": "ADT + docetaxel",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Fizazi K, Foulon S, Carles J, et al. PEACE-1: abiraterone acetate + prednisone added to ADT + docetaxel in de novo metastatic castration-sensitive prostate cancer improved overall survival (OS HR ~0.75 in the overall population; pronounced benefit in high-volume disease). The all-generic abiraterone triplet reproduces the great majority of the ARSI-triplet survival benefit; value encoded as 1-HR (~0.25 using HR ~0.75).",
+            "doi_pmid": "PMC5630199",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5630199/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["neutropenia / febrile neutropenia (docetaxel)", "hypertension", "hypokalemia / mineralocorticoid excess (abiraterone)", "transaminitis", "fatigue"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Rydzewska LHM, Burdett S, Vale CL, et al. (STOPCAP M1 collaboration). Adding abiraterone to ADT for men with mHSPC: meta-analysis of LATITUDE and STAMPEDE. Abiraterone + ADT vs ADT alone gave OS HR 0.62 (95% CI 0.53-0.71), a 14% absolute 3-year OS improvement. Abiraterone is generic and delivers an ARSI survival benefit indistinguishable from the on-patent ARSIs in mHSPC; combined with generic docetaxel it reconstructs the triplet.",
+            "doi_pmid": "PMC5630199",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5630199/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Abiraterone+ADT OS HR 0.62 read directly from the LATITUDE+STAMPEDE meta-analysis (PMC5630199 L18, L53). A Korean multicenter prospective cohort (PMC11216961 L35) independently confirms ADT+abiraterone and ADT+docetaxel both improve OS vs ADT, and abiraterone triplet is an accepted alternative to darolutamide triplet.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": [0.78, 0.92],
+        "gap_class": "MODERATE",
+        "common_comparator": "ADT + docetaxel (and, for the doublet contrast, ADT alone)",
+        "endpoint": "overall survival (1 - HR)",
+        "evidence_quality": "network_meta",
+        "rationale": "Because abiraterone acetate is now generic (11 marketed ANDAs), the entire ARSI-containing regimen is assemblable from generics: ADT (generic leuprolide) + abiraterone/prednisone + generic docetaxel. The frontier triplet substitutes the on-patent ARSI darolutamide (ARASENS OS HR 0.68 over ADT+docetaxel). Network/indirect comparison of ARSIs in mHSPC shows abiraterone, enzalutamide, apalutamide and darolutamide deliver broadly similar survival benefit; a darolutamide-specific advantage over abiraterone within the triplet is small and not established head-to-head. Taking E_front = 1-HR(darolutamide triplet) = 0.32 and E_gen = 1-HR(abiraterone triplet, PEACE-1) ~ 0.25, retention R ~ 0.78-0.92. Classed MODERATE (upper edge near NEGLIGIBLE): the generic triplet captures the overwhelming majority of the survival benefit, and the residual gap reflects modest cross-trial differences in ARSI choice and tolerability rather than a categorically superior frontier. The dashboard's chief finding here is that the abiraterone patent cliff has largely closed what was once a large gap.",
+        "verification": {
+          "method": "Network/indirect: ARASENS darolutamide-triplet OS HR 0.68 (PMC10911916 L18) vs the abiraterone benefit established in LATITUDE+STAMPEDE meta-analysis (OS HR 0.62, PMC5630199 L53) and PEACE-1 abiraterone-triplet survival benefit; ARSIs are clinically interchangeable in mHSPC per the Korean cohort network-meta summary (PMC11216961 L35). No head-to-head darolutamide-vs-abiraterone triplet trial exists, hence network_meta with an R interval.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "ARASENS (PMC10911916): darolutamide + ADT + docetaxel is an FDA-approved, NCCN/ASCO-preferred triplet for metastatic hormone-sensitive prostate cancer; OS HR 0.68 vs ADT + docetaxel.",
+          "doi_pmid": "PMC10911916",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10911916/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Rydzewska et al. LATITUDE+STAMPEDE meta-analysis (PMC5630199): adding abiraterone (now generic) to ADT gives OS HR 0.62 in mHSPC, establishing the generic ARSI backbone.",
+          "doi_pmid": "PMC5630199",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5630199/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

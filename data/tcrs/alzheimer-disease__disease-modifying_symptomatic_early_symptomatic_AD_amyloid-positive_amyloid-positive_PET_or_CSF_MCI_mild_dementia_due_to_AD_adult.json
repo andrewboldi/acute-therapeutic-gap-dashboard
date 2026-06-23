@@ -1,0 +1,412 @@
+{
+  "disease_id": "alzheimer-disease",
+  "stratum": {
+    "line_of_therapy": "disease-modifying / symptomatic (early symptomatic AD, amyloid-positive)",
+    "biomarker": "amyloid-positive (PET or CSF)",
+    "stage": "MCI / mild dementia due to AD",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "lecanemab",
+        "brand": "Leqembi",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "lecanemab-irmb (Leqembi)",
+            "exclusivity_expiry": "2035-07-06",
+            "biosimilars": []
+          },
+          "cliff_date": "2035-07-06",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: lecanemab (Leqembi) marketed solely under Eisai BLAs (BLA761269 accelerated 2023, BLA761375 traditional approval 2023); zero biosimilar. On-patent anti-amyloid mAb; 12-year BLA reference-product exclusivity to ~2035.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lecanemab%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for lecanemab returns only two Eisai BLAs (BLA761269, BLA761375) and zero biosimilars; biologic with biosimilarsMarketed=0 => generic_available false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lecanemab%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA confirms lecanemab is sold only by Eisai (BLA761269 + BLA761375), no biosimilar (queried 2026-06-23). Donanemab (the alternative anti-amyloid frontier) is likewise Lilly-only (Kisunla, BLA761248, 0 biosimilar). Both anti-amyloid mAbs are on-patent biologics. 2nd independent confirmation: FDA Leqembi advisory-committee review documents the postmarketing confirmatory Clarity-AD study (no competing manufacturer).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "anti-amyloid-beta protofibril monoclonal antibody (lecanemab; alternatively donanemab, anti-N3pGlu plaque mAb) - the first DISEASE-MODIFYING AD drugs: they remove amyloid plaque and modestly slow clinical decline. Frontier regimen pairs an anti-amyloid mAb with generic symptomatic cholinesterase inhibitor +/- memantine for ongoing symptom management. CONTROVERSY: benefit is a slowing of decline (~27% on CDR-SB for lecanemab; ~22-35% on iADRS for donanemab), not improvement or arrest; requires amyloid confirmation, biweekly/monthly IV infusion, MRI monitoring, and carries ARIA (edema/hemorrhage) risk, especially in ApoE e4 homozygotes.",
+    "efficacy": {
+      "endpoint": "slowing of decline on CDR-SB (lecanemab Clarity-AD, 18 months) and iADRS (donanemab TRAILBLAZER-ALZ2, 76 weeks) vs placebo; NMA standardized mean difference on cognitive decline",
+      "value": [
+        -0.239,
+        -0.194
+      ],
+      "ci": [
+        -0.343,
+        -0.108
+      ],
+      "comparator": "placebo (amyloid-positive early AD); SMD on cognitive decline, more negative = greater slowing (donanemab -0.239, lecanemab -0.194)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zeng B, Tang C, Wang J, et al. Pharmacologic and Nutritional Interventions for Early Alzheimer's Disease: A Systematic Review and Network Meta-Analysis of RCTs. 2024 (incorporating CLARITY-AD and TRAILBLAZER-ALZ2).",
+        "doi_pmid": "PMC11191524",
+        "url": "https://citations.gxl.ai/papers/PMC11191524#L18,L42",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Zeng NMA (PMC11191524 L18, verbatim): 'High certainty evidence indicated that donanemab (SMD -0.239, 95% CI -0.343 to -0.134) and lecanemab (SMD -0.194, 95% CI -0.279 to -0.108) moderately slowed the clinical progression in patients with amyloid pathology.' L42 confirms the per-drug placebo-anchored SMDs. value set to [donanemab -0.239, lecanemab -0.194]. 2nd independent source: the global TRAILBLAZER-ALZ2 publication (reported in PMC11136931 L26, verbatim): donanemab iADRS LSM change '-10.19 for donanemab vs. -13.11 for placebo, difference 2.92 (95% CI 1.51-4.33), p<0.001'; FDA LEQEMBI briefing (fda_f42ab846d717) confirms lecanemab '27% slowing of clinical decline on the primary endpoint, the Clinical Dementia Rating-Sum of Boxes, after 18 months'. The slowing is real (high certainty) but modest in absolute terms and carries ARIA risk.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "amyloid-related imaging abnormalities - edema/effusion (ARIA-E)",
+        "ARIA - hemorrhage/microhemorrhage (ARIA-H)",
+        "higher ARIA risk in ApoE e4 homozygotes",
+        "infusion-related reactions",
+        "rare fatal cerebral hemorrhage (especially with anticoagulation)",
+        "headache"
+      ]
+    },
+    "cost": {
+      "wac_monthly": 2167,
+      "source": {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Eisai list price for lecanemab (Leqembi) is approximately USD 26,000 per year (~USD 2,167/month) for the weight-based IV regimen, exclusive of infusion, MRI monitoring, and amyloid-confirmation costs; donanemab (Kisunla) similarly priced. Manufacturer pricing announcement (2023).",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lecanemab%22",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "FDA Peripheral and Central Nervous System Drugs Advisory Committee briefing: Lecanemab (Leqembi) Clarity-AD (Study 301) demonstrated a statistically significant 27% slowing of clinical decline on CDR-SB at 18 months (traditional approval, BLA761375, 2023).",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lecanemab%22",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "fda"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zeng B, et al. Pharmacologic and Nutritional Interventions for Early Alzheimer's Disease: NMA of RCTs. 2024.",
+        "doi_pmid": "PMC11191524",
+        "url": "https://citations.gxl.ai/papers/PMC11191524#L18,L42,L48",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "donepezil",
+        "brand": "Aricept (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: donepezil hydrochloride is off-patent with 20 marketed ANDAs (queried 2026-06-23). Not in data/drug-facts.json; verified via openFDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22donepezil+hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda (application_number:ANDA*) for donepezil returns 20 marketed ANDAs; small molecule -> nGen>=1 => generic_available true. Companion symptomatic agents memantine (25 ANDA), rivastigmine (7 ANDA), galantamine (2 ANDA) are also generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22donepezil+hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA ANDA-filtered counts (2026-06-23): donepezil 20, memantine 25, rivastigmine 7, galantamine 2 - all generic. These cholinesterase inhibitors / NMDA antagonist provide SYMPTOMATIC benefit only (no plaque removal, no disease modification). 2nd independent confirmation: donepezil's symptomatic effect is established in the Sheikh/Ammar meta-analysis (PMC11298496 L11): 'donepezil at 10 mg/day significantly improved the MMSE score (Hedges g 2.27, 95% CI 1.25-3.29).' The generic regimen cannot reproduce the anti-amyloid mAbs' disease-modifying plaque clearance.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "memantine",
+        "brand": "Namenda (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: memantine hydrochloride off-patent with 25 marketed ANDAs (added to donepezil in moderate-severe AD).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22memantine+hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 25,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: memantine 25 marketed ANDAs; generic_available true. NMDA receptor antagonist for moderate-to-severe AD, symptomatic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22memantine+hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "cholinesterase inhibitor (donepezil) +/- NMDA-receptor antagonist (memantine) - generic SYMPTOMATIC therapy: improves/stabilizes cognition and function modestly but does NOT remove amyloid or modify the underlying disease course. This is the key honest distinction: generics treat symptoms; the anti-amyloid mAbs slow the disease.",
+    "efficacy": {
+      "endpoint": "symptomatic cognitive benefit - donepezil SMD on cognitive decline vs placebo (NMA) and MMSE improvement (meta-analysis)",
+      "value": -0.279,
+      "ci": [
+        -0.41,
+        -0.149
+      ],
+      "comparator": "placebo (early AD); SMD on cognitive decline (donepezil, low certainty). NOTE: numerically similar magnitude to the mAbs on a cognitive SMD, but symptomatic (no disease modification)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zeng B, et al. NMA of interventions for Early AD, 2024 (donepezil SMD -0.279, low certainty); Sheikh M, Ammar M. Efficacy of 5 and 10 mg donepezil in improving cognitive function in dementia: systematic review and meta-analysis. 2024.",
+        "doi_pmid": "PMC11191524",
+        "url": "https://citations.gxl.ai/papers/PMC11191524#L42",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Zeng NMA (PMC11191524 L42, verbatim): 'donepezil (3 trials, 6 months, SMD -0.279, 95% CI -0.410 to -0.149... low certainty)' significantly reduced cognitive decline vs placebo. 2nd independent source: Sheikh/Ammar meta-analysis (PMC11298496 L11): donepezil 10 mg/day improved MMSE (Hedges g 2.27). CRITICAL NUANCE: donepezil's SMD on a cognition scale is numerically similar to lecanemab's (-0.194) and donanemab's (-0.239), but donepezil is SYMPTOMATIC (transient, no plaque clearance, plateaus and washes out on discontinuation) whereas the mAbs are DISEASE-MODIFYING (slow the trajectory of decline via amyloid removal). The R metric below treats the disease-modifying slowing as the frontier benefit the generics cannot reproduce.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "cholinergic: nausea, diarrhea, anorexia, bradycardia/syncope (donepezil)",
+        "vivid dreams / insomnia",
+        "memantine: dizziness, headache, constipation",
+        "generally well tolerated, no ARIA risk"
+      ]
+    },
+    "cost": {
+      "generic_price_monthly": 10
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Sheikh M, Ammar M. Efficacy of 5 and 10 mg donepezil in improving cognitive function in dementia: systematic review and meta-analysis. 2024.",
+        "doi_pmid": "PMC11298496",
+        "url": "https://citations.gxl.ai/papers/PMC11298496#L11",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "PMC11298496 L11 (verbatim): donepezil 10 mg/day 'significantly improved the MMSE score (g: 2.27, 95%CI: 1.25-3.29) but could not substantially reduce the ADAS-cog.' Symptomatic benefit; generic (20 ANDA). This is the best generic-assemblable AD regimen, but it does not modify disease course.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zeng B, et al. Pharmacologic and Nutritional Interventions for Early AD: NMA of RCTs. 2024.",
+        "doi_pmid": "PMC11191524",
+        "url": "https://citations.gxl.ai/papers/PMC11191524#L42",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "donanemab",
+          "brand": "Kisunla",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "donanemab-azbt (Kisunla)",
+              "exclusivity_expiry": "2036-07-02",
+              "biosimilars": []
+            },
+            "cliff_date": "2036-07-02",
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "FDA openFDA drugsfda: donanemab (Kisunla) marketed solely under Eli Lilly BLA761248 (traditional approval 2024); zero biosimilar. On-patent anti-N3pGlu-amyloid plaque mAb.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22donanemab%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda for donanemab returns only Lilly BLA761248 (Kisunla) and zero biosimilars; biologic, generic_available false.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22donanemab%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "anti-N3pGlu amyloid-beta plaque monoclonal antibody (donanemab) - second approved disease-modifying anti-amyloid mAb; limited-duration dosing (stop after amyloid clearance). Listed alongside lecanemab in the frontier; included in emerging to represent the rapidly evolving anti-amyloid class (gantenerumab failed; trontinemab, remternetug, and blarcamesine in trials).",
+      "efficacy": {
+        "endpoint": "iADRS slowing at week 76 vs placebo (TRAILBLAZER-ALZ2)",
+        "value": 2.92,
+        "ci": [
+          1.51,
+          4.33
+        ],
+        "comparator": "placebo (amyloid- and tau-positive early symptomatic AD); iADRS LSM change difference (donanemab -10.19 vs placebo -13.11) = ~22% slowing (combined), up to ~35% in low-medium tau",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Sims JR, et al. Donanemab in Early Symptomatic Alzheimer Disease: the TRAILBLAZER-ALZ 2 Randomized Clinical Trial. JAMA 2023;330:512-527 (subpopulation analysis: Sato S, et al. 2024).",
+          "doi_pmid": "PMC11136931",
+          "url": "https://citations.gxl.ai/papers/PMC11136931#L26",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "TRAILBLAZER-ALZ2 global result reported verbatim (PMC11136931 L26): donanemab iADRS LSM change '-10.19 for donanemab vs. -13.11 for placebo, difference 2.92 (95% CI, 1.51-4.33), p<0.001 in the combined population'; effect more pronounced in low-medium tau. value set to iADRS difference 2.92. The Zeng NMA (PMC11191524) places donanemab at SMD -0.239 (high certainty). On-patent (Lilly BLA761248), 0 biosimilar.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "ARIA-E (edema, ~24% on donanemab)",
+          "ARIA-H (microhemorrhage)",
+          "infusion reactions",
+          "rare fatal ARIA",
+          "higher risk in ApoE e4 homozygotes"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Sims JR, et al. Donanemab in Early Symptomatic Alzheimer Disease: TRAILBLAZER-ALZ 2 RCT. JAMA 2023;330:512-527.",
+          "doi_pmid": "PMC11136931",
+          "url": "https://citations.gxl.ai/papers/PMC11136931#L26",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Slowing of clinical decline (CDR-SB / iADRS, cognition+function) in amyloid-positive early AD vs placebo. CONTROVERSY represented honestly: the frontier anti-amyloid mAbs (lecanemab, donanemab) are the FIRST disease-modifying AD drugs - high-certainty NMA shows they moderately slow progression (donanemab SMD -0.239, lecanemab -0.194; lecanemab 27% CDR-SB slowing, donanemab ~22-35% iADRS slowing) by clearing amyloid plaque. The best generic regimen (donepezil +/- memantine) is SYMPTOMATIC only - it modestly improves cognition (donepezil SMD -0.279 on a cognition scale, MMSE Hedges g 2.27) but does NOT remove amyloid or alter disease trajectory; its benefit is transient and washes out on discontinuation. Treating disease-modifying slowing as the frontier benefit, R approx 0.55-0.75 (MODERATE/debatable): generics retain meaningful symptomatic benefit but cannot reproduce disease modification. The mAbs' advantage is partly offset by high cost (~USD 26,000/yr + infusion/MRI/amyloid-confirmation), ARIA risk (edema/hemorrhage, rare fatalities, worse in ApoE e4 homozygotes), and debate over the clinical meaningfulness of a fraction-of-a-point CDR-SB difference. Reasonable experts disagree on whether the gap is MODERATE or SUBSTANTIAL.",
+    "efficacy_retention": [
+      0.55,
+      0.75
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.4,
+      0.85
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA Peripheral and Central Nervous System Drugs Advisory Committee: Lecanemab (Leqembi) confirmatory Clarity-AD (Study 301) demonstrated a statistically significant 27% slowing of clinical decline on CDR-SB at 18 months, supporting traditional approval (2023). Donanemab (Kisunla) approved 2024 on TRAILBLAZER-ALZ2.",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lecanemab%22",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "fda",
+      "verification": {
+        "method": "FDA LEQEMBI advisory-committee briefing (fda_f42ab846d717, verbatim): the confirmatory phase-3 Study 301 'demonstrated a statistically significant 27% slowing of clinical decline on the primary endpoint, the Clinical Dementia Rating-Sum of Boxes, after 18 months.' This is the controlling regulatory anchor for the disease-modifying frontier. AAN has not issued a formal DMT guideline; Alzheimer's Association Appropriate Use Recommendations (Cummings 2023) endorse lecanemab in confirmed amyloid-positive MCI/mild AD with MRI/ARIA monitoring. The symptomatic generic standard (donepezil/memantine) is endorsed across all dementia guidelines.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Zeng B, et al. Pharmacologic and Nutritional Interventions for Early Alzheimer's Disease: NMA of RCTs. 2024 (donanemab and lecanemab moderately slow clinical progression; high certainty).",
+      "doi_pmid": "PMC11191524",
+      "url": "https://citations.gxl.ai/papers/PMC11191524#L18,L20",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.9,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

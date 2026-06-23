@@ -1,0 +1,197 @@
+{
+  "disease_id": "sickle-cell-disease-chronic",
+  "stratum": {
+    "line_of_therapy": "curative",
+    "biomarker": "severe SCD eligible for curative therapy",
+    "population": "adolescent/adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "exagamglogene autotemcel",
+        "brand": "Casgevy",
+        "modality": "cell_gene",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Exagamglogene autotemcel (exa-cel, Casgevy; Vertex/CRISPR Therapeutics) is a one-time CRISPR/Cas9 autologous cell therapy editing the BCL11A erythroid enhancer to reactivate HbF; FDA-approved Dec 2023 for severe SCD. On-patent, ~$2.2M one-time price, requires myeloablative busulfan conditioning, highly access-limited.",
+              "url": "https://clinicaltrials.gov/study/NCT03745287",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "clinicaltrials"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "One-time CRISPR cell/gene therapy; on-patent, no generic/biosimilar. Lovotibeglogene autotemcel (lovo-cel, Lyfgenia; lentiviral) is the parallel FDA-approved (Dec 2023) gene therapy. Curative-intent, transformative, but cost/access-limited.",
+              "url": "https://clinicaltrials.gov/study/NCT03745287",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "clinicaltrials"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "One-time autologous gene therapy (CRISPR BCL11A editing [exa-cel/Casgevy] or lentiviral anti-sickling beta-globin addition [lovo-cel/Lyfgenia]) — curative-intent elimination of vaso-occlusive crises",
+    "efficacy": {
+      "endpoint": "Proportion free of severe vaso-occlusive crises for >=12 consecutive months (VF12)",
+      "value": 0.97,
+      "comparator": "baseline severe VOC history (CLIMB SCD-121: 29/30 evaluable = 97% free of severe VOCs >=12 months; 100% free of VOC-related hospitalization)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Frangoul H, Altshuler D, Cappellini MD, et al. Exagamglogene autotemcel (CLIMB SCD-121 phase 3). Companion: Sharma A, et al. Blood Adv 2025 (PMC12757527). A single exa-cel infusion eliminated severe VOCs in 97% of participants and VOC hospitalizations in 100% for >=12 months; mean HbF >40%.",
+        "url": "https://citations.gxl.ai/papers/PMC12757527#L21",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myeloablative busulfan conditioning toxicity (infertility, infection, cytopenias)",
+        "no redosing possible",
+        "long-term/off-target risks (surveillance ongoing)"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Sharma A, Locatelli F, Bhatia M, et al. Improvements in health-related quality of life after exagamglogene autotemcel for severe SCD (CLIMB SCD-121 / CLIMB-131). Blood Adv. 2025 (PMC12757527). Exa-cel eliminated severe VOCs in 97% and VOC hospitalizations in 100% for >=12 months (HbF >40%), with QoL improvements; myeloablative-conditioning safety profile.",
+        "url": "https://citations.gxl.ai/papers/PMC12757527#L21-L26",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read line-numbered full text PMC12757527 L21 (CLIMB SCD-121 primary endpoint: 97% free of severe VOCs, 100% free of VOC hospitalization >=12 months, mean HbF >40%), L25-L26 (phase 3 design, VF12/HF12 endpoints). Concurs with the SCD gene-therapy review (PMC12635507 L50,L56: exa-cel 29/30 VOC-free; lovo-cel 28/32 VOE resolution). Both exa-cel and lovo-cel FDA-approved Dec 2023.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "hydroxyurea",
+        "brand": "Droxia/Siklos",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": "2041-12-23",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: hydroxyurea nGen 4, generic_available_strict true. Generic disease-modifying anchor — the best generic-available therapy, but not curative.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxyurea%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: hydroxyurea nGen 4, shortage false, generic_available_strict true. Generic disease-modifying anchor (HbF induction); reduces but does not eliminate VOCs and is not curative.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydroxyurea%22+AND+status:%22Current%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic hydroxyurea (HbF induction) + chronic/exchange transfusion — best generic-available disease modification, but symptom-reducing/non-curative versus the one-time curative gene-therapy frontier",
+    "efficacy": {
+      "endpoint": "Disease modification vs curative VOC elimination (relative)",
+      "value": 0.35,
+      "comparator": "no hydroxyurea / baseline (hydroxyurea reduces VOC frequency and improves survival [HR 0.58] but does not achieve the ~97% durable VOC-free state or transfusion independence that one-time gene therapy provides)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Fitzhugh CD, et al. PLoS One. 2015;10(11):e0141706. Hydroxyurea improves survival and reduces sickling complications but is a chronic suppressive therapy; it does not deliver the durable VOC elimination/transfusion independence of curative gene therapy.",
+        "doi_pmid": "10.1371/journal.pone.0141706 / PMID 26571397",
+        "url": "https://citations.gxl.ai/papers/PMC4648496#L17",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myelosuppression",
+        "cytopenias",
+        "teratogenicity",
+        "transfusional iron overload (with chronic transfusion)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Fitzhugh CD, et al. PLoS One. 2015;10(11):e0141706. Generic hydroxyurea (+ transfusion) is the best generic-available chronic therapy — disease-modifying and survival-improving (HR 0.58) but suppressive, not curative. No generic curative option exists; gene therapy is on-patent only.",
+        "doi_pmid": "10.1371/journal.pone.0141706 / PMID 26571397",
+        "url": "https://citations.gxl.ai/papers/PMC4648496#L17-L23",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic-best for the CURATIVE stratum is generic hydroxyurea + transfusion — the most that generic molecules can deliver, which is chronic disease modification, NOT cure. Verified via PMC4648496 (hydroxyurea survival/VOC reduction) and data/drug-facts.json. Curative gene therapy (exa-cel/lovo-cel) is on-patent with no generic, so a large transformative gap exists.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Durable freedom from severe vaso-occlusive crises",
+    "efficacy_retention": 0.35,
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "TRANSFORMATIVE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Sharma A, Locatelli F, Bhatia M, et al. HRQoL after exagamglogene autotemcel for severe SCD (CLIMB SCD-121/CLIMB-131). Blood Adv. 2025 (PMC12757527). Establishes exa-cel as a curative-intent one-time therapy eliminating severe VOCs in 97% of recipients.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12757527/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Duesberg MS, Schiller G. Emerging Therapies for Sickle Cell Disease: From Symptom Management to Curative Gene Therapy. (PMC12635507). Reviews exa-cel and lovo-cel as transformative curative gene therapies, both FDA-approved Dec 2023, limited by cost, myeloablative conditioning, and access.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12635507/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

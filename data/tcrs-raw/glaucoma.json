@@ -1,0 +1,336 @@
+{
+  "disease_id": "glaucoma",
+  "node": {
+    "name": "Primary Open-Angle Glaucoma / Ocular Hypertension",
+    "system": "Ophthalmology / ENT",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "GBD 2021 Blindness and Vision Loss Collaborators. Global burden of blindness and vision loss, 1990-2021 (GBD 2021). Front Public Health 2025. Glaucoma is among the leading causes of global blindness/vision loss (total vision-loss YLDs 29.16 million in 2021); glaucoma age-standardised prevalence and DALY rates declined over 1990-2021 despite rising absolute case counts from aging. Glaucoma vision loss is non-fatal (no mortality attributed in GBD).",
+      "doi_pmid": "PMC12070801",
+      "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1560449/full",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd"
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "glaucoma",
+      "stratum": { "line_of_therapy": "first-line IOP-lowering for newly diagnosed open-angle glaucoma / ocular hypertension", "population": "treatment-naive adults" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "latanoprost",
+            "brand": "Xalatan (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugs@FDA: latanoprost — 12 records, 8 marketed ANDAs (generic prostaglandin analogue eye drops).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22latanoprost%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 8,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugs@FDA returned 8 marketed latanoprost ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22latanoprost%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Topical prostaglandin analogue (first-line); selective laser trabeculoplasty (SLT) is an equivalent first-line procedural alternative",
+        "efficacy": {
+          "endpoint": "Health-related quality of life (EQ-5D) at 36 months; IOP control at target",
+          "value": 0.90,
+          "comparator": "selective laser trabeculoplasty (first-line)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Gazzard G, et al. (LiGHT). Selective laser trabeculoplasty versus eye drops for first-line treatment of ocular hypertension and glaucoma (LiGHT): a multicentre randomised controlled trial. Lancet 2019;393:1505-1516. EQ-5D 0.89 (SLT) vs 0.90 (drops), no significant difference; eyes within target IOP at 93.0% (SLT) vs 91.3% (drops) of visits; first-line drug class = prostaglandin analogues. Read verbatim lines L16, L40.",
+            "doi_pmid": "10.1016/S0140-6736(18)32213-X",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6495367/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "LiGHT primary-outcome text read verbatim (PMC6495367 L16, L40) and corroborated by independent 24-hour SLT-vs-latanoprost RCT (PMC10374636) and two 2015 meta-analyses cited in LiGHT (L25) showing SLT gives IOP reduction similar to prostaglandin monotherapy.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": { "key_toxicities": ["conjunctival hyperemia", "iris/periocular pigmentation", "eyelash growth", "punctate keratitis"], "discontinuation_rate": null },
+        "cost": { "wac_monthly": null, "generic_price_monthly": null },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Gazzard G, et al. LiGHT trial. Lancet 2019. Both first-line prostaglandin drops and SLT are effective; per NICE/European Glaucoma Society guidance first-line is prostaglandin analogues, second-line beta-blockers, third/fourth-line topical carbonic anhydrase inhibitors or alpha agonists.",
+            "doi_pmid": "10.1016/S0140-6736(18)32213-X",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6495367/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "latanoprost",
+            "brand": "Xalatan (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugs@FDA: latanoprost 8 marketed ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22latanoprost%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 8,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — latanoprost 8 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22latanoprost%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "timolol",
+            "brand": "Timoptic (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugs@FDA: timolol — 52 records, 43 marketed ANDAs (generic beta-blocker drop, second-line add-on).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22timolol%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 43,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — timolol 43 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22timolol%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "dorzolamide",
+            "brand": "Trusopt (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugs@FDA: dorzolamide — 24 records, 22 marketed ANDAs (generic topical carbonic anhydrase inhibitor, third-line).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dorzolamide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — dorzolamide 22 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dorzolamide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "brimonidine",
+            "brand": "Alphagan (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugs@FDA: brimonidine — 31 records, 22 marketed ANDAs (generic alpha-2 agonist drop, third/fourth-line).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22brimonidine%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — brimonidine 22 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22brimonidine%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic topical IOP-lowering ladder (prostaglandin -> beta-blocker -> CAI/alpha-agonist) +/- selective laser trabeculoplasty",
+        "efficacy": {
+          "endpoint": "Health-related quality of life (EQ-5D) at 36 months; IOP control at target",
+          "value": 0.90,
+          "comparator": "selective laser trabeculoplasty / same generic regimen",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Gazzard G, et al. LiGHT trial. Lancet 2019. The frontier first-line regimen IS the generic regimen — prostaglandin drops and SLT (both generic/procedural) deliver equivalent QoL and IOP control. There is no on-patent agent that outperforms the generic ladder for first-line IOP lowering.",
+            "doi_pmid": "10.1016/S0140-6736(18)32213-X",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6495367/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Same LiGHT verbatim source (L16, L40); identical molecules to frontier, so R=1 by construction.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": { "key_toxicities": ["conjunctival hyperemia", "iris pigmentation (PGA)", "bradycardia/bronchospasm (timolol)", "ocular allergy (brimonidine)", "bitter taste/stinging (dorzolamide)"], "discontinuation_rate": null },
+        "cost": { "wac_monthly": null, "generic_price_monthly": null },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Gazzard G, et al. LiGHT trial. Lancet 2019 — generic prostaglandin/beta-blocker/CAI/alpha-agonist ladder plus SLT is the standard; SLT was more cost-effective and left 74.2% of patients drop-free at 3 years.",
+            "doi_pmid": "10.1016/S0140-6736(18)32213-X",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6495367/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [ { "inn": "netarsudil", "brand": "Rhopressa / Rocklatan", "modality": "small_molecule", "patent_status": { "orange_book_patents": [], "cliff_date": "UNVERIFIABLE", "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugs@FDA: netarsudil — 2 records (RHOPRESSA, ROCKLATAN [+latanoprost]), 0 ANDAs. On-patent Rho-kinase inhibitor.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }, "generic_status": { "generic_available": false, "n_anda_marketed": 0, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — netarsudil 0 ANDAs (on-patent).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" } } ],
+          "mechanism_class": "Topical Rho-kinase inhibitor (on-patent adjunct/alternative); sustained-release implants (bimatoprost, travoprost) also on-patent",
+          "efficacy": { "endpoint": "Additional IOP lowering as adjunct", "value": 0, "comparator": "prostaglandin analogue", "trial_ref": { "source_type": "fda_label", "authority_tier": 2, "citation": "Netarsudil (Rhopressa) and fixed-combo Rocklatan are on-patent topical options; they do not exceed the efficacy ceiling of the generic ladder + SLT for first-line use.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100", "retrieved": "2026-06-23", "corpus_tag": "openfda" } },
+          "safety": { "key_toxicities": ["conjunctival hyperemia", "corneal verticillata", "conjunctival hemorrhage"] },
+          "status": "approved",
+          "evidence": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — RHOPRESSA/ROCKLATAN (netarsudil), on-patent.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22netarsudil%22&limit=100", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1.0,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "selective laser trabeculoplasty (first-line procedural standard)",
+        "endpoint": "EQ-5D quality of life and IOP-at-target at 36 months",
+        "rationale": "The entire first-line glaucoma frontier is generic: prostaglandin drops (latanoprost) and SLT both deliver equivalent QoL (EQ-5D 0.89-0.90) and IOP control in LiGHT, with generic beta-blockers/CAIs/alpha-agonists for escalation. On-patent agents (netarsudil, drug-eluting implants) are adjuncts that do not raise the first-line efficacy ceiling. generic_best == frontier_soc, R = 1.",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Gazzard G, et al. LiGHT trial. Lancet 2019;393:1505-1516. SLT and eye drops first-line equivalent QoL; both generic/procedural.",
+            "doi_pmid": "10.1016/S0140-6736(18)32213-X",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6495367/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": { "method": "LiGHT verbatim read (L16, L40); generic and frontier are identical molecules/procedure.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+          }
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Gazzard G, et al. LiGHT trial. Lancet 2019 — first-line standard is prostaglandin analogue eye drops or selective laser trabeculoplasty, escalating through generic beta-blockers, carbonic anhydrase inhibitors and alpha agonists (NICE / European Glaucoma Society guidance applied in-trial).",
+          "doi_pmid": "10.1016/S0140-6736(18)32213-X",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6495367/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

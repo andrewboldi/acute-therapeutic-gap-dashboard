@@ -1,0 +1,275 @@
+{
+  "disease_id": "erectile-dysfunction",
+  "stratum": {
+    "line_of_therapy": "1L pharmacotherapy for organic/mixed erectile dysfunction",
+    "population": "adult men, after lifestyle/risk-factor optimization"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "tadalafil",
+        "brand": "Cialis",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: tadalafil (originator Cialis, Lilly) — 31 marketed ANDAs (marketing_status 'Prescription') plus 4 NDAs; off-patent multi-source generic since 2018. PDE5 inhibitors are the universal first-line ED pharmacotherapy.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tadalafil%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 31,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query (not in data/drug-facts.json): tadalafil 31 marketed ANDAs (35 total results, 4 NDA), no FDA shortage. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tadalafil%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda enumerated 35 tadalafil results: 31 ANDA, 4 NDA. Shortages endpoint returned NONE. Cross-checked with sildenafil (35 ANDAs) as a concurring class member. Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "sildenafil",
+        "brand": "Viagra",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: sildenafil (originator Viagra, Pfizer) — 35 marketed ANDAs plus 5 NDAs; off-patent multi-source generic since 2017.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sildenafil%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 35,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: sildenafil 35 marketed ANDAs (40 total, 5 NDA), no shortage. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sildenafil%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 40 results, 35 ANDA, 5 NDA; shortages NONE. Status concur (tadalafil concurs as class).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Oral phosphodiesterase type 5 (PDE5) inhibitor (sildenafil on-demand, or tadalafil on-demand or low-dose daily). PDE5 inhibitors are the established first-line pharmacotherapy for organic and mixed erectile dysfunction (AUA/EAU guidelines), with second-line options (intracavernosal alprostadil, vacuum devices) and third-line penile prosthesis reserved for non-responders. The entire first-line drug class is generic.",
+    "efficacy": {
+      "endpoint": "Improvement in erectile function (IIEF erectile-function domain / successful-intercourse rate) vs placebo or active PDE5i comparator",
+      "value": null,
+      "comparator": "placebo / cross-PDE5i",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Gagal S, Sidana AK, Agrawal A, Singh S. Comparative efficacy of on-demand sildenafil, tadalafil and daily tadalafil for erectile dysfunction: a 12-week randomized controlled study. 2025 — all three PDE5-inhibitor regimens significantly improved erectile function; daily tadalafil was numerically most effective for the IIEF erectile-function domain, on-demand agents comparable. PDE5 inhibitors are highly effective but do not work in all patients (~30% non-response), driving second/third-line therapy.",
+        "doi_pmid": "PMC12774316",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12774316/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Comparable efficacy of sildenafil vs tadalafil for erectile function established in the RCT (PMC12774316 abstract) and the PDE5i review PMC4443003 L-abstract ('highly effective but do not work for all patients'). Both PDE5 inhibitors are generic, so the frontier first-line is entirely generic. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "headache",
+        "flushing",
+        "dyspepsia",
+        "nasal congestion",
+        "transient visual disturbance (sildenafil)",
+        "myalgia/back pain (tadalafil)",
+        "contraindicated with nitrates"
+      ],
+      "discontinuation_rate": 0.05
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Ferguson JE, Carson CC. Phosphodiesterase type 5 inhibitors as a treatment for erectile dysfunction: current information and new horizons. Arab J Urol 2013 — PDE5 inhibitors are the recommended first-line oral therapy for ED across guidelines; highly effective in the majority of men though ~30% do not respond.",
+        "doi_pmid": "PMC4443003",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4443003/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "PDE5i first-line status and efficacy read verbatim at PMC4443003 abstract/L-intro. Status concur (corroborated by the 2025 RCT PMC12774316).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "tadalafil",
+        "brand": "generic tadalafil / sildenafil",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: generic tadalafil (31 ANDAs) and generic sildenafil (35 ANDAs) — the entire first-line ED pharmacotherapy is multi-source generic, so generic_best is molecularly identical to frontier_soc.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tadalafil%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 31,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: tadalafil 31 + sildenafil 35 marketed ANDAs; generic_available=true. Identical molecules to frontier.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sildenafil%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed ANDA counts confirmed via openFDA (see frontier cell). Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic oral PDE5 inhibitor (sildenafil or tadalafil) — identical to the frontier first-line. Because both PDE5 inhibitors are multi-source generics, the generic regimen reproduces the entire first-line ED pharmacotherapy with no efficacy loss. There is no on-patent first-line ED drug that outperforms generic PDE5 inhibitors.",
+    "efficacy": {
+      "endpoint": "Improvement in erectile function (IIEF / successful-intercourse rate) — SAME molecules as frontier",
+      "value": null,
+      "comparator": "placebo / cross-PDE5i",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Gagal S, et al. 2025 — generic sildenafil/tadalafil are molecularly identical to the originators, so the PDE5-inhibitor efficacy applies unchanged; the generic regimen IS the frontier.",
+        "doi_pmid": "PMC12774316",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12774316/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Identical molecules; PDE5i efficacy from PMC12774316 / PMC4443003 applies unchanged. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "headache",
+        "flushing",
+        "dyspepsia",
+        "nasal congestion",
+        "contraindicated with nitrates"
+      ],
+      "discontinuation_rate": 0.05
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Ferguson JE, Carson CC. PDE5 inhibitors for ED. Arab J Urol 2013 — generic PDE5 inhibitors are the first-line standard; no patented oral agent supersedes them. The generic regimen captures the full first-line benefit.",
+        "doi_pmid": "PMC4443003",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4443003/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "PDE5i first-line status read verbatim at PMC4443003. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Improvement in erectile function (IIEF erectile-function domain / successful-intercourse rate) vs placebo. The entire first-line ED pharmacotherapy (PDE5 inhibitors sildenafil and tadalafil) is multi-source generic. frontier_soc and generic_best use IDENTICAL molecules, so efficacy retention is exactly 1. There is no on-patent oral ED drug that outperforms generic PDE5 inhibitors; newer/branded options (e.g. branded tadalafil/sildenafil combinations, on-demand formulations) offer convenience, not superior efficacy. This is a genuine no-gap condition.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Ferguson JE, Carson CC. Phosphodiesterase type 5 inhibitors as a treatment for erectile dysfunction. Arab J Urol 2013 — PDE5 inhibitors (sildenafil, tadalafil, vardenafil) are first-line oral pharmacotherapy for ED per AUA/EAU guidelines; second-line intracavernosal therapy and third-line prosthesis for non-responders.",
+      "doi_pmid": "PMC4443003",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4443003/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "PDE5i first-line ED status read verbatim at PMC4443003; corroborated by the contemporary RCT PMC12774316 and the comprehensive review PMC13208499. Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

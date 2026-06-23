@@ -1,0 +1,247 @@
+{
+  "disease_id": "diabetic-macular-edema",
+  "node": {
+    "name": "Diabetic Macular Edema (center-involving)",
+    "system": "Ophthalmology / ENT",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "GBD 2021 Blindness and Vision Loss Collaborators / Pan et al. Global burden of blindness and vision loss attributable to diabetic retinopathy, 1990-2021 (GBD 2021). Diab Obes Metab 2025. Global DR-related blindness reached ~401,260 prevalent cases in 2021; working-age DR vision impairment 2.85M prevalent cases and 250,117 YLDs (2021). DME is the principal cause of vision loss within diabetic retinopathy; non-fatal (no mortality attributed in GBD).",
+      "doi_pmid": "PMC12409291",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12409291/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd"
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "diabetic-macular-edema",
+      "stratum": { "line_of_therapy": "first-line anti-VEGF for center-involving DME with vision impairment (baseline VA 20/50 or worse)", "population": "adults with center-involving DME and moderate-to-severe vision loss" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "aflibercept",
+            "brand": "Eylea / Eylea HD",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": { "ref_product": "Eylea (aflibercept)", "exclusivity_expiry": "UNVERIFIABLE", "biosimilars": ["Pavblu (aflibercept-ayyh)", "Ahzantive (aflibercept-mrbb)"] },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugs@FDA: aflibercept — reference EYLEA BLA125387 + biosimilars PAVBLU (BLA761298), AHZANTIVE (BLA761378). FDA-approved for DME.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aflibercept%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 2,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — 2 aflibercept biosimilars marketed (PAVBLU, AHZANTIVE).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aflibercept%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Intravitreal anti-VEGF (VEGF-A/PlGF decoy receptor); preferred at worse baseline VA",
+        "efficacy": {
+          "endpoint": "Mean BCVA letters gained at 2 years (baseline VA 20/50-20/320 subgroup)",
+          "value": 19.4,
+          "comparator": "ranibizumab / bevacizumab (common comparator within Protocol T)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Wells JA, Glassman AR, et al. (DRCR.net Protocol T). Aflibercept, bevacizumab, or ranibizumab for diabetic macular edema: two-year results. Ophthalmology 2016;123:1351-1359. In the baseline VA 20/50-or-worse subgroup, year-2 letter gains were aflibercept 19.4, ranibizumab 19.1, bevacizumab 12.3; aflibercept superior to bevacizumab (P=0.02) but NOT to ranibizumab (P=0.90).",
+            "doi_pmid": "26935357",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7483366/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Protocol T 2-year subgroup figures obtained from the 5-year extension paper (PMC7483366) and corroborated by PMC11227664 (read verbatim L50: 'ranibizumab and aflibercept had comparable anatomical and functional effects on DME, corroborating Protocol T').",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": { "key_toxicities": ["endophthalmitis (rare, injection-related)", "intraocular inflammation", "increased intraocular pressure"], "discontinuation_rate": null },
+        "cost": { "wac_monthly": null, "generic_price_monthly": null },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "DRCR.net Protocol T. Ophthalmology 2016. Aflibercept preferred at worse baseline VA; anti-VEGF is standard of care for center-involving DME with vision loss.",
+            "doi_pmid": "26935357",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7483366/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "bevacizumab",
+            "brand": "Avastin (off-label intravitreal)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": { "ref_product": "Avastin (bevacizumab)", "exclusivity_expiry": "expired", "biosimilars": ["Mvasi", "Zirabev", "Alymsys", "Vegzelma", "Avzivi", "Jobevne"] },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugs@FDA: bevacizumab — reference AVASTIN + 6 marketed biosimilars; used OFF-LABEL intravitreally for DME (compounded). No active shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 6,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — bevacizumab reference + 6 biosimilars marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Intravitreal anti-VEGF (off-label compounded bevacizumab), with adjunct focal/grid laser photocoagulation (generic procedure)",
+        "efficacy": {
+          "endpoint": "Mean BCVA letters gained at 2 years (baseline VA 20/50-20/320 subgroup)",
+          "value": 12.3,
+          "comparator": "ranibizumab / aflibercept (common comparator within Protocol T)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "DRCR.net Protocol T two-year results. Ophthalmology 2016. Bevacizumab gained 12.3 letters vs aflibercept 19.4 in the baseline VA 20/50-or-worse subgroup (P=0.02). At BETTER baseline VA (20/32-20/40) and at 5 years overall (aflibercept 8.0, bevacizumab 6.6, ranibizumab 7.6; P=0.79) the three agents were not significantly different.",
+            "doi_pmid": "26935357",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7483366/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Protocol T 2-year and 5-year extension data (PMC7483366) corroborated by PMC11227664 verbatim (L50) showing ranibizumab/aflibercept comparable; bevacizumab gap confined to worse-VA subgroup at year 1-2.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": { "key_toxicities": ["endophthalmitis (rare; compounding contamination risk)", "intraocular inflammation"], "discontinuation_rate": null },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Intravitreal bevacizumab costs ~$50/dose vs ~$1,800-2,000/dose for aflibercept/ranibizumab. In Protocol T, bevacizumab is recommended as a reasonable first agent at better baseline VA and a cost-driven option throughout, with switch to aflibercept if suboptimal response at worse baseline VA.",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7483366/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "DRCR.net Protocol T. Ophthalmology 2016; 5-year extension Ophthalmology 2020 — off-label bevacizumab is a guideline-acknowledged generic-cost option; gap vs aflibercept exists only at worse baseline VA in years 1-2 and dissipates by 5 years.",
+            "doi_pmid": "32402554",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7483366/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Ali MAA, et al. Aflibercept or ranibizumab for diabetic macular edema. (2024) — confirms ranibizumab and aflibercept comparable for treatment-naive DME, corroborating Protocol T (read verbatim line L50).",
+            "doi_pmid": "PMC11227664",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11227664/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [ { "inn": "faricimab", "brand": "Vabysmo", "modality": "biologic", "patent_status": { "orange_book_patents": [], "purple_book": { "ref_product": "Vabysmo (faricimab-svoa)", "exclusivity_expiry": "UNVERIFIABLE", "biosimilars": [] }, "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — faricimab single BLA761235 VABYSMO (Genentech); FDA-approved for DME; no biosimilar.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }, "generic_status": { "generic_available": false, "n_anda_marketed": null, "biosimilars_marketed": 0, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — VABYSMO on-patent, no biosimilar.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22VABYSMO%22&limit=5", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" } } ],
+          "mechanism_class": "Bispecific intravitreal anti-VEGF-A + anti-Ang-2 with extended dosing (YOSEMITE/RHINE)",
+          "efficacy": { "endpoint": "BCVA noninferiority vs aflibercept with extended intervals", "value": 0, "comparator": "aflibercept 2 mg", "trial_ref": { "source_type": "fda_label", "authority_tier": 2, "citation": "Faricimab (Vabysmo) noninferior to aflibercept for DME (YOSEMITE/RHINE) with q8-16w durability; on-patent durability frontier.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20", "retrieved": "2026-06-23", "corpus_tag": "openfda" } },
+          "safety": { "key_toxicities": ["intraocular inflammation", "endophthalmitis (rare)"] },
+          "status": "approved",
+          "evidence": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — VABYSMO BLA761235, approved DME.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": [0.63, 0.87],
+        "gap_class": "MODERATE",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "shared Protocol T arms (aflibercept as frontier reference)",
+        "endpoint": "Mean BCVA letters gained vs baseline",
+        "rationale": "Protocol T is a 3-arm head-to-head. At WORSE baseline VA (20/50 or worse) at year 2, bevacizumab 12.3 vs aflibercept 19.4 letters -> R = 0.63 (SUBSTANTIAL). But at BETTER baseline VA and at 5 years overall (bevacizumab 6.6 vs aflibercept 8.0) -> R = 0.83 (MODERATE/NEGLIGIBLE-leaning), and bevacizumab vs ranibizumab is statistically non-different throughout. Range R = 0.63-0.87 reflecting baseline-VA dependence; classified MODERATE. Note ranibizumab (now itself a generic biosimilar) retains R approx 1.0 vs aflibercept, so a biosimilar-anti-VEGF generic_best could close the gap entirely.",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "DRCR.net Protocol T. Ophthalmology 2016 (2-yr) and 2020 (5-yr extension). Bevacizumab 12.3 vs aflibercept 19.4 letters at worse baseline VA (yr2); 6.6 vs 8.0 letters overall at 5 yr (NS, P=0.79).",
+            "doi_pmid": "26935357",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7483366/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": { "method": "5-year extension figures + PMC11227664 verbatim corroboration (L50).", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+          }
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "DRCR.net Protocol T (Wells/Glassman). Ophthalmology 2016 — comparative-effectiveness standard for center-involving DME: anti-VEGF first-line, aflibercept preferred at worse baseline VA, bevacizumab a cost-effective option especially at better VA; focal/grid laser adjunct.",
+          "doi_pmid": "26935357",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7483366/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

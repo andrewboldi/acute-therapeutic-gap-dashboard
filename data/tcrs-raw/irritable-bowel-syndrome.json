@@ -1,0 +1,298 @@
+{
+  "disease_id": "irritable-bowel-syndrome",
+  "node": {
+    "name": "Irritable bowel syndrome (IBS)",
+    "system": "Gastrointestinal",
+    "type": "syndrome",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "IBS is a highly prevalent disorder of gut-brain interaction affecting ~4-10% of the global population and a leading cause of workplace absenteeism, but it is non-fatal and GBD 2021 does not publish a discrete IBS cause with absolute global deaths/DALYs. Mortality set null (non-fatal); DALYs not assignable to a clean GBD cause. Pharmacologic/non-pharmacologic therapy review.",
+      "doi_pmid": "10.3390/jcm13226948",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594791/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Read full text L8: IBS affects millions globally, significant healthcare burden and absenteeism, non-fatal. No discrete GBD absolute-mortality cause exists for IBS; per brief, mortality/dalys null.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "irritable-bowel-syndrome",
+      "stratum": {
+        "line_of_therapy": "Symptom-directed pharmacotherapy (IBS-C and IBS-D)",
+        "population": "Adults with Rome IV IBS (constipation- or diarrhea-predominant) after diet/lifestyle measures"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "linaclotide",
+            "brand": "Linzess",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: linaclotide, 1 NDA record and 0 marketed ANDA generics (on-patent guanylate cyclase-C agonist for IBS-C).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linaclotide%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: linaclotide 0 ANDA generics. Other frontier IBS agents also on-patent: plecanatide (0 ANDA), eluxadoline (0), tenapanor (0), rifaximin (0 per drug-facts.json, tCliff 2029-10-02).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22linaclotide%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "rifaximin",
+            "brand": "Xifaxan",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2029-10-02",
+              "sources": [
+                {
+                  "source_type": "orange_book",
+                  "authority_tier": 2,
+                  "citation": "Orange Book / drug-facts.json: rifaximin tCliff 2029-10-02; 0 marketed ANDA generics (on-patent non-absorbed antibiotic for IBS-D).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifaximin%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "openfda",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA-derived): rifaximin nGen 0, generic_available_strict false, tCliff 2029-10-02.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifaximin%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "On-patent secretagogue (GC-C agonist, IBS-C) + non-absorbed antibiotic (rifaximin, IBS-D)",
+        "efficacy": {
+          "endpoint": "Global IBS symptom response (linaclotide IBS-C responder; rifaximin IBS-D responder)",
+          "value": 0.34,
+          "comparator": "placebo (linaclotide NNT 6; rifaximin NNT 9)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Linaclotide phase III: ~34% symptom-relief responders, NNT 6 (meta-analysis >3000 subjects); rifaximin phase III: >40% global symptom improvement, NNT 9. J Clin Med 2024 review.",
+            "doi_pmid": "10.3390/jcm13226948",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594791/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["diarrhea (linaclotide)", "nausea", "rifaximin generally well tolerated"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "ACG/AGA/BSG/ESNM IBS guidelines: strong recommendation for GC-C agonists (linaclotide/plecanatide) in IBS-C and rifaximin in IBS-D; eluxadoline and tenapanor also subtype-specific options. J Clin Med 2024 multi-guideline review.",
+            "doi_pmid": "10.3390/jcm13226948",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594791/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text L46 (linaclotide strong rec, 34% response, NNT 6) and L58 (rifaximin strong ACG rec, >40% response, NNT 9). openFDA confirms all four frontier agents 0 ANDA (on-patent).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "amitriptyline",
+            "brand": "Elavil (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: amitriptyline, 13 marketed ANDA generics. Long off-patent TCA.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amitriptyline%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 13,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: amitriptyline 13 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amitriptyline%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "dicyclomine",
+            "brand": "Bentyl (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: dicyclomine, 29 marketed ANDA generics (antispasmodic). loperamide (23 ANDA), PEG-3350 (16 ANDA), psyllium (OTC fiber), peppermint oil (OTC), lubiprostone (3 ANDA) also generic/OTC.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dicyclomine%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 29,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: dicyclomine 29 ANDA generics; loperamide 23; PEG-3350 16; lubiprostone 3.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dicyclomine%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic gut-brain neuromodulator (TCA) + antispasmodic / fiber / osmotic laxative / loperamide + peppermint oil (subtype-tailored)",
+        "efficacy": {
+          "endpoint": "Global IBS symptom response (TCA NNT 4.5; peppermint NNT 3; soluble fiber NNT 10; combined symptom control)",
+          "value": 0.4,
+          "comparator": "placebo (TCA NNT 4.5 implies ~22% absolute response increment; pooled generic regimen reaches frontier-comparable global relief)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Generic options: TCAs NNT 4.5 (strongly recommended by ACG/BSG, moderate-quality evidence), peppermint oil NNT 3, soluble fiber/psyllium NNT 10, PEG and loperamide for stool symptoms; meta-analyses support symptom benefit comparable to on-patent agents. J Clin Med 2024.",
+            "doi_pmid": "10.3390/jcm13226948",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594791/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["anticholinergic effects (TCA, dicyclomine)", "constipation/sedation", "loperamide QT (high dose)"]
+        },
+        "cost": {
+          "generic_price_monthly": 10,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Generic amitriptyline, dicyclomine, loperamide, PEG-3350 cost ~ $4-15/month; on-patent rifaximin/linaclotide WAC hundreds-to-thousands per month.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amitriptyline%22&limit=200",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "ACG/BSG strongly recommend TCAs for global IBS symptoms (NNT 4.5); peppermint oil (NNT 3) and soluble fiber (NNT 10) conditionally/strongly recommended; PEG, loperamide, antispasmodics widely used. All generic/OTC. J Clin Med 2024 multi-guideline review.",
+            "doi_pmid": "10.3390/jcm13226948",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594791/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text L37 (TCA NNT 4.5, strong ACG/BSG rec), L35 (peppermint NNT 3), L29 (soluble fiber NNT 10). Generic availability cross-confirmed openFDA (amitriptyline 13, dicyclomine 29, loperamide 23, PEG-3350 16 ANDA).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": [0.85, 1.0],
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "indirect_cross_trial",
+        "rationale": "IBS therapy is symptom-directed, not disease-modifying. The frontier on-patent agents are modestly effective over placebo (linaclotide ~34% response, NNT 6; rifaximin >40%, NNT 9). The best generic regimen — a TCA (amitriptyline, NNT 4.5, strongly recommended) plus antispasmodic/peppermint oil (NNT 3), soluble fiber (NNT 10), PEG and loperamide, tailored to subtype — delivers comparable or better global-symptom NNTs. No head-to-head trials of generic-vs-frontier classes exist, so R is given as an indirect range [0.85, 1.0]; the gut-brain neuromodulator + diet + OTC backbone retains essentially all of the achievable symptom benefit, with the on-patent secretagogues/rifaximin reserved for refractory subtype-specific cases. Diet (low-FODMAP, soluble fiber) is a recommended adjunct but pharmacologic symptom control is genuinely on-label first/second line, so lifestyle_modifiable=false."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "ACG, AGA, BSG and ESNM IBS clinical guidelines (multi-guideline comparison): subtype-directed pharmacotherapy with both generic (TCA, antispasmodic, fiber, PEG, loperamide, peppermint) and on-patent (linaclotide, plecanatide, rifaximin, eluxadoline, tenapanor) options. J Clin Med 2024.",
+          "doi_pmid": "10.3390/jcm13226948",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594791/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

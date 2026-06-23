@@ -1,0 +1,263 @@
+{
+  "disease_id": "renal-cell-carcinoma",
+  "stratum": {
+    "line_of_therapy": "1L systemic",
+    "biomarker": "clear-cell histology",
+    "stage": "advanced / metastatic",
+    "population": "IMDC favorable, intermediate and poor risk"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "pembrolizumab",
+        "brand": "Keytruda",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Keytruda (pembrolizumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:pembrolizumab returns 2 Merck Sharp Dohme BLAs (Keytruda BLA125514, Keytruda Qlex BLA761467) and 0 biosimilars — on-patent anti-PD-1 monoclonal antibody.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pembrolizumab 2 Merck BLAs, 0 biosimilars. On-patent. The anti-PD-1 antibody is the component that turns the generic TKI backbone into the frontier IO+TKI doublet.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Pembrolizumab on-patent (2 Merck BLAs, 0 biosimilar) confirmed via openFDA drugsfda; KEYNOTE-426 randomized pembrolizumab+axitinib directly against generic-equivalent sunitinib monotherapy.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "axitinib",
+        "brand": "Inlyta",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:axitinib returns 1 Pfizer NDA and 0 ANDAs — on-patent VEGFR tyrosine-kinase inhibitor. (Axitinib is the TKI partner in the frontier IO+TKI doublet; the IO component, not the TKI, is what is unavailable generically in the favorable-risk all-comers setting.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22axitinib%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: axitinib 1 Pfizer NDA, 0 ANDAs (on-patent). The other IO+TKI frontier partners cabozantinib (0 ANDA) and lenvatinib (0 ANDA) are likewise on-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22axitinib%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Axitinib, cabozantinib and lenvatinib each confirmed on-patent (0 ANDA) via openFDA drugsfda; these are the on-patent TKI partners in IO+TKI doublets.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "anti-PD-1 immune checkpoint inhibitor + VEGFR tyrosine-kinase inhibitor (IO+TKI doublet)",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs sunitinib)",
+      "value": 0.16,
+      "ci": [
+        0.01,
+        0.29
+      ],
+      "comparator": "sunitinib",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Rini BI, Plimack ER, Stus V, et al. KEYNOTE-426 final analysis (>=5 years follow-up): pembrolizumab + axitinib vs sunitinib in advanced clear-cell RCC. OS HR 0.84 (95% CI 0.71-0.99), PFS HR 0.69 (0.59-0.81), median OS 47.2 vs 40.8 months, ORR 60.6% vs 39.6%. Value encoded as 1-HR(OS) = 0.16.",
+        "doi_pmid": "PMC12532709",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12532709/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "immune-mediated adverse events (hepatitis, thyroid, colitis, pneumonitis)",
+        "hypertension",
+        "diarrhea",
+        "hand-foot syndrome",
+        "fatigue"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "KEYNOTE-426 (PMC12532709): pembrolizumab + axitinib showed sustained OS (HR 0.84), PFS (HR 0.69) and ORR (60.6% vs 39.6%) benefit over sunitinib at >=5 years. IO+TKI doublets (pembrolizumab+axitinib, pembrolizumab+lenvatinib, nivolumab+cabozantinib, avelumab+axitinib) are NCCN/ASCO-preferred 1L regimens for advanced clear-cell RCC.",
+        "doi_pmid": "PMC12532709",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12532709/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "KEYNOTE-426 final OS HR 0.84, PFS HR 0.69, median OS 47.2 vs 40.8 months read directly from PMC12532709 L22 (abstract) and L36 (results). The trial is a direct head-to-head against sunitinib, the generic-best comparator. Multiple IO+TKI trials (CheckMate-9ER, CLEAR) concur that IO+TKI beats sunitinib.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "sunitinib",
+        "brand": "Sutent (or generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:sunitinib returns 7 marketed ANDAs alongside the originator NDA — generic VEGFR/PDGFR multi-kinase inhibitor. Sunitinib was the long-standing 1L TKI standard and is the explicit comparator arm of KEYNOTE-426.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sunitinib%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 7,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: sunitinib 7 marketed ANDAs (generic). Pazopanib (Votrient, 6 ANDAs) is an equally generic, non-inferior 1L TKI alternative (COMPARZ).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sunitinib%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Sunitinib 7 ANDAs and pazopanib 6 ANDAs confirmed marketed via openFDA drugsfda; both are generic 1L TKIs. COMPARZ established pazopanib non-inferiority to sunitinib.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "VEGFR/PDGFR multi-target tyrosine-kinase inhibitor monotherapy (generic)",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs sunitinib)",
+      "value": 0,
+      "comparator": "sunitinib",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Sunitinib IS the comparator arm of KEYNOTE-426; by definition E_gen vs c_0 = 0 on the incremental-OS scale (1-HR). Generic sunitinib delivered median OS 40.8 months in KEYNOTE-426 — a highly active 1L therapy that the IO+TKI frontier improves upon by ~6 months.",
+        "doi_pmid": "PMC12532709",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12532709/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hypertension",
+        "fatigue",
+        "hand-foot syndrome",
+        "diarrhea",
+        "cytopenias",
+        "hypothyroidism"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Sunitinib (and the non-inferior alternative pazopanib, COMPARZ) was the 1L standard for advanced clear-cell RCC for over a decade and is the active comparator arm of KEYNOTE-426 (PMC12532709), CheckMate-9ER and CLEAR; median OS 40.8 months in the KEYNOTE-426 sunitinib arm. Both TKIs are fully generic.",
+        "doi_pmid": "PMC12532709",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12532709/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Sunitinib is the explicit comparator arm of KEYNOTE-426 (PMC12532709 L36, median OS 40.8 months); generic availability of sunitinib (7 ANDAs) and pazopanib (6 ANDAs) confirmed via openFDA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "overall survival (median-OS ratio and 1 - HR)",
+    "efficacy_retention": [
+      0.5,
+      0.7
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "SUBSTANTIAL"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "KEYNOTE-426 (PMC12532709): pembrolizumab + axitinib is an FDA-approved, NCCN/ASCO-preferred 1L regimen for advanced clear-cell RCC across all IMDC risk groups; OS HR 0.84, PFS HR 0.69 vs sunitinib.",
+      "doi_pmid": "PMC12532709",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12532709/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

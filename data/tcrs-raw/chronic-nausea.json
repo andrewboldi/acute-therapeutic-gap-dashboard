@@ -1,0 +1,553 @@
+{
+  "disease_id": "chronic-nausea",
+  "node": {
+    "name": "Chronic nausea (palliative, non-chemotherapy)",
+    "system": "Palliative",
+    "type": "symptom",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Hardy J, Skerman H, Glare P, et al. A randomized open-label study of guideline-driven antiemetic therapy versus single agent antiemetic therapy in patients with advanced cancer and nausea not related to anticancer treatment. BMC Cancer 2018;18:510.",
+      "doi_pmid": "29720113",
+      "url": "https://citations.gxl.ai/papers/PMC5932901#L21",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Concurs with MASCC/ESMO and NCCN palliative antiemetic guidance designating metoclopramide/haloperidol as first-line for non-chemo nausea; no single agent superior.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "chronic-nausea",
+      "stratum": {
+        "line_of_therapy": "Nausea not related to anticancer treatment in advanced illness",
+        "biomarker": null,
+        "stage": "advanced cancer / palliative",
+        "population": "adults with advanced cancer and baseline nausea >=3/10"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "metoclopramide hydrochloride",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2038-11-17",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA API query for metoclopramide hydrochloride (ANDA marketed generics count).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoclopramide%20hydrochloride%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "haloperidol",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA API query for haloperidol (ANDA marketed generics count).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22haloperidol%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "prochlorperazine",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA API query for prochlorperazine (ANDA marketed generics count).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prochlorperazine%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "ondansetron hydrochloride",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA API query for ondansetron hydrochloride (ANDA marketed generics count).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ondansetron%20hydrochloride%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "dexamethasone",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 49,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA API query for dexamethasone (ANDA marketed generics count).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Etiology-based or empiric antiemetic (D2 antagonists metoclopramide/haloperidol/prochlorperazine, 5-HT3 antagonist ondansetron, corticosteroid)",
+        "efficacy": {
+          "endpoint": "Nausea response (>=2/10 NRS reduction, final <3/10) at 72h, guideline-driven arm",
+          "value": 49,
+          "comparator": "single-agent haloperidol arm (53%, no significant difference)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Hardy J, Skerman H, Glare P, et al. A randomized open-label study of guideline-driven antiemetic therapy versus single agent antiemetic therapy in patients with advanced cancer and nausea not related to anticancer treatment. BMC Cancer 2018;18:510.",
+            "doi_pmid": "29720113",
+            "url": "https://citations.gxl.ai/papers/PMC5932901#L21",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Concurs with MASCC/ESMO and NCCN palliative antiemetic guidance designating metoclopramide/haloperidol as first-line for non-chemo nausea; no single agent superior.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "extrapyramidal symptoms",
+            "QT prolongation",
+            "sedation",
+            "akathisia"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Hardy J, Skerman H, Glare P, et al. A randomized open-label study of guideline-driven antiemetic therapy versus single agent antiemetic therapy in patients with advanced cancer and nausea not related to anticancer treatment. BMC Cancer 2018;18:510.",
+            "doi_pmid": "29720113",
+            "url": "https://citations.gxl.ai/papers/PMC5932901#L21",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Concurs with MASCC/ESMO and NCCN palliative antiemetic guidance designating metoclopramide/haloperidol as first-line for non-chemo nausea; no single agent superior.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "metoclopramide hydrochloride",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2038-11-17",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA API query for metoclopramide hydrochloride (ANDA marketed generics count).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoclopramide%20hydrochloride%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "haloperidol",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA API query for haloperidol (ANDA marketed generics count).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22haloperidol%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "prochlorperazine",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA API query for prochlorperazine (ANDA marketed generics count).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prochlorperazine%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "ondansetron hydrochloride",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA API query for ondansetron hydrochloride (ANDA marketed generics count).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ondansetron%20hydrochloride%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "dexamethasone",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+                  "doi_pmid": null,
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 49,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA Drugs@FDA API query for dexamethasone (ANDA marketed generics count).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Identical antiemetic toolkit \u2014 every agent is generic",
+        "efficacy": {
+          "endpoint": "Nausea response at 72h (single-agent haloperidol)",
+          "value": 53,
+          "comparator": "guideline-driven multi-agent arm (49%, no difference)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Hardy J, Skerman H, Glare P, et al. A randomized open-label study of guideline-driven antiemetic therapy versus single agent antiemetic therapy in patients with advanced cancer and nausea not related to anticancer treatment. BMC Cancer 2018;18:510.",
+            "doi_pmid": "29720113",
+            "url": "https://citations.gxl.ai/papers/PMC5932901#L21",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Concurs with MASCC/ESMO and NCCN palliative antiemetic guidance designating metoclopramide/haloperidol as first-line for non-chemo nausea; no single agent superior.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "extrapyramidal symptoms",
+            "QT prolongation",
+            "sedation",
+            "akathisia"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Hardy J, Skerman H, Glare P, et al. A randomized open-label study of guideline-driven antiemetic therapy versus single agent antiemetic therapy in patients with advanced cancer and nausea not related to anticancer treatment. BMC Cancer 2018;18:510.",
+            "doi_pmid": "29720113",
+            "url": "https://citations.gxl.ai/papers/PMC5932901#L21",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Concurs with MASCC/ESMO and NCCN palliative antiemetic guidance designating metoclopramide/haloperidol as first-line for non-chemo nausea; no single agent superior.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Nausea control at 72h \u2014 frontier == generic; entire palliative antiemetic toolkit (metoclopramide/haloperidol/prochlorperazine/ondansetron/dexamethasone) is generic, and single-agent haloperidol equals multi-agent guideline therapy (53% vs 49%, NS)",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          1,
+          1
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Hardy J, Skerman H, Glare P, et al. A randomized open-label study of guideline-driven antiemetic therapy versus single agent antiemetic therapy in patients with advanced cancer and nausea not related to anticancer treatment. BMC Cancer 2018;18:510.",
+          "doi_pmid": "29720113",
+          "url": "https://citations.gxl.ai/papers/PMC5932901#L21",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Concurs with MASCC/ESMO and NCCN palliative antiemetic guidance designating metoclopramide/haloperidol as first-line for non-chemo nausea; no single agent superior.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

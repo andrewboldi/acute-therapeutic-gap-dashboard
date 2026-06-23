@@ -1,0 +1,267 @@
+{
+  "disease_id": "allergic-rhinitis",
+  "stratum": {
+    "line_of_therapy": "first-line pharmacotherapy for moderate-to-severe persistent allergic rhinitis",
+    "population": "adults and children with moderate-to-severe AR"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "fluticasone propionate",
+        "brand": "Flonase (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugs@FDA: fluticasone — 37 records, 25 marketed ANDAs including OTC generic intranasal fluticasone (Flonase Allergy Relief generics).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluticasone%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 25,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — fluticasone 25 ANDAs marketed (intranasal + other routes).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluticasone%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "azelastine",
+        "brand": "Astepro (generic); Dymista (azelastine/fluticasone combo)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugs@FDA: azelastine — 19 records, 17 marketed ANDAs (intranasal antihistamine; also generic azelastine/fluticasone combination).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azelastine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 17,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — azelastine 17 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azelastine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Intranasal corticosteroid (mainstay) +/- intranasal antihistamine; oral second-generation antihistamine for milder disease",
+    "efficacy": {
+      "endpoint": "Total Nasal Symptom Score (TNSS) reduction; ARIA-recommended symptom control",
+      "value": 0,
+      "comparator": "placebo / oral antihistamine",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Hossenbaccus L, et al. (summarizing ARIA 2016 guidelines). Towards definitive management of allergic rhinitis. Allergy Asthma Clin Immunol 2020. ARIA recommends INCS as the best option for both mild and moderate-to-severe AR; compared to antihistamines, INCS have significantly greater efficacy; intranasal AH/INCS combination (azelastine/fluticasone) for non-responders. Read verbatim lines L12, L41.",
+        "doi_pmid": "PMC7251701",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7251701/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ARIA-guideline summary read verbatim (PMC7251701 L12, L41) corroborated by Min YG review (PMC2846743) confirming antihistamines and nasal corticosteroids as primary treatments.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "epistaxis",
+        "nasal dryness/irritation",
+        "bitter taste (intranasal azelastine)",
+        "mild sedation (intranasal antihistamine)"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "ARIA (Allergic Rhinitis and its Impact on Asthma) guidelines, summarized in Hossenbaccus L, et al. 2020 — INCS first-line/mainstay for moderate-to-severe AR; newer-generation oral antihistamines first-line for mild; AZE/FP intranasal combo for inadequate response.",
+        "doi_pmid": "PMC7251701",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7251701/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "fluticasone propionate",
+        "brand": "Flonase (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — fluticasone 25 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluticasone%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 25,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — fluticasone 25 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluticasone%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "cetirizine",
+        "brand": "Zyrtec (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugs@FDA: cetirizine — 52 records, 44 marketed ANDAs (generic second-generation oral antihistamine).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cetirizine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 44,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — cetirizine 44 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cetirizine%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic intranasal corticosteroid + generic oral/intranasal antihistamine + saline irrigation (identical to frontier)",
+    "efficacy": {
+      "endpoint": "Total Nasal Symptom Score (TNSS) reduction; ARIA symptom control",
+      "value": 0,
+      "comparator": "placebo / oral antihistamine",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "ARIA guidelines (Hossenbaccus 2020) — the entire first-line AR armamentarium (intranasal corticosteroids, oral/intranasal antihistamines, saline) is generic; frontier and generic-best are identical molecules. R = 1.",
+        "doi_pmid": "PMC7251701",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7251701/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Same ARIA verbatim source (L12, L41); identical molecules so R=1 by construction.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "epistaxis",
+        "nasal dryness",
+        "mild drowsiness (cetirizine)"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "ARIA guidelines (Hossenbaccus 2020) — generic INCS + antihistamines + saline are the standard of care for AR; no on-patent agent is first-line.",
+        "doi_pmid": "PMC7251701",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7251701/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Total Nasal Symptom Score / ARIA symptom control",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "ARIA (Allergic Rhinitis and its Impact on Asthma) 2016 guidelines, as applied in Hossenbaccus L, et al. Allergy Asthma Clin Immunol 2020 — intranasal corticosteroids are the mainstay for moderate-to-severe AR; second-generation antihistamines first-line for mild disease.",
+      "doi_pmid": "PMC7251701",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7251701/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

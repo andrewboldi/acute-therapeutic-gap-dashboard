@@ -1,0 +1,240 @@
+{
+  "disease_id": "spinal-muscular-atrophy",
+  "node": {
+    "name": "Spinal muscular atrophy (5q SMA, SMN1-related)",
+    "system": "Rare / genetic",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Kokaliaris S, et al. Long-Term Comparative Efficacy and Safety of Risdiplam and Nusinersen in Children with Type 1 Spinal Muscular Atrophy. Adv Ther 2024. SMA is a rare autosomal-recessive motor-neuron disease (incidence ~1 in 6,000-11,000 live births) caused by homozygous loss of SMN1; untreated type 1 (the most common, ~60% of cases) is uniformly fatal — children never sit independently and, without ventilatory support, typically die before age 2. SMA is not a discrete GBD cause with clean absolute global death/DALY counts, so mortality and DALYs are null and the natural-history fatality is carried in this citation (L28).",
+      "doi_pmid": "10.1007/s12325-024-02845-6",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11133132/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Uniform lethality of untreated type 1 SMA (death before age 2 without ventilation; never sit) cross-read across two independent sources: Kokaliaris 2024 ITC (PMC11133132 L28) and De Vivo NURTURE presymptomatic study (PMC7127286). SMA lacks a clean GBD absolute-death cause, so mortality/DALYs left null per the brief.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "spinal-muscular-atrophy",
+      "stratum": {
+        "line_of_therapy": "disease-modifying therapy (first-line)",
+        "biomarker": "homozygous SMN1 deletion/mutation (5q SMA); SMN2 copy number modifies severity",
+        "population": "infants/children with SMA (type 1 most severe), including presymptomatic newborn-screen-identified"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "nusinersen",
+            "brand": "Spinraza",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query for nusinersen returns 1 application (NDA 209531, Spinraza, Biogen), 0 ANDA, 0 biosimilar => no marketed generic. Antisense oligonucleotide; not in drug-facts.json, resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nusinersen%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: nusinersen = 1 NDA, 0 ANDA, 0 biosimilar => generic_available false. Not in FDA shortage database.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nusinersen%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic absence confirmed two ways: openFDA drugsfda shows only the single NDA for nusinersen, and the FDA shortage database returns no record. No marketed generic exists.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "risdiplam",
+            "brand": "Evrysdi",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query for risdiplam returns 2 applications, BOTH NDA (Evrysdi, Genentech/Roche), 0 ANDA => no marketed generic. Oral SMN2 splicing modifier; resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22risdiplam%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: risdiplam = 2 NDA, 0 ANDA => generic_available false. Not in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22risdiplam%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "onasemnogene abeparvovec",
+            "brand": "Zolgensma",
+            "modality": "cell_gene",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Onasemnogene abeparvovec (Zolgensma, Novartis) is a one-time AAV9 SMN1 gene-replacement therapy licensed under a CBER BLA; openFDA drugsfda returns NOT_FOUND for both the generic name and brand 'zolgensma' (gene therapies are not indexed in drugsfda), and no biosimilar/interchangeable gene therapy exists. A single-source one-time gene therapy with no generic. Resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22zolgensma%22&limit=10",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: Zolgensma returns NOT_FOUND in drugsfda (CBER-licensed gene therapy); no generic/biosimilar gene therapy exists => generic_available false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22onasemnogene%20abeparvovec-xioi%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "SMN restoration: antisense oligonucleotide / small-molecule SMN2 splicing modifier / AAV9 SMN1 gene replacement",
+        "efficacy": {
+          "endpoint": "event-free survival (alive and free of permanent ventilation) and motor-milestone (HINE-2) response in infantile/type 1 SMA vs untreated natural history (uniformly fatal)",
+          "value": 1,
+          "comparator": "supportive care / untreated natural history (death or permanent ventilation by ~age 2; never sit)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Finkel RS, et al. Nusinersen versus Sham Control in Infantile-Onset Spinal Muscular Atrophy (ENDEAR). N Engl J Med 2017;377:1723-1732. In the sham-controlled phase 3 ENDEAR trial, 51% of nusinersen-treated infants were motor-milestone responders (HINE-2) vs 0% of sham controls, with a 47% lower risk of death or permanent ventilation; supportive evidence from FIREFISH (risdiplam) and the AAV9 gene-therapy program shows infants achieving sitting/standing/walking — milestones never seen in untreated type 1 SMA.",
+            "doi_pmid": "29091570",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11133132/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Transformative benefit of SMN-restoration vs uniformly fatal natural history cross-confirmed: Kokaliaris 2024 ITC (PMC11133132 L14,L28: risdiplam and nusinersen both vs fatal untreated course) and De Vivo NURTURE presymptomatic study (PMC7127286: infants achieving independent walking). ENDEAR 51%-vs-0% motor-milestone responder figure is the landmark sham-controlled result.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["nusinersen: intrathecal-administration complications, thrombocytopenia, renal toxicity (proteinuria)", "risdiplam: fever, diarrhea, rash", "onasemnogene: hepatotoxicity (requires corticosteroids), thrombocytopenia, thrombotic microangiopathy"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Finkel RS, et al. Nusinersen versus Sham Control in Infantile-Onset SMA (ENDEAR). N Engl J Med 2017;377:1723-1732; De Vivo DC, et al. Nusinersen initiated in presymptomatic infants (NURTURE), Neuromuscul Disord 2019. Disease-modifying SMN-restoring therapy (nusinersen, risdiplam, onasemnogene) is the standard of care for SMA and converts a uniformly fatal/non-sitting natural history into survival with motor-milestone acquisition.",
+            "doi_pmid": "31371352",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7127286/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": null,
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 0,
+        "gap_class": "TRANSFORMATIVE",
+        "evidence_quality": "indirect_cross_trial",
+        "rationale": "No generic disease-modifying therapy for SMA exists. All three SMN-restoring agents (nusinersen NDA, risdiplam NDA, onasemnogene CBER gene therapy) are single-source and on-patent (verified 0 ANDA / 0 biosimilar via openFDA). The best regimen assemblable purely from generic-available molecules is supportive care only (respiratory/nutritional support, physiotherapy), which does NOT modify the underlying motor-neuron loss — untreated type 1 SMA remains uniformly fatal. Therefore generic_best = null and R = 0 (TRANSFORMATIVE). This is the showcase opposite of Wilson disease.",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Finkel RS, et al. ENDEAR. N Engl J Med 2017;377:1723-1732. Disease-modifying therapy produced motor-milestone responders (51% vs 0% sham) and reduced death/permanent ventilation; no generic equivalent of any SMN-restoring agent is marketed, so no disease-modifying generic regimen is assemblable.",
+            "doi_pmid": "29091570",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11133132/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Finkel RS, et al. Nusinersen versus Sham Control in Infantile-Onset Spinal Muscular Atrophy (ENDEAR). N Engl J Med 2017;377:1723-1732. Landmark sham-controlled trial establishing disease-modifying SMN-restoration as standard of care; 51% motor-milestone responders vs 0% sham.",
+          "doi_pmid": "29091570",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11133132/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA approvals: Spinraza (nusinersen, NDA 209531, 2016), Evrysdi (risdiplam, 2020), Zolgensma (onasemnogene abeparvovec, CBER BLA, 2019) for SMA. All three are on-patent single-source with no marketed generic/biosimilar per openFDA drugsfda.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nusinersen%22&limit=100",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

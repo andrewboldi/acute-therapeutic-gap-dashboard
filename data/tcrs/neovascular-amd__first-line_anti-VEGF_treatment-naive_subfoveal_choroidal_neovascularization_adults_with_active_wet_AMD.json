@@ -1,0 +1,297 @@
+{
+  "disease_id": "neovascular-amd",
+  "stratum": {
+    "line_of_therapy": "first-line anti-VEGF, treatment-naive subfoveal choroidal neovascularization",
+    "population": "adults with active wet AMD"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "aflibercept",
+        "brand": "Eylea / Eylea HD",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Eylea (aflibercept)",
+            "biosimilars": [
+              "Pavblu (aflibercept-ayyh)",
+              "Ahzantive (aflibercept-mrbb)"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugs@FDA: aflibercept applications — BLA125387 EYLEA (Regeneron, reference), BLA761355 EYLEA HD, plus biosimilars BLA761298 PAVBLU (Amgen) and BLA761378 AHZANTIVE (Formycon).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aflibercept%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 2,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugs@FDA query returned 5 aflibercept records including 2 marketed biosimilars (PAVBLU BLA761298, AHZANTIVE BLA761378).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aflibercept%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Intravitreal anti-VEGF (VEGF-A/PlGF decoy receptor)",
+    "efficacy": {
+      "endpoint": "Proportion maintaining vision (<15 ETDRS letters lost) at 52 weeks; mean BCVA letters gained",
+      "value": 95,
+      "comparator": "ranibizumab 0.5 mg monthly",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Heier JS, et al. (VIEW 1/VIEW 2). Intravitreal aflibercept (VEGF Trap-Eye) in wet age-related macular degeneration. Ophthalmology 2012. Aflibercept 2 mg q8w was noninferior and clinically equivalent to monthly ranibizumab (~95-96% maintained vision at 52 weeks). Summarized in Agarwal A, et al. Management of Neovascular AMD: A Review on Landmark RCTs. (2016) line L46.",
+        "doi_pmid": "PMC4759900",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4759900/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Landmark-RCT review read verbatim (PMC4759900 L45-L46) cross-checked against multiple head-to-head/noninferiority trials (CATT, IVAN, GEFAL, MANTA, LUCAS) cited in the same review.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "endophthalmitis (rare, injection-related)",
+        "intraocular inflammation",
+        "increased intraocular pressure",
+        "retinal detachment (rare)"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Agarwal A, Aggarwal K, Gupta V. Management of Neovascular Age-related Macular Degeneration: A Review on Landmark Randomized Controlled Trials. (2016) — VIEW 1/2 establish aflibercept noninferiority to ranibizumab; anti-VEGF is the most successful therapy for neovascular AMD with superior visual outcomes.",
+        "doi_pmid": "PMC4759900",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4759900/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "bevacizumab",
+        "brand": "Avastin (off-label, repackaged intravitreal)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Avastin (bevacizumab)",
+            "biosimilars": [
+              "Mvasi (bevacizumab-awwb)",
+              "Zirabev (bevacizumab-bvzr)",
+              "Alymsys (bevacizumab-maly)",
+              "Vegzelma (bevacizumab-adcd)",
+              "Avzivi (bevacizumab-tnjn)",
+              "Jobevne (bevacizumab-nwgd)"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugs@FDA: bevacizumab — reference BLA125085 AVASTIN (Genentech) plus 6 marketed biosimilars (MVASI, ZIRABEV, ALYMSYS, VEGZELMA, AVZIVI, JOBEVNE). Used OFF-LABEL intravitreally for wet AMD (not FDA-approved ophthalmic indication).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 6,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugs@FDA query returned 7 bevacizumab records: reference AVASTIN + 6 biosimilars marketed. No active shortage (openFDA shortages query returned 0 records).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Intravitreal anti-VEGF (full-length anti-VEGF-A monoclonal antibody, off-label, compounded)",
+    "efficacy": {
+      "endpoint": "Mean BCVA letters gained at 1 year (same dosing schedule)",
+      "value": 7.3,
+      "comparator": "ranibizumab 0.5 mg (common comparator c_0)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "CATT Research Group (Martin DF, Maguire MG, Ying GS, Grunwald JE, Fine SL). Ranibizumab and bevacizumab for neovascular age-related macular degeneration. N Engl J Med 2011;364:1897-908. At 1 year bevacizumab was EQUIVALENT to ranibizumab (99.2% CI for the difference within -5 to +5 letters); mean letter gain 7.2 (monthly RBZ) vs 7.3 (monthly BCZ), P=0.53. Read verbatim in Agarwal A, et al. (2016) line L64.",
+        "doi_pmid": "21526923",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4759900/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "CATT result read verbatim from landmark-RCT review (PMC4759900 L64) and independently corroborated by IVAN (BCZ-RBZ diff -1.37 letters, P=0.26, L60), GEFAL noninferiority (+1.89 letters, L62), MANTA (no difference, L61), and LUCAS (7.9 vs 8.2 letters, P=0.845, L63).",
+          "concurring_sources": 4,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "endophthalmitis (rare; compounding-related contamination risk)",
+        "intraocular inflammation",
+        "slightly higher systemic serious-adverse-event rate vs ranibizumab in CATT (39.9% vs 31.7% at 2 yr; absolute event rates low)"
+      ]
+    },
+    "cost": {
+      "source": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Bevacizumab repackaged for intravitreal use costs roughly $50 per dose vs ~$2,000 per dose for ranibizumab/aflibercept — a ~40-fold cost difference for equivalent efficacy (CATT). This is the landmark cost-equivalence story in ophthalmology. Cost magnitude per CATT-era literature; exact WAC not asserted.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4759900/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "CATT Research Group. Ranibizumab and bevacizumab for neovascular AMD. N Engl J Med 2011;364:1897-908 — bevacizumab equivalent to ranibizumab at 1 year when given on the same schedule. Confirmed by IVAN/GEFAL/MANTA/LUCAS noninferiority trials.",
+        "doi_pmid": "21526923",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4759900/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "faricimab",
+          "brand": "Vabysmo",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "Vabysmo (faricimab-svoa)",
+              "biosimilars": []
+            },
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugs@FDA: faricimab = single BLA761235 VABYSMO (Genentech); no biosimilar.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Single reference BLA, no biosimilar marketed — on-patent.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22VABYSMO%22&limit=5",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "Bispecific intravitreal anti-VEGF-A + anti-Ang-2 (extended dosing q8-16w)",
+      "efficacy": {
+        "endpoint": "BCVA noninferiority vs aflibercept with extended dosing intervals",
+        "value": 0,
+        "comparator": "aflibercept 2 mg",
+        "trial_ref": {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "Faricimab (Vabysmo) FDA-approved for wet AMD and DME; TENAYA/LUCERNE showed noninferiority to aflibercept with durability up to q16w. On-patent frontier-durability option.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "intraocular inflammation",
+          "endophthalmitis (rare)"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "openFDA — VABYSMO BLA761235, Genentech, approved wet AMD/DME.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Mean BCVA letters gained at 1 year",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Agarwal A, Aggarwal K, Gupta V. Management of Neovascular Age-related Macular Degeneration: A Review on Landmark Randomized Controlled Trials. (2016). Anti-VEGF therapy (ranibizumab, aflibercept, off-label bevacizumab) is the standard of care for neovascular AMD; CATT/IVAN/GEFAL/MANTA/LUCAS establish bevacizumab-ranibizumab equivalence.",
+      "doi_pmid": "PMC4759900",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4759900/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.45,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

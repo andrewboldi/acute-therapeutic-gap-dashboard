@@ -1,0 +1,364 @@
+{
+  "disease_id": "cancer-cachexia",
+  "stratum": {
+    "line_of_therapy": "Cancer anorexia-cachexia syndrome (weight loss >=5% or BMI <20)",
+    "stage": "advanced cancer (e.g. NSCLC)",
+    "population": "adults with advanced cancer and cachexia"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "anamorelin hydrochloride",
+        "brand": "Adlumiz",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Not FDA-approved; approved in Japan (2021, Adlumiz). No US Orange Book listing.",
+              "url": "https://www.pmda.go.jp/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA: zero results for anamorelin (not US-approved).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22anamorelin%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "megestrol acetate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 7,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for megestrol acetate (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22megestrol%20acetate%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "dexamethasone",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 49,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2019-02-08",
+          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for dexamethasone (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Ghrelin receptor agonist (anamorelin; approved Japan, not US) improving weight/LBM; corticosteroids/progestins as appetite stimulants. Overall efficacy modest; nutritional support is cornerstone.",
+    "efficacy": {
+      "endpoint": "Lean body mass and body weight gain over 12 weeks (anamorelin, ROMANA 1/2); co-primary handgrip strength NOT met",
+      "value": null,
+      "comparator": "placebo (weight/LBM improved p<0.001; function not improved)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Laird BJA, Skipworth R, Bonomi PD, et al. Anamorelin Efficacy in Non-Small-Cell Lung Cancer Patients With Cachexia: Insights From ROMANA 1 and ROMANA 2. J Cachexia Sarcopenia Muscle 2025;16:e13732.",
+        "doi_pmid": "39992021",
+        "url": "https://citations.gxl.ai/papers/PMC11848863#L25",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Concurs with original ROMANA 1/2 (Temel Lancet Oncol 2016): anamorelin improves weight/LBM but failed co-primary handgrip strength; not FDA-approved (Japan-only).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hyperglycemia",
+        "thromboembolism (megestrol)",
+        "myopathy/immunosuppression (steroids)"
+      ]
+    },
+    "status": "investigational",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Laird BJA, Skipworth R, Bonomi PD, et al. Anamorelin Efficacy in Non-Small-Cell Lung Cancer Patients With Cachexia: Insights From ROMANA 1 and ROMANA 2. J Cachexia Sarcopenia Muscle 2025;16:e13732.",
+        "doi_pmid": "39992021",
+        "url": "https://citations.gxl.ai/papers/PMC11848863#L25",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Concurs with original ROMANA 1/2 (Temel Lancet Oncol 2016): anamorelin improves weight/LBM but failed co-primary handgrip strength; not FDA-approved (Japan-only).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "megestrol acetate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 7,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for megestrol acetate (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22megestrol%20acetate%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "dexamethasone",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 49,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2019-02-08",
+          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for dexamethasone (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "mirtazapine",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for mirtazapine (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mirtazapine%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic appetite stimulants: progestin (megestrol acetate), corticosteroid (dexamethasone), mirtazapine — modest weight/appetite benefit, no survival or function gain",
+    "efficacy": {
+      "endpoint": "Appetite / weight gain (megestrol, corticosteroids) — limited efficacy, no functional or survival benefit",
+      "value": null,
+      "comparator": "placebo (modest appetite/weight benefit)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Laird BJA, Skipworth R, Bonomi PD, et al. Anamorelin Efficacy in Non-Small-Cell Lung Cancer Patients With Cachexia: Insights From ROMANA 1 and ROMANA 2. J Cachexia Sarcopenia Muscle 2025;16:e13732.",
+        "doi_pmid": "39992021",
+        "url": "https://citations.gxl.ai/papers/PMC11848863#L25",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Concurs with original ROMANA 1/2 (Temel Lancet Oncol 2016): anamorelin improves weight/LBM but failed co-primary handgrip strength; not FDA-approved (Japan-only).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "thromboembolism (megestrol)",
+        "hyperglycemia",
+        "fluid retention",
+        "adrenal suppression (steroids)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Laird BJA, Skipworth R, Bonomi PD, et al. Anamorelin Efficacy in Non-Small-Cell Lung Cancer Patients With Cachexia: Insights From ROMANA 1 and ROMANA 2. J Cachexia Sarcopenia Muscle 2025;16:e13732.",
+        "doi_pmid": "39992021",
+        "url": "https://citations.gxl.ai/papers/PMC11848863#L25",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Concurs with original ROMANA 1/2 (Temel Lancet Oncol 2016): anamorelin improves weight/LBM but failed co-primary handgrip strength; not FDA-approved (Japan-only).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Cancer cachexia: anamorelin (on-patent, NOT FDA-approved — Japan only) improves weight/LBM but failed co-primary handgrip strength, so functional benefit unproven; generic megestrol/corticosteroids give comparable modest appetite/weight effects with no survival benefit either. The on-patent frontier offers little real incremental benefit — gap class is small but the whole field has poor efficacy (honest).",
+    "efficacy_retention": [
+      0.8,
+      0.95
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      0.7,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Laird BJA, Skipworth R, Bonomi PD, et al. Anamorelin Efficacy in Non-Small-Cell Lung Cancer Patients With Cachexia: Insights From ROMANA 1 and ROMANA 2. J Cachexia Sarcopenia Muscle 2025;16:e13732.",
+      "doi_pmid": "39992021",
+      "url": "https://citations.gxl.ai/papers/PMC11848863#L25",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Concurs with original ROMANA 1/2 (Temel Lancet Oncol 2016): anamorelin improves weight/LBM but failed co-primary handgrip strength; not FDA-approved (Japan-only).",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

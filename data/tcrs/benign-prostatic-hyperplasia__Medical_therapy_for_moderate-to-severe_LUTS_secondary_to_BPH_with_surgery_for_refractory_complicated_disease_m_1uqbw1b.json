@@ -1,0 +1,272 @@
+{
+  "disease_id": "benign-prostatic-hyperplasia",
+  "stratum": {
+    "line_of_therapy": "Medical therapy for moderate-to-severe LUTS secondary to BPH (with surgery for refractory/complicated disease)",
+    "stage": "moderate-severe LUTS; enlarged prostate (>30 cc for 5-ARI)",
+    "population": "adult men"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "tamsulosin",
+        "brand": "Flomax",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: tamsulosin (originator Flomax, Boehringer Ingelheim) — 11-12 marketed ANDAs (marketing_status 'Prescription') plus 1 NDA; off-patent multi-source generic. Selective alpha-1A blocker, first-line medical therapy for BPH/LUTS.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tamsulosin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query (not in data/drug-facts.json): tamsulosin 11 marketed ANDAs with marketing_status 'Prescription' (13 total, 12 ANDA + 1 NDA), no FDA shortage. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tamsulosin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda enumerated 13 tamsulosin results (12 ANDA, 1 NDA; 11 ANDA with active Prescription products); shortages endpoint returned NONE. Cross-class concur with the alpha-blocker family (all decades-old generics: doxazosin, terazosin, alfuzosin). Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "finasteride",
+        "brand": "Proscar",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: finasteride (originator Proscar, Merck) — 12 marketed ANDAs plus 2 NDAs; off-patent multi-source generic. 5-alpha-reductase inhibitor; recommended for prostates >30 cc and reduces disease progression, especially combined with an alpha-blocker.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22finasteride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 12,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: finasteride 12 marketed ANDAs (14 total, 2 NDA). One NDC flagged 'To Be Discontinued' on the FDA shortage list, but the molecule remains broadly available across 12 ANDAs, so generic_available=true and in_shortage=false (single-NDC discontinuation is not a molecule-level shortage). Dutasteride (the other 5-ARI) likewise has 9 ANDAs.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22finasteride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 14 finasteride results (12 ANDA, 2 NDA). Shortage endpoint returned 'To Be Discontinued' for one product only; with 12 marketed ANDAs the molecule is not in shortage. Dutasteride 9 ANDAs concurs as the alternative 5-ARI. Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Guideline medical therapy for moderate-to-severe BPH/LUTS: a selective alpha-1 blocker (tamsulosin, alfuzosin, doxazosin, silodosin) for rapid symptom relief, PLUS a 5-alpha-reductase inhibitor (finasteride or dutasteride) for men with enlarged prostates (>30-40 cc) to shrink the gland and reduce progression/acute-retention/surgery risk (MTOPS, CombAT); combination therapy is superior to either alone for disease progression. PDE5 inhibitors (tadalafil) are an alternative for men with concomitant ED. Transurethral/laser surgery (TURP, HoLEP, photovaporization) and minimally-invasive procedures (UroLift, Rezum) are reserved for refractory, complicated, or large-gland disease. The entire BPH drug armamentarium is generic.",
+    "efficacy": {
+      "endpoint": "International Prostate Symptom Score (IPSS) improvement and reduction in BPH clinical progression / acute urinary retention / need for surgery vs placebo",
+      "value": null,
+      "comparator": "placebo / monotherapy",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Halawani A, Paterson R, Zhong T, et al. Risks and side effects in the medical management of benign prostatic hyperplasia. World J Urol / Can Urol Assoc 2023 — alpha-1 blockers are first-line for male LUTS (rapid IPSS improvement); 5-ARIs are recommended for prostates >30 cc and alter disease progression, especially in combination with an alpha-blocker (per 2022 CUA guidelines and MTOPS/CombAT). Combination alpha-blocker + 5-ARI reduces long-term clinical progression more than either monotherapy.",
+        "doi_pmid": "PMC11255900",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11255900/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Alpha-blocker first-line status (L15), 5-ARI for >30cc prostate altering progression in combination (L31), and selective alpha-1A agents (L20) read verbatim at PMC11255900. Corroborated by the medical-therapy review PMC5717968 (alpha-blockers + 5-ARI + combination) and the 5-ARI review PMC5780290. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "orthostatic hypotension/dizziness (alpha-blocker)",
+        "retrograde ejaculation (tamsulosin/silodosin)",
+        "intraoperative floppy iris syndrome (alpha-blocker, cataract surgery)",
+        "decreased libido/erectile dysfunction/gynecomastia (5-ARI)",
+        "reduced ejaculate volume (5-ARI)"
+      ],
+      "discontinuation_rate": 0.1
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Shum CF, Lau W, Teo CPC. Medical therapy for clinical benign prostatic hyperplasia: alpha-1 antagonists, 5-alpha reductase inhibitors and their combination. Asian J Urol 2017 — reviews the generic alpha-blocker and 5-ARI classes and combination therapy as the medical standard for BPH/LUTS.",
+        "doi_pmid": "PMC5717968",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5717968/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Alpha-blocker + 5-ARI combination as BPH medical standard read in PMC5717968; concurs with PMC11255900 (L15/L31). Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "tamsulosin",
+        "brand": "generic tamsulosin + generic finasteride/dutasteride",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: the entire BPH medical regimen is generic — tamsulosin 11-12 ANDAs, finasteride 12 ANDAs, dutasteride 9 ANDAs; generic_best is molecularly identical to frontier_soc.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tamsulosin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: tamsulosin 11 + finasteride 12 + dutasteride 9 marketed ANDAs; the whole BPH regimen is generic. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22finasteride%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed ANDA counts confirmed via openFDA (see frontier cells). Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic alpha-1 blocker (tamsulosin) +/- generic 5-alpha-reductase inhibitor (finasteride/dutasteride) for enlarged glands — identical molecules to the frontier. Every component of BPH medical therapy, and the definitive surgical options, are generic/established. There is no on-patent BPH drug that outperforms generic alpha-blocker + 5-ARI combination, so the generic regimen IS the frontier.",
+    "efficacy": {
+      "endpoint": "IPSS improvement and reduction in BPH progression/retention/surgery — SAME molecules as frontier",
+      "value": null,
+      "comparator": "placebo / monotherapy",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Halawani A, et al. 2023 — generic alpha-blocker + 5-ARI is molecularly identical to the originators; the combination's MTOPS/CombAT benefit applies unchanged. The generic regimen reproduces the full BPH medical standard with no efficacy loss.",
+        "doi_pmid": "PMC11255900",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11255900/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Identical molecules; combination benefit from PMC11255900 L31 applies unchanged. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "orthostatic dizziness",
+        "retrograde ejaculation",
+        "sexual side effects (5-ARI)"
+      ],
+      "discontinuation_rate": 0.1
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Shum CF, Lau W, Teo CPC. Asian J Urol 2017 — generic alpha-blocker + 5-ARI is the BPH medical standard; no patented oral agent supersedes it. The generic regimen captures the full benefit.",
+        "doi_pmid": "PMC5717968",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5717968/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "BPH medical standard read in PMC5717968; concurs with PMC11255900. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "IPSS symptom improvement and reduction in BPH clinical progression (acute urinary retention, need for surgery) vs placebo. The entire BPH medical armamentarium — selective alpha-1 blockers (tamsulosin etc.) and 5-alpha-reductase inhibitors (finasteride, dutasteride) — is multi-source generic, and the definitive procedural options (TURP, HoLEP, laser) are established surgery. frontier_soc and generic_best use IDENTICAL molecules, so efficacy retention is exactly 1. Newer device procedures (UroLift, Rezum, Aquablation) offer less-invasive alternatives for selected patients but are not a pharmacologic gap and do not beat combination medical therapy on symptom outcomes. This is a genuine no-gap, negligible-R condition.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Halawani A, Paterson R, Zhong T, et al. Risks and side effects in the medical management of benign prostatic hyperplasia. 2023 — summarizes guideline (AUA 2021 / CUA 2022) medical management of BPH: alpha-1 blockers first-line, 5-ARIs for enlarged prostates and to slow progression, combination therapy for both symptom relief and progression, with PDE5i and surgery as alternatives.",
+      "doi_pmid": "PMC11255900",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11255900/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Guideline medical-management framework read verbatim at PMC11255900 L12-L31; corroborated by the medical-therapy review PMC5717968 and 5-ARI review PMC5780290. Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

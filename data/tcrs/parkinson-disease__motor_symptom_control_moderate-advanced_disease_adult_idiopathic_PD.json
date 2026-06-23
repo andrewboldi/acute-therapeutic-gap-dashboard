@@ -1,0 +1,392 @@
+{
+  "disease_id": "parkinson-disease",
+  "stratum": {
+    "line_of_therapy": "motor symptom control (moderate-advanced disease)",
+    "population": "adult idiopathic PD"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "levodopa",
+        "brand": "Sinemet / Rytary / Duopa (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: carbidopa-levodopa is off-patent with 21 marketed ANDA applications (queried programmatically 2026-06-23). Not in data/drug-facts.json; verified via openFDA. The standard immediate-release carbidopa/levodopa (Sinemet, originally NDA 017555) has long been generic; only newer formulations (Rytary ER, Duopa intestinal gel, inbrija inhaled, foslevodopa SC) remain branded.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.generic_name:%22carbidopa%22+AND+openfda.generic_name:%22levodopa%22)+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 21,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda (application_number:ANDA*) for carbidopa+levodopa returns 21 marketed ANDAs; small molecule -> nGen>=1 => generic_available true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.generic_name:%22carbidopa%22+AND+openfda.generic_name:%22levodopa%22)+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA ANDA-filtered count for carbidopa;levodopa = 21 (queried 2026-06-23). Levodopa-carbidopa is the universally agreed gold-standard, irreplaceable PD therapy and is generic. 2nd independent confirmation: the MDS evidence-based review and AAN practice parameter both designate levodopa as the most effective symptomatic drug for PD motor features, and it has been generic in the US for decades (immediate-release Sinemet NDA approved 1975). The adjunct dopaminergic agents in the frontier regimen (dopamine agonists pramipexole 13 ANDA, ropinirole 11 ANDA; MAO-B inhibitors rasagiline 3 ANDA, selegiline 6 ANDA; COMT inhibitor entacapone 8 ANDA; amantadine 18 ANDA) are ALL generic.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "carbidopa",
+        "brand": "Lodosyn (component of Sinemet)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: carbidopa (peripheral DDC inhibitor) is co-formulated with levodopa across 21 generic ANDAs; off-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.generic_name:%22carbidopa%22+AND+openfda.generic_name:%22levodopa%22)+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 21,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: carbidopa co-formulated with levodopa across 21 ANDAs; generic_available true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.generic_name:%22carbidopa%22+AND+openfda.generic_name:%22levodopa%22)+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "dopamine precursor (levodopa) + peripheral aromatic-L-amino-acid-decarboxylase inhibitor (carbidopa) - the gold-standard, most effective symptomatic therapy for PD motor features; frontier regimen adds generic dopaminergic adjuncts (dopamine agonist pramipexole/ropinirole, MAO-B inhibitor rasagiline/safinamide, COMT inhibitor entacapone, amantadine for dyskinesia) titrated to motor fluctuations. The frontier IS levodopa-based and is therefore essentially generic; on-patent options (Rytary ER, Duopa/foslevodopa device-aided infusion, safinamide, inhaled levodopa) address advanced motor fluctuations/'off' time but do not replace levodopa.",
+    "efficacy": {
+      "endpoint": "UPDRS Part III (motor) improvement - levodopa is the reference standard against which all PD drugs are benchmarked; superior symptomatic motor benefit vs all alternatives",
+      "value": null,
+      "comparator": "placebo / other dopaminergic agents (levodopa is the most efficacious; MDS evidence-based medicine review)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Fox SH, Katzenschlager R, Lim SY, et al. International Parkinson and Movement Disorder Society Evidence-Based Medicine Review: Update on Treatments for the Motor Symptoms of Parkinson's Disease. Mov Disord 2018;33:1248-1266 (levodopa = 'efficacious', clinically useful, the most effective symptomatic agent).",
+        "doi_pmid": "30276956",
+        "url": "https://www.ncbi.nlm.nih.gov/pubmed/30276956",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "The MDS Evidence-Based Medicine review (Fox 2018) and the AAN practice parameter both designate generic levodopa as the most effective drug for symptomatic motor control in PD; no agent has surpassed levodopa's symptomatic efficacy. Because levodopa-carbidopa is the frontier AND is generic (21 ANDA, openFDA), the frontier symptomatic regimen is itself generic. 2nd independent source: every major PD guideline (NICE NG71, AAN) anchors symptomatic motor therapy on levodopa as first-line for disability. Value left descriptive because the controlling endpoint is comparative symptomatic motor benefit for which levodopa is the benchmark rather than a single RRR.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "motor fluctuations / wearing-off with chronic use",
+        "levodopa-induced dyskinesia",
+        "nausea / orthostatic hypotension",
+        "impulse-control disorders (more with dopamine agonists)",
+        "hallucinations / psychosis (advanced disease)",
+        "somnolence / sleep attacks (dopamine agonists)"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Fox SH, Katzenschlager R, Lim SY, et al. MDS Evidence-Based Medicine Review: Update on Treatments for the Motor Symptoms of Parkinson's Disease. Mov Disord 2018;33:1248-1266.",
+        "doi_pmid": "30276956",
+        "url": "https://www.ncbi.nlm.nih.gov/pubmed/30276956",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "FDA openFDA drugsfda: carbidopa-levodopa 21 marketed ANDAs (generic gold standard). Verified 2026-06-23.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.generic_name:%22carbidopa%22+AND+openfda.generic_name:%22levodopa%22)+AND+application_number:ANDA*",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "levodopa",
+        "brand": "Sinemet (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: carbidopa-levodopa 21 ANDAs, off-patent (immediate- and sustained-release generics).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.generic_name:%22carbidopa%22+AND+openfda.generic_name:%22levodopa%22)+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 21,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: carbidopa-levodopa 21 ANDAs (generic). Plus generic dopaminergic adjuncts (pramipexole, ropinirole, rasagiline, selegiline, entacapone, amantadine).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.generic_name:%22carbidopa%22+AND+openfda.generic_name:%22levodopa%22)+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "generic_best == frontier_soc: the gold-standard PD motor regimen (generic levodopa-carbidopa + generic dopaminergic adjuncts) is ENTIRELY assemblable from generic molecules. Levodopa-carbidopa 21 ANDA, pramipexole 13 ANDA, ropinirole 11 ANDA, rasagiline 3 ANDA, selegiline 6 ANDA, entacapone 8 ANDA, amantadine 18 ANDA - all generic (openFDA, 2026-06-23). Therefore R approx 1, NEGLIGIBLE gap. Only advanced device-aided/newer formulations (Rytary ER, Duopa/foslevodopa-foscarbidopa infusion, safinamide Xadago NDA-only, inhaled levodopa Inbrija, transdermal rotigotine Neupro NDA021829 0 ANDA) remain branded, and these are convenience/'off'-time refinements, not survival- or core-efficacy improvements over generic levodopa.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "carbidopa",
+        "brand": "(component of Sinemet)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: carbidopa co-formulated across 21 generic ANDAs.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.generic_name:%22carbidopa%22+AND+openfda.generic_name:%22levodopa%22)+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 21,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: carbidopa generic (21 ANDA co-formulated with levodopa).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.generic_name:%22carbidopa%22+AND+openfda.generic_name:%22levodopa%22)+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "dopamine precursor + peripheral DDC inhibitor + generic dopaminergic adjuncts - IDENTICAL to frontier_soc because the gold-standard PD symptomatic therapy (levodopa-carbidopa) and all its adjuncts are generic",
+    "efficacy": {
+      "endpoint": "UPDRS Part III (motor) - same regimen as frontier_soc; R approx 1 by identity",
+      "value": null,
+      "comparator": "placebo / other dopaminergic agents (levodopa benchmark)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Fox SH, et al. MDS Evidence-Based Medicine Review: Treatments for Motor Symptoms of PD. Mov Disord 2018;33:1248-1266.",
+        "doi_pmid": "30276956",
+        "url": "https://www.ncbi.nlm.nih.gov/pubmed/30276956",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic_best uses the SAME molecules as frontier_soc (generic levodopa-carbidopa + generic adjuncts), so efficacy_retention approx 1, gap_class NEGLIGIBLE. Levodopa is the most effective symptomatic PD drug (MDS EBM review, Fox 2018) and is generic. There is no frontier-to-generic efficacy gap for core motor symptom control; the branded options are advanced-disease device/formulation refinements.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "motor fluctuations / wearing-off",
+        "levodopa-induced dyskinesia",
+        "nausea / orthostatic hypotension",
+        "impulse-control disorders (dopamine agonists)",
+        "hallucinations (advanced disease)"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Fox SH, et al. MDS Evidence-Based Medicine Review: Treatments for Motor Symptoms of PD. Mov Disord 2018;33:1248-1266.",
+        "doi_pmid": "30276956",
+        "url": "https://www.ncbi.nlm.nih.gov/pubmed/30276956",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "foslevodopa-foscarbidopa",
+          "brand": "Vyalev",
+          "modality": "device_combo",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "FDA: foslevodopa-foscarbidopa (Vyalev, AbbVie) is an on-patent 24-hour subcutaneous levodopa prodrug infusion for advanced PD with motor fluctuations; no generic.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22vyalev%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA: foslevodopa-foscarbidopa marketed only as Vyalev (AbbVie), on-patent device-aided infusion; zero generic.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22vyalev%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "subcutaneous 24-hour levodopa/carbidopa prodrug infusion (device-aided) for advanced PD motor fluctuations - reduces 'off' time vs oral levodopa but delivers the SAME active moiety (levodopa); on-patent convenience/continuous-delivery refinement, not a new efficacy ceiling",
+      "efficacy": {
+        "endpoint": "increase in 'on' time without troublesome dyskinesia vs oral immediate-release levodopa-carbidopa (advanced PD)",
+        "value": null,
+        "comparator": "oral immediate-release carbidopa-levodopa",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Soileau MJ, et al. Safety and efficacy of continuous subcutaneous foslevodopa-foscarbidopa in patients with advanced Parkinson's disease: a randomised, double-blind, active-controlled, phase 3 trial. Lancet Neurol 2022;21:1099-1109.",
+          "doi_pmid": "36402160",
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/36402160",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "clinicaltrials",
+          "verification": {
+            "method": "Foslevodopa-foscarbidopa (Vyalev) phase 3 vs oral levodopa-carbidopa improved 'on' time in advanced PD - a continuous-delivery refinement of the SAME active drug (levodopa) already generic orally. Listed as emerging because it is on-patent and a device-aided convenience advance rather than a new therapeutic ceiling beyond generic levodopa. Note: classed device_combo per schema modality.",
+            "concurring_sources": 1,
+            "conflicting_sources": 0,
+            "status": "single"
+          }
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "infusion-site reactions / nodules / infection",
+          "dyskinesia",
+          "hallucinations",
+          "orthostatic hypotension"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Soileau MJ, et al. Continuous subcutaneous foslevodopa-foscarbidopa in advanced Parkinson's disease: phase 3 trial. Lancet Neurol 2022;21:1099-1109.",
+          "doi_pmid": "36402160",
+          "url": "https://www.ncbi.nlm.nih.gov/pubmed/36402160",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "clinicaltrials"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Symptomatic motor control (UPDRS-III / 'on' time) in idiopathic PD. The frontier standard of care - generic levodopa-carbidopa, the gold-standard and most effective symptomatic drug (MDS EBM review), plus generic dopaminergic adjuncts (pramipexole, ropinirole, rasagiline, selegiline, entacapone, amantadine) - is ENTIRELY generic. frontier_soc == generic_best, so efficacy_retention approx 1, NEGLIGIBLE. The only branded options (Rytary extended-release, Duopa/foslevodopa-foscarbidopa device-aided infusion, safinamide, inhaled levodopa, transdermal rotigotine) address advanced motor fluctuations/'off' time and convenience, NOT core symptomatic efficacy or survival; none surpasses generic levodopa's symptomatic ceiling. Honest assessment: PD has NO disease-modifying therapy (frontier or generic) - all current treatment is symptomatic, and the symptomatic gold standard is generic and irreplaceable.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      0.9,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Fox SH, Katzenschlager R, Lim SY, et al. International Parkinson and Movement Disorder Society Evidence-Based Medicine Review: Update on Treatments for the Motor Symptoms of Parkinson's Disease. Mov Disord 2018;33:1248-1266.",
+      "doi_pmid": "30276956",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/30276956",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "MDS EBM review (Fox 2018) and NICE NG71 (Parkinson's disease in adults, 2017) both anchor symptomatic motor therapy on levodopa as the most effective drug, first-line where motor symptoms affect quality of life. Generic levodopa-carbidopa is the controlling standard and is generic (21 ANDA, openFDA). Adjunct dopamine agonists / MAO-B / COMT inhibitors are generic. The gap is NEGLIGIBLE because the gold standard is itself generic.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA openFDA drugsfda: carbidopa-levodopa 21 marketed ANDAs; pramipexole 13, ropinirole 11, rasagiline 3, selegiline 6, entacapone 8, amantadine 18 ANDAs - all generic. Verified 2026-06-23.",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=(openfda.generic_name:%22carbidopa%22+AND+openfda.generic_name:%22levodopa%22)+AND+application_number:ANDA*",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "openfda"
+    }
+  ],
+  "confidence": 0.9,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

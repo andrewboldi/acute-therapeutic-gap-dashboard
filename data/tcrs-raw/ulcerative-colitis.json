@@ -1,0 +1,539 @@
+{
+  "disease_id": "ulcerative-colitis",
+  "node": {
+    "name": "Ulcerative colitis",
+    "system": "Gastrointestinal",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 1510784,
+    "mortality": 42422,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "GBD 2021 reports a single combined 'Inflammatory bowel disease' cause (ulcerative colitis + Crohn's disease): 42,422 global deaths and 1,510,784 DALYs in 2021. UC is roughly half of IBD burden; the combined IBD figure is used here as GBD does not publish a UC-only split. Zhang et al, Int J Colorectal Dis 2024.",
+      "doi_pmid": "10.1007/s00384-024-04711-x",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11380638/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Read line-numbered full text L35 (42,422 IBD deaths in 2021) and L37 (1,510,784 IBD DALYs in 2021). Figure is combined IBD per GBD 2021 cause structure; shared with crohn-disease record and flagged as such.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "ulcerative-colitis",
+      "stratum": {
+        "line_of_therapy": "First-line, mild-to-moderate UC",
+        "population": "Adults with mild-to-moderate ulcerative colitis (proctitis, left-sided, or extensive)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "mesalamine",
+            "brand": "Asacol/Lialda/Pentasa (5-ASA)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: mesalamine, 28 marketed ANDA generics (33 total records). Multiple oral and rectal 5-ASA formulations generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mesalamine%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 28,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: mesalamine 28 ANDA generics; openFDA shortages: no active mesalamine shortage. Sulfasalazine (5 ANDA) and balsalazide (4 ANDA) also generic.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22mesalamine%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "5-aminosalicylate (oral ± topical), first-line for mild-moderate UC",
+        "efficacy": {
+          "endpoint": "Induction of clinical remission in mild-moderate UC (mean across meta-analyses)",
+          "value": 0.42,
+          "comparator": "placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Two meta-analyses of 5-ASA induction studies report mean remission ~42% in mild-moderate UC vs placebo; AGA technical review recommends optimizing 5-ASA (oral + topical) before immunosuppression. Cureus 2025 review.",
+            "doi_pmid": "10.7759/cureus.89944",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12426338/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["generally very well tolerated", "rare interstitial nephritis", "diarrhea", "headache"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "AGA technical review on management of mild-to-moderate UC (Singh et al, Gastroenterology 2019): 5-ASA is first-line; combine oral + suppository mesalamine and optimize dose before stepping up to immunosuppressives. Reviewed in Cureus 2025.",
+            "doi_pmid": "10.7759/cureus.89944",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12426338/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text L19 (mean 5-ASA induction remission 42% vs placebo) and L46 (AGA technical review: optimize 5-ASA before immunosuppression). paperclip repo commit marked the mesalamine claim [OK].",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "mesalamine",
+            "brand": "mesalamine (generic 5-ASA)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: mesalamine 28 ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mesalamine%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 28,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: mesalamine 28 ANDA generics; no active shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mesalamine%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "5-aminosalicylate (generic) — identical molecule to frontier",
+        "efficacy": {
+          "endpoint": "Induction of clinical remission in mild-moderate UC",
+          "value": 0.42,
+          "comparator": "placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Generic mesalamine is the same molecule as the frontier 5-ASA; mean induction remission ~42% vs placebo. Cureus 2025.",
+            "doi_pmid": "10.7759/cureus.89944",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12426338/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["very well tolerated", "rare interstitial nephritis"]
+        },
+        "cost": {
+          "generic_price_monthly": 50,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Generic mesalamine substantially cheaper than branded delayed-release 5-ASA; molecule broadly available (28 ANDA).",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mesalamine%22&limit=200",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Generic mesalamine IS the first-line frontier for mild-moderate UC (AGA technical review); frontier == generic_best, identical molecule. Cureus 2025.",
+            "doi_pmid": "10.7759/cureus.89944",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12426338/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "For mild-to-moderate UC the guideline-preferred first line IS generic 5-ASA (mesalamine, 28 ANDA generics; sulfasalazine, balsalazide also generic). Frontier == generic_best (identical molecule), so R = 1. No gap. 5-ASA induces remission in ~42% of mild-moderate UC and is the recommended step before immunosuppression."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "AGA technical review on management of mild-to-moderate ulcerative colitis (Gastroenterology 2019); ACG UC guideline 2019: 5-ASA first-line. Reviewed in Cureus 2025.",
+          "doi_pmid": "10.7759/cureus.89944",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12426338/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    },
+    {
+      "disease_id": "ulcerative-colitis",
+      "stratum": {
+        "line_of_therapy": "Moderate-to-severe UC (5-ASA/steroid-refractory)",
+        "population": "Adults with moderate-to-severe UC requiring advanced therapy (biologic or oral small molecule)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "infliximab",
+            "brand": "Remicade",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Remicade (infliximab)",
+                "biosimilars": ["Inflectra (infliximab-dyyb)", "Renflexis (infliximab-abda)", "Avsola (infliximab-axxq)", "Zymfentra (infliximab-dyyb SC)"]
+              },
+              "cliff_date": "2016-11-21",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: infliximab 5 BLA records — reference Remicade plus marketed biosimilars Inflectra, Renflexis, Avsola (and SC Zymfentra). Biosimilars marketed in US since 2016.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 3,
+              "in_shortage": false,
+              "first_generic_date": "2016-11-21",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: infliximab biosimilars Inflectra (Celltrion), Renflexis (Samsung Bioepis), Avsola (Amgen) marketed in US; no active shortage. Confirmed via second sponsor query (Celltrion Inflectra/Zymfentra).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Anti-TNF biologic (reference) — frontier advanced therapy; on-patent alternatives include vedolizumab, mirikizumab, ustekinumab, JAK inhibitors and S1P modulators",
+        "efficacy": {
+          "endpoint": "Steroid-free clinical remission (anti-TNF advanced therapy; UC SUCCESS combination IFX+AZA at week 16)",
+          "value": 0.397,
+          "comparator": "infliximab monotherapy (UC SUCCESS); biologic-naive moderate-severe UC",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "UC SUCCESS: infliximab+azathioprine steroid-free remission 39.7% at week 16 vs infliximab monotherapy; complete mucosal healing 29.5% vs 11.7% (p=0.006). World J Gastrointest Pharmacol Ther 2017 review.",
+            "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["serious infection", "TB reactivation", "infusion reactions", "lymphoma (with thiopurine)"]
+        },
+        "cost": {
+          "wac_monthly": 4000,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Reference infliximab/advanced UC biologics WAC thousands per month; biosimilars substantially lower.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "UC SUCCESS trial: combination infliximab+azathioprine superior to monotherapy for steroid-free remission and mucosal healing in biologic-naive moderate-severe UC. Anti-TNF is established frontier advanced therapy. World J Gastrointest Pharmacol Ther 2017.",
+            "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text L19 (UC SUCCESS combo 39.7% vs IFX mono; complete mucosal healing 29.5% vs 11.7%, p=0.006). Infliximab biosimilar availability cross-confirmed openFDA (Inflectra/Renflexis/Avsola).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "infliximab",
+            "brand": "Inflectra (biosimilar, infliximab-dyyb)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Remicade (infliximab)",
+                "biosimilars": ["Inflectra", "Renflexis", "Avsola", "Zymfentra"]
+              },
+              "cliff_date": "2016-11-21",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: infliximab biosimilars marketed in US since 2016 (Inflectra, Renflexis, Avsola).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 3,
+              "in_shortage": false,
+              "first_generic_date": "2016-11-21",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 3 marketed US infliximab biosimilars. Ustekinumab also has 8 marketed biosimilars (Wezlana, Selarsdi, Pyzchiva, etc.) as an alternative generic-available advanced therapy.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "tofacitinib",
+            "brand": "Xeljanz (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: tofacitinib 20 marketed ANDA generics (23 total records). JAK inhibitor approved for moderate-severe UC, now generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tofacitinib%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: tofacitinib 20 ANDA generics. Oral JAK inhibitor; OCTAVE trials established efficacy in moderate-severe UC.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tofacitinib%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Anti-TNF biosimilar (infliximab) ± thiopurine, OR generic oral JAK inhibitor (tofacitinib) — both generic-available advanced therapies",
+        "efficacy": {
+          "endpoint": "Steroid-free clinical remission in moderate-severe UC (bioequivalent biosimilar / approved JAK)",
+          "value": 0.397,
+          "comparator": "infliximab monotherapy (UC SUCCESS); biosimilar therapeutically equivalent to reference",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Infliximab biosimilars are FDA-licensed as having no clinically meaningful difference from reference Remicade; efficacy mirrors reference anti-TNF (UC SUCCESS 39.7% steroid-free remission). Tofacitinib (generic JAK) independently efficacious per OCTAVE. World J Gastrointest Pharmacol Ther 2017.",
+            "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["serious infection", "TB reactivation (anti-TNF)", "herpes zoster / VTE / MACE (tofacitinib)"]
+        },
+        "cost": {
+          "generic_price_monthly": 1200,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Infliximab biosimilars priced well below reference Remicade; generic tofacitinib substantially cheaper than branded Xeljanz.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=200",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Generic-best advanced UC regimen = infliximab biosimilar (± thiopurine) or generic tofacitinib, both therapeutically equivalent / approved for moderate-severe UC; matches frontier anti-TNF efficacy when biosimilars are included. World J Gastrointest Pharmacol Ther 2017.",
+            "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "mirikizumab",
+              "brand": "Omvoh",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": {
+                  "ref_product": "Omvoh (mirikizumab)",
+                  "biosimilars": []
+                },
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: mirikizumab 1 BLA record (Eli Lilly Omvoh), no biosimilar; on-patent IL-23p19 inhibitor approved for UC (2023).",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mirikizumab%22&limit=200",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: mirikizumab 0 biosimilars (on-patent). Other on-patent advanced UC agents: vedolizumab (Entyvio, 0 biosimilar), ozanimod, etrasimod, upadacitinib (0 ANDA).",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mirikizumab%22&limit=200",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "On-patent IL-23p19 inhibitor / gut-selective integrin (vedolizumab) / S1P modulators (ozanimod, etrasimod) / upadacitinib — newer advanced UC therapies without biosimilars",
+          "efficacy": {
+            "endpoint": "Clinical remission in moderate-severe UC (newer mechanisms)",
+            "value": 0.24,
+            "comparator": "placebo (LUCENT/True North-class induction remission ~20-27%)",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Mirikizumab, ozanimod, etrasimod, upadacitinib and vedolizumab are on-patent advanced therapies for moderate-severe UC with induction remission rates in the ~20-27% range vs placebo. Reviewed in IBD combination-therapy review 2017 (context) and current UC trials.",
+              "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["infection", "injection reactions", "bradycardia/macular edema (S1P)", "zoster/MACE (JAK)"]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Newer on-patent UC advanced therapies (mirikizumab, vedolizumab, ozanimod, etrasimod, upadacitinib) expand options for refractory disease; none yet has a US biosimilar/generic.",
+              "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "When biosimilars are INCLUDED, the generic-best advanced UC regimen (infliximab biosimilar ± thiopurine, or generic tofacitinib) is therapeutically equivalent to the frontier reference anti-TNF, so R = 1. The biosimilar toggle is DECISIVE: infliximab has 3 marketed US biosimilars (Inflectra, Renflexis, Avsola) and adalimumab 10, and tofacitinib (JAK) is now generic (20 ANDA); a biosimilar is FDA-licensed as having no clinically meaningful difference from the reference. If biosimilars are EXCLUDED, the only generic-available molecule for moderate-severe UC is oral tofacitinib (still a fully effective approved advanced therapy), so even biosimilar-excluded R stays high (~0.9, NEGLIGIBLE-MODERATE) — unlike Crohn's where no oral generic advanced therapy exists. Newer on-patent agents (mirikizumab, vedolizumab, ozanimod, etrasimod, upadacitinib) have no biosimilar but do not exceed anti-TNF/JAK efficacy enough to open a meaningful frontier gap."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "ACG/AGA UC guidelines: anti-TNF (infliximab), vedolizumab, ustekinumab, JAK inhibitors (tofacitinib/upadacitinib) and S1P modulators recommended for moderate-severe UC. Combination IFX+thiopurine superior (UC SUCCESS). World J Gastrointest Pharmacol Ther 2017.",
+          "doi_pmid": "10.4292/wjgpt.v8.i2.103",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421108/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

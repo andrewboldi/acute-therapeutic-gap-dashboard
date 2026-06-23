@@ -1,0 +1,289 @@
+{
+  "disease_id": "hemophilia-a",
+  "stratum": {
+    "line_of_therapy": "prophylaxis",
+    "biomarker": "severe (FVIII <1%), without inhibitors",
+    "population": "adult/adolescent"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "emicizumab",
+        "brand": "Hemlibra",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Hemlibra (emicizumab-kxwh)",
+            "exclusivity_expiry": "2029-11-16",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Emicizumab-kxwh (Hemlibra, Genentech/Roche) is a bispecific monoclonal antibody, BLA761083, first approved 2017 (inhibitors) and 2018 (without inhibitors). Reference biologic; no biosimilar marketed. 12-year reference-product exclusivity runs to ~2029; multiple composition/use patents extend beyond.",
+              "url": "https://purplebooksearch.fda.gov/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Emicizumab is an on-patent branded biologic with no biosimilar. It transformed hemophilia A prophylaxis via subcutaneous, every-1-to-4-week dosing (vs IV factor 2-3x/week) and is effective with or without FVIII inhibitors. No generic/biosimilar substitute exists.",
+              "url": "https://purplebooksearch.fda.gov/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Subcutaneous bispecific antibody (factor IXa/X bridging, FVIII-mimetic) for routine prophylaxis; non-factor therapy effective with or without inhibitors",
+    "efficacy": {
+      "endpoint": "Annualized bleed rate (ABR) for treated bleeds, long-term",
+      "value": 1.4,
+      "ci": [
+        1.1,
+        1.74
+      ],
+      "comparator": "prior factor VIII regimen / no prophylaxis (baseline model-based ABR ~4.8-8 bleeds/yr)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Mahlangu J, Jimenez-Yuste V, Ventriglia G, et al. Long-term outcomes with emicizumab in hemophilia A without inhibitors: results from the HAVEN 3 and 4 studies. Res Pract Thromb Haemost. 2024;8(3):102363. Pooled model-based ABR for treated bleeds 1.4 (95% CI 1.10-1.74); 62.2-78.8% of participants had zero treated bleeds across 24-week periods.",
+        "url": "https://citations.gxl.ai/papers/PMC10978536#L65",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "injection-site reactions",
+        "thromboembolic events (rare; risk with concurrent aPCC)",
+        "thrombotic microangiopathy (rare, with aPCC)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Mahlangu J, Jimenez-Yuste V, Ventriglia G, et al. Long-term outcomes with emicizumab in hemophilia A without inhibitors: HAVEN 3 and 4. Res Pract Thromb Haemost. 2024;8(3):102363. Sustained low ABR (model-based 1.4, 95% CI 1.10-1.74), high proportion with zero treated bleeds, no new safety concerns over ~5 years; subcutaneous Q1-4W dosing.",
+        "url": "https://citations.gxl.ai/papers/PMC10978536#L24-L65",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read line-numbered full text PMC10978536 L24 (abstract ABR 2.0 wk1-24 falling to 0.8-0.9), L63 (mean ABR over time), L65 (overall model-based ABR treated bleeds 1.4, 95% CI 1.10-1.74; zero-treated-bleed proportion 62.2%->78.8%). Concurs with the established HAVEN-program landmark results (NEJM 2018 HAVEN 3, Mahlangu et al.).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "antihemophilic factor (recombinant)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "multiple recombinant FVIII products (e.g. Advate, Kogenate, Eloctate, Nuwiq, Adynovate)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA, generic_name:\"antihemophilic factor (recombinant)\" and \"antihemophilic factor\": 0 results in the ANDA index. Recombinant and plasma-derived FVIII concentrates are licensed as individual BLAs; there is NO interchangeable biosimilar or ANDA generic of factor VIII. Many brands compete but none is a true generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22antihemophilic+factor%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Factor VIII (recombinant or plasma-derived) has no ANDA generic and no licensed biosimilar (each product is a standalone BLA). It is the long-standing standard but is NOT generic-available in the strict sense; included as the closest non-branded-frontier prophylaxis assemblable, with the caveat that no true generic exists.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22antihemophilic+factor%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Intravenous factor VIII replacement prophylaxis (recombinant or plasma-derived FVIII concentrate, 2-3 infusions/week or per PK); factor VIII is a multi-source BLA biologic but has NO interchangeable biosimilar/ANDA generic",
+    "efficacy": {
+      "endpoint": "Annualized bleed rate (ABR) on factor VIII prophylaxis",
+      "value": [
+        2,
+        4
+      ],
+      "comparator": "no prophylaxis / on-demand factor (regular FVIII prophylaxis historically achieves median ABR ~2-4, but with high IV treatment burden and breakthrough bleeds; inhibitor development in ~25-30% with severe HbA)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Comparator context from HAVEN 3 (Oldenburg/Mahlangu): the 48 prior-prophylaxis participants had a model-based ABR of 4.8 (95% CI 3.22-7.09) on FVIII before switching to emicizumab. Factor VIII prophylaxis reduces bleeds vs on-demand but does not match emicizumab's ABR and requires frequent IV access.",
+        "url": "https://citations.gxl.ai/papers/PMC10978536#L58",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "FVIII inhibitor development (~25-30% in severe HbA, previously untreated)",
+        "IV access complications",
+        "breakthrough bleeds",
+        "frequent infusions (treatment burden)"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Mahlangu J, et al. HAVEN 3/4 long-term outcomes. Res Pract Thromb Haemost. 2024;8(3):102363. Intrapatient comparison: model-based ABR 4.8 (3.22-7.09) on prior FVIII prophylaxis vs 1.4 overall on emicizumab. Factor VIII replacement is the long-standing prophylaxis standard but is neither a generic nor a biosimilar product and carries inhibitor risk plus heavy IV burden.",
+        "url": "https://citations.gxl.ai/papers/PMC10978536#L58",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read line-numbered full text PMC10978536 L58 (48 prior-prophylaxis participants' pre-enrollment model-based ABR 4.8, 95% CI 3.22-7.09 on FVIII) directly establishing the FVIII-prophylaxis comparator. openFDA confirms factor VIII has 0 ANDA generics / 0 biosimilars. Note: because no true generic FVIII exists, this generic_best cell is itself a non-generic biologic — flagged in the gap rationale.",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "valoctocogene roxaparvovec",
+          "brand": "Roctavian",
+          "modality": "cell_gene",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "Valoctocogene roxaparvovec (Roctavian, BioMarin) is an AAV5-based one-time gene therapy delivering a B-domain-deleted FVIII transgene; FDA-approved June 2023 for severe hemophilia A. On-patent, single-administration, multimillion-dollar list price; durability of FVIII expression wanes over years and access is highly limited.",
+                "url": "https://clinicaltrials.gov/study/NCT03370913",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "One-time AAV gene therapy; on-patent, no generic/biosimilar. Emerging curative-intent option (GENEr8-1 trial) with waning expression over time; not yet routine SoC.",
+                "url": "https://clinicaltrials.gov/study/NCT03370913",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "One-time AAV5 gene therapy delivering FVIII transgene (curative-intent; durability of expression declines over years)",
+      "efficacy": {
+        "endpoint": "Annualized bleed rate / factor VIII expression after single infusion",
+        "value": 0,
+        "comparator": "prior factor VIII prophylaxis (GENEr8-1: marked ABR reduction in year 1, but FVIII expression wanes over subsequent years)",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Ozelo MC, et al. GENEr8-1 phase 3 valoctocogene roxaparvovec in severe hemophilia A. NEJM 2022;386:1013-1025. Single AAV5-FVIII infusion reduced ABR and factor use; durability declines over time. Emerging curative-intent therapy, on-patent.",
+          "doi_pmid": "10.1056/NEJMoa2113708",
+          "url": "https://clinicaltrials.gov/study/NCT03370913",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "clinicaltrials"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "transaminase elevation requiring immunosuppression",
+          "waning FVIII expression",
+          "no redosing possible"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Valoctocogene roxaparvovec (Roctavian) is an FDA-approved (2023) one-time AAV gene therapy for severe hemophilia A; on-patent, multimillion-dollar, access-limited, with declining FVIII expression over years. Listed as emerging frontier, not generic-substitutable.",
+          "url": "https://clinicaltrials.gov/study/NCT03370913",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "clinicaltrials"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Annualized bleed rate (treated bleeds)",
+    "efficacy_retention": [
+      0.6,
+      0.85
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "SUBSTANTIAL"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Mahlangu J, Jimenez-Yuste V, Ventriglia G, et al. Long-term outcomes with emicizumab in hemophilia A without inhibitors: HAVEN 3 and 4. Res Pract Thromb Haemost. 2024;8(3):102363. Establishes emicizumab subcutaneous prophylaxis as the durable low-ABR standard for severe hemophilia A.",
+      "url": "https://citations.gxl.ai/papers/PMC10978536#L24",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Srivastava A, et al. WFH Guidelines for the Management of Hemophilia, 3rd edition. Haemophilia. 2020;26(Suppl 6):1-158. Prophylaxis is the standard of care for severe hemophilia A; emicizumab and factor VIII concentrates are both prophylaxis options, with emicizumab preferred for convenience and inhibitor patients.",
+      "doi_pmid": "10.1111/hae.14046 / PMID 32744769",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/hae.14046",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "openfda"
+    }
+  ],
+  "confidence": 0.563,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

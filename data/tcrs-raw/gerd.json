@@ -1,0 +1,297 @@
+{
+  "disease_id": "gerd",
+  "node": {
+    "name": "Gastroesophageal reflux disease (GERD)",
+    "system": "Gastrointestinal",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "GERD is among the most prevalent chronic GI conditions (global prevalence ~13%), but GBD 2021 does not publish a clean stand-alone GERD cause with absolute global deaths/DALYs; mortality is low and largely via complications (esophagitis, stricture, Barrett/adenocarcinoma). Absolute burden not assigned to avoid a non-comparable per-capita figure. Medical management narrative review (lifestyle + PPI first-line).",
+      "doi_pmid": "PMC8481709",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8481709/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBD 2021 has no discrete 'GERD' cause with absolute mortality; reflux disease burden is captured indirectly. Per brief, mortality/dalys set null rather than citing a per-capita rate. Prevalence ~13% noted in citation text only.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "gerd",
+      "stratum": {
+        "line_of_therapy": "First-line maintenance acid suppression",
+        "population": "Adults with erosive esophagitis / typical GERD symptoms requiring chronic acid suppression"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "vonoprazan",
+            "brand": "Voquezna",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: vonoprazan, 3 NDA records and 0 marketed ANDA generics (on-patent potassium-competitive acid blocker; US approval 2023-2024).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vonoprazan%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: vonoprazan 0 ANDA generics (3 NDA only). On-patent novel acid blocker.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vonoprazan%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Potassium-competitive acid blocker (P-CAB)",
+        "efficacy": {
+          "endpoint": "Erosive esophagitis healing rate at 8 weeks (vs lansoprazole 30 mg)",
+          "value": 0.924,
+          "ci": [-0.038, 0.061],
+          "comparator": "lansoprazole 30 mg (generic PPI), 8-week healing 91.3%",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Phase III RCT: vonoprazan 20 mg vs lansoprazole 30 mg for erosive esophagitis; 8-week healing 92.4% vs 91.3% (difference 1.1%, 95% CI -3.82% to 6.09%), non-inferior. Gut 2020.",
+            "doi_pmid": "10.1136/gutjnl-2019-318365",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6984055/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["hypergastrinemia", "headache", "diarrhea", "potential long-term gastric effects"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "PHALCON-EE / Asian phase III: vonoprazan non-inferior to lansoprazole for EO healing at 8 weeks; numerically higher healing in severe LA grade C/D but 95% CIs cross zero. Gut 2020.",
+            "doi_pmid": "10.1136/gutjnl-2019-318365",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6984055/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read line-numbered full text L19 and L52: vonoprazan 92.4% vs lansoprazole 91.3% 8-week EO healing, difference 1.1% (95% CI -3.822% to 6.087%); paperclip repo commit marked this claim [OK].",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "omeprazole",
+            "brand": "Prilosec (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: omeprazole, 31 marketed ANDA generics. Long off-patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omeprazole%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 31,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: omeprazole 31 ANDA generics (40 total records). openFDA shortages: a few specific delayed-release NDCs 'To Be Discontinued' but molecule broadly available. Esomeprazole (42 ANDA), lansoprazole (18), pantoprazole (23 per drug-facts), rabeprazole (6), dexlansoprazole (4) all generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omeprazole%22&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Proton pump inhibitor (generic PPI)",
+        "efficacy": {
+          "endpoint": "Erosive esophagitis healing rate at 8 weeks (generic PPI class, lansoprazole comparator arm)",
+          "value": 0.913,
+          "comparator": "lansoprazole 30 mg arm (generic PPI), 8-week healing 91.3%",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Generic PPI (lansoprazole 30 mg) achieved 91.3% 8-week EO healing as the active comparator in the vonoprazan phase III trial; PPI class healing rates 85-95%. Gut 2020.",
+            "doi_pmid": "10.1136/gutjnl-2019-318365",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6984055/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["headache", "diarrhea", "hypomagnesemia (long-term)", "B12 deficiency (long-term)", "fracture risk (long-term)"]
+        },
+        "cost": {
+          "generic_price_monthly": 10,
+          "source": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Generic omeprazole/PPI cost ~ $4-15/month at US retail; vonoprazan branded WAC substantially higher.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omeprazole%22&limit=200",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Generic PPI is the long-established guideline-preferred first-line acid suppression for GERD/erosive esophagitis; 8-week EO healing 91.3% (lansoprazole) vs 92.4% vonoprazan (difference 1.1%, NS). Gut 2020.",
+            "doi_pmid": "10.1136/gutjnl-2019-318365",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6984055/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text L19/L52 (healing rates). PPI generic availability cross-confirmed via openFDA drugsfda (omeprazole 31, esomeprazole 42, lansoprazole 18 ANDA).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "vonoprazan",
+              "brand": "Voquezna",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: vonoprazan on-patent, 0 ANDA generics.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vonoprazan%22&limit=200",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: vonoprazan 0 ANDA generics.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vonoprazan%22&limit=200",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "Potassium-competitive acid blocker (on-patent; emerging for PPI-refractory and severe LA C/D erosive esophagitis)",
+          "efficacy": {
+            "endpoint": "8-week EO healing in severe LA grade C/D (numerically higher than PPI)",
+            "value": 0.84,
+            "comparator": "lansoprazole 30 mg (80.6% in LA C/D)",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Vonoprazan 84.0% vs lansoprazole 80.6% 8-week healing in LA grade C/D (difference 3.4%, 95% CI -9.19% to 15.99%, NS). Gut 2020.",
+              "doi_pmid": "10.1136/gutjnl-2019-318365",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6984055/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["hypergastrinemia"]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Vonoprazan offers faster onset and numerically higher healing in severe erosive esophagitis and is positioned for PPI-refractory disease, but did not show statistically significant superiority over generic PPI in this trial. Gut 2020.",
+              "doi_pmid": "10.1136/gutjnl-2019-318365",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6984055/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 0.99,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "Generic PPI (lansoprazole 30 mg) achieved 91.3% 8-week erosive esophagitis healing vs 92.4% for the on-patent P-CAB vonoprazan in a head-to-head phase III trial (difference 1.1%, 95% CI -3.82% to 6.09%, non-inferior). R = 91.3/92.4 = 0.99. Generic PPIs (omeprazole 31 ANDA, esomeprazole 42, lansoprazole 18, pantoprazole 23, rabeprazole 6, dexlansoprazole 4) are the long-standing guideline-preferred first line; the frontier P-CAB adds marginal benefit mainly in severe LA grade C/D and PPI-refractory disease. Effectively no clinically meaningful gap. Lifestyle measures (weight loss, dietary/positional changes) are recommended adjuncts but pharmacotherapy is genuinely first-line, so lifestyle_modifiable=false."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA-approved PPIs (omeprazole, esomeprazole, lansoprazole, pantoprazole, rabeprazole, dexlansoprazole) are first-line for erosive esophagitis healing and maintenance; ACG GERD guideline 2022 recommends 8-week PPI as initial therapy. Phase III healing data Gut 2020.",
+          "doi_pmid": "10.1136/gutjnl-2019-318365",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6984055/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "fda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

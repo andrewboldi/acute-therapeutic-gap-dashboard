@@ -1,0 +1,293 @@
+{
+  "disease_id": "dyspnea-palliative",
+  "stratum": {
+    "line_of_therapy": "Refractory chronic breathlessness despite optimized disease-directed therapy",
+    "stage": "advanced cardiorespiratory disease / cancer",
+    "population": "adults with serious respiratory illness or advanced cancer"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "morphine sulfate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for morphine sulfate (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine%20sulfate%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "oxycodone hydrochloride",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 43,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for oxycodone hydrochloride (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxycodone%20hydrochloride%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Low-dose systemic opioid (oral morphine ~10-30 mg/day) +/- oxygen for hypoxemia",
+    "efficacy": {
+      "endpoint": "Breathlessness intensity reduction, exertional (SMD, laboratory exercise testing)",
+      "value": -0.37,
+      "ci": [
+        -0.67,
+        -0.07
+      ],
+      "comparator": "placebo (identically administered)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Smallwood NE, Pascoe A, Wijsenbeek M, et al. Opioids for the palliation of symptoms in people with serious respiratory illness: a systematic review and meta-analysis. Eur Respir Rev 2024;33:230265.",
+        "doi_pmid": "39384304",
+        "url": "https://citations.gxl.ai/papers/PMC11462312#L18",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Evidence synthesis underpinning ERS 2024 clinical practice guideline; concurs with prior Cochrane review (Barnes 2016) showing low-dose systemic opioids modestly reduce breathlessness.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "constipation",
+        "nausea/vomiting",
+        "drowsiness",
+        "respiratory depression (high dose)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Smallwood NE, Pascoe A, Wijsenbeek M, et al. Opioids for the palliation of symptoms in people with serious respiratory illness: a systematic review and meta-analysis. Eur Respir Rev 2024;33:230265.",
+        "doi_pmid": "39384304",
+        "url": "https://citations.gxl.ai/papers/PMC11462312#L18",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Evidence synthesis underpinning ERS 2024 clinical practice guideline; concurs with prior Cochrane review (Barnes 2016) showing low-dose systemic opioids modestly reduce breathlessness.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "morphine sulfate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for morphine sulfate (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine%20sulfate%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "oxycodone hydrochloride",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 43,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for oxycodone hydrochloride (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22oxycodone%20hydrochloride%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Low-dose systemic opioid (oral morphine) +/- oxygen — identical molecules, all generic",
+    "efficacy": {
+      "endpoint": "Breathlessness intensity reduction, exertional (SMD)",
+      "value": -0.37,
+      "ci": [
+        -0.67,
+        -0.07
+      ],
+      "comparator": "placebo",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Smallwood NE, Pascoe A, Wijsenbeek M, et al. Opioids for the palliation of symptoms in people with serious respiratory illness: a systematic review and meta-analysis. Eur Respir Rev 2024;33:230265.",
+        "doi_pmid": "39384304",
+        "url": "https://citations.gxl.ai/papers/PMC11462312#L18",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Evidence synthesis underpinning ERS 2024 clinical practice guideline; concurs with prior Cochrane review (Barnes 2016) showing low-dose systemic opioids modestly reduce breathlessness.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "constipation",
+        "nausea/vomiting",
+        "drowsiness",
+        "respiratory depression (high dose)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Smallwood NE, Pascoe A, Wijsenbeek M, et al. Opioids for the palliation of symptoms in people with serious respiratory illness: a systematic review and meta-analysis. Eur Respir Rev 2024;33:230265.",
+        "doi_pmid": "39384304",
+        "url": "https://citations.gxl.ai/papers/PMC11462312#L18",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Evidence synthesis underpinning ERS 2024 clinical practice guideline; concurs with prior Cochrane review (Barnes 2016) showing low-dose systemic opioids modestly reduce breathlessness.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Breathlessness relief — frontier is generic low-dose morphine; no on-patent agent has guideline standing. Oxygen (generic) is adjunct for hypoxemia.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Smallwood NE, Pascoe A, Wijsenbeek M, et al. Opioids for the palliation of symptoms in people with serious respiratory illness: a systematic review and meta-analysis. Eur Respir Rev 2024;33:230265.",
+      "doi_pmid": "39384304",
+      "url": "https://citations.gxl.ai/papers/PMC11462312#L18",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Evidence synthesis underpinning ERS 2024 clinical practice guideline; concurs with prior Cochrane review (Barnes 2016) showing low-dose systemic opioids modestly reduce breathlessness.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

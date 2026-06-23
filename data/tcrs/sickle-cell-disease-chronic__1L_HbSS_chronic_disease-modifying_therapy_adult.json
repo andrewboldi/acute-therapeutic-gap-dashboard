@@ -1,0 +1,290 @@
+{
+  "disease_id": "sickle-cell-disease-chronic",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "HbSS / chronic disease-modifying therapy",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "hydroxyurea",
+        "brand": "Droxia/Siklos",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": "2041-12-23",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: hydroxyurea nGen 4, generic_available_strict true (the dosage-form patents to 2041 are on branded Siklos pediatric formulations; multisource generic hydroxyurea capsules are long marketed). openFDA Drugs@FDA: 4 ANDAs (QILU, LEADING, PH HEALTH, BARR).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxyurea%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: hydroxyurea nGen 4, shortage false, generic_available_strict true. openFDA Drug Shortages: no current shortage. The generic disease-modifying anchor of chronic SCD care.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydroxyurea%22+AND+status:%22Current%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Hydroxyurea (HbF induction, anti-sickling) as the disease-modifying anchor + chronic/exchange transfusion for stroke prevention and severe disease; generic hydroxyurea is the standard of care for chronic SCD",
+    "efficacy": {
+      "endpoint": "Survival (Cox HR, hydroxyurea use vs no hydroxyurea in adults with HbSS)",
+      "value": 0.58,
+      "ci": [
+        0.34,
+        0.97
+      ],
+      "comparator": "no hydroxyurea (improved survival HR 0.58; HR 0.36 [0.17-0.73] at the recommended 15-35 mg/kg/day dose)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Fitzhugh CD, Hsieh MM, Allen D, et al. Hydroxyurea-increased fetal hemoglobin is associated with less organ damage and longer survival in adults with sickle cell anemia. PLoS One. 2015;10(11):e0141706. Hydroxyurea use associated with improved survival (HR 0.58, 95% CI 0.34-0.97); HR 0.36 (0.17-0.73) at recommended dose.",
+        "doi_pmid": "10.1371/journal.pone.0141706 / PMID 26571397",
+        "url": "https://citations.gxl.ai/papers/PMC4648496#L17",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myelosuppression (dose-limiting)",
+        "cytopenias",
+        "teratogenicity",
+        "GI effects",
+        "skin/nail hyperpigmentation"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Fitzhugh CD, Hsieh MM, Allen D, et al. Hydroxyurea-increased fetal hemoglobin is associated with less organ damage and longer survival in adults with sickle cell anemia. PLoS One. 2015;10(11):e0141706. Hydroxyurea improves survival (HR 0.58; 0.36 at recommended dose), increases HbF, and reduces sickling complications.",
+        "doi_pmid": "10.1371/journal.pone.0141706 / PMID 26571397",
+        "url": "https://citations.gxl.ai/papers/PMC4648496#L17-L44",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read line-numbered full text PMC4648496 L17 (abstract: hydroxyurea HR 0.58, 95% CI 0.34-0.97; recommended-dose HR 0.36, 0.17-0.73), L44 (multivariable Cox confirms recommended-dose survival benefit). Concurs with the MSH trial (Charache NEJM 1995) and ASH 2020 chronic-disease guideline establishing hydroxyurea as the disease-modifying standard.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Qureshi A, Kaya B, Pancham S, et al. (and ASH 2020 / NHLBI 2014). Brodsky/Ware reviews and the ASH 2014 NHLBI evidence-based report establish hydroxyurea as standard chronic disease-modifying therapy for HbSS; chronic transfusion for primary/secondary stroke prevention (STOP/TWiTCH).",
+        "doi_pmid": "10.1001/jama.2014.10517 / PMID 25203083",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25203083/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "hydroxyurea",
+        "brand": "Droxia/Siklos",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": "2041-12-23",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: hydroxyurea nGen 4, generic_available_strict true. Multisource generic hydroxyurea capsules.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxyurea%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: hydroxyurea nGen 4, shortage false, generic_available_strict true. Generic disease-modifying anchor.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydroxyurea%22+AND+status:%22Current%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Hydroxyurea (HbF induction) + chronic/exchange transfusion — identical to the standard-of-care frontier for chronic disease modification; entirely generic",
+    "efficacy": {
+      "endpoint": "Survival (hydroxyurea use vs no hydroxyurea)",
+      "value": 1,
+      "comparator": "no hydroxyurea (generic hydroxyurea is the identical molecule that defines the standard frontier; transfusion is a blood-bank service)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Fitzhugh CD, et al. Hydroxyurea, HbF, organ damage and survival in adult SCD. PLoS One. 2015;10(11):e0141706. The disease-modifying anchor (hydroxyurea, HR 0.58 survival) is itself generic; the generic regimen equals the standard frontier.",
+        "doi_pmid": "10.1371/journal.pone.0141706 / PMID 26571397",
+        "url": "https://citations.gxl.ai/papers/PMC4648496#L17",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myelosuppression",
+        "cytopenias",
+        "teratogenicity",
+        "transfusional iron overload (with chronic transfusion)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Fitzhugh CD, et al. PLoS One. 2015;10(11):e0141706. For standard chronic disease modification, generic hydroxyurea IS the frontier; chronic/exchange transfusion (a blood-bank service) supplements it for stroke prevention. The withdrawn voxelotor and on-patent crizanlizumab/L-glutamine are not part of the survival-determining standard.",
+        "doi_pmid": "10.1371/journal.pone.0141706 / PMID 26571397",
+        "url": "https://citations.gxl.ai/papers/PMC4648496#L17-L23",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier standard chronic disease-modifying therapy (hydroxyurea + transfusion) is itself entirely generic. generic_best == frontier_soc for the standard-management stratum. Verified via PMC4648496 (hydroxyurea survival benefit) and data/drug-facts.json (hydroxyurea nGen 4, generic_available true).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "voxelotor",
+          "brand": "Oxbryta",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "openFDA Drugs@FDA, generic_name:\"voxelotor\": NDA213137/216157 (Global Blood Therapeutics/Pfizer) only, 0 ANDAs. HbS-polymerization inhibitor — WITHDRAWN from the global market by Pfizer in September 2024 due to post-marketing safety data showing an imbalance in vaso-occlusive crises and mortality.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22voxelotor%22&limit=100",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "Voxelotor (Oxbryta) was withdrawn worldwide in Sept 2024 over a safety signal (VOC and mortality imbalance). No generic; no longer marketed. Crizanlizumab (Adakveo, P-selectin inhibitor) and L-glutamine (Endari) remain on-patent disease-modifying add-ons of modest, contested benefit.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22voxelotor%22&limit=100",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "On-patent disease-modifying add-ons: voxelotor (HbS-polymerization inhibitor — WITHDRAWN 2024), crizanlizumab (P-selectin inhibitor), L-glutamine (oxidative-stress reducer). Modest/contested benefit on top of hydroxyurea",
+      "efficacy": {
+        "endpoint": "Hemoglobin / VOC rate (disease-modifying add-ons)",
+        "value": 0,
+        "comparator": "placebo/hydroxyurea background (voxelotor raised Hb but was withdrawn over a VOC/mortality safety signal; crizanlizumab confirmatory STAND trial failed)",
+        "trial_ref": {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Duesberg MS, Schiller G. Emerging Therapies for Sickle Cell Disease: From Symptom Management to Curative Gene Therapy. (PMC12635507). Voxelotor withdrawn due to post-marketing VOC/mortality imbalance; current standard therapies (hydroxyurea, L-glutamine, crizanlizumab, transfusion) offer symptomatic/disease-modifying relief but do not correct the genetic defect.",
+          "url": "https://citations.gxl.ai/papers/PMC12635507#L13",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "voxelotor: VOC/mortality safety signal (withdrawn)",
+          "crizanlizumab: infusion reactions",
+          "L-glutamine: GI effects"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Duesberg MS, Schiller G. Emerging Therapies for SCD. PMC12635507 L13. Voxelotor (Oxbryta) withdrawn Sept 2024 over safety; crizanlizumab/L-glutamine remain modest on-patent add-ons. Listed as emerging/contested, not part of the generic standard.",
+          "url": "https://citations.gxl.ai/papers/PMC12635507#L13",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Survival / disease modification (chronic management)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Yawn BP, Buchanan GR, Afenyi-Annan AN, et al. Management of sickle cell disease: summary of the 2014 evidence-based report by expert panel members (NHLBI). JAMA. 2014;312(10):1033-1048. Recommends hydroxyurea as disease-modifying therapy for HbSS and chronic transfusion for stroke prevention.",
+      "doi_pmid": "10.1001/jama.2014.10517 / PMID 25203083",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25203083/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Fitzhugh CD, et al. Hydroxyurea, HbF, organ damage and survival in adult SCD. PLoS One. 2015;10(11):e0141706. Hydroxyurea improves survival in adult HbSS.",
+      "doi_pmid": "10.1371/journal.pone.0141706 / PMID 26571397",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4648496/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

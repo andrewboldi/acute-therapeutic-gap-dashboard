@@ -1,0 +1,291 @@
+{
+  "disease_id": "obsessive-compulsive-disorder",
+  "node": {
+    "name": "Obsessive-Compulsive Disorder",
+    "system": "Mental health",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 42509645,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Fan Y, Fan A, Yang Z, Fan D. Global burden of mental disorders in 204 countries and territories, 1990-2021: results from the Global Burden of Disease Study 2021. BMC Psychiatry. 2025.",
+      "doi_pmid": "PMC12080068",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080068/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBD 2021 mental disorders paper (PMC12080068, Table 3 L46) does not break OCD out as a separate cause; in this analysis OCD burden is subsumed within the anxiety disorders cause (42,509,645 DALYs in 2021; narrative L61 'approximately 42.51 million DALYs'). DALY figure is the anxiety-disorders envelope that encompasses OCD; the OCD-specific fraction is smaller. Mortality set null: the paper states (L65) 'the death rate in mental disorders remains unclear, this rate was not specifically analyzed'; GBD does not attribute absolute deaths to OCD.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "obsessive-compulsive-disorder",
+      "stratum": { "line_of_therapy": "1L", "population": "adult, obsessive-compulsive disorder" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "sertraline",
+            "brand": "Zoloft",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: sertraline off-patent with 15 ANDA (generic) applications; SSRI FDA-approved for OCD at high doses.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 15 ANDA applications for sertraline (generic widely available). Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "fluoxetine",
+            "brand": "Prozac",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: fluoxetine off-patent with 35 ANDA (generic) applications; SSRI FDA-approved for OCD.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluoxetine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 35,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 35 ANDA applications for fluoxetine. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fluoxetine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "High-dose SSRI (first-line pharmacotherapy) PLUS exposure-and-response-prevention/CBT (first-line psychotherapy); clomipramine reserved as second-line",
+        "efficacy": {
+          "endpoint": "Mean Y-BOCS reduction vs placebo (network meta-analysis)",
+          "value": -14.48,
+          "ci": [-18.61, -10.23],
+          "comparator": "drug placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Skapinakis P, et al. Pharmacological and psychotherapeutic interventions for management of obsessive-compulsive disorder in adults: a systematic review and network meta-analysis. Lancet Psychiatry. 2016.",
+            "doi_pmid": "PMC4967667",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967667/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia/somnolence", "discontinuation syndrome", "clomipramine: anticholinergic, cardiac, seizure risk"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "OCD network meta-analysis (54 trials, 6652 patients): behavioural therapy/ERP mean Y-BOCS difference -14.48 vs placebo, cognitive therapy -13.36, clomipramine -4.72, and all SSRIs as a class -3.49; psychotherapies (ERP/CBT) showed greater effect than medications; clomipramine not superior to SSRIs. Supports NICE first-line SSRIs (preferred over clomipramine on tolerability) plus CBT/ERP. Every component is generic.",
+            "doi_pmid": "PMC4967667",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967667/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "OCD efficacy read verbatim from network meta-analysis PMC4967667 L16 (Y-BOCS mean differences vs placebo: behavioural therapy -14.48, cognitive therapy -13.36, clomipramine -4.72, all SSRIs class -3.49) and L51 (supports NICE first-line SSRIs + psychotherapy), confirmed [OK] in paperclip repo wave-psych-behavioral. Concurring IPD meta-analysis of SSRI regulatory trials for adult OCD (PMC12492065, Cohen 2025) shows SSRIs modestly superior to placebo. All first-line OCD agents are generic per openFDA (sertraline 15 ANDA, fluoxetine 35, paroxetine 16, fluvoxamine 9, clomipramine 10). Frontier first-line regimen is entirely generic; ERP/CBT is non-pharmacologic.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "sertraline",
+            "brand": "Zoloft",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: sertraline 15 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 15 ANDA applications for sertraline. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sertraline%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "clomipramine",
+            "brand": "Anafranil",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: clomipramine 10 ANDA; generic available. TCA with strong OCD evidence, a generic second-line/augmentation option.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clomipramine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 10 ANDA applications for clomipramine. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clomipramine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "High-dose SSRI + ERP/CBT (clomipramine as generic second-line); identical to frontier",
+        "efficacy": {
+          "endpoint": "Mean Y-BOCS reduction vs placebo; identical to frontier (same molecules + ERP)",
+          "value": -14.48,
+          "ci": [-18.61, -10.23],
+          "comparator": "drug placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "OCD network meta-analysis (behavioural therapy -14.48, clomipramine -4.72, SSRIs class -3.49 vs placebo).",
+            "doi_pmid": "PMC4967667",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967667/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia", "discontinuation syndrome", "clomipramine: anticholinergic/cardiac/seizure"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Every first-line OCD pharmacotherapy (high-dose SSRIs) and the second-line agent clomipramine is generic; first-line psychotherapy (ERP/CBT) is non-pharmacologic. generic_best == frontier_soc, R = 1.",
+            "doi_pmid": "PMC4967667",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967667/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Mean Y-BOCS reduction vs placebo - frontier and generic are the identical high-dose SSRI molecules plus ERP/CBT, with generic clomipramine as second-line",
+        "efficacy_retention": 1,
+        "uncertainty": [1, 1],
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "OCD treatment is entirely generic. First-line pharmacotherapy is high-dose SSRIs (sertraline, fluoxetine, paroxetine, fluvoxamine - all generic), combined with exposure-and-response-prevention/CBT (a non-pharmacologic, freely deliverable first-line psychotherapy that the network meta-analysis ranked above medications). Clomipramine, the principal second-line agent, is also generic. Frontier == generic, so efficacy retention R = 1."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Skapinakis P, et al. Pharmacological and psychotherapeutic interventions for management of obsessive-compulsive disorder in adults: systematic review and network meta-analysis (supports NICE OCD guideline CG31). Lancet Psychiatry. 2016.",
+          "doi_pmid": "PMC4967667",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967667/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Cohen SE, et al. Individual patient data meta-analysis of placebo-controlled trials of SSRIs submitted for regulatory approval in adult obsessive-compulsive disorder. Br J Psychiatry. 2025.",
+          "doi_pmid": "PMC12492065",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12492065/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

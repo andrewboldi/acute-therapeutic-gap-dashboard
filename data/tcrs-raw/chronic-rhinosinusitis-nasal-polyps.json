@@ -1,0 +1,282 @@
+{
+  "disease_id": "chronic-rhinosinusitis-nasal-polyps",
+  "node": {
+    "name": "Chronic Rhinosinusitis with Nasal Polyps (severe/refractory)",
+    "system": "Ophthalmology / ENT",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Min JY, et al. Global Incidence and Prevalence of Chronic Rhinosinusitis: A Systematic Review. Clin Exp Allergy 2025; and EUFOREA/EPOS literature — chronic rhinosinusitis affects 5-12% of the general population worldwide; ~20-25% of CRS (roughly 2-4% of the population) is CRSwNP. Non-fatal chronic condition; GBD assigns no stand-alone DALY cause or mortality, so absolute deaths and a clean GBD DALY figure are not citable (mortality and dalys = null).",
+      "doi_pmid": "10.1111/cea.14592",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/cea.14592",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "chronic-rhinosinusitis-nasal-polyps",
+      "stratum": { "line_of_therapy": "add-on therapy for severe CRSwNP inadequately controlled on intranasal corticosteroids (post-surgical or surgery-ineligible)", "population": "adults with severe, type-2-inflammation CRSwNP" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "dupilumab",
+            "brand": "Dupixent",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": { "ref_product": "Dupixent (dupilumab)", "exclusivity_expiry": "UNVERIFIABLE", "biosimilars": [] },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugs@FDA: dupilumab = single BLA761055 DUPIXENT (Regeneron); FDA-approved for CRSwNP (supplemental BLA). No biosimilar marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dupilumab%22&limit=20",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — dupilumab query returned 1 record (DUPIXENT, reference biologic only); no biosimilar => generic_available false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dupilumab%22&limit=20",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Anti-IL-4Ralpha monoclonal antibody (type-2 inflammation blockade), add-on to background intranasal corticosteroids",
+        "efficacy": {
+          "endpoint": "Change in Nasal Polyp Score (NPS) at week 52 vs placebo (both on background INCS)",
+          "value": -2.4,
+          "ci": [-3.18, -1.86],
+          "comparator": "placebo + intranasal corticosteroids",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Bachert C, et al. (SINUS-24/SINUS-52). Efficacy and safety of dupilumab in CRSwNP. Lancet 2019; SINUS-52 analysis (Fokkens/Bachert 2024). Dupilumab 300 mg q2w on background INCS reduced NPS vs placebo by LS mean -2.33 to -2.54 (P<0.0001), with large SNOT-22 and smell improvements. Read verbatim line L34.",
+            "doi_pmid": "PMC11161870",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11161870/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "SINUS-52 NPS effect size read verbatim (PMC11161870 L34, L18) corroborated by independent real-world dupilumab cohort (PMC12251548) showing significant CT-score/smell improvement and reduced surgery need.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": { "key_toxicities": ["injection-site reactions", "conjunctivitis", "transient eosinophilia", "arthralgia"], "discontinuation_rate": null },
+        "cost": { "wac_monthly": null, "generic_price_monthly": null },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "SINUS-24/SINUS-52 (Bachert C, et al. Lancet 2019; Fokkens/Bachert 2024 analysis) — dupilumab add-on to INCS significantly improves nasal polyp score, congestion, smell and SNOT-22 in severe CRSwNP. Dupixent FDA-approved for CRSwNP.",
+            "doi_pmid": "PMC11161870",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11161870/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "FDA — Dupixent (dupilumab) supplemental BLA approval for adults with inadequately controlled CRSwNP (drugs@FDA review document, BLA761055).",
+            "doi_pmid": "BLA761055",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dupilumab%22&limit=20",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "fda"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "mometasone",
+            "brand": "Nasonex (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugs@FDA: mometasone — 23 records, 17 marketed ANDAs (generic intranasal corticosteroid; first-line CRSwNP medical therapy).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mometasone%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 17,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — mometasone 17 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mometasone%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "budesonide",
+            "brand": "Pulmicort Respules (generic, off-label nasal irrigation/high-volume)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugs@FDA: budesonide — 26 records, 17 marketed ANDAs (generic corticosteroid; used in off-label high-volume budesonide nasal/sinus irrigation post-surgery).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22budesonide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 17,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — budesonide 17 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22budesonide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic intranasal/irrigation corticosteroids + saline irrigation + endoscopic sinus surgery (FESS) + short oral corticosteroid courses",
+        "efficacy": {
+          "endpoint": "Nasal polyp score / SNOT-22 / symptom and CT improvement",
+          "value": 0,
+          "comparator": "placebo / pre-surgical baseline",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "EPOS 2020 / standard CRSwNP care: intranasal corticosteroids + saline irrigation are first-line; endoscopic sinus surgery is the established intervention for medically-refractory polyps and substantially reduces polyp burden and improves SNOT-22, though recurrence is common in type-2 disease and biologics (dupilumab) add incremental control and reduce reoperation. Generic medical+surgical therapy retains the majority of attainable symptom/polyp control.",
+            "doi_pmid": "PMC12251548",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12251548/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Real-world cohort (PMC12251548) shows dupilumab reduces surgery need on top of standard INCS/surgery, implying INCS+surgery is the generic floor and the biologic is incremental; corroborated by SINUS trials using INCS as the background generic comparator.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": { "key_toxicities": ["epistaxis", "nasal irritation (INCS)", "surgical risks: bleeding, CSF leak (rare), recurrence", "systemic effects of repeated oral corticosteroid courses"], "discontinuation_rate": null },
+        "cost": { "wac_monthly": null, "generic_price_monthly": null },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Alhejaily MA, et al. Effectiveness of dupilumab in CRSwNP. (2025) — dupilumab improved CT scores, smell and reduced surgery need over 12 months, on a background of standard INCS/surgical care (which constitutes the generic-best floor).",
+            "doi_pmid": "PMC12251548",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12251548/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [ { "inn": "omalizumab", "brand": "Xolair (biosimilar Omlyclo emerging)", "modality": "biologic", "patent_status": { "orange_book_patents": [], "purple_book": { "ref_product": "Xolair (omalizumab)", "exclusivity_expiry": "expired", "biosimilars": ["Omlyclo (omalizumab-igec)"] }, "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "FDA — omalizumab reference XOLAIR (BLA103976) FDA-approved for CRSwNP; biosimilar OMLYCLO (omalizumab-igec, BLA761399, Celltrion) approved 2025 with CRSwNP indication (per FDA label review). openFDA drugsfda index not yet updated for OMLYCLO at retrieval.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omalizumab%22&limit=20", "retrieved": "2026-06-23", "corpus_tag": "fda" } ], "retrieved": "2026-06-23" }, "generic_status": { "generic_available": null, "n_anda_marketed": null, "biosimilars_marketed": 1, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda returned only XOLAIR (1 record) for omalizumab; however FDA label search confirms biosimilar OMLYCLO (BLA761399) with CRSwNP indication. Marketing/availability of the biosimilar not yet confirmed in drugsfda => generic_available set null pending confirmation.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omalizumab%22&limit=20", "retrieved": "2026-06-23", "corpus_tag": "fda" } ], "retrieved": "2026-06-23" } } ],
+          "mechanism_class": "Anti-IgE monoclonal antibody (alternative type-2 biologic for CRSwNP)",
+          "efficacy": { "endpoint": "Nasal Polyp Score / SNOT-22 reduction vs placebo (POLYP 1/2)", "value": 0, "comparator": "placebo + INCS", "trial_ref": { "source_type": "fda_label", "authority_tier": 2, "citation": "Omalizumab (Xolair) FDA-approved for CRSwNP (POLYP 1/POLYP 2 trials showed NPS and nasal congestion improvement vs placebo on background INCS). Biosimilar Omlyclo may make this an emerging generic option.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omalizumab%22&limit=20", "retrieved": "2026-06-23", "corpus_tag": "fda" } },
+          "safety": { "key_toxicities": ["injection-site reactions", "anaphylaxis (boxed warning)", "arthralgia"] },
+          "status": "approved",
+          "evidence": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "FDA — XOLAIR (omalizumab) approved CRSwNP; biosimilar OMLYCLO (BLA761399) with CRSwNP indication per FDA label review.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omalizumab%22&limit=20", "retrieved": "2026-06-23", "corpus_tag": "fda" } ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": [0.5, 0.75],
+        "gap_class": "SUBSTANTIAL",
+        "evidence_quality": "indirect_cross_trial",
+        "common_comparator": "background intranasal corticosteroids (the generic floor; biologic trials randomize add-on vs placebo on this floor)",
+        "endpoint": "Nasal Polyp Score / SNOT-22 / smell / reoperation rate",
+        "rationale": "Generic medical therapy (intranasal/irrigation corticosteroids + saline) plus endoscopic sinus surgery delivers the majority of attainable polyp/symptom control and is the guideline first-line. Dupilumab (on-patent, no biosimilar) is added on TOP of this generic floor for severe refractory type-2 disease, producing a further NPS reduction (LS mean approx -2.4 vs placebo on background INCS) and lower reoperation rates. Because the biologic benefit is incremental over an already-effective generic+surgical baseline, but meaningfully improves smell, polyp burden and surgery avoidance in refractory patients, R is estimated 0.5-0.75 (SUBSTANTIAL) by indirect cross-trial comparison (no head-to-head of surgery vs dupilumab on a common endpoint). The emerging omalizumab biosimilar (Omlyclo) could shift one biologic option into the generic column.",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "SINUS-52 (dupilumab on background INCS) — incremental NPS LS mean difference -2.33 to -2.54 vs placebo; generic INCS is the trial background/floor.",
+            "doi_pmid": "PMC11161870",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11161870/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": { "method": "SINUS-52 verbatim (L34) + real-world surgery-reduction cohort (PMC12251548).", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+          }
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA Dupixent (dupilumab) CRSwNP label (BLA761055) + EPOS 2020 / EUFOREA position: intranasal corticosteroids + saline + endoscopic sinus surgery are first-line for CRSwNP; type-2 biologics (dupilumab, omalizumab, mepolizumab) are reserved for severe disease inadequately controlled by surgery and INCS.",
+          "doi_pmid": "BLA761055",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dupilumab%22&limit=20",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "fda"
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Bachert C, et al. SINUS-24/SINUS-52. Lancet 2019 — pivotal RCTs establishing dupilumab efficacy in severe CRSwNP on background INCS.",
+          "doi_pmid": "PMC11161870",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11161870/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "disease_id": "chronic-pruritus",
+  "stratum": {
+    "line_of_therapy": "Moderate-to-severe CKD-associated (uremic) pruritus in hemodialysis",
+    "population": "adults on hemodialysis with moderate-to-severe pruritus"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "difelikefalin",
+        "brand": "Korsuva",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": "2034-01-01",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA — single NDA, no ANDA generics.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for difelikefalin (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22difelikefalin%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Selective peripheral kappa-opioid receptor agonist (difelikefalin) — only FDA-approved CKD-aP therapy",
+    "efficacy": {
+      "endpoint": "Proportion achieving >=3-point WI-NRS itch reduction at week 12 (pooled KALM-1/KALM-2)",
+      "value": 51.1,
+      "comparator": "placebo (35.2%; difelikefalin superior, p<0.001)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Topf J, Wooldridge T, McCafferty K, et al. Efficacy of Difelikefalin for the Treatment of Moderate to Severe Pruritus in Hemodialysis Patients: Pooled Analysis of KALM-1 and KALM-2 Phase 3 Studies. Kidney Med 2022;4:100512.",
+        "doi_pmid": "36016762",
+        "url": "https://citations.gxl.ai/papers/PMC9396406#L24",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Concurs with FDA approval basis (KALM-1 Fishbane NEJM 2020) — difelikefalin first/only FDA-approved CKD-aP therapy; pooled WI-NRS responder 51.1% vs 35.2%.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "diarrhea",
+        "dizziness",
+        "vomiting"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Topf J, Wooldridge T, McCafferty K, et al. Efficacy of Difelikefalin for the Treatment of Moderate to Severe Pruritus in Hemodialysis Patients: Pooled Analysis of KALM-1 and KALM-2 Phase 3 Studies. Kidney Med 2022;4:100512.",
+        "doi_pmid": "36016762",
+        "url": "https://citations.gxl.ai/papers/PMC9396406#L24",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Concurs with FDA approval basis (KALM-1 Fishbane NEJM 2020) — difelikefalin first/only FDA-approved CKD-aP therapy; pooled WI-NRS responder 51.1% vs 35.2%.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "gabapentin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 44,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for gabapentin (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gabapentin%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "pregabalin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for pregabalin (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pregabalin%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "hydroxyzine hydrochloride",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 28,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for hydroxyzine hydrochloride (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydroxyzine%20hydrochloride%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "diphenhydramine hydrochloride",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / Drugs@FDA patent and exclusivity data.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 19,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA API query for diphenhydramine hydrochloride (ANDA marketed generics count).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diphenhydramine%20hydrochloride%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Off-label generic antipruritics: gabapentinoids (first-line evidence base) + antihistamines + topicals/emollients",
+    "efficacy": {
+      "endpoint": "Uremic pruritus reduction — gabapentinoids superior to placebo AND to antihistamines in pooled RCTs (5 RCTs, 297 HD pts)",
+      "value": null,
+      "comparator": "placebo / antihistamine (gabapentinoids superior)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Hsu CW, et al. Uremic pruritus: pathophysiology, clinical presentation, and treatments. (review citing meta-analysis of 5 gabapentinoid RCTs, 297 HD patients). 2023.",
+        "url": "https://citations.gxl.ai/papers/PMC9902728#L58",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Concurs with Cochrane/meta-analytic evidence (Eusebio-Alpapara 2020): gabapentinoids superior to placebo AND to antihistamines for uremic pruritus.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "somnolence",
+        "dizziness",
+        "sedation (antihistamines)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Hsu CW, et al. Uremic pruritus: pathophysiology, clinical presentation, and treatments. (review citing meta-analysis of 5 gabapentinoid RCTs, 297 HD patients). 2023.",
+        "url": "https://citations.gxl.ai/papers/PMC9902728#L58",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Concurs with Cochrane/meta-analytic evidence (Eusebio-Alpapara 2020): gabapentinoids superior to placebo AND to antihistamines for uremic pruritus.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Itch reduction in CKD-aP: difelikefalin (on-patent, only FDA-approved agent) vs generic gabapentinoids. Difelikefalin adds ~16pp absolute responder benefit over placebo; generic gabapentinoids also beat placebo and antihistamines, and difelikefalin trials permitted concomitant gabapentin (add-on, not replacement). Modest incremental gap.",
+    "efficacy_retention": [
+      0.6,
+      0.8
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.5,
+      0.85
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Topf J, Wooldridge T, McCafferty K, et al. Efficacy of Difelikefalin for the Treatment of Moderate to Severe Pruritus in Hemodialysis Patients: Pooled Analysis of KALM-1 and KALM-2 Phase 3 Studies. Kidney Med 2022;4:100512.",
+      "doi_pmid": "36016762",
+      "url": "https://citations.gxl.ai/papers/PMC9396406#L24",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Concurs with FDA approval basis (KALM-1 Fishbane NEJM 2020) — difelikefalin first/only FDA-approved CKD-aP therapy; pooled WI-NRS responder 51.1% vs 35.2%.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Hsu CW, et al. Uremic pruritus: pathophysiology, clinical presentation, and treatments. (review citing meta-analysis of 5 gabapentinoid RCTs, 297 HD patients). 2023.",
+      "url": "https://citations.gxl.ai/papers/PMC9902728#L58",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Concurs with Cochrane/meta-analytic evidence (Eusebio-Alpapara 2020): gabapentinoids superior to placebo AND to antihistamines for uremic pruritus.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

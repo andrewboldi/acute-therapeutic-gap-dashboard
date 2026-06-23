@@ -1,0 +1,431 @@
+{
+  "disease_id": "ovarian-cancer",
+  "stratum": {
+    "line_of_therapy": "1L (induction + maintenance)",
+    "biomarker": "homologous-recombination deficient (HRD-positive, incl. BRCA-mutated)",
+    "stage": "newly diagnosed FIGO III-IV advanced",
+    "population": "post primary cytoreductive surgery or neoadjuvant, in response to platinum"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "carboplatin",
+        "brand": "carboplatin (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: carboplatin has 8 marketed ANDAs — generic platinum. The carboplatin-paclitaxel induction backbone is shared by the frontier and the generic-best regimens.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 8,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: carboplatin 8 ANDAs; paclitaxel 11 ANDAs marketed (generic induction chemotherapy).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "paclitaxel",
+        "brand": "paclitaxel (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: paclitaxel has 11 marketed ANDAs — generic taxane.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: paclitaxel 11 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "bevacizumab",
+        "brand": "Avastin (or biosimilar)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Avastin (bevacizumab)",
+            "biosimilars": [
+              "Mvasi",
+              "Zirabev",
+              "Alymsys",
+              "Vegzelma",
+              "Avzivi",
+              "Jobevne"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:bevacizumab returns the Avastin reference (Genentech BLA125085) plus 6 marketed biosimilars: Mvasi (Amgen), Zirabev (Pfizer), Alymsys (Amneal), Vegzelma (Celltrion), Avzivi (Bio-Thera), Jobevne (Biocon). Biosimilar-available anti-VEGF antibody.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 6,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: bevacizumab has 6 marketed biosimilars (Mvasi, Zirabev, Alymsys, Vegzelma, Avzivi, Jobevne) verified by distinct BLA listings and sponsors. generic_available true via biosimilar — bevacizumab is part of BOTH the frontier and the generic-best regimen.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Six bevacizumab biosimilars confirmed marketed via openFDA drugsfda product listing (distinct BLA numbers and sponsors Amgen/Pfizer/Amneal/Celltrion/Bio-Thera/Biocon); cross-consistent with FDA Purple Book.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "olaparib",
+        "brand": "Lynparza",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:olaparib returns 1 AstraZeneca NDA and 0 ANDAs — on-patent PARP inhibitor. Niraparib (Zejula, 0 ANDA) and rucaparib (Rubraca, 0 ANDA) are likewise on-patent. The PARP inhibitor is the maintenance component unavailable generically.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22olaparib%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: olaparib 1 AstraZeneca NDA, 0 ANDAs (on-patent). Verified niraparib (2 NDAs, 0 ANDA) and rucaparib (1 NDA, 0 ANDA) also on-patent. No PARP inhibitor has a marketed generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22olaparib%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Olaparib, niraparib and rucaparib each confirmed on-patent (0 ANDA) via openFDA drugsfda; the PARP inhibitor is the sole on-patent component distinguishing the frontier maintenance from the generic-best regimen.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "platinum-taxane induction + anti-VEGF (bevacizumab) + PARP-inhibitor maintenance (olaparib)",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs bevacizumab maintenance alone, HRD-positive)",
+      "value": 0.38,
+      "ci": [
+        0.15,
+        0.55
+      ],
+      "comparator": "carboplatin-paclitaxel + bevacizumab, with bevacizumab maintenance alone",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Ray-Coquard I, Pautier P, Pignata S, et al. PAOLA-1/ENGOT-ov25: adding maintenance olaparib to bevacizumab vs bevacizumab alone after 1L platinum-based chemotherapy + bevacizumab in newly diagnosed advanced ovarian cancer. In HRD-positive patients, final OS HR 0.62 (95% CI 0.45-0.85), 5-year OS 66% vs 48%; PFS HR 0.33 (HRD-positive). Value encoded as 1-HR(OS) = 0.38.",
+        "doi_pmid": "PMC10982633",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10982633/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myelosuppression (anemia, neutropenia, thrombocytopenia)",
+        "hypertension/proteinuria (bevacizumab)",
+        "fatigue",
+        "nausea",
+        "rare MDS/AML (PARP inhibitor)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "PAOLA-1 (PMC10982633): maintenance olaparib + bevacizumab improved PFS (HR 0.59 overall; 0.33 HRD-positive) and final OS (HRD-positive HR 0.62, 5-yr OS 66% vs 48%) vs bevacizumab alone. SOLO-1 (PMC11997082) showed maintenance olaparib improved 7-year OS (HR 0.55, 95% CI 0.40-0.76) in BRCA-mutated 1L disease. NCCN/SGO/ESMO recommend PARP-inhibitor maintenance (with or without bevacizumab) for HRD-positive/BRCA-mutated newly diagnosed advanced ovarian cancer.",
+        "doi_pmid": "PMC10982633",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10982633/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "PAOLA-1 HRD-positive final OS HR 0.62 and PFS HR 0.33 read directly from PMC10982633 L49 and L59; cross-confirmed by SOLO-1 7-year OS HR 0.55 (PMC11997082 L70), an independent BRCA-mutated 1L maintenance trial, concurring that PARP maintenance confers a large survival benefit.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "carboplatin",
+        "brand": "carboplatin (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: carboplatin 8 ANDAs — generic platinum.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 8,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: carboplatin 8 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "paclitaxel",
+        "brand": "paclitaxel (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: paclitaxel 11 ANDAs — generic taxane.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: paclitaxel 11 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "bevacizumab",
+        "brand": "bevacizumab biosimilar (e.g. Mvasi/Zirabev)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Avastin (bevacizumab)",
+            "biosimilars": [
+              "Mvasi",
+              "Zirabev",
+              "Alymsys",
+              "Vegzelma",
+              "Avzivi",
+              "Jobevne"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 6 marketed bevacizumab biosimilars — biosimilar-available. Continued as maintenance, bevacizumab biosimilar is the only anti-VEGF needed for the generic-best regimen.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 6,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: bevacizumab 6 marketed biosimilars.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bevacizumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "platinum-taxane induction + anti-VEGF (bevacizumab biosimilar) maintenance, without PARP inhibitor",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs bevacizumab maintenance alone, HRD-positive)",
+      "value": 0,
+      "comparator": "carboplatin-paclitaxel + bevacizumab, with bevacizumab maintenance alone",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Carboplatin-paclitaxel + bevacizumab with bevacizumab-alone maintenance IS the comparator arm of PAOLA-1; by definition E_gen vs c_0 = 0 on the incremental-OS scale (1-HR). The generic regimen (all components generic/biosimilar) reproduces the PAOLA-1 control arm but omits the PARP inhibitor; HRD-positive 5-year OS in the control arm was 48% (vs 66% with added olaparib).",
+        "doi_pmid": "PMC10982633",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10982633/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myelosuppression",
+        "hypertension/proteinuria (bevacizumab)",
+        "peripheral neuropathy",
+        "nausea",
+        "alopecia"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Carboplatin-paclitaxel + bevacizumab (with bevacizumab maintenance) is a long-established, guideline-endorsed 1L regimen for advanced ovarian cancer (GOG-0218/ICON7) and is the comparator arm of PAOLA-1 (PMC10982633). With generic carboplatin/paclitaxel and bevacizumab biosimilar, the entire regimen is assemblable from generics; only the PARP-inhibitor maintenance layer is forgone. HRD-positive 5-year OS 48% in this control arm.",
+        "doi_pmid": "PMC10982633",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10982633/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Carboplatin-paclitaxel + bevacizumab is the explicit comparator arm of PAOLA-1 (PMC10982633 L49, L59; HRD-positive 5-yr OS 48%); generic carboplatin (8 ANDAs)/paclitaxel (11 ANDAs) and bevacizumab biosimilar (6 marketed) availability confirmed via openFDA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "overall survival (1 - HR) and 5-year OS retention",
+    "efficacy_retention": [
+      0.65,
+      0.8
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "PAOLA-1 (PMC10982633): maintenance olaparib + bevacizumab is an FDA-approved, NCCN/SGO/ESMO-preferred 1L maintenance strategy for HRD-positive newly diagnosed advanced ovarian cancer; final OS HR 0.62 (5-yr OS 66% vs 48%) vs bevacizumab alone.",
+      "doi_pmid": "PMC10982633",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10982633/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "SOLO-1 (PMC11997082): maintenance olaparib improved 7-year OS (HR 0.55, 95% CI 0.40-0.76) in BRCA-mutated newly diagnosed advanced ovarian cancer, establishing PARP-inhibitor maintenance as standard for BRCA-mutated disease.",
+      "doi_pmid": "PMC11997082",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11997082/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

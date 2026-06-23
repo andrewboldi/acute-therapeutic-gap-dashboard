@@ -1,0 +1,318 @@
+{
+  "disease_id": "bladder-cancer",
+  "node": {
+    "name": "Bladder cancer (urothelial carcinoma)",
+    "system": "Oncology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": 220596,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. CA Cancer J Clin 2024. Bladder cancer: 614,298 new cases and 220,596 deaths worldwide in 2022 (urothelial carcinoma is the predominant histology). GBD 2021 DALY figure not separately verified in this session, so dalys is set null and mortality is the burden anchor.",
+      "doi_pmid": "10.3322/caac.21834",
+      "url": "https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.21834",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GLOBOCAN 2022 bladder cancer 614,298 cases / 220,596 deaths confirmed from Bray et al. CA Cancer J Clin 2024 via WCRF and UICC summaries; cross-consistent with the GLOBOCAN online fact sheet. Two independent secondary sources concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "bladder-cancer",
+      "stratum": {
+        "line_of_therapy": "1L systemic",
+        "biomarker": "n/a",
+        "stage": "locally advanced / metastatic urothelial carcinoma",
+        "population": "previously untreated, regardless of cisplatin eligibility"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "enfortumab vedotin",
+            "brand": "Padcev",
+            "modality": "biologic",
+            "patent_status": {
+              "purple_book": {
+                "ref_product": "Padcev (enfortumab vedotin-ejfv)",
+                "biosimilars": []
+              },
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:enfortumab vedotin returns 1 Astellas BLA (BLA761137) and 0 biosimilars — on-patent Nectin-4-directed antibody-drug conjugate (MMAE payload).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22enfortumab%20vedotin%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: enfortumab vedotin 1 Astellas BLA, 0 biosimilars. On-patent ADC. This is a first-in-class component with no generic or chemotherapy equivalent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22enfortumab%20vedotin%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Enfortumab vedotin on-patent (1 BLA, 0 biosimilar) confirmed via openFDA drugsfda; EV-302/KEYNOTE-A39 randomized EV+pembrolizumab directly against platinum-gemcitabine chemotherapy (the generic-best regimen).",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "pembrolizumab",
+            "brand": "Keytruda",
+            "modality": "biologic",
+            "patent_status": {
+              "purple_book": {
+                "ref_product": "Keytruda (pembrolizumab)",
+                "biosimilars": []
+              },
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:pembrolizumab returns 2 Merck Sharp Dohme BLAs and 0 biosimilars — on-patent anti-PD-1 monoclonal antibody.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: pembrolizumab 2 Merck BLAs, 0 biosimilars. On-patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Nectin-4 antibody-drug conjugate + anti-PD-1 immune checkpoint inhibitor (chemotherapy-free)",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs platinum-gemcitabine chemotherapy)",
+          "value": 0.53,
+          "ci": [0.42, 0.62],
+          "comparator": "platinum (cisplatin or carboplatin) + gemcitabine chemotherapy",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Powles T, Valderrama BP, Gupta S, et al. EV-302/KEYNOTE-A39: enfortumab vedotin + pembrolizumab vs platinum-based chemotherapy in previously untreated locally advanced/metastatic urothelial carcinoma. OS HR 0.47 (95% CI 0.38-0.58), median OS 31.5 vs 16.1 months; PFS HR 0.45, median PFS 12.5 vs 6.3 months; ORR 67.7% vs 44.4% (CR 29.1% vs 12.5%). Value encoded as 1-HR(OS) = 0.53.",
+            "doi_pmid": "PMC12051594",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12051594/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["peripheral neuropathy", "skin reactions (incl. severe cutaneous)", "hyperglycemia", "immune-mediated adverse events", "neutropenia"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "EV-302/KEYNOTE-A39 (PMC12051594): enfortumab vedotin + pembrolizumab nearly doubled median OS (31.5 vs 16.1 months, HR 0.47) and PFS (12.5 vs 6.3 months, HR 0.45) vs platinum-based chemotherapy. NCCN and ASCO now recommend EV + pembrolizumab as the preferred 1L regimen for most patients with advanced urothelial carcinoma, displacing platinum-gemcitabine.",
+            "doi_pmid": "PMC12051594",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12051594/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "EV-302 OS HR 0.47 (31.5 vs 16.1 months), PFS HR 0.45, ORR 67.7% vs 44.4% read directly from PMC12051594 L77. The comparator arm was investigator-choice platinum (cisplatin or carboplatin) + gemcitabine — exactly the generic-best regimen. Widely reported NEJM Powles 2024 primary publication concurs on identical figures.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "cisplatin",
+            "brand": "cisplatin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:cisplatin returns 6 marketed ANDAs — generic platinum agent. Carboplatin (8 ANDAs) substitutes for cisplatin-ineligible patients.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: cisplatin 6 ANDAs; carboplatin 8 ANDAs marketed (generic platinums).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Cisplatin 6 ANDAs, carboplatin 8 ANDAs, gemcitabine 11 ANDAs each confirmed marketed via openFDA drugsfda; the entire platinum-gemcitabine backbone is generic.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "gemcitabine",
+            "brand": "gemcitabine (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: gemcitabine has 11 marketed ANDAs — generic nucleoside analogue.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gemcitabine%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 11,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: gemcitabine 11 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gemcitabine%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "platinum-doublet cytotoxic chemotherapy (cisplatin or carboplatin + gemcitabine)",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs platinum-gemcitabine chemotherapy)",
+          "value": 0,
+          "comparator": "platinum (cisplatin or carboplatin) + gemcitabine chemotherapy",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Platinum-gemcitabine IS the comparator arm of EV-302; by definition E_gen vs c_0 = 0 on the incremental-OS scale (1-HR). The all-generic platinum doublet delivered median OS 16.1 months in EV-302 — an active regimen, but the EV+pembrolizumab frontier nearly doubles it to 31.5 months.",
+            "doi_pmid": "PMC12051594",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12051594/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["myelosuppression (neutropenia, thrombocytopenia, anemia)", "nephrotoxicity (cisplatin)", "nausea/vomiting", "fatigue"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Cisplatin- (or carboplatin-) gemcitabine was the 1L standard for advanced urothelial carcinoma for ~25 years and is the active comparator arm of EV-302 (PMC12051594); median OS 16.1 months. Both platinum agents and gemcitabine are fully generic.",
+            "doi_pmid": "PMC12051594",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12051594/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Platinum-gemcitabine is the explicit comparator arm of EV-302 (PMC12051594 L77, median OS 16.1 months); generic availability of cisplatin/carboplatin/gemcitabine confirmed via openFDA.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": [0.45, 0.55],
+        "gap_class": "SUBSTANTIAL",
+        "common_comparator": "platinum (cisplatin/carboplatin) + gemcitabine (generic chemotherapy)",
+        "endpoint": "overall survival (median-OS ratio and 1 - HR)",
+        "evidence_quality": "head_to_head",
+        "rationale": "EV-302 is a direct head-to-head of the frontier (enfortumab vedotin + pembrolizumab, a chemotherapy-free ADC+IO regimen) against the generic-best regimen (platinum-gemcitabine). Both on-patent components (the Nectin-4 ADC and the anti-PD-1 antibody) are first-in-class with no generic equivalent. The frontier nearly DOUBLES median OS (31.5 vs 16.1 months, HR 0.47) and PFS (12.5 vs 6.3 months), and triples complete-response rate. On the incremental-OS scale R=0; on an absolute median-OS basis the generic chemotherapy retains ~16.1/31.5 = 0.51 of frontier survival. Encoded R interval 0.45-0.55. Classed SUBSTANTIAL: this is one of the largest practice-changing advances in solid-tumor oncology of the last decade — the generic doublet remains genuinely active (unlike an inert comparator) but forgoes roughly half of the achievable survival, so the gap is large yet not total (not TRANSFORMATIVE, since the generic backbone still delivers meaningful disease control and ~16 months median OS).",
+        "verification": {
+          "method": "Head-to-head: EV-302/KEYNOTE-A39 randomized enfortumab vedotin+pembrolizumab vs platinum-gemcitabine (PMC12051594 L77), the exact frontier-vs-generic contrast. OS HR 0.47 (31.5 vs 16.1 months), PFS HR 0.45 read directly; concurs with the NEJM Powles 2024 primary report.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "EV-302/KEYNOTE-A39 (PMC12051594): enfortumab vedotin + pembrolizumab is the FDA-approved, NCCN/ASCO-preferred 1L regimen for locally advanced/metastatic urothelial carcinoma regardless of cisplatin eligibility; OS HR 0.47 vs platinum-gemcitabine.",
+          "doi_pmid": "PMC12051594",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12051594/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

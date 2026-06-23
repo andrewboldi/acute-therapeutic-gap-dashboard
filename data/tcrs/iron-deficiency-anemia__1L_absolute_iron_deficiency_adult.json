@@ -1,0 +1,270 @@
+{
+  "disease_id": "iron-deficiency-anemia",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "absolute iron deficiency",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "ferrous sulfate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Ferrous sulfate is an OTC/monograph oral iron salt; long off-patent, ubiquitous multisource generic (not indexed as an ANDA in Drugs@FDA because it is marketed as an OTC monograph drug and dietary supplement). First-choice oral iron per the IDA evidence base.",
+              "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22ferrous+sulfate%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Ferrous sulfate (and ferrous gluconate/fumarate) are OTC oral iron salts, universally available as inexpensive generics. Marketed as monograph drugs/supplements rather than ANDAs, hence not in the Drugs@FDA ANDA index; generic availability is unambiguous.",
+              "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22ferrous+sulfate%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "ferric carboxymaltose",
+        "brand": "Injectafer",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA, generic_name:\"ferric carboxymaltose\": NDA203565 (AM REGENT/Injectafer) only, 0 ANDAs. Branded IV iron; no generic. Included as the parenteral option used when oral iron fails/is not tolerated.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ferric+carboxymaltose%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA: ferric carboxymaltose has only NDA203565, 0 ANDAs (no generic). Newer single-dose IV iron; branded. Generic IV iron alternatives (iron sucrose, sodium ferric gluconate, ferumoxytol) carry ANDAs and are the generic-best parenteral substitutes.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ferric+carboxymaltose%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Iron repletion: first-line oral iron salt (ferrous sulfate) for mild-moderate absolute deficiency; IV iron (ferric carboxymaltose/derisomaltose, or generic iron sucrose/ferric gluconate/ferumoxytol) for malabsorption, intolerance, or need for rapid correction",
+    "efficacy": {
+      "endpoint": "Hemoglobin rise / correction of anemia (IV iron vs oral iron, SMD)",
+      "value": 0.397,
+      "ci": [
+        0.218,
+        0.576
+      ],
+      "comparator": "oral iron (both correct anemia; IV is faster and modestly superior in mean Hb rise)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhao C, He W. Efficacy of oral vs. intravenous iron for the treatment of iron deficiency anemia in different conditions: a systematic review and meta-analysis. Exp Ther Med. 2026;31(1):... (31 trials). For general IDA, IV iron SMD -0.397 (95% CI -0.576 to -0.218, P<0.001) vs oral; oral iron remains first-choice for mild-moderate disease.",
+        "url": "https://citations.gxl.ai/papers/PMC12635910#L29",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "GI intolerance (constipation, nausea) with oral iron",
+        "rare hypophosphatemia (ferric carboxymaltose)",
+        "infusion/hypersensitivity reactions (IV iron)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhao C, He W. Efficacy of oral vs. intravenous iron for the treatment of iron deficiency anemia in different conditions: a systematic review and meta-analysis. Exp Ther Med. 2026. IV iron significantly superior to oral iron in raising Hb for CKD/IBD/cancer/general IDA (IDA SMD -0.397, P<0.001) with faster correction and fewer GI effects; oral iron remains practical and effective first-line for mild-to-moderate cases.",
+        "url": "https://citations.gxl.ai/papers/PMC12635910#L5-L9",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read line-numbered full text PMC12635910 L5 (abstract) and L29 (results: general-IDA SMD -0.397, 95% CI -0.576 to -0.218, P<0.001), L45 (oral iron remains first-choice for mild-moderate IDA). Concurs with universal clinical practice that oral ferrous sulfate is first-line and IV iron is second-line/for refractory cases.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "ferrous sulfate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "OTC oral iron salt, ubiquitous inexpensive generic.",
+              "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22ferrous+sulfate%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Ferrous sulfate is a universally available OTC generic oral iron salt.",
+              "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22ferrous+sulfate%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "iron sucrose",
+        "brand": "Venofer",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA, generic_name:\"iron sucrose\": NDA021135 (AM REGENT/Venofer) plus 3 ANDAs (SANDOZ, INTL MEDICATION SYS, MYLAN). Generic IV iron available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22iron+sucrose%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA: iron sucrose 3 ANDAs (generic available); openFDA Drug Shortages: no current shortage. Generic IV iron substitute for branded ferric carboxymaltose/derisomaltose when parenteral iron is required.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22iron+sucrose%22+AND+status:%22Current%22&limit=10",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Iron repletion with generic oral iron (ferrous sulfate) first-line + generic IV iron (iron sucrose, sodium ferric gluconate, or ferumoxytol) when parenteral correction is needed; corrects anemia equivalently to the branded-IV-iron frontier",
+    "efficacy": {
+      "endpoint": "Hemoglobin rise / correction of anemia",
+      "value": 1,
+      "comparator": "oral iron (generic oral + generic IV iron achieve the same anemia correction as the frontier; branded single-dose IV iron offers convenience, not superior efficacy)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhao C, He W. Oral vs intravenous iron for IDA: systematic review and meta-analysis. Exp Ther Med. 2026. Meta-regression found neither dose nor formulation significantly modified Hb response; generic oral and generic IV iron (iron sucrose etc.) achieve equivalent correction.",
+        "url": "https://citations.gxl.ai/papers/PMC12635910#L33",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "GI intolerance (oral iron)",
+        "infusion/hypersensitivity reactions (IV iron)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zhao C, He W. Oral vs intravenous iron for IDA: systematic review and meta-analysis. Exp Ther Med. 2026. The frontier first-line (oral ferrous sulfate) is itself generic; generic IV iron (iron sucrose 3 ANDAs, sodium ferric gluconate 1 ANDA, ferumoxytol 1 ANDA) substitutes fully for branded ferric carboxymaltose/derisomaltose. Anemia correction is equivalent.",
+        "url": "https://citations.gxl.ai/papers/PMC12635910#L29-L33",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier first-line therapy (oral ferrous sulfate) is itself a universal generic; for the parenteral tier, generic IV iron formulations (iron sucrose, sodium ferric gluconate, ferumoxytol — each with marketed ANDAs in openFDA) match branded ferric carboxymaltose on efficacy. generic_best retains essentially full efficacy. Verified via PMC12635910 L29-L33 (no formulation effect) and openFDA ANDA counts.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Hemoglobin rise / correction of anemia",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Zhao C, He W. Efficacy of oral vs. intravenous iron for the treatment of iron deficiency anemia in different conditions: a systematic review and meta-analysis. Exp Ther Med. 2026. Establishes oral iron as first-choice for mild-moderate IDA and IV iron (including generic iron sucrose) for refractory/malabsorptive cases.",
+      "url": "https://citations.gxl.ai/papers/PMC12635910#L45",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "GBD 2021 Anaemia Collaborators. Prevalence, YLDs and trends in anaemia burden by severity and cause, 1990-2021: GBD 2021. Lancet Haematol. 2023;10(9):e713-e734. Iron deficiency is the leading cause of anaemia worldwide (24.3% global prevalence, 2021).",
+      "doi_pmid": "10.1016/S2352-3026(23)00160-6 / PMID 37536353",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10465717/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

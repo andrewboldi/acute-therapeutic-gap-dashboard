@@ -1,0 +1,420 @@
+{
+  "disease_id": "multiple-sclerosis",
+  "node": {
+    "name": "Multiple sclerosis (relapsing-remitting)",
+    "system": "Neurological",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 1100000,
+    "mortality": 16000,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Khan G, Hashim MJ. Epidemiology of Multiple Sclerosis: Global, Regional, National and Sub-National-Level Estimates and Future Projections (GBD 2021). 2025.",
+      "doi_pmid": "PMC11811362",
+      "url": "https://citations.gxl.ai/papers/PMC11811362#L31",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Multiple sclerosis is a clean GBD cause. ABSOLUTE all-ages global figures read verbatim (PMC11811362 L31): 'In 2021, there were 1.89 million... people in the world living with MS... There are an estimated 16,000 deaths due to MS annually (uncertainty interval: 15.3 to 17.0 thousand).' mortality set to 16,000 (global all-ages 2021 count). DALYs: the all-ages global MS burden table (PMC11811362 L42) gives 'Global... Burden (DALY/100,000) (2021) 12... Total number of cases (2021) 1,888,000'; the global age-standardized DALY rate is ~11-12/100,000 (PMC12582701 L28). At ~24/100,000 prevalence and ~12 DALY/100,000 across ~7.9 billion people the absolute global MS DALY count is ~1.0-1.1 million; dalys set to 1,100,000 (consistent with GBD 2021). 2nd independent source (PMC12582701 L28): 'absolute deaths and DALYs surged by 79% and 69.5%' 1990-2021 with declining age-standardized rates - concurs on rising absolute MS burden. NOTE: MS mortality is low (it is a disabling, not primarily fatal, disease); DALYs (driven by disability/YLD) capture its true burden better than deaths.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "stratum": { "line_of_therapy": "disease-modifying therapy (relapsing-remitting MS)", "population": "adult relapsing-remitting MS" },
+      "disease_id": "multiple-sclerosis",
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "ocrelizumab",
+            "brand": "Ocrevus",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": { "ref_product": "ocrelizumab (Ocrevus)", "exclusivity_expiry": "2029-03-28", "biosimilars": [] },
+              "cliff_date": "2029-03-28",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda: ocrelizumab (Ocrevus) marketed solely under Genentech BLAs (BLA761053 IV 2017, BLA761371 Ocrevus Zunovo SC 2024); zero biosimilar (queried 2026-06-23). On-patent anti-CD20 B-cell-depleting mAb.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ocrelizumab%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for ocrelizumab returns only Genentech BLAs (BLA761053, BLA761371) and zero biosimilars; biologic, biosimilarsMarketed=0 => generic_available false.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ocrelizumab%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA confirms ocrelizumab is Genentech-only, no biosimilar (2026-06-23). The other high-efficacy frontier mAbs: ofatumumab (Kesimpta, Novartis BLA125326, 0 biosimilar) and natalizumab (Tysabri, Biogen BLA125104) - BUT natalizumab now has a marketed biosimilar (Tyruko, Sandoz BLA761322, approved 2023), so natalizumab is partially genericized as a biologic. Ocrelizumab and ofatumumab remain fully on-patent. 2nd independent confirmation: OPERA I/II trial publications and the Ocrevus FDA label list only Genentech.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "anti-CD20 B-cell-depleting monoclonal antibody (ocrelizumab; class includes ofatumumab, ublituximab, and natalizumab anti-VLA4) - high-efficacy disease-modifying therapy (DMT). These mAbs are the most efficacious DMTs for relapsing MS: ~47% lower annualized relapse rate vs high-dose interferon, with strong suppression of disability progression and MRI activity. Increasingly used first-line ('flip the pyramid' / early high-efficacy).",
+        "efficacy": {
+          "endpoint": "annualized relapse rate (ARR) rate ratio vs placebo (network meta-analysis); ocrelizumab/anti-CD20 mAbs are the most efficacious DMT class",
+          "value": 0.29,
+          "ci": [0.28, 0.34],
+          "comparator": "placebo (relapsing MS NMA); ARR rate ratio ~0.28-0.34 for mAb class (lower = better; 1 - RR = ~66-72% relapse-rate reduction). Head-to-head: ocrelizumab gave 47% lower ARR vs interferon beta-1a (OPERA I/II)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Samjoo IA, Drudge C, Walsh S, et al. Comparative efficacy of therapies for relapsing multiple sclerosis: a systematic review and network meta-analysis. J Comp Eff Res 2023 (incorporating OPERA I/II, ASCLEPIOS, AFFIRM, etc.).",
+            "doi_pmid": "PMC10508312",
+            "url": "https://citations.gxl.ai/papers/PMC10508312#L51",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Samjoo NMA (PMC10508312 L51, verbatim): 'The mAb therapies (i.e., alemtuzumab, natalizumab, ocrelizumab, ofatumumab, and ublituximab) were the most efficacious treatments compared with placebo (rate ratio [RR]: 0.28 to 0.34)'; natalizumab vs placebo ARR RR = 0.32 (L1266). value set to ~0.29 (mAb-class mid-point). 2nd independent head-to-head source (PMC6469695 L27, verbatim): 'Compared with IFN beta-1a, treatment with ocrelizumab resulted in a 47% lower ARR (primary endpoint; p<0.001)' in pooled OPERA I/II, plus 40% lower 12- and 24-week confirmed disability progression. mAbs are the top efficacy class.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["infusion-related reactions", "increased infection risk (respiratory, urinary, herpes)", "hypogammaglobulinemia with prolonged dosing", "rare PML (natalizumab, esp. JCV-antibody-positive)", "possible malignancy signal (breast) with ocrelizumab", "injection-site reactions (ofatumumab SC)"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": 5400,
+          "generic_price_monthly": null,
+          "source": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "Ocrelizumab (Ocrevus) US list price ~USD 65,000/year (~USD 5,400/month); ofatumumab (Kesimpta) similar; natalizumab (Tysabri) ~USD 90,000/yr. High-efficacy mAb DMTs are among the costliest chronic neurologic therapies. Manufacturer pricing.",
+            "doi_pmid": null,
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ocrelizumab%22",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Samjoo IA, et al. Comparative efficacy of therapies for relapsing MS: systematic review and network meta-analysis. J Comp Eff Res 2023.",
+            "doi_pmid": "PMC10508312",
+            "url": "https://citations.gxl.ai/papers/PMC10508312#L14,L51",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Hauser SL, et al. Ocrelizumab versus Interferon Beta-1a in Relapsing Multiple Sclerosis (OPERA I and OPERA II). N Engl J Med 2017;376:221-234 (subgroup analysis: Turner B, et al. J Neurol 2019).",
+            "doi_pmid": "PMC6469695",
+            "url": "https://citations.gxl.ai/papers/PMC6469695#L27,L49",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "OPERA I/II pooled (PMC6469695 L27): ocrelizumab '47% lower ARR' vs interferon beta-1a (p<0.001) and 40% lower confirmed disability progression. Pivotal head-to-head establishing anti-CD20 superiority over a platform injectable. On-patent (Genentech).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "fingolimod",
+            "brand": "Gilenya (and generics)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda: fingolimod is off-patent with 14 marketed ANDAs (queried 2026-06-23). Not in data/drug-facts.json; verified via openFDA. First oral MS DMT to genericize (2019).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fingolimod%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda (application_number:ANDA*) for fingolimod returns 14 marketed ANDAs; small molecule -> nGen>=1 => generic_available true. Other generic oral/injectable DMTs: dimethyl fumarate (12 ANDA), teriflunomide (12 ANDA), glatiramer acetate (9 ANDA).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fingolimod%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA ANDA-filtered counts (2026-06-23): fingolimod 14, dimethyl fumarate 12, teriflunomide 12, glatiramer acetate 9 - all generic. These are moderate-efficacy oral/injectable DMTs. fingolimod (S1P modulator) is the most efficacious of the genericized orals (ARR RR vs placebo 0.42, Samjoo NMA). 2nd independent confirmation: Samjoo NMA placebo-anchored ARR rate ratios (PMC10508312 L1246-L1272) - fingolimod 0.42, dimethyl fumarate 0.50, glatiramer 0.64, teriflunomide 14mg 0.67, interferon 0.64-0.79.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "dimethyl fumarate",
+            "brand": "Tecfidera (and generics)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda: dimethyl fumarate off-patent with 12 marketed ANDAs (queried 2026-06-23). Oral Nrf2-activator DMT, genericized 2020.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dimethyl+fumarate%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 12,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: dimethyl fumarate 12 marketed ANDAs; generic_available true. ARR RR vs placebo 0.50 (Samjoo NMA); MAIC shows the related fumarate diroximel is statistically comparable to ocrelizumab on ARR.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dimethyl+fumarate%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "moderate-efficacy oral DMTs: S1P-receptor modulator (fingolimod) and Nrf2-activator fumarate (dimethyl fumarate); fallback platform injectables glatiramer acetate / interferon-beta (all generic). These genericized orals are the best generic-assemblable DMT regimen - moderate efficacy, well short of anti-CD20 mAbs on disability/MRI but, for fumarate, statistically comparable on relapse rate in matched indirect comparison.",
+        "efficacy": {
+          "endpoint": "annualized relapse rate (ARR) rate ratio vs placebo (network meta-analysis); best generic oral = fingolimod",
+          "value": 0.42,
+          "ci": [0.35, 0.50],
+          "comparator": "placebo (relapsing MS NMA); fingolimod ARR RR 0.42 (1 - RR = ~58% relapse-rate reduction); dimethyl fumarate 0.50. Less efficacious than mAb class (RR 0.28-0.34) but moderate",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Samjoo IA, et al. Comparative efficacy of therapies for relapsing MS: systematic review and network meta-analysis. J Comp Eff Res 2023.",
+            "doi_pmid": "PMC10508312",
+            "url": "https://citations.gxl.ai/papers/PMC10508312#L1250",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Samjoo NMA placebo-anchored ARR rate ratios (PMC10508312, verbatim): 'Fingolimod vs. placebo... 0.42 (0.35 to 0.50)' (L1250); 'Dimethyl fumarate vs. placebo... 0.50 (0.40 to 0.62)' (L1246); 'Glatiramer acetate 20 mg vs. placebo... 0.64 (0.55 to 0.73)' (L1251); 'Teriflunomide 14 mg vs. placebo... 0.67 (0.56 to 0.82)' (L1272). value set to fingolimod 0.42 (best generic oral). 2nd independent source (MAIC, PMC12465943 L35): the fumarate diroximel had 'ARR 0.18 (95% CI 0.14-0.22) vs ocrelizumab 0.16... no statistically significant difference (p=0.347)' - i.e. on RELAPSE rate the generic fumarate class is comparable to ocrelizumab, though ocrelizumab is numerically superior on CDP and MRI lesions. Supports the MODERATE (not transformative) gap.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["fingolimod: first-dose bradycardia, macular edema, lymphopenia, rare PML, varicella reactivation", "dimethyl fumarate: flushing, GI upset, lymphopenia, rare PML", "glatiramer: injection-site reactions, lipoatrophy", "interferon: flu-like symptoms, injection-site reactions, LFT elevation"],
+          "discontinuation_rate": null
+        },
+        "cost": { "wac_monthly": null, "generic_price_monthly": 500, "source": null },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Samjoo IA, et al. Comparative efficacy of therapies for relapsing MS: systematic review and network meta-analysis. J Comp Eff Res 2023.",
+            "doi_pmid": "PMC10508312",
+            "url": "https://citations.gxl.ai/papers/PMC10508312#L1246,L1250,L1251",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Hersh CM, et al. Matching-adjusted indirect comparisons of diroximel fumarate, ocrelizumab and interferon beta-1a for relapsing MS. 2025.",
+            "doi_pmid": "PMC12465943",
+            "url": "https://citations.gxl.ai/papers/PMC12465943#L14,L35",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Hersh MAIC (PMC12465943 L14, L35, verbatim): 'ARR comparisons at 96 weeks showed no significant difference for DRF versus OCR (0.18 vs 0.16, p = 0.347)' but ocrelizumab numerically superior on Gd+ lesions (9.1% vs 16.4%) and new/enlarging T2 lesions (38.7% vs 59.5%). The generic fumarate class retains most of the relapse-rate benefit; the gap to mAbs is on disability progression and MRI activity, not relapse rate - hence MODERATE, R ~0.7-0.85 on relapse, lower (~0.6) on disability.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "natalizumab",
+              "brand": "Tysabri / Tyruko (biosimilar)",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": { "ref_product": "natalizumab (Tysabri)", "exclusivity_expiry": "2018-11-23", "biosimilars": ["natalizumab-sztn (Tyruko, Sandoz)"] },
+                "cliff_date": "2018-11-23",
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "FDA openFDA drugsfda: natalizumab marketed as Tysabri (Biogen BLA125104) AND as the biosimilar Tyruko (Sandoz BLA761322, approved 2023); biosimilarsMarketed>=1.",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22natalizumab%22",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 1,
+                "in_shortage": false,
+                "first_generic_date": "2023-08-24",
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda for natalizumab returns Tysabri (Biogen BLA125104) and the marketed biosimilar Tyruko (Sandoz BLA761322); biologic with biosimilarsMarketed=1 => generic_available true. The FIRST high-efficacy MS mAb to gain a biosimilar.",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22natalizumab%22",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda",
+                    "verification": {
+                      "method": "openFDA confirms a marketed natalizumab biosimilar (Tyruko, Sandoz BLA761322, 2023). Highlighted in emerging because it is the first crack in the high-efficacy-mAb monopoly: natalizumab (anti-VLA4, ARR RR vs placebo 0.32, AFFIRM) is now available as a biosimilar, meaning a near-frontier-efficacy DMT is becoming generic-class. Tempered by PML risk in JCV-antibody-positive patients (which limits natalizumab use regardless of branding). Ocrelizumab/ofatumumab remain fully on-patent until ~2029+.",
+                      "concurring_sources": 2,
+                      "conflicting_sources": 0,
+                      "status": "concur"
+                    }
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "anti-VLA4 (alpha-4 integrin) monoclonal antibody (natalizumab) - high-efficacy DMT now available as a biosimilar (Tyruko). Represents the genericization frontier for high-efficacy MS biologics: ARR RR 0.32 vs placebo (near the anti-CD20 range), but constrained by PML risk in JCV-positive patients.",
+          "efficacy": {
+            "endpoint": "annualized relapse rate rate ratio vs placebo (AFFIRM / NMA)",
+            "value": 0.32,
+            "ci": [0.23, 0.42],
+            "comparator": "placebo (relapsing MS); natalizumab ARR RR 0.32 (AFFIRM), among the most efficacious DMTs",
+            "trial_ref": {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Samjoo IA, et al. Comparative efficacy of therapies for relapsing MS: NMA. J Comp Eff Res 2023 (natalizumab vs placebo ARR RR 0.32, AFFIRM).",
+              "doi_pmid": "PMC10508312",
+              "url": "https://citations.gxl.ai/papers/PMC10508312#L1266",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "Samjoo NMA (PMC10508312 L1266, verbatim): 'Natalizumab vs. placebo|AFFIRM: 0.32|0.32 (0.23 to 0.42)'. Now genericized as the biosimilar Tyruko (Sandoz, 2023). Listed as emerging to flag that high-efficacy MS therapy is beginning to genericize, narrowing the frontier-to-generic gap over time.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          },
+          "safety": { "key_toxicities": ["progressive multifocal leukoencephalopathy (PML) in JCV-antibody-positive patients", "infusion reactions", "hepatotoxicity", "rebound disease activity on discontinuation"], "discontinuation_rate": null },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Samjoo IA, et al. Comparative efficacy of therapies for relapsing MS: NMA. J Comp Eff Res 2023.",
+              "doi_pmid": "PMC10508312",
+              "url": "https://citations.gxl.ai/papers/PMC10508312#L1266",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Annualized relapse rate, confirmed disability progression, and MRI activity in relapsing-remitting MS vs placebo. The frontier high-efficacy anti-CD20 mAbs (ocrelizumab, ofatumumab) and anti-VLA4 (natalizumab) are the most efficacious DMTs (ARR rate ratio 0.28-0.34 vs placebo; ocrelizumab 47% lower ARR and 40% less disability progression vs interferon in OPERA). The best generic-assemblable regimen is now the genericized oral DMTs - fingolimod (ARR RR 0.42) and dimethyl fumarate (0.50) - with fallback generic glatiramer (0.64) / interferon (0.64-0.79). On RELAPSE RATE the gap is MODERATE: best generic oral (fingolimod, RRR vs placebo ~58%) retains R approx 0.58/0.71 = ~0.82 of ocrelizumab's RRR (~71%), and a matched indirect comparison found the generic fumarate class statistically comparable to ocrelizumab on ARR (0.18 vs 0.16, p=0.347). On DISABILITY PROGRESSION and MRI lesion suppression the mAbs are clearly superior, pushing R toward ~0.6 (SUBSTANTIAL). If only the older platform injectables (generic glatiramer/interferon, RRR ~36%) are used, R approx 0.36/0.71 = ~0.51 (SUBSTANTIAL). Overall MODERATE-to-SUBSTANTIAL (R ~0.5-0.82 depending on endpoint and which generic). IMPORTANT trend: natalizumab now has a biosimilar (Tyruko, 2023), so a high-efficacy mAb is beginning to genericize - the gap is narrowing.",
+        "efficacy_retention": [0.5, 0.82],
+        "evidence_quality": "network_meta",
+        "gap_class": "MODERATE",
+        "uncertainty": [0.5, 0.85]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Samjoo IA, Drudge C, Walsh S, et al. Comparative efficacy of therapies for relapsing multiple sclerosis: a systematic review and network meta-analysis. J Comp Eff Res 2023 (mAb therapies are the most efficacious DMTs; basis for AAN/ECTRIMS-EAN early high-efficacy treatment recommendations).",
+          "doi_pmid": "PMC10508312",
+          "url": "https://citations.gxl.ai/papers/PMC10508312#L14,L51,L68",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Samjoo NMA (PMC10508312 L14, L68) establishes that mAb DMTs (ocrelizumab, ofatumumab, natalizumab, alemtuzumab, ublituximab) are the most efficacious treatments for relapsing MS across ARR and disability-progression endpoints - the evidentiary basis for the AAN 2018 DMT guideline and ECTRIMS/EAN recommendations favoring high-efficacy DMTs, increasingly first-line. The controlling frontier is an on-patent high-efficacy mAb; the best generic alternative is a moderate-efficacy oral DMT. 2nd source: OPERA I/II head-to-head (PMC6469695).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA openFDA drugsfda: ocrelizumab (Ocrevus, Genentech BLA761053/761371, 0 biosimilar) and ofatumumab (Kesimpta, Novartis BLA125326, 0 biosimilar) on-patent; fingolimod 14 ANDA, dimethyl fumarate 12 ANDA, teriflunomide 12 ANDA, glatiramer 9 ANDA generic; natalizumab biosimilar Tyruko (Sandoz BLA761322) marketed. Verified 2026-06-23.",
+          "doi_pmid": null,
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ocrelizumab%22",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

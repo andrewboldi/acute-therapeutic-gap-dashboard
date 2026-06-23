@@ -1,0 +1,247 @@
+{
+  "disease_id": "gaucher-disease",
+  "node": {
+    "name": "Gaucher disease (type 1, glucocerebrosidase deficiency)",
+    "system": "Rare / genetic",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Hughes DA, Pastores GM. Imiglucerase for the treatment of Gaucher disease: a review. Drug Des Devel Ther 2009;3:1-9. Gaucher disease is a rare autosomal-recessive lysosomal storage disorder (glucocerebrosidase/GBA deficiency) with an ethnic predilection among Ashkenazi Jews; type 1 (non-neuronopathic) is the most prevalent form, with anemia, thrombocytopenia, hepatosplenomegaly and bone disease. It is not a discrete GBD cause with clean absolute global death/DALY counts, so mortality and DALYs are null; epidemiology/severity carried in citation (L11).",
+      "doi_pmid": "19920917",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747339/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Disease description and ERT efficacy benchmarks cross-read across the Hughes/Pastores imiglucerase review (PMC2747339 L5,L30,L31) and the Ficicioglu miglustat review (PMC2504062 L5,L37). Gaucher disease lacks a clean GBD absolute-death cause, so mortality/DALYs left null per the brief.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "gaucher-disease",
+      "stratum": {
+        "line_of_therapy": "disease-specific therapy (first-line)",
+        "biomarker": "GBA biallelic mutation (e.g. N370S); type 1 non-neuronopathic",
+        "population": "adults and children with symptomatic type 1 Gaucher disease (anemia, thrombocytopenia, organomegaly, bone disease)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "imiglucerase",
+            "brand": "Cerezyme",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query for imiglucerase returns 1 application (BLA, Cerezyme, Sanofi/Genzyme), 0 ANDA, 0 biosimilar => no marketed generic/biosimilar. Recombinant glucocerebrosidase enzyme-replacement therapy. Resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22imiglucerase%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: imiglucerase = 1 BLA, 0 ANDA, 0 biosimilar => generic_available false. Note velaglucerase alfa and taliglucerase alfa are SEPARATE branded BLAs (each 1 BLA, 0 biosimilar) — multi-brand ERT exists but no interchangeable biosimilar of any one product. Not in FDA shortage database.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22imiglucerase%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic/biosimilar absence confirmed two ways: openFDA drugsfda shows only single BLAs for imiglucerase, velaglucerase alfa, and taliglucerase alfa (0 biosimilars each), and the Hughes/Pastores review (PMC2747339 L5) describes imiglucerase as the accepted ERT standard with no marketed biosimilar. Not in shortage.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "intravenous enzyme replacement therapy (recombinant glucocerebrosidase)",
+        "efficacy": {
+          "endpoint": "hematologic and visceral response (hemoglobin normalization, platelet doubling, 30-40% liver and 50-60% spleen volume reduction by years 2-5)",
+          "value": 1,
+          "comparator": "untreated symptomatic Gaucher disease",
+          "trial_ref": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Hughes DA, Pastores GM. Imiglucerase review. Drug Des Devel Ther 2009;3:1-9. Within 2-5 years of imiglucerase, liver volume falls to 1-1.5x normal (30-40% reduction), spleen 50-60% reduction, hemoglobin normalizes (>=11-12 g/dL), platelet counts approximately double; ICGG registry (Weinreb) shows 23.6-54.9% achievement of therapeutic goals at 4 years (bone goals more modest). ERT is the accepted standard for symptomatic patients.",
+            "doi_pmid": "19920917",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747339/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ERT efficacy benchmarks cross-confirmed: Hughes/Pastores imiglucerase review (PMC2747339 L5,L30,L31 — organ-volume and hematologic targets, Weinreb ICGG registry goal achievement) and long-term ERT real-world data (e.g. taliglucerase 10-year follow-up, PMC12524984) showing sustained hematological/visceral benefit.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["infusion-related reactions (uncommon)", "anti-glucocerebrosidase IgG antibodies in ~15% (mostly non-neutralizing)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Hughes DA, Pastores GM. Imiglucerase for the treatment of Gaucher disease: a review. Drug Des Devel Ther 2009;3:1-9. Imiglucerase ERT is the accepted standard for symptomatic type 1 Gaucher disease, reducing organomegaly and normalizing blood counts in the majority of patients.",
+            "doi_pmid": "19920917",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747339/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "miglustat",
+            "brand": "Zavesca / generic miglustat",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query for miglustat returns 5 applications, of which 3 are ANDA marketed (all 100 mg, the Gaucher dose: generic MIGLUSTAT, YARGESA) plus 2 NDA (Zavesca 100 mg; Opfolda 65 mg is a separate Pompe pairing) => generic available. Oral substrate-reduction therapy. Resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22miglustat%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: miglustat = 3 ANDA (100 mg, marketed 'Prescription' status) + 2 NDA => generic_available true. Small molecule with multiple marketed 100 mg ANDAs. Not in FDA shortage database.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22miglustat%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic availability confirmed two ways: openFDA drugsfda shows 3 marketed 100 mg ANDAs for miglustat (Prescription marketing_status), and the Ficicioglu review (PMC2504062 L5) describes miglustat as an approved oral SRT for mild-to-moderate type 1 Gaucher when ERT is not an option. Not in shortage.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "oral substrate-reduction therapy (glucosylceramide synthase inhibitor)",
+        "efficacy": {
+          "endpoint": "hematologic and visceral response (organ-volume reduction, hemoglobin/platelet improvement)",
+          "value": [0.4, 0.7],
+          "comparator": "untreated symptomatic Gaucher disease",
+          "trial_ref": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Ficicioglu C. Review of miglustat for clinical management in Gaucher disease type 1. Ther Clin Risk Manag 2008;4(2):425-431. Miglustat improves biochemical and visceral outcomes (organ volume, BMD as early as 6 months) in mild-to-moderate type 1 Gaucher over 6-36 months, but FDA/EMA-restricted to patients for whom ERT is NOT a therapeutic option, with weaker/slower response than ERT, a problematic safety profile (tremor ~30%, GI, peripheral neuropathy), and insufficient long-term evidence for bone disease and serious complications.",
+            "doi_pmid": "18728849",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2504062/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Miglustat second-line positioning and inferior efficacy cross-confirmed: Ficicioglu review (PMC2504062 L5,L37 — mild/moderate only, ERT-not-an-option, insufficient long-term bone evidence) and the Hughes/Pastores ERT review (PMC2747339 L60 — miglustat approved with the caveat 'for whom ERT is not a therapeutic option' due to more problematic safety).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["diarrhea/GI disturbance", "tremor (~30%, usually early and reversible)", "peripheral neuropathy/paresthesias (15-20%)", "weight loss"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Ficicioglu C. Review of miglustat for clinical management in Gaucher disease type 1. Ther Clin Risk Manag 2008;4(2):425-431. Generic oral SRT miglustat is the best regimen assemblable from generic-available molecules; approved for mild-to-moderate disease when ERT is not an option, with partial efficacy vs ERT.",
+            "doi_pmid": "18728849",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2504062/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": [0.4, 0.7],
+        "gap_class": "SUBSTANTIAL",
+        "evidence_quality": "indirect_cross_trial",
+        "rationale": "The frontier is intravenous enzyme-replacement therapy (imiglucerase/velaglucerase/taliglucerase — each a single-source BLA with no biosimilar), which robustly normalizes blood counts and shrinks organomegaly (30-40% liver, 50-60% spleen). A meaningful generic option DOES exist: generic oral miglustat (3 marketed 100 mg ANDAs), a substrate-reduction therapy that is disease-modifying but FDA/EMA-restricted to mild-to-moderate patients for whom ERT is not an option, with slower/weaker visceral-hematologic response, a worse tolerability profile (tremor, GI, neuropathy), and insufficient long-term/bone evidence. So generic_best is miglustat (not merely supportive), retaining partial efficacy (R ~0.4-0.7, SUBSTANTIAL). Endpoints/populations differ between ERT registry data and miglustat trials, so the comparison is indirect_cross_trial. (The newer oral SRT eliglustat is more ERT-comparable but is single-source/on-patent — 1 NDA, 0 ANDA — so it cannot enter the generic column.)",
+        "evidence": [
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Ficicioglu C. Ther Clin Risk Manag 2008;4:425-431 (miglustat, generic SRT, second-line) vs Hughes DA, Pastores GM. Drug Des Devel Ther 2009;3:1-9 (imiglucerase ERT, frontier). Generic miglustat retains partial disease-modifying benefit but is inferior to and more restricted than on-patent ERT.",
+            "doi_pmid": "18728849",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2504062/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Hughes DA, Pastores GM. Imiglucerase for the treatment of Gaucher disease: a review. Drug Des Devel Ther 2009;3:1-9. Intravenous ERT (imiglucerase) is the accepted standard of care for symptomatic type 1 Gaucher disease.",
+          "doi_pmid": "19920917",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747339/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA: Cerezyme (imiglucerase) BLA — ERT standard of care; Zavesca (miglustat) NDA approved 2003 for adults with mild-to-moderate type 1 Gaucher 'for whom ERT is not a therapeutic option', now with 3 marketed generics. ERT products have no biosimilar; miglustat is generic.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22imiglucerase%22&limit=100",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}
