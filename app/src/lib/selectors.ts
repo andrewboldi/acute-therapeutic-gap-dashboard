@@ -73,16 +73,6 @@ export function unbuiltRows(d: Dashboard): UnbuiltRow[] {
     .map((n) => ({ id: n.id, name: n.name, system: n.system }));
 }
 
-export function groupBySystem(rows: GridRow[]): [string, GridRow[]][] {
-  const m = new Map<string, GridRow[]>();
-  for (const r of rows) {
-    const arr = m.get(r.system) ?? [];
-    arr.push(r);
-    m.set(r.system, arr);
-  }
-  return [...m.entries()].sort((a, b) => a[0].localeCompare(b[0]));
-}
-
 const GAP_ORDER: Record<GapClass, number> = {
   TRANSFORMATIVE: 0,
   SUBSTANTIAL: 1,

@@ -14,7 +14,6 @@ import {
   displayGapClass,
   displayR,
   gapSeverity,
-  groupBySystem,
   unbuiltRows,
 } from "../lib/selectors";
 
@@ -92,14 +91,14 @@ export function MasterGrid({
     return r;
   }, [rows, q, gapFilter]);
 
-  const grouped = useMemo(() => {
+  const sorted = useMemo(() => {
     const cmp = (a: GridRow, b: GridRow) => {
       const av = value(a, sortKey);
       const bv = value(b, sortKey);
       const base = typeof av === "number" && typeof bv === "number" ? av - bv : String(av).localeCompare(String(bv));
       return base * sortDir;
     };
-    return groupBySystem([...filtered].sort(cmp));
+    return [...filtered].sort(cmp);
   }, [filtered, sortKey, sortDir]);
 
   const onSort = (key: SortKey) => {
@@ -182,10 +181,10 @@ export function MasterGrid({
             </tr>
           </thead>
           <tbody>
-            {grouped.map(([system, sysRows]) => (
-              <SystemGroup key={system} system={system} rows={sysRows} onSelect={onSelect} />
+            {sorted.map((r) => (
+              <GridRowItem key={r.key} row={r} onSelect={onSelect} />
             ))}
-            {grouped.length === 0 && (
+            {sorted.length === 0 && (
               <tr>
                 <td colSpan={COLS.length} className="px-3 py-6 text-center text-muted">
                   No strata match — try clearing filters.
@@ -217,76 +216,62 @@ export function MasterGrid({
   );
 }
 
-function SystemGroup({
-  system,
-  rows,
+function GridRowItem({
+  row: r,
   onSelect,
 }: {
-  system: string;
-  rows: GridRow[];
+  row: GridRow;
   onSelect: (tcr: TCR) => void;
 }) {
+  const lifestyle = !!r.node?.lifestyle_modifiable;
   return (
-    <>
-      <tr className="bg-panel2/60">
-        <td colSpan={COLS.length} className="px-3 py-1.5 text-xs uppercase tracking-wide text-muted font-medium">
-          {system}
-          <span className="num ml-2 text-muted/70">{rows.length}</span>
-        </td>
-      </tr>
-      {rows.map((r) => {
-        const lifestyle = !!r.node?.lifestyle_modifiable;
-        return (
-        <tr
-          key={r.key}
-          tabIndex={0}
-          onClick={() => onSelect(r.tcr)}
-          onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), onSelect(r.tcr))}
-          className="border-b border-line/60 hover:bg-panel cursor-pointer focus:bg-panel"
-        >
-          <td className="px-3 py-2" style={lifestyle ? { boxShadow: "inset 3px 0 0 var(--gap-mid)" } : undefined}>
-            <div className="text-text flex items-center gap-1.5 flex-wrap">
-              {r.diseaseName}
-              {lifestyle && <LifestyleBadge />}
-            </div>
-            <div className="num text-muted" style={{ fontSize: 10 }}>
-              {r.stratumLabel}
-            </div>
-          </td>
-          <td className="px-3 py-2">
-            <div className="text-muted">{leadDrugs(r.tcr, "frontier_soc")}</div>
-            <div className="num text-text" style={{ fontSize: 11 }}>
-              {effShort(r.tcr.frontier_soc.efficacy)}
-            </div>
-          </td>
-          <td className="px-3 py-2">
-            <div className="text-muted">{leadDrugs(r.tcr, "generic_best")}</div>
-            <div className="num" style={{ fontSize: 11, color: gapColor(displayR(r.tcr)) }}>
-              {r.tcr.generic_best ? effShort(r.tcr.generic_best.efficacy) : "—"}
-            </div>
-          </td>
-          <td className="px-3 py-2">
-            <div className="flex items-center gap-2">
-              <GapSpectrumBar R={displayR(r.tcr)} />
-              {displayGapClass(r.tcr) ? (
-                <span className="num text-xs text-muted">
-                  <Gloss term={displayGapClass(r.tcr)!}>{displayGapClass(r.tcr)!.slice(0, 4)}</Gloss>
-                </span>
-              ) : (
-                <span className="num text-xs text-muted">—</span>
-              )}
-            </div>
-          </td>
-          <td className="px-3 py-2 num">{formatR(displayR(r.tcr))}</td>
-          <td className="px-3 py-2">
-            <ConfidenceChip c={r.tcr.confidence} />
-          </td>
-          <td className="px-3 py-2">
-            <StateBadge state={r.tcr.state} />
-          </td>
-        </tr>
-        );
-      })}
-    </>
+    <tr
+      tabIndex={0}
+      onClick={() => onSelect(r.tcr)}
+      onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), onSelect(r.tcr))}
+      className="border-b border-line/60 hover:bg-panel cursor-pointer focus:bg-panel"
+    >
+      <td className="px-3 py-2" style={lifestyle ? { boxShadow: "inset 3px 0 0 var(--gap-mid)" } : undefined}>
+        <div className="text-text flex items-center gap-1.5 flex-wrap">
+          {r.diseaseName}
+          {lifestyle && <LifestyleBadge />}
+        </div>
+        <div className="num text-muted" style={{ fontSize: 10 }}>
+          {r.stratumLabel}
+          <span className="ml-2 uppercase tracking-wide text-muted/70">{r.system}</span>
+        </div>
+      </td>
+      <td className="px-3 py-2">
+        <div className="text-muted">{leadDrugs(r.tcr, "frontier_soc")}</div>
+        <div className="num text-text" style={{ fontSize: 11 }}>
+          {effShort(r.tcr.frontier_soc.efficacy)}
+        </div>
+      </td>
+      <td className="px-3 py-2">
+        <div className="text-muted">{leadDrugs(r.tcr, "generic_best")}</div>
+        <div className="num" style={{ fontSize: 11, color: gapColor(displayR(r.tcr)) }}>
+          {r.tcr.generic_best ? effShort(r.tcr.generic_best.efficacy) : "—"}
+        </div>
+      </td>
+      <td className="px-3 py-2">
+        <div className="flex items-center gap-2">
+          <GapSpectrumBar R={displayR(r.tcr)} />
+          {displayGapClass(r.tcr) ? (
+            <span className="num text-xs text-muted">
+              <Gloss term={displayGapClass(r.tcr)!}>{displayGapClass(r.tcr)!.slice(0, 4)}</Gloss>
+            </span>
+          ) : (
+            <span className="num text-xs text-muted">—</span>
+          )}
+        </div>
+      </td>
+      <td className="px-3 py-2 num">{formatR(displayR(r.tcr))}</td>
+      <td className="px-3 py-2">
+        <ConfidenceChip c={r.tcr.confidence} />
+      </td>
+      <td className="px-3 py-2">
+        <StateBadge state={r.tcr.state} />
+      </td>
+    </tr>
   );
 }
