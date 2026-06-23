@@ -1,4 +1,5 @@
 import type { DrugComponent, Regimen } from "@acute/shared";
+import type { ReactNode } from "react";
 import { dashboard } from "../lib/data";
 import { durationFrom, monthYear } from "../lib/format";
 import { formatR } from "../lib/gapColor";
@@ -13,9 +14,33 @@ function genericLabel(d: DrugComponent): { text: string; color: string } {
   return { text: "generic", color: "var(--gap-low)" };
 }
 
+/** Patent/generic timing line: when can it go generic, or since when has it been. */
+function timing(d: DrugComponent): { node: ReactNode } | null {
+  const g = d.generic_status.generic_available;
+  if (g === false) {
+    // On-patent frontier: when can the SoC go generic?
+    const cliffYear = d.patent_status.cliff_date?.slice(0, 4);
+    return {
+      node: cliffYear ? (
+        <span>can become generic ~{cliffYear} (<Gloss term="patent cliff">patent cliff</Gloss>)</span>
+      ) : (
+        <span>on patent (cliff date unverified)</span>
+      ),
+    };
+  }
+  if (g === true) {
+    // Already generic: show first-generic year if known. Never show cliff_date here —
+    // it may reflect a newer-formulation patent (e.g. hydroxyurea), which would mislead.
+    const firstYear = d.generic_status.first_generic_date?.slice(0, 4);
+    return firstYear ? { node: <span>generic since {firstYear}</span> } : null;
+  }
+  // g === null: unverifiable — handled by the generic label, no extra timing.
+  return null;
+}
+
 function DrugRow({ d }: { d: DrugComponent }) {
   const g = genericLabel(d);
-  const cliff = d.patent_status.cliff_date;
+  const t = timing(d);
   return (
     <li className="py-1.5 border-t border-line first:border-0">
       <div className="flex items-baseline justify-between gap-2">
@@ -35,7 +60,7 @@ function DrugRow({ d }: { d: DrugComponent }) {
         {d.generic_status.biosimilars_marketed != null && (
           <span>{d.generic_status.biosimilars_marketed} <Gloss term="biosimilar">biosimilars</Gloss></span>
         )}
-        {cliff && <span><Gloss term="patent cliff">cliff</Gloss> {cliff}</span>}
+        {t && t.node}
       </div>
       {d.generic_status.in_shortage && (
         <div className="text-xs mt-1" style={{ color: "var(--gap-mid)" }}>
