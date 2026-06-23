@@ -1,0 +1,329 @@
+{
+  "disease_id": "breast-cancer",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "triple-negative (HR-negative / HER2-negative), PD-L1 CPS >= 10",
+    "stage": "advanced / metastatic",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "pembrolizumab",
+        "brand": "Keytruda",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Keytruda (pembrolizumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:pembrolizumab returns 2 Merck Sharp Dohme BLAs (Keytruda BLA125514 and Keytruda Qlex BLA761467) and 0 biosimilars — on-patent anti-PD-1 monoclonal antibody.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pembrolizumab 2 Merck BLAs (Keytruda/Keytruda Qlex), 0 biosimilars. On-patent. Pembrolizumab is the component added to the generic chemotherapy backbone in KEYNOTE-355.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Pembrolizumab on-patent (2 Merck BLAs, 0 biosimilar) confirmed via openFDA drugsfda; KEYNOTE-355 randomized pembrolizumab added to investigator-choice chemotherapy, isolating its incremental effect.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "nab-paclitaxel",
+        "brand": "Abraxane / paclitaxel / gemcitabine+carboplatin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Chemotherapy backbone in KEYNOTE-355 is investigator's choice of nab-paclitaxel, paclitaxel (11 ANDAs, generic), or gemcitabine (11 ANDAs) + carboplatin (8 ANDAs) — all generic small molecules. (Solvent-based paclitaxel and gemcitabine/carboplatin are fully generic; nab-paclitaxel/Abraxane has limited generic competition.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: paclitaxel 11 ANDAs; gemcitabine 11 ANDAs; carboplatin 8 ANDAs — generic chemotherapy backbone options.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gemcitabine%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "anti-PD-1 immune checkpoint inhibitor + chemotherapy",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs chemotherapy alone, CPS >= 10)",
+      "value": 0.27,
+      "ci": [
+        0.05,
+        0.45
+      ],
+      "comparator": "chemotherapy (nab-paclitaxel / paclitaxel / gemcitabine+carboplatin) alone",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Cortes J / Rugo HS, et al. KEYNOTE-355 (global): pembrolizumab + chemotherapy vs placebo + chemotherapy in 1L metastatic TNBC with PD-L1 CPS >= 10. Median OS 23.0 vs 16.1 months (HR 0.73, 95% CI 0.55-0.95; P=0.0093); median PFS 9.7 vs 5.6 months (HR 0.65). Value encoded as 1-HR(OS) = 0.27.",
+        "doi_pmid": "PMC11393332",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11393332/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "immune-mediated adverse events (thyroid, pneumonitis, colitis, hepatitis)",
+        "neutropenia",
+        "anemia",
+        "fatigue"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "KEYNOTE-355 global results, reported within the Asian-subgroup paper (PMC11393332 L32): median OS 23.0 vs 16.1 months (HR 0.73) and median PFS 9.7 vs 5.6 months (HR 0.65) for pembrolizumab + chemotherapy vs chemotherapy in CPS >= 10 metastatic TNBC. FDA-approved and NCCN-preferred 1L for PD-L1 CPS >= 10 TNBC.",
+        "doi_pmid": "PMC11393332",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11393332/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Global KEYNOTE-355 CPS>=10 OS HR 0.73 and PFS HR 0.65 read directly from PMC11393332 L32; the Asian-subgroup CPS>=10 OS HR 0.54 (L44) concurs in direction and magnitude.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "paclitaxel",
+        "brand": "paclitaxel (generic) +/- gemcitabine + carboplatin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: paclitaxel 11 ANDAs, gemcitabine 11 ANDAs, carboplatin 8 ANDAs — the KEYNOTE-355 chemotherapy backbone is entirely generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paclitaxel%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: paclitaxel 11 ANDAs, gemcitabine 11 ANDAs, carboplatin 8 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "cytotoxic chemotherapy (taxane and/or gemcitabine + carboplatin)",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs chemotherapy alone, CPS >= 10)",
+      "value": 0,
+      "comparator": "chemotherapy (nab-paclitaxel / paclitaxel / gemcitabine+carboplatin) alone",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Chemotherapy alone IS the comparator (placebo) arm of KEYNOTE-355; by definition E_gen vs c_0 = 0 on the OS scale (1-HR). The generic regimen reproduces the entire KEYNOTE-355 control arm (median OS 16.1 months) using generic taxane/gemcitabine/carboplatin.",
+        "doi_pmid": "PMC11393332",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11393332/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "neutropenia",
+        "anemia",
+        "peripheral neuropathy",
+        "alopecia"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Generic chemotherapy (taxane or gemcitabine+carboplatin) is the placebo-arm backbone of KEYNOTE-355 (PMC11393332) and the prior 1L standard for metastatic TNBC; median OS 16.1 months in the CPS>=10 control arm.",
+        "doi_pmid": "PMC11393332",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11393332/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Chemotherapy-alone is the explicit comparator arm of KEYNOTE-355 (PMC11393332 L32); generic availability of paclitaxel/gemcitabine/carboplatin confirmed via openFDA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "sacituzumab govitecan",
+          "brand": "Trodelvy",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "Trodelvy (sacituzumab govitecan-hziy)",
+              "biosimilars": []
+            },
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Sacituzumab govitecan (Trodelvy, Gilead) — on-patent Trop-2 antibody-drug conjugate; FDA-approved for pretreated metastatic TNBC (ASCENT). Listed as emerging.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sacituzumab%20govitecan%22&limit=10",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA: sacituzumab govitecan on-patent, 0 biosimilars.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sacituzumab%20govitecan%22&limit=10",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "Trop-2-directed antibody-drug conjugate (topoisomerase-I payload)",
+      "efficacy": {
+        "endpoint": "overall survival (pretreated TNBC, vs single-agent chemotherapy)",
+        "value": 0.52,
+        "comparator": "treatment of physician's choice chemotherapy",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Bardia A, et al. ASCENT: sacituzumab govitecan vs single-agent chemotherapy in pretreated metastatic TNBC, OS HR ~0.48. Emerging frontier in later lines / PD-L1-negative disease.",
+          "doi_pmid": "33999439",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11393332/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "neutropenia",
+          "diarrhea",
+          "anemia",
+          "nausea"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Sacituzumab govitecan (ASCENT) improved OS vs single-agent chemotherapy in pretreated metastatic TNBC; an on-patent ADC expanding the frontier beyond PD-L1-high 1L disease.",
+          "doi_pmid": "33999439",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11393332/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "overall survival (1 - HR)",
+    "efficacy_retention": [
+      0,
+      0
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "KEYNOTE-355 (PMC11393332): pembrolizumab + chemotherapy is the FDA-approved and NCCN-preferred 1L regimen for PD-L1 CPS >= 10 metastatic TNBC; OS HR 0.73 and PFS HR 0.65 vs chemotherapy alone.",
+      "doi_pmid": "PMC11393332",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11393332/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

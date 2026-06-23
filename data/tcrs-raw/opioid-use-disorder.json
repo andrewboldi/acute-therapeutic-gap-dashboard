@@ -1,0 +1,289 @@
+{
+  "disease_id": "opioid-use-disorder",
+  "node": {
+    "name": "Opioid Use Disorder",
+    "system": "Mental health",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 11218519,
+    "mortality": 99555,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Cao J, Li R, Hu G, Huang W. Global and regional burdens of opioid use disorder from 1990 to 2021, with future forecasts to 2050: a systematic analysis for the Global Burden of Disease Study 2021. 2025.",
+      "doi_pmid": "PMC12675459",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12675459/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBD 2021 absolute global figures for opioid use disorder read verbatim from PMC12675459 L32 and confirmed [OK] in paperclip repo wave-mental-health: in 2021 there were 16,164,876 prevalent cases, 99,555 deaths, and 11,218,519 DALYs; High-income North America had the highest age-standardized rates. Unlike the depression/anxiety/schizophrenia GBD causes, OUD is a substance-use-disorder cause with directly attributed deaths, so an absolute annual death count (99,555) is citable for weighting. (Note: this OUD-cause death count is narrower than total opioid-overdose deaths counted under poisoning causes.)",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "opioid-use-disorder",
+      "stratum": { "line_of_therapy": "1L", "population": "adult, moderate-to-severe opioid use disorder (maintenance / medications for OUD)" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "buprenorphine",
+            "brand": "Suboxone (with naloxone) / Subutex",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: buprenorphine has 33 ANDA (generic) applications; the buprenorphine/naloxone sublingual film (Suboxone) has 13 ANDA. Off-patent; generic widely available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22buprenorphine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 33,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 33 ANDA applications for buprenorphine; buprenorphine/naloxone combination film 13 ANDA. Generic widely available. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22buprenorphine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "methadone",
+            "brand": "Methadose / Dolophine",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: methadone hydrochloride has 23-24 ANDA (generic) applications; long off-patent full opioid agonist.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methadone%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 24 ANDA applications for methadone hydrochloride (generic widely available). Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methadone%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Opioid agonist therapy (buprenorphine partial agonist or methadone full agonist); naltrexone antagonist as alternative",
+        "efficacy": {
+          "endpoint": "All-cause mortality rate in vs out of treatment (per 1000 person-years)",
+          "value": 3.20,
+          "ci": [2.65, 3.86],
+          "comparator": "no opioid agonist treatment (out-of-treatment)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Sordo L, et al. Mortality risk during and after opioid substitution treatment: systematic review and meta-analysis of cohort studies. BMJ 2017.",
+            "doi_pmid": "PMC5421454",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421454/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["methadone: QTc prolongation, respiratory depression / overdose risk during induction, requires opioid treatment program dosing", "buprenorphine: precipitated withdrawal if induced too early, diversion", "constipation, sedation"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Opioid substitution treatment markedly reduces mortality: pooled all-cause mortality 11.3 (in-treatment) vs 36.1 (out-of-treatment) per 1000 person-years for methadone (out-to-in RR 3.20) and 4.3 vs 9.5 for buprenorphine (RR 2.20). Both agonist medications are life-saving and both are generic.",
+            "doi_pmid": "PMC5421454",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421454/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Mortality benefit of opioid agonist treatment read verbatim from Sordo et al. BMJ 2017 (PMC5421454 L16: methadone in/out 11.3/36.1 per 1000 PY, RR 3.20; buprenorphine 4.3/9.5, RR 2.20) and confirmed [OK] in paperclip repo wave-mental-health. Generic availability of buprenorphine (33 ANDA), methadone (24 ANDA) and naltrexone (oral 5 ANDA) verified via openFDA. The frontier life-saving regimen is entirely generic.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "buprenorphine",
+            "brand": "Suboxone (with naloxone)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: buprenorphine 33 ANDA; buprenorphine/naloxone film 13 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22buprenorphine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 33,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 33 ANDA applications for buprenorphine. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22buprenorphine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "methadone",
+            "brand": "Methadose",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: methadone hydrochloride 24 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methadone%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 24 ANDA applications for methadone hydrochloride. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methadone%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Opioid agonist therapy (buprenorphine or methadone); identical to frontier",
+        "efficacy": {
+          "endpoint": "All-cause mortality reduction in vs out of treatment; identical to frontier (same molecules)",
+          "value": 3.20,
+          "ci": [2.65, 3.86],
+          "comparator": "no opioid agonist treatment",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Sordo L, et al. Mortality risk during and after opioid substitution treatment. BMJ 2017.",
+            "doi_pmid": "PMC5421454",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421454/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["methadone: QTc prolongation, induction overdose risk", "buprenorphine: precipitated withdrawal, diversion"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "All first-line medications for opioid use disorder - buprenorphine (incl. buprenorphine/naloxone), methadone, and naltrexone - are generic. generic_best == frontier_soc, R = 1. These generics are among the most life-saving medications in psychiatry.",
+            "doi_pmid": "PMC5421454",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421454/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "Every evidence-based medication for opioid use disorder is generic: buprenorphine (partial agonist, incl. buprenorphine/naloxone), methadone (full agonist), and naltrexone (antagonist; oral generic). Opioid agonist treatment cuts all-cause mortality roughly 3-fold (methadone out-to-in RR 3.20; buprenorphine RR 2.20). Frontier == generic, R = 1. The on-patent extended-release injectable naltrexone (Vivitrol) and weekly/monthly buprenorphine depots are conveniences, not efficacy advances - the core life-saving therapy is fully generic. (The only proprietary item in the chain, the buprenorphine/naloxone branding, is itself genericized with 13 ANDAs.)"
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Sordo L, et al. Mortality risk during and after opioid substitution treatment: systematic review and meta-analysis of cohort studies. BMJ 2017.",
+          "doi_pmid": "PMC5421454",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5421454/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Effectiveness of methadone versus buprenorphine in the treatment of opioid use disorder: secondary analyses of prospective cohort study data. 2025. (Both agonists are first-line; methadone offers somewhat higher retention, buprenorphine a safer induction profile.)",
+          "doi_pmid": "PMC12182195",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12182195/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

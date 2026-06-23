@@ -1,0 +1,208 @@
+{
+  "disease_id": "nsclc",
+  "stratum": {
+    "line_of_therapy": "2L",
+    "biomarker": "KRAS G12C-mutant",
+    "stage": "advanced / metastatic (previously treated)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "sotorasib",
+        "brand": "Lumakras",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:sotorasib returns 1 Amgen NDA (Lumakras) and 0 ANDAs — on-patent covalent KRAS G12C inhibitor, no marketed generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sotorasib%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: sotorasib 1 Amgen NDA, 0 ANDAs. On-patent. (Adagrasib, the other KRAS G12C inhibitor, is also on-patent.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sotorasib%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Sotorasib on-patent (1 NDA, 0 ANDA) confirmed via openFDA drugsfda; CodeBreaK 200 (PMC11988231) randomized sotorasib vs generic docetaxel.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "covalent KRAS G12C inhibitor",
+    "efficacy": {
+      "endpoint": "progression-free survival (HR vs docetaxel)",
+      "value": 0.34,
+      "ci": [
+        0.15,
+        0.49
+      ],
+      "comparator": "docetaxel",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "de Langen AJ, et al. CodeBreaK 200: sotorasib vs docetaxel in previously treated KRAS G12C-mutated NSCLC. Median PFS 5.6 vs 4.5 months (HR 0.66; 1-HR=0.34), ORR 28% vs 13%; however median overall survival was NOT improved (10.6 vs 11.3 months). PFS value encoded as 1-HR = 0.34, but the OS endpoint shows no benefit.",
+        "doi_pmid": "PMC11988231",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988231/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "transaminitis (hepatotoxicity)",
+        "diarrhea",
+        "nausea",
+        "fatigue"
+      ],
+      "discontinuation_rate": 0.1
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "CodeBreaK 200 (PMC11988231 L36): sotorasib improved PFS (5.6 vs 4.5 months) and ORR (28% vs 13%) over docetaxel but produced similar overall survival (10.6 vs 11.3 months) with fewer severe toxicities. FDA-approved 2L+ for KRAS G12C NSCLC; an oral targeted option but without a demonstrated OS advantage over generic docetaxel.",
+        "doi_pmid": "PMC11988231",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988231/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "CodeBreaK 200 PFS 5.6 vs 4.5 mo (HR 0.66), ORR 28% vs 13%, and similar OS (10.6 vs 11.3 mo) all read directly from PMC11988231 L36; the molecular-determinants companion analysis (PMC12353874) of the same trial concurs on the modest, non-OS-improving benefit.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "docetaxel",
+        "brand": "docetaxel (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: docetaxel 14 marketed ANDAs — generic taxane. This IS the CodeBreaK 200 comparator arm.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: docetaxel 14 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "taxane cytotoxic chemotherapy",
+    "efficacy": {
+      "endpoint": "overall survival (median months; equivalent to frontier on OS)",
+      "value": 11.3,
+      "comparator": "docetaxel (self / common comparator)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Docetaxel IS the CodeBreaK 200 comparator and produced median OS 11.3 months vs sotorasib 10.6 months — i.e. the generic matches (numerically slightly exceeds) the frontier on the OS endpoint. The frontier's only advantage is PFS/ORR/tolerability, not survival.",
+        "doi_pmid": "PMC11988231",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988231/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "neutropenia / febrile neutropenia",
+        "neuropathy",
+        "alopecia",
+        "fatigue"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Generic docetaxel is the CodeBreaK 200 comparator (PMC11988231), delivering median OS 11.3 months — equivalent to sotorasib (10.6 months) on overall survival. It is the standard generic 2L chemotherapy for NSCLC.",
+        "doi_pmid": "PMC11988231",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988231/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Docetaxel median OS 11.3 mo vs sotorasib 10.6 mo read directly from CodeBreaK 200 (PMC11988231 L36); docetaxel is the explicit randomized comparator. Generic availability (14 ANDAs) confirmed via openFDA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "overall survival",
+    "efficacy_retention": [
+      0.95,
+      1
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "CodeBreaK 200 (PMC11988231): sotorasib is an FDA-approved 2L+ option for KRAS G12C-mutated NSCLC, improving PFS and ORR over docetaxel with better tolerability but without an overall-survival advantage.",
+      "doi_pmid": "PMC11988231",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988231/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

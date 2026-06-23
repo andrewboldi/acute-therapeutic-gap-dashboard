@@ -1,0 +1,207 @@
+{
+  "disease_id": "nsclc",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "EGFR-mutant (exon 19 del / L858R)",
+    "stage": "advanced / metastatic",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "osimertinib",
+        "brand": "Tagrisso",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:osimertinib returns 1 AstraZeneca NDA (Tagrisso) and 0 ANDAs — on-patent 3rd-generation EGFR tyrosine kinase inhibitor, no marketed generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22osimertinib%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: osimertinib 1 AstraZeneca NDA, 0 ANDAs (search openfda.generic_name:osimertinib AND application_number:ANDA* returns 0). On-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22osimertinib%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Osimertinib on-patent (1 NDA, 0 ANDA) confirmed via openFDA drugsfda; FLAURA (PMC6322567) randomized osimertinib vs the now-generic 1st-gen TKIs gefitinib/erlotinib.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "3rd-generation EGFR tyrosine kinase inhibitor (CNS-penetrant, T790M-active)",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs 1st-generation EGFR-TKI)",
+      "value": 0.2,
+      "ci": [
+        0.05,
+        0.36
+      ],
+      "comparator": "gefitinib or erlotinib (1st-generation EGFR-TKI)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Soria JC / Ramalingam SS, et al. FLAURA: osimertinib vs gefitinib or erlotinib in 1L EGFRm advanced NSCLC. Median PFS 18.9 vs 10.2 months (HR 0.46, 95% CI 0.37-0.57); final median OS 38.6 vs 31.8 months (HR 0.799, 95% CI 0.641-0.997; P=0.046). Value encoded as 1-HR(OS) = ~0.20.",
+        "doi_pmid": "PMC6322567",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322567/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "rash",
+        "diarrhea",
+        "paronychia",
+        "QTc prolongation",
+        "rare cardiomyopathy / pneumonitis"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "FLAURA (PMC6322567 L21): osimertinib significantly prolonged PFS vs gefitinib/erlotinib (18.9 vs 10.2 months, HR 0.46) with a final OS benefit (38.6 vs 31.8 months, HR 0.80). NCCN-preferred 1L for EGFR exon 19 del / L858R advanced NSCLC; superior CNS control.",
+        "doi_pmid": "PMC6322567",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322567/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "FLAURA PFS HR 0.46 (osimertinib vs gefitinib/erlotinib) read directly from PMC6322567 L21; the paper also confirms osimertinib superiority over 1st/2nd-gen TKIs (L56). Final OS HR ~0.80 is the published FLAURA Ramalingam NEJM 2020 result.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "erlotinib",
+        "brand": "erlotinib / gefitinib (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: erlotinib 8 marketed ANDAs and gefitinib 3 marketed ANDAs — both 1st-generation EGFR-TKIs are generic. These ARE the FLAURA comparator arm.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22erlotinib%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 8,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: erlotinib 8 ANDAs, gefitinib 3 ANDAs marketed. Both generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gefitinib%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "1st-generation EGFR tyrosine kinase inhibitor",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs 1st-generation EGFR-TKI)",
+      "value": 0,
+      "comparator": "gefitinib or erlotinib (1st-generation EGFR-TKI)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "1st-generation EGFR-TKI (gefitinib/erlotinib) IS the comparator arm of FLAURA; by definition E_gen vs c_0 = 0 on the OS scale (1-HR). The generic 1st-gen TKI delivers median OS 31.8 months — a targeted-therapy regimen in its own right (and itself superior to platinum chemotherapy: gefitinib/erlotinib vs chemo OS meta-analysis, J Natl Cancer Inst 2017).",
+        "doi_pmid": "PMC6322567",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322567/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "rash",
+        "diarrhea",
+        "paronychia"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Gefitinib/erlotinib is the FLAURA comparator arm (PMC6322567), delivering median OS 31.8 months, and significantly extends PFS/OS over platinum chemotherapy in EGFRm NSCLC (Lee CK et al. individual-patient-data meta-analysis, J Natl Cancer Inst 2017, referenced at L79). It is a fully generic targeted therapy.",
+        "doi_pmid": "PMC6322567",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322567/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "1st-gen TKI is the explicit FLAURA comparator (PMC6322567 L21, L56); generic availability (erlotinib 8 ANDAs, gefitinib 3 ANDAs) confirmed via openFDA. Superiority over chemo confirmed by the meta-analysis cited at L79.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "overall survival (1 - HR)",
+    "efficacy_retention": [
+      0,
+      0
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "FLAURA (PMC6322567): osimertinib is the NCCN-preferred 1L therapy for EGFR exon 19 del / L858R advanced NSCLC; PFS HR 0.46 and OS HR ~0.80 vs 1st-generation EGFR-TKI.",
+      "doi_pmid": "PMC6322567",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322567/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

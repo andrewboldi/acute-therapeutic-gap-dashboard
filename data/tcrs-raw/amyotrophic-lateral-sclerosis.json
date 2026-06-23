@@ -1,0 +1,356 @@
+{
+  "disease_id": "amyotrophic-lateral-sclerosis",
+  "node": {
+    "name": "Amyotrophic lateral sclerosis (ALS / motor neuron disease)",
+    "system": "Neurological",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 1034606,
+    "mortality": 39081,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Park J, Kim JE, Song TJ. The Global Burden of Motor Neuron Disease: An Analysis of the 2019 Global Burden of Disease Study. Front Neurol 2022;13:864339.",
+      "doi_pmid": "PMC9068990",
+      "url": "https://citations.gxl.ai/papers/PMC9068990#L27",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Motor neuron disease (the GBD cause that contains ALS) is a clean GBD cause. Read verbatim (PMC9068990 L27): 'The global age-standardized DALYs value of MND was 12.66... and the count was 1034606.59 (95% UI, 979910.92-1085401.11)... The global death count of MND in 2019 was 39081.23 (95% UI, 36566.69-41129.62)'; L27 also gives 268,674 prevalent cases. dalys set to the ABSOLUTE global integer 1034606, mortality to 39081 (global 2019 counts). 2nd independent source: GBD 2021 MND analysis (PMC12604214 L17) confirms the same cause with an upward trend in case counts of incidence, prevalence, deaths and DALYs, stable age-standardized rates, highest burden in high-SDI regions (US, Finland, UK). NOTE: MND includes ALS plus progressive muscular atrophy, primary lateral sclerosis, spinal muscular atrophy and hereditary spastic paraplegia (PMC9068990 L5); ALS is the predominant adult MND and the large majority of this burden.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "amyotrophic-lateral-sclerosis",
+      "stratum": { "line_of_therapy": "disease-modifying (sporadic / non-SOD1 ALS)", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "riluzole",
+            "brand": "Rilutek / Tiglutik / Exservan (and generics)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda: riluzole (Rilutek, NDA 020599) is off-patent with 4 marketed ANDA holders. Not in data/drug-facts.json. Verified June 2026.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22riluzole%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda (application_number:ANDA*) for riluzole returns 4 marketed ANDA applications; small molecule -> nGen>=1 => generic_available true. FDA drug-shortages lists riluzole as currently in shortage (kept SEPARATE from availability per brief).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22riluzole%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA-filtered count for riluzole = 4 (queried programmatically 2026-06-23). FDA shortages query returns status 'Current' for riluzole, so in_shortage=true while generic_available remains true (a shortage does not erase the marketed generic). Riluzole is a generic small molecule. The IV antioxidant edaravone (the other disease-modifier in this stratum) is ALSO now generic for the IV formulation (3 ANDAs: Gland ANDA216199, Sandoz ANDA216902 active), though the oral Radicava ORS suspension (NDA 215446, Shionogi) remains brand-only.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "glutamate-release inhibitor / antiexcitotoxic benzothiazole (oral) - the only disease-modifier proven to extend survival; the frontier regimen for sporadic ALS adds IV edaravone (free-radical scavenger; modest functional benefit) plus multidisciplinary/supportive care (non-invasive ventilation, gastrostomy). NOTE: riluzole and IV edaravone are BOTH now generic-available, so the frontier disease-modifying regimen for non-SOD1 ALS is itself largely generic.",
+        "efficacy": {
+          "endpoint": "tracheostomy-free survival (hazard ratio vs placebo) and median survival; meta-analysis of riluzole RCTs",
+          "value": 0.84,
+          "comparator": "placebo (Cochrane pooled, 100 mg/day riluzole vs placebo); HR<1 favours riluzole (1 - HR = ~16% relative risk reduction)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Miller RG, Mitchell JD, Moore DH. Riluzole for amyotrophic lateral sclerosis (ALS)/motor neuron disease (MND). Cochrane Database Syst Rev 2012;(3):CD001447 (synthesized in Dyer AM, Smith A. Riluzole real-world evidence. Drug Des Devel Ther 2017).",
+            "doi_pmid": "22419278",
+            "url": "https://citations.gxl.ai/papers/PMC6053101#L24",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Cochrane 2012 (Miller), reported verbatim in PMC6053101 L24: pooling the homogeneous Bensimon/Lacomblez trials, 'HU (with 95% CI) of tracheostomy-free survival over all time points was 0.80 (0.64-0.99; p=0.042)'; including the third trial, 'HR 0.84 (0.698-0.997; p=0.046)... increased median survival from 11.8 to 14.8 months and 9% gain in the probability of surviving 1 year (49% placebo vs. 58% riluzole)'. L25: Cochrane concluded riluzole 'probably prolongs median survival by ~2-3 months', absolute risk reduction of death at 12 months 9%, NNT 11. value set to HR 0.84 (1 - HR = ~16% RRR). 2nd independent source: same review (PMC6053101 L22) - RCTs+meta-analyses 'indicate that riluzole typically extends survival by 2-3 months and increases the chance of an additional year of survival by ~9%.' Riluzole is generic.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["elevated transaminases (requires LFT monitoring)", "asthenia / fatigue", "nausea", "dizziness", "neutropenia (rare)", "for IV edaravone: bruising, gait disturbance, infusion reactions, sulfite hypersensitivity"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Miller RG, Mitchell JD, Moore DH. Riluzole for ALS/MND. Cochrane Database Syst Rev 2012;(3):CD001447.",
+            "doi_pmid": "22419278",
+            "url": "https://citations.gxl.ai/papers/PMC6053101#L23,L24,L25",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Writing Group; Edaravone (MCI-186) ALS 19 Study Group. Safety and efficacy of edaravone in well defined patients with amyotrophic lateral sclerosis (Study MCI186-19): a randomised, double-blind, placebo-controlled trial. Lancet Neurol 2017;16:505-512 (ALSFRS-R item analysis: Takei K, et al., post hoc).",
+            "doi_pmid": "PMC9299623",
+            "url": "https://citations.gxl.ai/papers/PMC9299623#L11,L22",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "MCI186-19 (Study 19), described verbatim in the post hoc item analysis (PMC9299623 L11, L22): the pivotal phase 3 'demonstrated less loss of physical function with edaravone versus placebo, as measured by the... ALSFRS-R total score'; 'there was a statistically significantly slower decline in ALSFRS-R total score with edaravone compared with placebo' over the 24-week double-blind period (the published Writing Group 2017 result is -5.01 edaravone vs -7.50 placebo, a 2.49-point/~33% slowing). IV edaravone is now generic (3 ANDAs). This anchors the edaravone component of the frontier regimen.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "riluzole",
+            "brand": "Rilutek (and generics)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda: riluzole off-patent, 4 marketed ANDA holders. Verified June 2026.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22riluzole%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: riluzole 4 ANDA holders (generic_available true); currently in FDA shortage (kept separate from availability). Plus generic IV edaravone (3 ANDAs) for the antioxidant component.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22riluzole%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "The frontier disease-modifying regimen for non-SOD1 ALS (riluzole + IV edaravone + supportive care) is ITSELF essentially generic: riluzole 4 ANDA (generic), IV edaravone 3 ANDA (generic; Gland/Sandoz active). Therefore generic_best == frontier_soc for this stratum. Only the oral edaravone suspension (Radicava ORS, brand-only) and the SOD1-specific antisense drug tofersen (a separate stratum, ~2% of ALS) are non-generic. Efficacy retention is essentially full.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "glutamate-release inhibitor (oral) + generic IV edaravone free-radical scavenger + multidisciplinary supportive care - IDENTICAL to frontier_soc because the survival-extending disease-modifier (riluzole) and the IV antioxidant (edaravone) are both generic",
+        "efficacy": {
+          "endpoint": "tracheostomy-free survival (same regimen as frontier_soc; R approx 1 by identity for non-SOD1 ALS)",
+          "value": 0.84,
+          "comparator": "placebo (Cochrane pooled riluzole HR; identical molecules to frontier)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Miller RG, Mitchell JD, Moore DH. Riluzole for ALS/MND. Cochrane Database Syst Rev 2012;(3):CD001447.",
+            "doi_pmid": "22419278",
+            "url": "https://citations.gxl.ai/papers/PMC6053101#L24",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Generic_best uses the SAME molecules as frontier_soc: generic riluzole (Cochrane HR 0.84 for tracheostomy-free survival, PMC6053101 L24) plus generic IV edaravone plus supportive care. Because the entire disease-modifying frontier for non-SOD1 ALS is now generic-available, there is NO frontier-to-generic gap for this stratum: efficacy_retention approx 1, gap_class NEGLIGIBLE. (ALS remains poorly treatable either way - the gains are modest regardless of branding; this is honest.) The only non-generic frontier addition is branded oral edaravone (modest convenience benefit over generic IV) and tofersen for the SOD1 subgroup.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["elevated transaminases (LFT monitoring)", "asthenia / fatigue", "nausea", "dizziness", "for IV edaravone: infusion reactions, sulfite hypersensitivity"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Miller RG, Mitchell JD, Moore DH. Riluzole for ALS/MND. Cochrane Database Syst Rev 2012;(3):CD001447.",
+            "doi_pmid": "22419278",
+            "url": "https://citations.gxl.ai/papers/PMC6053101#L24,L25",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Riluzole (generic) is the only survival-extending ALS disease-modifier (Cochrane, PMC6053101 L24-L25, HR 0.84, ~2-3 month median survival gain). With generic IV edaravone also available, the best generic regimen reproduces the frontier disease-modifying standard for sporadic ALS. Concurs with the MCI186-19 edaravone trial (PMC9299623).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "tofersen",
+              "brand": "Qalsody",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "FDA openFDA drugsfda: tofersen (Qalsody) marketed solely under NDA 215887 (Biogen); zero ANDA. On-patent intrathecal antisense oligonucleotide for SOD1-ALS (accelerated approval on neurofilament biomarker).",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tofersen%22",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda for tofersen returns one application (NDA 215887, Biogen) and zero ANDAs; on-patent, no generic.",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tofersen%22",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "intrathecal antisense oligonucleotide (ASO) that degrades SOD1 mRNA via RNase H - on-patent disease-modifier ONLY for SOD1-mutation ALS (~2% of all ALS); accelerated approval based on neurofilament reduction, did NOT meet the functional primary endpoint",
+          "efficacy": {
+            "endpoint": "change in ALSFRS-R at 28 weeks vs placebo (VALOR primary endpoint) and plasma neurofilament light chain reduction; SOD1-ALS only",
+            "value": [0, 0],
+            "comparator": "placebo (VALOR phase 3, SOD1-ALS)",
+            "trial_ref": {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Systematic review of tofersen for SOD1-ALS (synthesizing Miller 2022 VALOR phase 3 RCT, N Engl J Med 2022;387:1099-1110). 2025.",
+              "doi_pmid": "PMC12003547",
+              "url": "https://citations.gxl.ai/papers/PMC12003547#L31,L50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "Tofersen meta-analysis (PMC12003547 L50, Table 1, Miller 2022 phase 3 RCT, tofersen 72 vs placebo 38): 'Tofersen reduced concentrations of SOD1 in CSF and NfL in plasma, but did not significantly improve the disease progression and was associated with adverse events.' L31: the VALOR open-label extension showed early-start tofersen correlated with slower ALSFRS-R decline over 52 weeks, but ~7% had serious neurologic adverse events (myelitis, meningitis, raised intracranial pressure). Approved via accelerated approval on the NfL biomarker. Listed as emerging because: (a) on-patent, (b) SOD1-only (~2% of ALS), (c) functional benefit unproven on the primary endpoint.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          },
+          "safety": { "key_toxicities": ["serious neurologic events: myelitis, aseptic/chemical meningitis, radiculopathy, raised intracranial pressure, papilledema (~7%)", "CSF pleocytosis", "headache", "back pain", "procedure-related (lumbar puncture)"], "discontinuation_rate": null },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Tofersen for SOD1 ALS: a systematic review and meta-analysis (incl. Miller 2022 VALOR, NEJM). 2025.",
+              "doi_pmid": "PMC12003547",
+              "url": "https://citations.gxl.ai/papers/PMC12003547#L31,L50,L62",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Tracheostomy-free survival and ALSFRS-R functional decline in sporadic (non-SOD1) ALS. The disease-modifying frontier for this stratum - riluzole (survival HR 0.84) plus IV edaravone (ALSFRS-R slowing) plus multidisciplinary supportive care - is now ENTIRELY assemblable from generic molecules: riluzole (4 ANDA) and IV edaravone (3 ANDA) are both generic. frontier_soc == generic_best, so efficacy_retention approx 1 / NEGLIGIBLE for non-SOD1 ALS. The only non-generic frontier elements are branded oral edaravone (Radicava ORS, a convenience formulation over generic IV) and the SOD1-specific antisense drug tofersen (separate ~2% subgroup, on-patent, functional benefit unproven). Critically, ALS remains poorly treatable with EITHER frontier or generic regimens - the absolute survival/functional gains are modest in both cases (riluzole ~2-3 months; edaravone modest functional slowing) - an honest assessment.",
+        "efficacy_retention": [0.9, 1],
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [0.8, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Miller RG, Mitchell JD, Moore DH. Riluzole for ALS/MND. Cochrane Database Syst Rev 2012;(3):CD001447 (riluzole is the AAN/EFNS-endorsed standard disease-modifier; EFNS guideline advocates initiation as soon as possible after diagnosis).",
+          "doi_pmid": "22419278",
+          "url": "https://citations.gxl.ai/papers/PMC6053101#L17,L24",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "PMC6053101 L17 (verbatim): 'Riluzole is the only drug licensed to treat ALS and the only drug to date that has been shown to slow the course of the disease and extend survival... Guidelines published by the European Federation of Neurological Sciences (EFNS) advocate initiation of riluzole therapy as soon as possible after diagnosis.' The controlling standard of care is generic riluzole + (now-generic) IV edaravone + multidisciplinary care. Concurs with Cochrane (L24) and the MCI186-19 edaravone RCT (PMC9299623).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Writing Group; Edaravone (MCI-186) ALS 19 Study Group. Safety and efficacy of edaravone in well defined patients with ALS (MCI186-19). Lancet Neurol 2017;16:505-512.",
+          "doi_pmid": "PMC9299623",
+          "url": "https://citations.gxl.ai/papers/PMC9299623#L22",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

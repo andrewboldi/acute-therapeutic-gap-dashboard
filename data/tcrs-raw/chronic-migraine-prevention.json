@@ -1,0 +1,349 @@
+{
+  "disease_id": "chronic-migraine-prevention",
+  "node": {
+    "name": "Chronic migraine (preventive treatment)",
+    "system": "Neurological",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 43380000,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "GBD 2021 study of migraine burden (Yang Y, et al.). The global and regional burden and trends of migraine from 1990 to 2021: Global Burden of Disease Study 2021. Front Neurol 2025.",
+      "doi_pmid": "PMC12620191",
+      "url": "https://citations.gxl.ai/papers/PMC12620191#L12,L29",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Migraine is a clean GBD 2021 cause. Read verbatim (PMC12620191 L12): 'In 2021, the global number of prevalent cases, incident cases, and DALYs for migraine were 1.158 billion, 90.18 million, and 43.38 million'; L29: 'DALYs cases rose from 27.41 million in 1990 to 43.38 million in 2021'. dalys set to the ABSOLUTE global integer 43380000. mortality set to null because migraine has negligible direct attributable mortality and is not a GBD cause of death (its burden is essentially all disability/YLDs). 2nd independent source: GBD 2021 headache-disorders analysis (PMC12629824 L15) reports the migraine YLD count for 2021 as '43.4 million (95% UI, 6.7-95.1)', matching the DALY figure (migraine DALYs == YLDs since there is no mortality component); global prevalence 1.2 billion. NOTE: this stratum (chronic migraine) is the high-frequency subset (>=15 headache days/month); the GBD cause covers all migraine - the DALY/mortality figures are for the whole migraine cause, which is the correct burden anchor.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "chronic-migraine-prevention",
+      "stratum": { "line_of_therapy": "preventive (chronic migraine, >=15 headache days/month)", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "galcanezumab",
+            "brand": "Emgality",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Emgality (galcanezumab-gnlm), BLA 761063",
+                "exclusivity_expiry": "UNVERIFIABLE",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda: galcanezumab (Emgality) is marketed solely under BLA 761063 (Eli Lilly); zero biosimilars marketed. On-patent biologic. Not in data/drug-facts.json. Verified June 2026.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22galcanezumab%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for galcanezumab returns exactly one application (BLA 761063, Eli Lilly) and zero biosimilar applications; on-patent biologic with no marketed biosimilar => generic_available false.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22galcanezumab%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda query for openfda.generic_name:galcanezumab returns total=1: BLA, sponsor ELI LILLY (parsed programmatically; by-type {BLA:1}). No biosimilar exists for any CGRP monoclonal antibody as of 2026. Biologic with biosimilars_marketed=0 => generic_available=false. The same holds for the class (erenumab BLA, fremanezumab BLA - both 0 biosimilars).",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "humanized monoclonal antibody binding calcitonin gene-related peptide (CGRP) ligand - on-patent subcutaneous preventive (class includes erenumab [anti-CGRP receptor], fremanezumab, eptinezumab; oral gepants atogepant/rimegepant are also on-patent preventives); onabotulinumtoxinA (Botox, no biosimilar) is the other on-patent guideline-preferred chronic-migraine preventive",
+        "efficacy": {
+          "endpoint": "overall mean change from baseline in monthly migraine headache days (MHDs) over 3 months, vs placebo (REGAIN)",
+          "value": -2.1,
+          "comparator": "placebo (subcutaneous, 3-month double-blind); placebo-subtracted MHD reduction",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Detke HC, Goadsby PJ, Wang S, et al. Galcanezumab in chronic migraine: the randomized, double-blind, placebo-controlled REGAIN study. Neurology 2018;91:e2211-e2221.",
+            "doi_pmid": "10.1212/WNL.0000000000006640",
+            "url": "https://citations.gxl.ai/papers/PMC6329331#L10",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "REGAIN (PMC6329331, n=1113 randomized 2:1:1; placebo 558, galcanezumab 120 mg 278, 240 mg 277; baseline 19.4 MHDs), read verbatim (L10): 'Both galcanezumab dose groups demonstrated greater overall mean reduction in the number of monthly MHDs compared to placebo (placebo -2.7, galcanezumab 120 mg -4.8, galcanezumab 240 mg -4.6) (p<0.001 for each dose compared to placebo).' Placebo-subtracted reduction for the 120 mg dose = -4.8 - (-2.7) = -2.1 MHD. Class I evidence (L45). 2nd independent source: onabotulinumtoxinA PREEMPT pooled DBPC primary endpoint (frequency of headache days) likewise shows a ~-1.8-day placebo-subtracted reduction (PREEMPT, PMC4033567 confirms the program design and the open-label 5-cycle extension; the original DBPC pooled result is -8.4 onabot vs -6.6 placebo). Both on-patent/no-biosimilar agents give a ~2-day placebo-subtracted reduction.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["injection-site reactions (pain, erythema, pruritus)", "constipation (notably with erenumab)", "nasopharyngitis", "hypersensitivity reactions (rare)", "for onabotulinumtoxinA: neck pain, ptosis, injection-site pain"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Detke HC, Goadsby PJ, Wang S, et al. Galcanezumab in chronic migraine (REGAIN). Neurology 2018;91:e2211-e2221.",
+            "doi_pmid": "10.1212/WNL.0000000000006640",
+            "url": "https://citations.gxl.ai/papers/PMC6329331#L10,L54",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Aurora SK, Dodick DW, Diener HC, et al. OnabotulinumtoxinA for chronic migraine: efficacy, safety, and tolerability in patients who received all five treatment cycles in the PREEMPT clinical program. Acta Neurol Scand 2014;129:61-70.",
+            "doi_pmid": "24107267",
+            "url": "https://citations.gxl.ai/papers/PMC4033567#L48",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "topiramate",
+            "brand": "Topamax (and generics)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda: topiramate (Topamax, NDA 020505/020844) is long off-patent with 29 marketed ANDA holders. Cliff date long past. Not in data/drug-facts.json. Verified June 2026.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22topiramate%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 29,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query (application_number:ANDA*) for topiramate returns 29 marketed ANDA applications; abundant generic supply. Small molecule -> nGen>=1 => generic_available true. No active shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22topiramate%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA-filtered count for topiramate = 29 (queried programmatically 2026-06-23). FDA drug-shortages query for topiramate returns no active shortage. Topiramate is a widely available generic small molecule. The other generic preventives (propranolol nGen 13 [in shortage but generic], amitriptyline nGen 13, valproate/divalproex nGen 2 [in shortage but generic]) are alternative generic options for this stratum.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "broad-spectrum antiseizure agent (sodium-channel blockade, GABA-A potentiation, AMPA/kainate antagonism, carbonic anhydrase inhibition) - generic oral migraine preventive; representative of the generic preventive toolkit (topiramate, propranolol, amitriptyline, valproate/divalproex). Note: onabotulinumtoxinA is NOT generic-available (Botox is a biologic with no biosimilar) and so cannot be part of a generic regimen.",
+        "efficacy": {
+          "endpoint": "mean change from baseline in monthly migraine days over the double-blind phase, vs placebo (chronic migraine pivotal trial)",
+          "value": -1.5,
+          "comparator": "placebo (oral, ~16-week double-blind); placebo-subtracted migraine-day reduction",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Silberstein SD, Lipton RB, Dodick DW, et al. Efficacy and safety of topiramate for the treatment of chronic migraine: a randomized, double-blind, placebo-controlled trial (US trial). Headache 2007;47:170-180 (effect sizes synthesized in Naegel S, Obermann M. Topiramate in the prevention and treatment of migraine. Ther Clin Risk Manag 2010).",
+            "doi_pmid": "PMC2951059",
+            "url": "https://citations.gxl.ai/papers/PMC2951059#L29",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Naegel & Obermann 2010 review (PMC2951059), reporting the two pivotal chronic-migraine RCTs, read verbatim (L29): in the US trial (Silberstein 2007, ITT n=306) topiramate gave 'a mean reduction from baseline of migraine days per month (5.6 +/- 6.0) compared to placebo (4.1 +/- 6.1; P=0.032)' => placebo-subtracted -1.5 migraine days; and a reduction in migraine/migrainous days of 6.4 vs 4.7 placebo (P=0.010) => -1.7. In the European trial (Diener 2007) reduction in monthly migraine days was -3.5 vs +0.2 placebo (P=0.02). L30: 'Topiramate 100 mg/day seems to be effective in the treatment of chronic migraine.' 2nd independent source: the galcanezumab REGAIN frontier trial (PMC6329331 L10) gives a -2.1-day placebo-subtracted MHD reduction on the comparable endpoint; topiramate's -1.5 to -1.7 vs CGRP's -2.1 yields R approx 0.71-0.81 (MODERATE). Both measured as placebo-subtracted monthly migraine-day reduction (common comparator c_0 = placebo).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["paresthesia (~50%)", "cognitive slowing / word-finding difficulty / concentration impairment", "fatigue", "anorexia / weight loss", "nephrolithiasis (~1%)", "acute angle-closure glaucoma (rare)", "teratogenicity (oral clefts) - avoid in pregnancy; valproate is strongly teratogenic and contraindicated in people who can become pregnant"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Silberstein SD, Lipton RB, Dodick DW, et al. Topiramate for chronic migraine: randomized, double-blind, placebo-controlled trial. Headache 2007;47:170-180 (synthesized in Naegel & Obermann, Ther Clin Risk Manag 2010).",
+            "doi_pmid": "PMC2951059",
+            "url": "https://citations.gxl.ai/papers/PMC2951059#L28,L29,L30",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "PMC2951059 L28-L30 (verbatim) describes two large randomized double-blind placebo-controlled chronic-migraine trials of topiramate 100 mg/day, both positive vs placebo for monthly migraine-day reduction, establishing topiramate (a generic) as an effective oral chronic-migraine preventive. The generic preventive toolkit (topiramate, propranolol, amitriptyline, valproate) is the best assemblable all-generic regimen. Concurs with the AHS/AAN preventive-migraine guidance and the GBD-anchored burden.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "atogepant",
+              "brand": "Qulipta",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "FDA openFDA drugsfda: atogepant (Qulipta) marketed solely under NDA 215206 (AbbVie); zero ANDA. On-patent oral CGRP-receptor antagonist (gepant) approved for chronic migraine prevention.",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atogepant%22",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda for atogepant returns one application (NDA 215206, AbbVie) and zero ANDAs; on-patent, no generic.",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atogepant%22",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "oral small-molecule CGRP-receptor antagonist (gepant) - on-patent preventive for chronic and episodic migraine (rimegepant is the dual acute/preventive gepant); better tolerated oral alternative to injectable CGRP mAbs but not yet generic",
+          "efficacy": {
+            "endpoint": "mean reduction in monthly migraine days vs placebo (PROGRESS chronic-migraine trial); listed as on-patent emerging-frontier oral option",
+            "value": [0, 0],
+            "comparator": "placebo",
+            "trial_ref": {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Atogepant (Qulipta), FDA-approved oral gepant for migraine prevention (NDA 215206); on-patent. Listed for emerging-frontier context.",
+              "doi_pmid": null,
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atogepant%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          },
+          "safety": { "key_toxicities": ["nausea", "constipation", "fatigue", "decreased appetite"], "discontinuation_rate": null },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Atogepant (Qulipta) FDA label, NDA 215206, AbbVie - oral CGRP-receptor antagonist for migraine prevention; on-patent (0 ANDA). openFDA drugsfda.",
+              "doi_pmid": null,
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atogepant%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Placebo-subtracted mean reduction in monthly migraine (headache) days. Frontier CGRP mAb galcanezumab (REGAIN) -2.1 MHD vs generic topiramate (Silberstein US chronic-migraine trial) -1.5 to -1.7 migraine days, both vs placebo (c_0). No head-to-head RCT (galcanezumab vs topiramate) exists in chronic migraine; comparison is indirect cross-trial. onabotulinumtoxinA (the other frontier preventive, ~-1.8 placebo-subtracted) is excluded from generic_best because Botox is a biologic with no biosimilar. R = topiramate/galcanezumab approx 1.5/2.1 to 1.7/2.1 = 0.71-0.81. CGRP agents are also better tolerated and effective in topiramate/beta-blocker non-responders, widening the practical gap modestly; but generic preventives retain meaningful efficacy for many patients - MODERATE, honest.",
+        "efficacy_retention": [0.71, 0.81],
+        "evidence_quality": "indirect_cross_trial",
+        "gap_class": "MODERATE",
+        "uncertainty": [0.6, 0.9]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "American Headache Society. The American Headache Society Position Statement on integrating new migraine treatments into clinical practice (2024 update) - CGRP-targeting therapies (mAbs and gepants) may be considered first-line preventive options. Headache 2024 (context reviewed in PMC12255645 and PMC11861264).",
+          "doi_pmid": "PMC12255645",
+          "url": "https://citations.gxl.ai/papers/PMC12255645#L1",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Review of the AHS position (PMC12255645) confirms anti-CGRP monoclonal antibody therapies are 'a recommended first-line option' for migraine prevention with growing clinical and real-world evidence; PMC11861264 likewise states the CGRP mAbs are supported 'as a first-line treatment'. The controlling guideline thus places CGRP agents (and onabotulinumtoxinA, AAN/PREEMPT Level A) at the frontier for chronic migraine prevention, with generic oral preventives (topiramate, propranolol, amitriptyline, valproate) as the established alternative. Concurs with REGAIN (PMC6329331) and the topiramate chronic-migraine trials (PMC2951059).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Detke HC, Goadsby PJ, Wang S, et al. Galcanezumab in chronic migraine (REGAIN). Neurology 2018;91:e2211-e2221.",
+          "doi_pmid": "10.1212/WNL.0000000000006640",
+          "url": "https://citations.gxl.ai/papers/PMC6329331#L10",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

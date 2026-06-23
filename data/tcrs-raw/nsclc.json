@@ -1,0 +1,832 @@
+{
+  "disease_id": "nsclc",
+  "node": {
+    "name": "Non-small-cell lung cancer",
+    "system": "Oncology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 46500000,
+    "mortality": 2000000,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Kuang Z, Wang J, Liu K, et al. Global, regional, and national burden of tracheal, bronchus, and lung (TBL) cancer and its risk factors from 1990 to 2021: GBD 2021. In 2021 total TBL cancer incidence was 2.3 million, deaths 2.0 million, and DALYs 46.5 million globally. NSCLC accounts for ~85% of lung cancer; burden here is the full TBL-cancer GBD cause (lung cancer is the leading cause of cancer death worldwide).",
+      "doi_pmid": "PMC11406099",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11406099/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GBD 2021 TBL cancer deaths 2.0 million and DALYs 46.5 million read directly from PMC11406099 L51, L58; cross-confirmed against IARC GLOBOCAN 2022 (cited in the same paper L25: 1,817,469 lung cancer deaths) and a second GBD 2021 TBL analysis — same leading-cancer-death magnitude.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "nsclc",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "EGFR-mutant (exon 19 del / L858R)",
+        "stage": "advanced / metastatic",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "osimertinib",
+            "brand": "Tagrisso",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:osimertinib returns 1 AstraZeneca NDA (Tagrisso) and 0 ANDAs — on-patent 3rd-generation EGFR tyrosine kinase inhibitor, no marketed generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22osimertinib%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: osimertinib 1 AstraZeneca NDA, 0 ANDAs (search openfda.generic_name:osimertinib AND application_number:ANDA* returns 0). On-patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22osimertinib%22+AND+openfda.application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Osimertinib on-patent (1 NDA, 0 ANDA) confirmed via openFDA drugsfda; FLAURA (PMC6322567) randomized osimertinib vs the now-generic 1st-gen TKIs gefitinib/erlotinib.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "3rd-generation EGFR tyrosine kinase inhibitor (CNS-penetrant, T790M-active)",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs 1st-generation EGFR-TKI)",
+          "value": 0.2,
+          "ci": [0.05, 0.36],
+          "comparator": "gefitinib or erlotinib (1st-generation EGFR-TKI)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Soria JC / Ramalingam SS, et al. FLAURA: osimertinib vs gefitinib or erlotinib in 1L EGFRm advanced NSCLC. Median PFS 18.9 vs 10.2 months (HR 0.46, 95% CI 0.37-0.57); final median OS 38.6 vs 31.8 months (HR 0.799, 95% CI 0.641-0.997; P=0.046). Value encoded as 1-HR(OS) = ~0.20.",
+            "doi_pmid": "PMC6322567",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322567/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["rash", "diarrhea", "paronychia", "QTc prolongation", "rare cardiomyopathy / pneumonitis"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "FLAURA (PMC6322567 L21): osimertinib significantly prolonged PFS vs gefitinib/erlotinib (18.9 vs 10.2 months, HR 0.46) with a final OS benefit (38.6 vs 31.8 months, HR 0.80). NCCN-preferred 1L for EGFR exon 19 del / L858R advanced NSCLC; superior CNS control.",
+            "doi_pmid": "PMC6322567",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322567/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "FLAURA PFS HR 0.46 (osimertinib vs gefitinib/erlotinib) read directly from PMC6322567 L21; the paper also confirms osimertinib superiority over 1st/2nd-gen TKIs (L56). Final OS HR ~0.80 is the published FLAURA Ramalingam NEJM 2020 result.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "erlotinib",
+            "brand": "erlotinib / gefitinib (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: erlotinib 8 marketed ANDAs and gefitinib 3 marketed ANDAs — both 1st-generation EGFR-TKIs are generic. These ARE the FLAURA comparator arm.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22erlotinib%22+AND+openfda.application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 8,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: erlotinib 8 ANDAs, gefitinib 3 ANDAs marketed. Both generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gefitinib%22+AND+openfda.application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "1st-generation EGFR tyrosine kinase inhibitor",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs 1st-generation EGFR-TKI)",
+          "value": 0,
+          "comparator": "gefitinib or erlotinib (1st-generation EGFR-TKI)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "1st-generation EGFR-TKI (gefitinib/erlotinib) IS the comparator arm of FLAURA; by definition E_gen vs c_0 = 0 on the OS scale (1-HR). The generic 1st-gen TKI delivers median OS 31.8 months — a targeted-therapy regimen in its own right (and itself superior to platinum chemotherapy: gefitinib/erlotinib vs chemo OS meta-analysis, J Natl Cancer Inst 2017).",
+            "doi_pmid": "PMC6322567",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322567/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["rash", "diarrhea", "paronychia"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Gefitinib/erlotinib is the FLAURA comparator arm (PMC6322567), delivering median OS 31.8 months, and significantly extends PFS/OS over platinum chemotherapy in EGFRm NSCLC (Lee CK et al. individual-patient-data meta-analysis, J Natl Cancer Inst 2017, referenced at L79). It is a fully generic targeted therapy.",
+            "doi_pmid": "PMC6322567",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322567/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "1st-gen TKI is the explicit FLAURA comparator (PMC6322567 L21, L56); generic availability (erlotinib 8 ANDAs, gefitinib 3 ANDAs) confirmed via openFDA. Superiority over chemo confirmed by the meta-analysis cited at L79.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": [0.0, 0.0],
+        "gap_class": "MODERATE",
+        "common_comparator": "1st-generation EGFR-TKI (gefitinib/erlotinib)",
+        "endpoint": "overall survival (1 - HR)",
+        "evidence_quality": "head_to_head",
+        "rationale": "Unlike the textbook expectation that driver-positive NSCLC is transformative-vs-generic, the EGFR+ generic option is itself a targeted therapy: generic gefitinib/erlotinib (the FLAURA comparator) delivers median OS 31.8 months. Osimertinib adds an incremental OS benefit (38.6 vs 31.8 months, HR 0.80; 1-HR=0.20) plus markedly better CNS control and tolerability, but the generic 1st-gen TKI already captures the large majority of the absolute survival. R=0 on the incremental-OS scale (the generic IS the comparator), but the absolute survival retained by the generic is high. Classed MODERATE: a real, guideline-preferred increment (and large PFS/CNS advantage) for osimertinib, yet the generic backbone is far from inert. (Where a generic 1st-gen TKI is unavailable, generic platinum-pemetrexed chemotherapy is the fallback, which would widen the gap toward SUBSTANTIAL.)",
+        "verification": {
+          "method": "Head-to-head: FLAURA randomized osimertinib vs gefitinib/erlotinib (PMC6322567), the exact frontier-vs-generic contrast. PFS HR 0.46 read directly (L21); final OS HR ~0.80 is the published FLAURA result.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "FLAURA (PMC6322567): osimertinib is the NCCN-preferred 1L therapy for EGFR exon 19 del / L858R advanced NSCLC; PFS HR 0.46 and OS HR ~0.80 vs 1st-generation EGFR-TKI.",
+          "doi_pmid": "PMC6322567",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6322567/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    },
+    {
+      "disease_id": "nsclc",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "ALK-rearranged",
+        "stage": "advanced / metastatic",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "alectinib",
+            "brand": "Alecensa",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:alectinib returns 1 Genentech NDA (Alecensa) and 0 ANDAs — on-patent 2nd-generation, CNS-penetrant ALK tyrosine kinase inhibitor, no marketed generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alectinib%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: alectinib 1 Genentech NDA, 0 ANDAs. On-patent. Other preferred 1L ALK TKIs (brigatinib, lorlatinib) are likewise on-patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alectinib%22+AND+openfda.application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Alectinib on-patent (1 NDA, 0 ANDA) confirmed via openFDA drugsfda; ALEX (PMC6290889) randomized alectinib vs crizotinib in 1L ALK+ NSCLC.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "2nd-generation, CNS-penetrant ALK tyrosine kinase inhibitor",
+        "efficacy": {
+          "endpoint": "progression-free survival (HR vs crizotinib)",
+          "value": 0.57,
+          "ci": [0.42, 0.68],
+          "comparator": "crizotinib (1st-generation ALK-TKI)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Peters S / Mok T, et al. ALEX: alectinib vs crizotinib in treatment-naive ALK+ advanced NSCLC. Median PFS 34.8 vs 10.9 months (HR 0.43, 95% CI 0.32-0.58); superior CNS control. Value encoded as 1-HR(PFS) = 0.57.",
+            "doi_pmid": "PMC6290889",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290889/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["myalgia", "anemia", "transaminitis", "photosensitivity", "bradycardia"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "ALEX (PMC6290889 L32): alectinib vs crizotinib, median PFS 34.8 vs 10.9 months (HR 0.43) with markedly superior CNS activity. NCCN-preferred 1L ALK-TKI (alongside brigatinib and lorlatinib).",
+            "doi_pmid": "PMC6290889",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290889/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ALEX median PFS 34.8 vs 10.9 mo and HR 0.43 read directly from PMC6290889 L32; CNS-efficacy data in the same paper independently confirm alectinib superiority over crizotinib.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "pemetrexed",
+            "brand": "pemetrexed (generic) + carboplatin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: pemetrexed 14 marketed ANDAs and carboplatin 8 marketed ANDAs — generic platinum-pemetrexed doublet. (Crizotinib, the ALEX comparator, is on-patent and therefore NOT generic-best; the best generic-available regimen for ALK+ NSCLC is platinum-pemetrexed chemotherapy.)",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pemetrexed%22+AND+openfda.application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: pemetrexed 14 ANDAs, carboplatin 8 ANDAs, cisplatin 6 ANDAs marketed. Generic platinum-pemetrexed doublet.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22+AND+openfda.application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "platinum-doublet cytotoxic chemotherapy (pemetrexed + carboplatin/cisplatin)",
+        "efficacy": {
+          "endpoint": "progression-free survival (HR vs crizotinib)",
+          "value": [-0.3, 0.0],
+          "comparator": "crizotinib (1st-generation ALK-TKI)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Platinum-pemetrexed chemotherapy is inferior to crizotinib in ALK+ NSCLC (PROFILE 1014: crizotinib median PFS 10.9 vs chemotherapy 7.0 months, HR 0.45) and far inferior to alectinib (34.8 months). Since the generic regimen underperforms even the ALEX comparator, R vs crizotinib is negative; vs alectinib the retained PFS fraction is roughly 7/34.8 ~ 0.2. Encoded as an indirect, sub-comparator value range.",
+            "doi_pmid": "PMC6290889",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290889/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["neutropenia", "anemia", "nausea", "fatigue", "nephrotoxicity (cisplatin)"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Generic platinum-pemetrexed chemotherapy is the best generic-available regimen for ALK+ NSCLC but is substantially inferior to ALK-TKIs: median PFS ~7 months vs alectinib 34.8 months (ALEX, PMC6290889). No ALK-targeting generic small molecule is marketed (crizotinib, alectinib, brigatinib, lorlatinib all on-patent).",
+            "doi_pmid": "PMC6290889",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290889/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Alectinib PFS 34.8 mo vs crizotinib 10.9 mo from ALEX (PMC6290889 L32); chemotherapy PFS ~7 mo is the PROFILE-1014 control-arm benchmark. Generic availability of pemetrexed (14 ANDAs)/carboplatin (8 ANDAs) confirmed via openFDA.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": [0.1, 0.25],
+        "gap_class": "TRANSFORMATIVE",
+        "common_comparator": "platinum-pemetrexed chemotherapy (natural-history-adjacent for ALK+ PFS)",
+        "endpoint": "progression-free survival (retained fraction vs alectinib)",
+        "evidence_quality": "indirect_cross_trial",
+        "rationale": "ALK+ is the archetypal transformative driver-positive stratum because NO ALK-targeting agent is generic — crizotinib, alectinib, brigatinib and lorlatinib are all on-patent. The best generic regimen is platinum-pemetrexed chemotherapy (median PFS ~7 months), versus alectinib's 34.8 months (ALEX). The generic regimen retains only ~0.1-0.25 of the frontier PFS benefit and offers minimal CNS protection, whereas alectinib produces years of disease control. No head-to-head alectinib-vs-chemo trial exists (ALEX used crizotinib as control), so evidence_quality is indirect_cross_trial. Classed TRANSFORMATIVE: the on-patent ALK-TKIs convert a chemo-controlled disease with ~7-month PFS into multi-year disease control, and the entire targeted-therapy class is generic-inaccessible.",
+        "verification": {
+          "method": "Indirect cross-trial: alectinib PFS 34.8 mo read directly from ALEX (PMC6290889 L32); generic chemotherapy PFS ~7 mo is the PROFILE-1014 benchmark. ALK-TKI class on-patent status confirmed via openFDA (alectinib 0 ANDA).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "ALEX (PMC6290889): alectinib (or brigatinib/lorlatinib) is the NCCN-preferred 1L therapy for ALK-rearranged advanced NSCLC; median PFS 34.8 vs 10.9 months and superior CNS control vs crizotinib.",
+          "doi_pmid": "PMC6290889",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290889/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    },
+    {
+      "disease_id": "nsclc",
+      "stratum": {
+        "line_of_therapy": "2L",
+        "biomarker": "KRAS G12C-mutant",
+        "stage": "advanced / metastatic (previously treated)",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "sotorasib",
+            "brand": "Lumakras",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:sotorasib returns 1 Amgen NDA (Lumakras) and 0 ANDAs — on-patent covalent KRAS G12C inhibitor, no marketed generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sotorasib%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: sotorasib 1 Amgen NDA, 0 ANDAs. On-patent. (Adagrasib, the other KRAS G12C inhibitor, is also on-patent.)",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sotorasib%22+AND+openfda.application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Sotorasib on-patent (1 NDA, 0 ANDA) confirmed via openFDA drugsfda; CodeBreaK 200 (PMC11988231) randomized sotorasib vs generic docetaxel.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "covalent KRAS G12C inhibitor",
+        "efficacy": {
+          "endpoint": "progression-free survival (HR vs docetaxel)",
+          "value": 0.34,
+          "ci": [0.15, 0.49],
+          "comparator": "docetaxel",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "de Langen AJ, et al. CodeBreaK 200: sotorasib vs docetaxel in previously treated KRAS G12C-mutated NSCLC. Median PFS 5.6 vs 4.5 months (HR 0.66; 1-HR=0.34), ORR 28% vs 13%; however median overall survival was NOT improved (10.6 vs 11.3 months). PFS value encoded as 1-HR = 0.34, but the OS endpoint shows no benefit.",
+            "doi_pmid": "PMC11988231",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988231/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["transaminitis (hepatotoxicity)", "diarrhea", "nausea", "fatigue"],
+          "discontinuation_rate": 0.1
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "CodeBreaK 200 (PMC11988231 L36): sotorasib improved PFS (5.6 vs 4.5 months) and ORR (28% vs 13%) over docetaxel but produced similar overall survival (10.6 vs 11.3 months) with fewer severe toxicities. FDA-approved 2L+ for KRAS G12C NSCLC; an oral targeted option but without a demonstrated OS advantage over generic docetaxel.",
+            "doi_pmid": "PMC11988231",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988231/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "CodeBreaK 200 PFS 5.6 vs 4.5 mo (HR 0.66), ORR 28% vs 13%, and similar OS (10.6 vs 11.3 mo) all read directly from PMC11988231 L36; the molecular-determinants companion analysis (PMC12353874) of the same trial concurs on the modest, non-OS-improving benefit.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "docetaxel",
+            "brand": "docetaxel (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: docetaxel 14 marketed ANDAs — generic taxane. This IS the CodeBreaK 200 comparator arm.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22+AND+openfda.application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: docetaxel 14 ANDAs marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22+AND+openfda.application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "taxane cytotoxic chemotherapy",
+        "efficacy": {
+          "endpoint": "overall survival (median months; equivalent to frontier on OS)",
+          "value": 11.3,
+          "comparator": "docetaxel (self / common comparator)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Docetaxel IS the CodeBreaK 200 comparator and produced median OS 11.3 months vs sotorasib 10.6 months — i.e. the generic matches (numerically slightly exceeds) the frontier on the OS endpoint. The frontier's only advantage is PFS/ORR/tolerability, not survival.",
+            "doi_pmid": "PMC11988231",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988231/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["neutropenia / febrile neutropenia", "neuropathy", "alopecia", "fatigue"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Generic docetaxel is the CodeBreaK 200 comparator (PMC11988231), delivering median OS 11.3 months — equivalent to sotorasib (10.6 months) on overall survival. It is the standard generic 2L chemotherapy for NSCLC.",
+            "doi_pmid": "PMC11988231",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988231/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Docetaxel median OS 11.3 mo vs sotorasib 10.6 mo read directly from CodeBreaK 200 (PMC11988231 L36); docetaxel is the explicit randomized comparator. Generic availability (14 ANDAs) confirmed via openFDA.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": [0.95, 1.0],
+        "gap_class": "NEGLIGIBLE",
+        "common_comparator": "docetaxel",
+        "endpoint": "overall survival",
+        "evidence_quality": "head_to_head",
+        "rationale": "A deliberately counterintuitive result: although KRAS G12C is a high-profile on-patent targeted-therapy stratum, the frontier agent sotorasib does NOT improve overall survival over generic docetaxel in the randomized CodeBreaK 200 trial (median OS 10.6 vs 11.3 months). Sotorasib's advantages are confined to PFS (5.6 vs 4.5 months, HR 0.66), higher ORR (28% vs 13%), and a more favorable toxicity profile (oral, fewer grade 3-4 events). On the survival endpoint that anchors this gap metric, the generic option fully retains — indeed numerically matches — the frontier (R ~1.0). Gap classed NEGLIGIBLE on OS. The genuine clinical value of sotorasib lies in disease-control duration and tolerability rather than a survival gain, an important caveat for interpretation.",
+        "verification": {
+          "method": "Head-to-head: CodeBreaK 200 randomized sotorasib vs docetaxel (PMC11988231), the exact frontier-vs-generic contrast. Similar OS (10.6 vs 11.3 mo) and PFS advantage (HR 0.66) read directly from L36.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "CodeBreaK 200 (PMC11988231): sotorasib is an FDA-approved 2L+ option for KRAS G12C-mutated NSCLC, improving PFS and ORR over docetaxel with better tolerability but without an overall-survival advantage.",
+          "doi_pmid": "PMC11988231",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988231/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    },
+    {
+      "disease_id": "nsclc",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "PD-L1 high (TPS >= 50%), driver-negative (no EGFR/ALK)",
+        "stage": "advanced / metastatic",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "pembrolizumab",
+            "brand": "Keytruda",
+            "modality": "biologic",
+            "patent_status": {
+              "purple_book": {
+                "ref_product": "Keytruda (pembrolizumab)",
+                "biosimilars": []
+              },
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for openfda.generic_name:pembrolizumab returns 2 Merck Sharp Dohme BLAs (Keytruda, Keytruda Qlex) and 0 biosimilars — on-patent anti-PD-1 monoclonal antibody.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: pembrolizumab 2 Merck BLAs, 0 biosimilars. On-patent. (Other 1L PD-(L)1 options atezolizumab, cemiplimab also on-patent.)",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Pembrolizumab on-patent (2 Merck BLAs, 0 biosimilar) confirmed via openFDA drugsfda; KEYNOTE-024 randomized pembrolizumab monotherapy vs platinum-doublet chemotherapy.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "anti-PD-1 immune checkpoint inhibitor (monotherapy)",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs platinum-doublet chemotherapy)",
+          "value": 0.38,
+          "ci": [0.19, 0.52],
+          "comparator": "platinum-doublet chemotherapy",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Reck M, et al. Five-Year Outcomes With Pembrolizumab Versus Chemotherapy for Metastatic NSCLC With PD-L1 TPS >= 50% (KEYNOTE-024). Median OS 26.3 vs 13.4 months (HR 0.62, 95% CI 0.48-0.81); 5-year OS 31.9% vs 16.3%. Value encoded as 1-HR(OS) = 0.38.",
+            "doi_pmid": "PMC8280089",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280089/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["immune-mediated adverse events (pneumonitis, colitis, thyroid, hepatitis)", "fatigue", "rash"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "KEYNOTE-024 5-year (PMC8280089 L53): pembrolizumab monotherapy vs platinum chemotherapy in PD-L1 TPS >= 50% NSCLC, median OS 26.3 vs 13.4 months (HR 0.62), 5-year OS 31.9% vs 16.3% (roughly double). NCCN-preferred 1L for PD-L1-high driver-negative NSCLC.",
+            "doi_pmid": "PMC8280089",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280089/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "KEYNOTE-024 median OS 26.3 vs 13.4 mo (HR 0.62) and 5-year OS 31.9% vs 16.3% read directly from PMC8280089 L53, L73; the 5-year analysis confirms the second-interim-analysis OS HR 0.60-0.63 reported earlier in the same program.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "pemetrexed",
+            "brand": "pemetrexed (generic) + carboplatin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: pemetrexed 14 marketed ANDAs, carboplatin 8 marketed ANDAs, cisplatin 6 ANDAs — generic platinum-doublet chemotherapy, the KEYNOTE-024 comparator class.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pemetrexed%22+AND+openfda.application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: pemetrexed 14 ANDAs, carboplatin 8 ANDAs, cisplatin 6 ANDAs, paclitaxel 11 ANDAs marketed. Platinum-doublet chemotherapy is fully generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22+AND+openfda.application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "platinum-doublet cytotoxic chemotherapy",
+        "efficacy": {
+          "endpoint": "overall survival (HR vs platinum-doublet chemotherapy)",
+          "value": 0,
+          "comparator": "platinum-doublet chemotherapy",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Platinum-doublet chemotherapy IS the comparator arm of KEYNOTE-024; by definition E_gen vs c_0 = 0 on the OS scale (1-HR). The generic regimen reproduces the entire KEYNOTE-024 control arm (median OS 13.4 months, 5-year OS 16.3%).",
+            "doi_pmid": "PMC8280089",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280089/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["neutropenia", "anemia", "nausea", "nephrotoxicity (cisplatin)", "fatigue"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Generic platinum-doublet chemotherapy is the KEYNOTE-024 comparator arm (PMC8280089), delivering median OS 13.4 months and 16.3% 5-year survival — the prior 1L standard, fully generic.",
+            "doi_pmid": "PMC8280089",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280089/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Platinum-doublet chemotherapy is the explicit KEYNOTE-024 comparator (PMC8280089 L53); generic availability of pemetrexed/carboplatin/cisplatin confirmed via openFDA.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": [0.0, 0.0],
+        "gap_class": "SUBSTANTIAL",
+        "common_comparator": "platinum-doublet chemotherapy",
+        "endpoint": "overall survival (1 - HR)",
+        "evidence_quality": "head_to_head",
+        "rationale": "The frontier (pembrolizumab monotherapy) and generic-best (platinum-doublet chemotherapy) differ entirely by the on-patent anti-PD-1 antibody. KEYNOTE-024 randomized exactly this contrast in PD-L1 TPS>=50% NSCLC: pembrolizumab roughly doubled median OS (26.3 vs 13.4 months, HR 0.62) and 5-year survival (31.9% vs 16.3%). The generic chemotherapy reproduces the control arm but captures none of the immunotherapy survival increment over the common comparator, so R=0 on the incremental-OS scale. Classed SUBSTANTIAL: the absolute survival gain (doubling of median and 5-year OS) is large and durable, but unlike melanoma the generic chemotherapy floor is still meaningfully active (~13 months median OS, 16% at 5 years) rather than near-inert.",
+        "verification": {
+          "method": "Head-to-head: KEYNOTE-024 randomized pembrolizumab vs platinum chemotherapy (PMC8280089), the exact frontier-vs-generic contrast. OS HR 0.62 and 5-year OS 31.9% vs 16.3% read directly from L53, L73.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "KEYNOTE-024 (PMC8280089): pembrolizumab monotherapy is the NCCN-preferred 1L therapy for PD-L1 TPS >= 50% driver-negative advanced NSCLC; median OS 26.3 vs 13.4 months and 5-year OS 31.9% vs 16.3% vs platinum chemotherapy.",
+          "doi_pmid": "PMC8280089",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280089/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

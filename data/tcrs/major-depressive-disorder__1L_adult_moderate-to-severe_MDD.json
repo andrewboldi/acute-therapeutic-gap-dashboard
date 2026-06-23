@@ -1,0 +1,191 @@
+{
+  "disease_id": "major-depressive-disorder",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "adult, moderate-to-severe MDD"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "escitalopram",
+        "brand": "Lexapro",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA openFDA drugsfda: escitalopram (Lexapro) lost exclusivity in 2012; 16 ANDA (generic) applications on file. No unexpired innovator patent blocker; t_cliff not applicable.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 16 ANDA applications for escitalopram (generic widely available). Queried 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "SSRI/SNRI antidepressant (first-line)",
+    "efficacy": {
+      "endpoint": "Remission (HAM-D/MADRS) and response; first-line antidepressants",
+      "value": 1,
+      "comparator": "placebo / other antidepressants",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Lam RW, Kennedy SH, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 Update on Clinical Guidelines for Management of Major Depressive Disorder in Adults. 2024.",
+        "doi_pmid": "PMC11351064",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11351064/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "nausea",
+        "sexual dysfunction",
+        "insomnia",
+        "QTc prolongation (citalopram/escitalopram, dose-dependent)",
+        "discontinuation syndrome"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "CANMAT 2023 Update guidelines for MDD in adults: SSRIs and SNRIs (escitalopram, sertraline, venlafaxine, duloxetine, etc.) are recommended first-line pharmacotherapy. All first-line antidepressants are generic small molecules.",
+        "doi_pmid": "PMC11351064",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11351064/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "CANMAT 2023 (Tier 1 controlling guideline) recommends SSRIs/SNRIs first-line; every first-line agent (escitalopram, sertraline, fluoxetine, paroxetine, venlafaxine, duloxetine, bupropion, mirtazapine) is generic per openFDA ANDA counts (escitalopram 16, sertraline 15, fluoxetine 35, venlafaxine 30, duloxetine 16, bupropion 41). The frontier first-line regimen is itself entirely generic.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "escitalopram",
+        "brand": "Lexapro",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: escitalopram 16 ANDA applications; generic available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 16 ANDA applications for escitalopram. Queried 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "SSRI/SNRI antidepressant (first-line)",
+    "efficacy": {
+      "endpoint": "Remission/response; identical to frontier (same molecules)",
+      "value": 1,
+      "comparator": "placebo / other antidepressants",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "CANMAT 2023 Update guidelines for MDD: first-line SSRIs/SNRIs.",
+        "doi_pmid": "PMC11351064",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11351064/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "nausea",
+        "sexual dysfunction",
+        "insomnia",
+        "discontinuation syndrome"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "CANMAT 2023: frontier first-line pharmacotherapy for MDD is identical to the best generic-assemblable regimen because all recommended first-line antidepressants are generic. generic_best == frontier_soc, R = 1.",
+        "doi_pmid": "PMC11351064",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11351064/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Remission/response on standard depression scales (HAM-D/MADRS) - frontier and generic are the identical first-line SSRI/SNRI molecules",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Lam RW, Kennedy SH, et al. CANMAT 2023 Update on Clinical Guidelines for Management of Major Depressive Disorder in Adults. 2024.",
+      "doi_pmid": "PMC11351064",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11351064/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

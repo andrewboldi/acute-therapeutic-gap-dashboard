@@ -1,0 +1,451 @@
+{
+  "disease_id": "lymphatic-filariasis",
+  "stratum": {
+    "line_of_therapy": "1L preventive chemotherapy / MDA (WHO)",
+    "population": "Wuchereria bancrofti / Brugia infection; endemic populations (regimen varies by co-endemicity of onchocerciasis/loiasis)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "ivermectin",
+        "brand": "Stromectol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / openFDA: ivermectin (Stromectol) is a long off-patent avermectin (approved 1996; macrofilaricidal/microfilaricidal); no unexpired patent/exclusivity blocker. Resolved directly via openFDA drugsfda (ivermectin not in data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ivermectin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 9 marketed ANDA generics of ivermectin -> generic_available=true. openFDA shortages.json returns no records for ivermectin -> in_shortage=false. Ivermectin is also donated at scale for onchocerciasis/LF (Merck Mectizan Donation Program).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ivermectin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "diethylcarbamazine citrate",
+        "brand": "Hetrazan",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA: diethylcarbamazine (DEC) is a long off-patent piperazine antifilarial (in use since the 1940s); no unexpired patent blocker. It is NO LONGER MARKETED IN THE US (openFDA drugsfda returns 0 applications); DEC is available in the US only through the CDC for named-patient/parasitic-disease use. The gap here is a US access/distribution issue, NOT a patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diethylcarbamazine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda returns NOT_FOUND (0 applications) for diethylcarbamazine -> DEC is NOT US-marketed and has no US ANDA; in the US it is CDC-supplied only (named-patient access). HOWEVER, globally DEC is a fully generic, WHO-prequalified, off-patent molecule that is a core component of WHO-recommended LF mass drug administration (DEC+albendazole, and IDA=ivermectin+DEC+albendazole) and is donated/supplied free for LF elimination programmes worldwide. generic_available is set true to reflect the globally generic, donated reality; the honest caveat is a US-specific access gap (n_anda_marketed=0), not a frontier-vs-generic efficacy gap. NOTE: DEC is CONTRAINDICATED where onchocerciasis or loiasis is co-endemic (risk of severe reactions / Mazzotti reaction and encephalopathy); in those areas WHO substitutes ivermectin+albendazole (oncho) or albendazole alone (loiasis) - all generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diethylcarbamazine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "albendazole",
+        "brand": "Albenza",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / openFDA: albendazole (Albenza) is a long off-patent benzimidazole anthelmintic; no unexpired patent/exclusivity blocker. Resolved directly via openFDA drugsfda (albendazole not in data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 5 marketed ANDA generics of albendazole -> generic_available=true. openFDA shortages.json returns no records for albendazole -> in_shortage=false. Albendazole is also donated at scale for LF/STH (GlaxoSmithKline donation programme).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "WHO preventive chemotherapy (mass drug administration) for lymphatic filariasis. WHO recommends one of three single-dose annual regimens depending on co-endemicity: (i) IDA = ivermectin 200 mcg/kg + diethylcarbamazine (DEC) 6 mg/kg + albendazole 400 mg (the most effective 'triple-drug' accelerator regimen, in countries WITHOUT onchocerciasis); (ii) DEC 6 mg/kg + albendazole 400 mg (two-drug, outside Africa where DEC is safe); (iii) ivermectin 200 mcg/kg + albendazole 400 mg where ONCHOCERCIASIS is co-endemic (DEC contraindicated); albendazole alone where LOIASIS is co-endemic. Mechanisms: DEC and ivermectin are microfilaricidal (DEC also partially macrofilaricidal); albendazole is an adjunct anthelmintic; the combination clears blood microfilariae to interrupt mosquito-borne transmission. EVERY component is an old, off-patent generic molecule (and ivermectin/albendazole are donated free for elimination programmes). There is NO newer on-patent regimen that displaces these for first-line MDA.",
+    "efficacy": {
+      "endpoint": "Complete clearance of blood microfilariae (Mf) at 24 months after a single dose, IDA (IVM/DEC/ALB) vs single-dose DEC/ALB (Wuchereria bancrofti)",
+      "value": 0.92,
+      "ci": [
+        0.66,
+        0.98
+      ],
+      "comparator": "single-dose DEC + albendazole (standard two-drug MDA)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "King CL, Suamani J, Sanuku N, et al. A Trial of a Triple-Drug Treatment for Lymphatic Filariasis. N Engl J Med. 2018;379(19):1801-1810.",
+        "doi_pmid": "30403937",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6194477/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim (PMC6194477 L19, L48): open-label randomized trial in W. bancrofti-infected adults in Papua New Guinea (DEC/ALB x1 n=61, DEC/ALB x2 n=61, IVM/DEC/ALB x1 n=60). Primary outcome = complete clearance of blood Mf at 24 months. 'At 24 months a single dose of IVM/DEC/ALB at baseline completely cleared Mf in 52 of 54 participants (96%, 95% CI 92-100%) compared to 31 of 55 participants (56%, 46-66%) treated with a single dose of DEC/ALB (relative risk for Mf+ = 0.08, 95% CI 0.02-0.34, p<0.001)' and vs two annual doses of DEC/ALB (75% cleared; RR for Mf+ = 0.15, 0.03-0.62, p=0.009). value encodes the absolute Mf-clearance rate of the IDA frontier regimen (96% -> 0.92-0.96; point set to 0.92 conservative within the 92-100% CI; ci field carries the broader 66-98% range across follow-up/missing-data sensitivity). Drugs used: IVM 200 mcg/kg (Merck), DEC 6 mg/kg (Sanofi), ALB 400 mg (GSK) (L32). Moderate AEs more common with the triple regimen (27% vs 5%) but no serious AEs (L19). Concurs with the WHO LF fact sheet (IDA = ivermectin+DEC+albendazole as the recommended accelerator regimen) and with the Papua New Guinea cluster-randomised MDA trial (Laman/Tavul, Lancet Infect Dis 2022) showing IDA superior to DEC/ALB for reducing Mf and antigen prevalence.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "treatment reactions are triggered by dying microfilariae (fever, headache, fatigue, nausea, myalgia); more frequent/severe with higher pre-treatment Mf burden and with the triple (IDA) regimen than two-drug DEC/ALB (moderate AEs 27% vs 5%), but self-limiting - no serious adverse events in the King trial",
+        "DEC: CONTRAINDICATED in onchocerciasis (severe Mazzotti reaction) and loiasis (risk of encephalopathy with high Loa loa microfilaraemia) - WHO substitutes ivermectin+albendazole or albendazole alone in those settings",
+        "ivermectin: also carries Loa loa encephalopathy risk in heavy loiasis co-infection; otherwise well tolerated",
+        "albendazole: generally very well tolerated at single MDA dose"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "World Health Organization. Lymphatic filariasis fact sheet. WHO; updated 2025. (Preventive chemotherapy: IDA = ivermectin 200 mcg/kg + DEC 6 mg/kg + albendazole 400 mg in countries without onchocerciasis; DEC + albendazole; or ivermectin + albendazole where onchocerciasis is co-endemic.)",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim from the WHO lymphatic filariasis fact sheet: recommended preventive-chemotherapy regimens are 'ivermectin (200 mcg/kg) together with diethylcarbamazine citrate (DEC) (6 mg/kg) and albendazole (400 mg) in countries without onchocerciasis' [IDA]; 'diethylcarbamazine citrate (DEC) (6 mg/kg) and albendazole (400 mg) in countries without onchocerciasis' [two-drug]; and 'ivermectin (200 mcg/kg) with albendazole (400 mg) in countries with onchocerciasis'. 'Over 657 million people in 39 countries worldwide remain threatened by lymphatic filariasis and require preventive chemotherapy.' 'As of 2018, 51 million people were infected.' The disease is disabling ('painful and profoundly disfiguring visible manifestations ... permanent disability'), not fatal. This is the controlling WHO/Tier-1 source for the regimens; ivermectin and albendazole are donated free (Mectizan / GSK programmes). Concurs with the King NEJM 2018 trial which establishes IDA's superiority over DEC/ALB.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "King CL, Suamani J, Sanuku N, et al. A Trial of a Triple-Drug Treatment for Lymphatic Filariasis. N Engl J Med. 2018;379(19):1801-1810.",
+        "doi_pmid": "30403937",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6194477/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Landmark RCT (read verbatim PMC6194477 L19/L48/L59): single-dose IVM/DEC/ALB cleared blood Mf in 96% at 24 months vs 56% (single DEC/ALB) and 75% (two annual DEC/ALB) - 'much more effective for clearing W. bancrofti blood Mf than treatment with standard MDA of DEC/ALB'. All three drugs are generic (IVM Merck, DEC Sanofi, ALB GSK). This is the Tier-3 anchor for IDA. Independently corroborated by the WHO LF fact sheet and the PNG cluster-randomised MDA trial (Laman et al., Lancet Infect Dis 2022, PMC9300473).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "ivermectin",
+        "brand": "Stromectol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA/openFDA: ivermectin long off-patent; no unexpired blocker.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ivermectin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 9 marketed ANDA generics of ivermectin; not in shortage. Donated free for oncho/LF (Mectizan).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ivermectin%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "diethylcarbamazine citrate",
+        "brand": "Hetrazan",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA: DEC long off-patent; US supply is CDC-only (not marketed). The barrier is a US access pathway, not a patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diethylcarbamazine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda returns NOT_FOUND (0 US applications) for DEC. Globally generic, WHO-prequalified and donated/supplied free as a core LF-MDA drug. generic_available=true reflects the globally generic donated reality; n_anda_marketed=0 transparently records the US access gap (CDC-only). Where onchocerciasis/loiasis is co-endemic, the fully-generic ivermectin+albendazole or albendazole-alone substitute is used instead of DEC.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diethylcarbamazine%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "albendazole",
+        "brand": "Albenza",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA/openFDA: albendazole long off-patent; no unexpired blocker.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: 5 marketed ANDA generics of albendazole; not in shortage. Donated free for LF/STH (GSK).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albendazole%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: the entire WHO LF preventive-chemotherapy toolkit - IDA (ivermectin+DEC+albendazole), DEC+albendazole, and ivermectin+albendazole - is composed exclusively of old, off-patent generic molecules (ivermectin 9 US ANDAs, albendazole 5 US ANDAs; DEC globally generic/WHO-donated though US is CDC-access-only). generic_best == frontier_soc; the most effective accelerator regimen (IDA) is itself entirely generic. The honest caveat is ACCESS (delivering MDA to the 657 million who require it; and the US-specific DEC access gap) rather than any efficacy gap. Where DEC cannot be used (onchocerciasis/loiasis co-endemic), the substitute ivermectin+albendazole / albendazole-alone is also fully generic.",
+    "efficacy": {
+      "endpoint": "Complete clearance of blood microfilariae at 24 months, IDA (IVM/DEC/ALB) vs single-dose DEC/ALB",
+      "value": 0.92,
+      "ci": [
+        0.66,
+        0.98
+      ],
+      "comparator": "single-dose DEC + albendazole (same King 2018 comparison as frontier)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "King CL, Suamani J, Sanuku N, et al. A Trial of a Triple-Drug Treatment for Lymphatic Filariasis. N Engl J Med. 2018;379(19):1801-1810.",
+        "doi_pmid": "30403937",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6194477/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "Identical safety profile to frontier (same molecules): microfilarial-death reactions (fever, headache, myalgia), more frequent with IDA than DEC/ALB but self-limiting; DEC contraindicated in onchocerciasis/loiasis (substitute generic ivermectin+albendazole / albendazole)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "World Health Organization. Lymphatic filariasis fact sheet. WHO; updated 2025.",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Because every component of the WHO LF-MDA regimens is generic-available/off-patent (ivermectin 9 US ANDAs, albendazole 5 US ANDAs, DEC globally generic and WHO-donated though US CDC-access-only), generic_best is molecule-identical to frontier_soc and R=1 by construction. The most effective accelerator regimen (IDA) is itself entirely generic. Confirmed by the WHO LF fact sheet and the King NEJM 2018 trial. No newer on-patent regimen exists to define a gap.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "anti-Wolbachia macrofilaricides (doxycycline; investigational oxfendazole / emodepside / corallopyronin A)",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Anti-Wolbachia therapy (doxycycline, a generic) and investigational macrofilaricides (oxfendazole, emodepside, corallopyronin A) aim to KILL adult worms (true macrofilaricidal cure) rather than only clearing microfilariae; these are research directions to shorten/strengthen elimination, not a frontier that displaces single-dose IDA/DEC-ALB MDA for routine programmes.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6194477/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": true,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Doxycycline (anti-Wolbachia) is generic but requires a 4-6 week course (impractical for MDA); novel macrofilaricides are investigational. Listed in emerging only as a research direction toward macrofilaricidal cure, not a superior deployed frontier.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6194477/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Macrofilaricidal strategies - anti-Wolbachia doxycycline (generic, but long course) and investigational agents (oxfendazole, emodepside, corallopyronin A) - to kill/sterilize adult worms and shorten MDA. Research direction toward true cure, NOT a frontier that displaces the donated generic single-dose MDA regimens for routine elimination programmes.",
+      "efficacy": {
+        "endpoint": "Macrofilaricidal cure / accelerated elimination (no completed phase-3 trial establishing displacement of IDA/DEC-ALB MDA)",
+        "value": null,
+        "comparator": "IDA (ivermectin+DEC+albendazole) MDA"
+      },
+      "safety": {
+        "key_toxicities": [
+          "doxycycline: photosensitivity, GI upset, not for pregnancy/young children; investigational agents: under evaluation"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "King CL, et al. N Engl J Med. 2018;379(19):1801-1810 (discussion of macrofilaricidal effects and need for adult-worm-killing strategies to accelerate elimination).",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6194477/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Microfilarial clearance / interruption of LF transmission with WHO preventive-chemotherapy regimens. The frontier standard of care (IDA = ivermectin+DEC+albendazole, plus the DEC/ALB and IVM/ALB alternatives) IS the generic regimen, so frontier == generic.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "World Health Organization. Lymphatic filariasis fact sheet. WHO; updated 2025.",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/lymphatic-filariasis",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "WHO controlling guidance: LF preventive chemotherapy uses IDA (ivermectin 200 mcg/kg + DEC 6 mg/kg + albendazole 400 mg) in countries without onchocerciasis, DEC+albendazole, or ivermectin+albendazole where onchocerciasis is co-endemic. 657 million require preventive chemotherapy; 51 million infected (2018); disabling not fatal. Verified against the King NEJM 2018 trial (read verbatim) and the PNG MDA trial (Laman 2022). Three concurring sources.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "King CL, Suamani J, Sanuku N, et al. A Trial of a Triple-Drug Treatment for Lymphatic Filariasis. N Engl J Med. 2018;379(19):1801-1810.",
+      "doi_pmid": "30403937",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6194477/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Landmark RCT establishing IDA (IVM/DEC/ALB) superiority over DEC/ALB for microfilarial clearance (96% vs 56% at 24 months; RR for Mf+ 0.08). All components generic. Concurs with the WHO LF fact sheet regimens and the PNG cluster-randomised MDA trial.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

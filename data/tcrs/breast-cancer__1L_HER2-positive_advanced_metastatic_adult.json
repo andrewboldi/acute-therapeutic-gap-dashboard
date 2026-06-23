@@ -1,0 +1,430 @@
+{
+  "disease_id": "breast-cancer",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "HER2-positive",
+    "stage": "advanced / metastatic",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "pertuzumab",
+        "brand": "Perjeta",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Perjeta (pertuzumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:pertuzumab returns 2 Genentech BLAs (Perjeta and Phesgo fixed-dose pertuzumab/trastuzumab/hyaluronidase SC) and 0 biosimilars — on-patent anti-HER2 dimerization-blocking monoclonal antibody.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pertuzumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pertuzumab 2 Genentech BLAs, 0 biosimilars. On-patent. Pertuzumab is the component that distinguishes the frontier dual-HER2-blockade regimen from the generic trastuzumab-biosimilar backbone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pertuzumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Pertuzumab on-patent (2 Genentech BLAs, no biosimilar) confirmed via openFDA drugsfda; CLEOPATRA (PMC3825296) randomized pertuzumab added to the trastuzumab+docetaxel backbone, isolating its incremental effect.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "trastuzumab",
+        "brand": "Herceptin (or biosimilar)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Herceptin (trastuzumab)",
+            "biosimilars": [
+              "Kanjinti",
+              "Ogivri",
+              "Trazimera",
+              "Herzuma",
+              "Ontruzant"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:trastuzumab returns the Herceptin reference (BLA103792) plus 5 marketed biosimilars: Kanjinti (Amgen, BLA761073), Ogivri (Mylan, BLA761074), Trazimera (Pfizer, BLA761081), Herzuma (Celltrion, BLA761091), Ontruzant (Samsung Bioepis, BLA761100). Biosimilar-available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trastuzumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 5,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: trastuzumab has 5 marketed biosimilars (Kanjinti, Ogivri, Trazimera, Herzuma, Ontruzant). generic_available true via biosimilar.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trastuzumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Five trastuzumab biosimilars confirmed marketed via openFDA drugsfda BLA listing (Kanjinti/Ogivri/Trazimera/Herzuma/Ontruzant); cross-consistent with FDA Purple Book.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "docetaxel",
+        "brand": "Taxotere (or generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: docetaxel has 14 marketed ANDAs — generic taxane.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: docetaxel 14 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "dual HER2 blockade (anti-HER2 mAb + HER2-dimerization inhibitor) + taxane",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs trastuzumab + docetaxel)",
+      "value": 0.32,
+      "ci": [
+        0.16,
+        0.44
+      ],
+      "comparator": "trastuzumab + docetaxel",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Swain SM, et al. CLEOPATRA: pertuzumab + trastuzumab + docetaxel vs placebo + trastuzumab + docetaxel in 1L HER2+ metastatic breast cancer. End-of-study median OS 57.1 vs 40.8 months; OS HR 0.69 (referenced as [19] Swain Lancet Oncol 2013, end-of-study analysis HR 0.68). Value encoded as 1-HR (~0.32 using HR 0.68).",
+        "doi_pmid": "23602601",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825296/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "diarrhea",
+        "neutropenia / febrile neutropenia",
+        "left ventricular dysfunction",
+        "rash",
+        "alopecia"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Baselga J / Swain SM, et al. CLEOPATRA (NCT00567190): ITT median PFS 18.5 vs 12.4 months (HR 0.62, 95% CI 0.51-0.75; P<0.0001) for pertuzumab+trastuzumab+docetaxel vs placebo+trastuzumab+docetaxel; after additional follow-up the OS benefit reached statistical significance (end-of-study OS HR ~0.68).",
+        "doi_pmid": "PMC3825296",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825296/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "CLEOPATRA ITT PFS HR 0.62 read directly from PMC3825296 L37; OS benefit and reference to the Swain end-of-study OS analysis from L18 and reference [19] (L72). NCCN/ASCO list THP (pertuzumab+trastuzumab+taxane) as the preferred 1L HER2+ metastatic regimen.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "trastuzumab",
+        "brand": "trastuzumab biosimilar (e.g. Kanjinti/Ogivri)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Herceptin (trastuzumab)",
+            "biosimilars": [
+              "Kanjinti",
+              "Ogivri",
+              "Trazimera",
+              "Herzuma",
+              "Ontruzant"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 5 marketed trastuzumab biosimilars — biosimilar-available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trastuzumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 5,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: trastuzumab 5 marketed biosimilars.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trastuzumab%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "docetaxel",
+        "brand": "docetaxel (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: docetaxel 14 ANDAs — generic. Paclitaxel (11 ANDAs) is an equivalent generic taxane partner.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: docetaxel 14 ANDAs marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22docetaxel%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "single anti-HER2 mAb (biosimilar) + taxane",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs trastuzumab + docetaxel)",
+      "value": 0,
+      "comparator": "trastuzumab + docetaxel",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Trastuzumab + docetaxel IS the comparator (placebo) arm of CLEOPATRA; by definition E_gen vs c_0 = 0 on the OS scale (1-HR). The generic regimen reproduces the entire CLEOPATRA control arm using a trastuzumab biosimilar + generic docetaxel.",
+        "doi_pmid": "PMC3825296",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825296/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "neutropenia",
+        "left ventricular dysfunction",
+        "alopecia",
+        "fatigue"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Trastuzumab + docetaxel was the prior 1L standard and is the placebo-arm backbone in CLEOPATRA (PMC3825296). Trastuzumab biosimilars + generic docetaxel reproduce it at generic cost; median OS in the CLEOPATRA control arm was 40.8 months.",
+        "doi_pmid": "PMC3825296",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825296/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Trastuzumab+docetaxel is the explicit comparator arm of CLEOPATRA (PMC3825296 L18, L21); trastuzumab biosimilar (5 marketed) and docetaxel generic (14 ANDAs) availability confirmed via openFDA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "trastuzumab deruxtecan",
+          "brand": "Enhertu",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "Enhertu (fam-trastuzumab deruxtecan-nxki)",
+              "biosimilars": []
+            },
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: fam-trastuzumab deruxtecan (Enhertu, Daiichi Sankyo BLA761139) — on-patent HER2 antibody-drug conjugate, no biosimilar.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trastuzumab%22&limit=100",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA: Enhertu on-patent, 0 biosimilars.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22trastuzumab%22&limit=100",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "HER2-directed antibody-drug conjugate (topoisomerase-I payload)",
+      "efficacy": {
+        "endpoint": "progression-free survival (HR vs T-DM1)",
+        "value": 0.67,
+        "comparator": "trastuzumab emtansine (T-DM1)",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Cortes J, et al. DESTINY-Breast03 long-term analysis: T-DXd vs T-DM1 in HER2+ metastatic breast cancer, superior PFS and OS. Now displacing the 2L standard; listed as emerging frontier here (1L THP remains the established 1L SoC).",
+          "doi_pmid": "PMC11333275",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11333275/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "interstitial lung disease / pneumonitis",
+          "nausea",
+          "neutropenia",
+          "fatigue"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "DESTINY-Breast03 (PMC11333275): T-DXd showed superior PFS and OS vs T-DM1 in HER2+ metastatic breast cancer; the leading 2L+ option and moving earlier in the treatment sequence.",
+          "doi_pmid": "PMC11333275",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11333275/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "overall survival (1 - HR)",
+    "efficacy_retention": [
+      0,
+      0
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "CLEOPATRA (PMC3825296): pertuzumab + trastuzumab + docetaxel is the FDA-approved and NCCN/ASCO-preferred 1L regimen for HER2+ metastatic breast cancer; ITT PFS HR 0.62 and a statistically significant OS benefit over trastuzumab + docetaxel.",
+      "doi_pmid": "PMC3825296",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825296/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

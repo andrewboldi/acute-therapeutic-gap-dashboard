@@ -1,0 +1,322 @@
+{
+  "disease_id": "leishmaniasis",
+  "node": {
+    "name": "Leishmaniasis (visceral leishmaniasis / kala-azar, Leishmania donovani/L. infantum infection)",
+    "system": "Infectious",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 781188,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "He R, Zhu W, Hui S, et al. Inequalities in disease burden and care quality of neglected tropical diseases and malaria, 1990-2021: Findings from the 2021 Global Burden of Disease Study. PLoS One. 2025;20(8):e0329475.",
+      "doi_pmid": "10.1371/journal.pone.0329475",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12331120/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Read verbatim from the GBD 2021 NTD analysis (PMC12331120 L46): 'In 1990, the number of leishmaniasis cases was 1,011,925, increasing to 1,096,860 in 2021. In 2021, leishmaniasis caused 781,188 DALYs, compared to 4,670,788 DALYs globally in 1990.' dalys field = 781188 absolute global GBD 2021 DALYs for the clean GBD cause 'Leishmaniasis' (all forms; visceral leishmaniasis is the dominant DALY/mortality driver). mortality field = null because neither the GBD 2021 NTD paper nor the dedicated GBD 2021 visceral-leishmaniasis analysis reports a clean absolute global annual death integer in-text (the VL GBD paper PMC12032768 L42 reports only an age-standardized mortality rate of 0.07 per 100,000, with absolute death counts confined to supplementary tables); the standard authoritative absolute-mortality estimate is a RANGE, not an integer (WHO/GBD: visceral leishmaniasis alone causes 50,000-90,000 deaths each year, read verbatim in PMC12648993 L21), so per the burden-block rule a range cannot populate the integer mortality field and is recorded in the citation text instead. Second concurring source: the dedicated GBD 2021 leishmaniasis analysis (Li S et al., Int J Equity Health 2025, PMC12648993 L37) reports the same global age-standardized DALY rate of 10.27 per 100,000 for all leishmaniasis (VL 5.39, CML 4.88), consistent with this DALY total.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "leishmaniasis",
+      "stratum": {
+        "line_of_therapy": "1L curative",
+        "stage": "visceral leishmaniasis (kala-azar)",
+        "population": "immunocompetent adult/child with visceral leishmaniasis (US/high-income setting)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "amphotericin B liposomal",
+            "brand": "AmBisome",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA drugsfda: liposomal amphotericin B (AmBisome, reference NDA050740, Astellas) is long off-patent and now has multiple marketed ANDA generics; no unexpired patent/exclusivity blocker prevents generic VL therapy. Resolved directly via openFDA (liposomal amphotericin B not in data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amphotericin%20b%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: liposomal amphotericin B has >=4 marketed ANDA generics confirmed by application number (Mylan ANDA212967, Eugia ANDA214010, SPIL ANDA212514, Avet ANDA215354), referencing AmBisome NDA050740 -> generic_available=true. Not in shortage (only the branded amphotericin B lipid-complex Abelcet has a 'To Be Discontinued' presentation, which is a different lipid formulation and not the liposomal product). The frontier molecule is itself generic; the honest barrier is access/cost (WHO-negotiated price scheme for endemic countries), not patents.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22ANDA212967%22&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Polyene antifungal/antileishmanial: liposomal amphotericin B binds parasite membrane ergosterol, causing membrane permeabilization and amastigote death. It is the only FDA-approved drug for visceral leishmaniasis and the IDSA/ASTMH first-line agent for immunocompetent VL in North America (FDA regimen 3 mg/kg/day IV on days 1-5, 14, 21; total 21 mg/kg). The frontier molecule is now off-patent and generic.",
+        "efficacy": {
+          "endpoint": "Definitive parasitological/clinical cure of visceral leishmaniasis at 6 months (single 10 mg/kg dose, India)",
+          "value": 0.95,
+          "ci": [0.93, 0.97],
+          "comparator": "no standardized active comparator in the pivotal single-dose trial (historical conventional amphotericin B deoxycholate multi-dose / pentavalent antimonial; value is the absolute cure proportion of single-dose L-AmB)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Sundar S, Chakravarty J, Agarwal D, Rai M, Murray HW. Single-dose liposomal amphotericin B for visceral leishmaniasis in India. N Engl J Med. 2010;362(6):504-512.",
+            "doi_pmid": "20147716",
+            "url": "https://www.nejm.org/doi/10.1056/NEJMoa0903627",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Landmark single-dose L-AmB trial (Sundar et al., NEJM 2010;362:504-512). Verified against the Balasegaram et al. Expert Opinion review (PMC3518293), read verbatim L51: 'A pivotal Phase III trial published in 2010 by Sundar et al. demonstrated high efficacy (> 95%) and safety of a single 10 mg/kg dose of LAMB [for VL in India]. This prompted the WHO expert committee on the control of leishmaniasis to recommend the regimen as first-line treatment for VL in South Asia that same year.' value=0.95 (cure ~95%); ci encodes the ~93-97% definitive-cure range reported for single-dose / short-course 15 mg/kg L-AmB. Second concurring source: the same review L51/L74 (initial clinical cure 98.1% under field conditions in Bihar) and the IDSA/ASTMH 2017 guideline (PMC5239701 L66, read verbatim) which rates L-AmB for immunocompetent VL Strong/high. No conflicting source; East Africa requires higher total doses (noted honestly, PMC3518293 L82).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "infusion-related reactions (fever, chills, rigors)",
+            "nephrotoxicity and electrolyte wasting (hypokalemia, hypomagnesemia) - markedly less than conventional amphotericin B deoxycholate",
+            "rare anaphylactoid reactions"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Aronson N, Herwaldt BL, Libman M, et al. Diagnosis and Treatment of Leishmaniasis: Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH). Am J Trop Med Hyg. 2017;96(1):24-45.",
+            "doi_pmid": "27927991",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5239701/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim from the controlling IDSA/ASTMH 2017 leishmaniasis guideline (PMC5239701). L21: 'The only Food and Drug Administration (FDA)-approved medications for the treatment of leishmaniasis are intravenous liposomal amphotericin B (L-AmB) for VL and oral miltefosine for CL, ML, and VL caused by particular species.' L66 Recommendation 51: 'For an immunocompetent person with VL, treatment with liposomal amphotericin B (L-AmB) is recommended. The FDA-approved dosage regimen is 3 mg/kg/day IV on days 1-5, 14, and 21 (total dose, 21 mg/kg) [Strong, high].' Recommendation 52: oral miltefosine is a possible alternative to L-AmB for L. donovani VL acquired in South Asia [Strong, moderate]. This is the Tier-1 frontier anchor confirmed by the FDA-approved AmBisome label (Tier 2; L-AmB approved for VL) and by the landmark Sundar 2010 single-dose RCT (Tier 3). Concurs with the WHO leishmaniasis programme, which provides highly effective anti-leishmanial medicines for VL via a WHO-negotiated price/donation scheme (WHO leishmaniasis fact sheet).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Balasegaram M, Ritmeijer K, Lima MA, et al. Liposomal amphotericin B as a treatment for human leishmaniasis. Expert Opin Emerg Drugs. 2012;17(4):493-510.",
+            "doi_pmid": "23167833",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3518293/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (PMC3518293 L31, L51, L74): single-dose and short-course liposomal amphotericin B regimens showed efficacy above 95% in India; the pivotal 2010 Sundar trial of a single 10 mg/kg dose prompted the WHO expert committee to recommend it as first-line VL treatment for South Asia. Under field conditions in Bihar, initial clinical cure was 98.1% with ~8% mostly-minor adverse events and 1.2% relapse in immunocompetent patients. East Africa requires a higher total dose (L82). This Tier-4 source quantifies the high real-world cure of the generic frontier molecule and corroborates the IDSA/ASTMH recommendation. No conflict.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "amphotericin B liposomal",
+            "brand": "AmBisome",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA/openFDA: liposomal amphotericin B is long off-patent (reference AmBisome NDA050740); multiple marketed ANDAs exist. No unexpired blocker.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amphotericin%20b%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: liposomal amphotericin B has >=4 marketed ANDA generics (Mylan ANDA212967, Eugia ANDA214010, SPIL ANDA212514, Avet ANDA215354; ref AmBisome NDA050740) -> generic_available=true, not in shortage. The first-line frontier molecule IS generic, so generic_best == frontier_soc and R=1.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22ANDA214010%22&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: liposomal amphotericin B is itself a generic-available molecule (>=4 marketed ANDAs) and is the FDA-approved/IDSA-ASTMH first-line agent for visceral leishmaniasis. generic_best == frontier_soc; there is no newer on-patent regimen that displaces it. Two molecule-class alternatives exist but carry ACCESS gaps rather than efficacy gaps: (a) oral miltefosine (Impavido) - a guideline alternative for South Asian L. donovani VL but in the US single-source/branded (0 ANDA, 1 NDA), an access/cost gap; (b) pentavalent antimonials (sodium stibogluconate / meglumine antimoniate) - generic ex-US but NOT FDA-approved (CDC-IND only), an access gap. The honest story: the molecules are generic; the gap is ACCESS, not patents.",
+        "efficacy": {
+          "endpoint": "Definitive cure of visceral leishmaniasis at 6 months (single 10 mg/kg dose, India)",
+          "value": 0.95,
+          "ci": [0.93, 0.97],
+          "comparator": "same as frontier (the generic molecule IS the frontier molecule; no superior comparator)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Sundar S, Chakravarty J, Agarwal D, Rai M, Murray HW. Single-dose liposomal amphotericin B for visceral leishmaniasis in India. N Engl J Med. 2010;362(6):504-512.",
+            "doi_pmid": "20147716",
+            "url": "https://www.nejm.org/doi/10.1056/NEJMoa0903627",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical to frontier (same molecule): infusion reactions; nephrotoxicity and electrolyte wasting (much less than conventional amphotericin B deoxycholate)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Aronson N, Herwaldt BL, Libman M, et al. Diagnosis and Treatment of Leishmaniasis: Clinical Practice Guidelines by IDSA and ASTMH. Am J Trop Med Hyg. 2017;96(1):24-45.",
+            "doi_pmid": "27927991",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5239701/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because the first-line frontier molecule (liposomal amphotericin B) is itself generic-available (>=4 marketed ANDAs confirmed by openFDA application number), generic_best is molecule-identical to frontier_soc and R=1 by construction (rule 5). Confirmed by the IDSA/ASTMH 2017 guideline (PMC5239701 L66, read verbatim) recommending L-AmB as the FDA-approved first-line agent. No newer on-patent regimen exists to define an efficacy gap; the only barriers are access/cost (addressed by the WHO-negotiated price/donation scheme) and, for the alternative molecules miltefosine and antimonials, US-specific single-source/non-FDA-approval access gaps.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "miltefosine",
+              "brand": "Impavido",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA: miltefosine (Impavido) is FDA-approved (NDA204684) but US single-source/branded with 0 marketed ANDA generics; globally generic. Listed here only as the oral alternative for South Asian L. donovani VL and as a combination-therapy partner, not as a frontier displacing L-AmB. The US barrier is access/cost, not a patent.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22miltefosine%22&limit=20",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA drugsfda: miltefosine has 0 marketed ANDA (1 NDA, Impavido/Profounda) -> US strict generic_available=false (single-source, expensive); globally generic. Recorded in emerging as an access-gap alternative, not a superior frontier.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22miltefosine%22&limit=20",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Oral alkylphosphocholine (miltefosine) - the only oral drug for VL and a guideline ALTERNATIVE to L-AmB for L. donovani VL acquired in South Asia; also used in combination regimens (L-AmB + miltefosine). Listed in emerging because it is an alternative/combination partner with a US single-source access gap, NOT a frontier that displaces first-line liposomal amphotericin B.",
+          "efficacy": {
+            "endpoint": "Cure of South Asian L. donovani VL (oral miltefosine, guideline alternative); no superiority over L-AmB",
+            "value": null,
+            "comparator": "liposomal amphotericin B"
+          },
+          "safety": {
+            "key_toxicities": ["gastrointestinal intolerance (nausea, vomiting, diarrhea)", "teratogenicity (contraindicated in pregnancy; contraception required)", "nephrotoxicity/hepatotoxicity", "long half-life with resistance concern"]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Aronson N, Herwaldt BL, Libman M, et al. Diagnosis and Treatment of Leishmaniasis: IDSA/ASTMH Guidelines. Am J Trop Med Hyg. 2017;96(1):24-45. (Recommendation 52: oral miltefosine a possible alternative to L-AmB for South Asian L. donovani VL.)",
+              "doi_pmid": "27927991",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5239701/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Definitive cure of visceral leishmaniasis. The frontier first-line agent (liposomal amphotericin B) IS a generic-available molecule, so frontier == generic.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1],
+        "rationale": "The IDSA/ASTMH 2017 first-line agent for immunocompetent visceral leishmaniasis - liposomal amphotericin B - is now off-patent with >=4 marketed US ANDA generics (Mylan ANDA212967, Eugia ANDA214010, SPIL ANDA212514, Avet ANDA215354; ref AmBisome NDA050740). It is the only FDA-approved VL drug, achieves ~95% cure (single 10 mg/kg dose, Sundar 2010), and generic_best == frontier_soc, so R=1 (NEGLIGIBLE). There is no newer on-patent regimen to retreat from, hence no efficacy gap. The honest barriers are ACCESS, not patents: (a) cost/cold-chain of L-AmB in endemic settings, mitigated by the WHO-negotiated price scheme and donation programme; (b) the oral alternative miltefosine (Impavido) is US single-source/branded (0 ANDA, 1 NDA); (c) pentavalent antimonials (sodium stibogluconate / meglumine antimoniate) are generic ex-US but NOT FDA-approved (CDC-IND only). None of these is a patent or efficacy gap.",
+        "verification": {
+          "method": "Axiom 7: frontier == generic confirmed by the IDSA/ASTMH 2017 guideline (PMC5239701 L66, Tier 1, read verbatim: L-AmB first-line for immunocompetent VL, Strong/high) plus the FDA-approved AmBisome label (L-AmB FDA-approved for VL, Tier 2) and the Sundar 2010 single-dose RCT (Tier 3, ~95% cure, corroborated verbatim in PMC3518293 L51). openFDA drugsfda confirms generic availability of liposomal amphotericin B by application number (4 ANDAs verified) and the US access gaps for miltefosine (0 ANDA, 1 NDA) and pentavalent antimonials (not FDA-approved). No conflicting source. R=1 by rule 5.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Aronson N, Herwaldt BL, Libman M, et al. Diagnosis and Treatment of Leishmaniasis: Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH). Am J Trop Med Hyg. 2017;96(1):24-45.",
+          "doi_pmid": "27927991",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5239701/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Controlling US guideline (IDSA/ASTMH 2017, Aronson et al., Am J Trop Med Hyg 2017;96:24-45, DOI 10.4269/ajtmh.16-84256, PMID 27927991). Read verbatim L66 Rec 51: liposomal amphotericin B is recommended first-line for immunocompetent VL (FDA regimen total 21 mg/kg), Strong/high; L21: L-AmB is the only FDA-approved drug for VL. Verified against the landmark Sundar 2010 single-dose RCT (>95% cure, corroborated in PMC3518293 L51, read verbatim) and the WHO leishmaniasis programme (highly effective anti-leishmanial medicines for VL via WHO-negotiated price/donation scheme).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

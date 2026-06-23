@@ -1,0 +1,249 @@
+{
+  "disease_id": "restless-legs-syndrome",
+  "stratum": {
+    "line_of_therapy": "1L (moderate-to-severe primary RLS requiring pharmacotherapy)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "gabapentin enacarbil",
+        "brand": "Horizant / gabapentin (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: the alpha-2-delta ligand class for RLS is generic - gabapentin (44 ANDA) and pregabalin (27 ANDA) are abundantly generic; gabapentin enacarbil (Horizant) is the prodrug formulation. Verified June 2026.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gabapentin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 44,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda (application_number:ANDA*): gabapentin 44 ANDA, pregabalin 27 ANDA - the AASM first-line alpha-2-delta ligand class is abundantly generic. Small molecule -> nGen>=1 => generic_available true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pregabalin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda ANDA-filtered counts (programmatic, 2026-06-23): gabapentin=44, pregabalin=27. Neither in active shortage. The AASM 2025 first-line drug class (alpha-2-delta ligands) is therefore entirely generic. Iron repletion (the other strongly-recommended first-line) is also generic-assemblable: oral ferrous sulfate (ubiquitous generic) and IV iron sucrose (3 ANDA) - even though the specifically studied IV agent ferric carboxymaltose (Injectafer, NDA only) is not generic.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "alpha-2-delta calcium-channel-subunit ligand (gabapentinoid) - AASM 2025 first-line for RLS, preferred over dopamine agonists because it does not cause augmentation; combined with iron repletion (oral ferrous sulfate or IV iron) for low ferritin. The entire first-line frontier (gabapentinoids + iron +/- dopamine agonists) is generic.",
+    "efficacy": {
+      "endpoint": "reduction in International RLS Rating Scale (IRLS) symptom severity vs placebo, and lower augmentation rate vs pramipexole (1-year head-to-head)",
+      "value": 1,
+      "comparator": "placebo (IRLS reduction) and pramipexole (augmentation, head-to-head); the frontier first-line drug is itself generic so R=1",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Allen RP, Chen C, Garcia-Borreguero D, et al. Comparison of pregabalin with pramipexole for restless legs syndrome. N Engl J Med 2014;370:621-631 (synthesized in the RLS pharmacology review, Ann Transl Med / Mil Med Res 2021).",
+        "doi_pmid": "24521108",
+        "url": "https://citations.gxl.ai/papers/PMC8033969#L17,L34",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "RLS pharmacology review (PMC8033969), read verbatim (L17): 'At doses of 150-450 mg/day, pregabalin produced good outcomes in moderate to severe idiopathic RLS, with lower rates of augmentation compared to pramipexole [13]' (the Allen 2014 NEJM 1-year head-to-head); L34: 'alpha-2-delta Ligands improved symptoms without resulting in augmentation compared to pramipexole in a 1-year study.' Because the AASM first-line agent (a gabapentinoid) is itself generic, frontier_soc == generic_best and R=1. 2nd source (PMC12755929 L20): the AASM guidelines 'recommend gabapentinoids (gabapentin, pregabalin) as first-line treatment for RLS', with dopamine agonists 'now conditionally recommended against due to the risk of symptom augmentation' - and dopamine agonists (pramipexole 13 ANDA, ropinirole 11 ANDA) are themselves generic too.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "somnolence",
+        "dizziness",
+        "fatigue",
+        "weight gain",
+        "peripheral edema",
+        "(gabapentinoids avoid the dopaminergic augmentation and impulse-control disorders seen with dopamine agonists)"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Winkelman JW, et al. American Academy of Sleep Medicine clinical practice guideline: treatment of restless legs syndrome and periodic limb movement disorder in adults (2025) - gabapentinoids first-line; dopamine agonists recommended against; IV iron for low ferritin (reproduced in PMC12755929).",
+        "doi_pmid": "PMC12755929",
+        "url": "https://citations.gxl.ai/papers/PMC12755929#L15,L20",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "PMC12755929 reproduces the AASM 2025 GRADE recommendations verbatim: L20 'The AASM guidelines recommend gabapentinoids (gabapentin, pregabalin) as first-line treatment for RLS with a conditional recommendation and moderate certainty... dopamine agonists (pramipexole, ropinirole), which are now conditionally recommended against due to the risk of symptom augmentation'; L15 'strongly recommendation for intravenous iron infusion with ferric carboxymaltose... for use in RLS patients with low ferritin.' All first-line drug options are generic. Concurs with the RLS pharmacology review (PMC8033969 L17, L34).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Allen RP, Chen C, Garcia-Borreguero D, et al. Pregabalin vs pramipexole for RLS. N Engl J Med 2014;370:621-631.",
+        "doi_pmid": "24521108",
+        "url": "https://citations.gxl.ai/papers/PMC8033969#L17",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "gabapentin enacarbil",
+        "brand": "Horizant / gabapentin / pregabalin (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA openFDA drugsfda: gabapentin (44 ANDA), pregabalin (27 ANDA), pramipexole (13 ANDA), ropinirole (11 ANDA), iron sucrose (3 ANDA) - all generic. Verified June 2026.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gabapentin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 44,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Every AASM first-line RLS option is generic: gabapentin 44 ANDA, pregabalin 27 ANDA, oral ferrous sulfate (ubiquitous), IV iron sucrose 3 ANDA; dopamine agonists pramipexole 13 ANDA, ropinirole 11 ANDA. generic_best == frontier_soc.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gabapentin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda ANDA counts (programmatic): gabapentin 44, pregabalin 27, pramipexole 13, ropinirole 11, iron sucrose 3. The AASM 2025 first-line frontier (gabapentinoids + iron, with dopamine agonists as generic alternatives) is entirely generic-assemblable; only the specifically-studied IV ferric carboxymaltose (Injectafer) is brand-only, but generic IV iron sucrose and oral ferrous sulfate provide equivalent iron repletion. R=1.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "alpha-2-delta ligand (gabapentin/pregabalin) + iron repletion (generic oral ferrous sulfate or IV iron sucrose) +/- generic dopamine agonist - IDENTICAL to frontier_soc because every AASM 2025 first-line RLS drug is generic",
+    "efficacy": {
+      "endpoint": "IRLS symptom severity reduction (same drugs as frontier_soc; R=1 by identity)",
+      "value": 1,
+      "comparator": "placebo / pramipexole (identical molecules to frontier)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Allen RP, Chen C, Garcia-Borreguero D, et al. Pregabalin vs pramipexole for RLS. N Engl J Med 2014;370:621-631.",
+        "doi_pmid": "24521108",
+        "url": "https://citations.gxl.ai/papers/PMC8033969#L17",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic_best uses the SAME molecules as frontier_soc (gabapentin/pregabalin first-line, generic iron, generic dopamine agonists as alternatives). Because the entire AASM 2025 first-line RLS armamentarium is generic, there is NO frontier-to-generic gap: efficacy_retention=1, gap_class NEGLIGIBLE per brief rule 5. Pregabalin (generic) was the head-to-head winner over pramipexole on augmentation (PMC8033969 L17).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "somnolence",
+        "dizziness",
+        "fatigue",
+        "weight gain",
+        "peripheral edema"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "AASM 2025 RLS clinical practice guideline - gabapentinoids first-line; iron repletion; dopamine agonists recommended against (reproduced in PMC12755929).",
+        "doi_pmid": "PMC12755929",
+        "url": "https://citations.gxl.ai/papers/PMC12755929#L20",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "The AASM 2025 first-line RLS drugs (gabapentin, pregabalin, iron) are all generic (PMC12755929 L20, L15). The generic toolkit fully covers first-line RLS with the SAME molecules as the frontier. Concurs with the RLS pharmacology review (PMC8033969).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "IRLS symptom-severity reduction and augmentation risk in moderate-to-severe primary RLS. The AASM 2025 first-line frontier (alpha-2-delta ligands gabapentin/pregabalin + iron repletion, with dopamine agonists now recommended against due to augmentation) is entirely generic: gabapentin 44 ANDA, pregabalin 27 ANDA, generic oral/IV iron, pramipexole 13 ANDA, ropinirole 11 ANDA. frontier_soc == generic_best; there is no frontier-to-generic efficacy gap. (Only the specific IV agent ferric carboxymaltose is brand-only, fully substitutable by generic IV iron sucrose / oral iron.)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Winkelman JW, et al. AASM clinical practice guideline: treatment of restless legs syndrome and periodic limb movement disorder in adults (2025). J Clin Sleep Med 2025 (reproduced in PMC12755929).",
+      "doi_pmid": "PMC12755929",
+      "url": "https://citations.gxl.ai/papers/PMC12755929#L15,L20,L32",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "PMC12755929 (L20, L15, L32) reproduces the AASM 2025 GRADE recommendations: gabapentinoids first-line (conditional, moderate certainty); IV iron strongly recommended for low ferritin; dopamine agonists conditionally recommended against (augmentation risk). All first-line drugs generic. Concurs with the RLS pharmacology review (PMC8033969 L17, L34) and the Allen 2014 NEJM head-to-head.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Allen RP, Chen C, Garcia-Borreguero D, et al. Comparison of pregabalin with pramipexole for restless legs syndrome. N Engl J Med 2014;370:621-631.",
+      "doi_pmid": "24521108",
+      "url": "https://citations.gxl.ai/papers/PMC8033969#L17",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

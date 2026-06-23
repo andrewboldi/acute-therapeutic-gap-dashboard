@@ -1,0 +1,372 @@
+{
+  "disease_id": "atrial-fibrillation-chronic",
+  "node": {
+    "name": "Atrial fibrillation - chronic stroke prevention (anticoagulation)",
+    "system": "Cardiovascular",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 5970000,
+    "mortality": 338947,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Global burden and health inequality of atrial fibrillation/atrial flutter from 1990 to 2021 (GBD 2021). In 2021, AF/AFL caused 338,947 deaths globally and 4.48 million new cases, with global prevalence of 52.55 million; the absolute number of DALYs attributed to AF/AFL reached 5.97 million. (PMC12133759 L12, L18.)",
+      "doi_pmid": "PMC12133759",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12133759/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "AF/AFL burden cross-read across two GBD analyses: GBD 2021 (52.55 million prevalent, 338,947 deaths, 5.97 million DALYs; PMC12133759 L12) vs the GBD 2019 figure quoted in the same paper (59.7 million prevalent, 5.97 million DALYs; L18). The prevalence figures (52.55M GBD2021 vs 59.7M GBD2019) and DALY figure (5.97M) are concordant on the same large, rising burden. Absolute deaths and DALYs taken from GBD 2021.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "atrial-fibrillation-chronic",
+      "stratum": {
+        "line_of_therapy": "chronic oral anticoagulation for stroke prevention (CHA2DS2-VASc-guided)",
+        "stage": "non-valvular atrial fibrillation with elevated stroke risk",
+        "population": "adults with non-valvular AF, CHA2DS2-VASc ≥ 2 (men) / ≥ 3 (women)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "apixaban",
+            "brand": "Eliquis (DOAC, factor Xa inhibitor) - now also marketed generic apixaban",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "first-generic ANDA marketed (Eliquis)",
+                  "expiry": "generic-now-marketed"
+                }
+              ],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for 'apixaban' returns 3 ANDA applications; ANDA209898 (Regcon Holdings) is marketed (Prescription) for both 2.5 mg and 5 mg, while two earlier ANDAs (Macleods, Impax) are listed Discontinued. A marketed generic apixaban exists. Not in drug-facts.json; resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22apixaban%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 1,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": "2025-01-01",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: apixaban = 1 marketed ANDA (Regcon Holdings, 2.5/5 mg, Prescription) => generic_available true (small molecule, ≥ 1 marketed ANDA). The most-prescribed DOAC is now generic. Not in the FDA shortage database. (rivaroxaban is also generic: ~14 marketed ANDA.)",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22apixaban%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic apixaban verified two ways via openFDA: drugsfda shows ANDA209898 marketed (Prescription) for 2.5 mg and 5 mg, and the FDA shortage database returns no active shortage. Independently corroborated by rivaroxaban also being generic (~14 marketed ANDA) - i.e. the DOAC class is now generic-available. Concordant.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Direct oral anticoagulant (DOAC) - factor Xa inhibitor (apixaban/rivaroxaban/edoxaban) or direct thrombin inhibitor (dabigatran). 2023 ACC/AHA/ACCP/HRS and 2024 ESC AF guidelines recommend DOACs OVER warfarin as first-line for stroke prevention in non-valvular AF (apixaban preferred for its bleeding profile), reserving warfarin for mechanical valves and moderate-severe mitral stenosis. KEY 2025-2026 REGULATORY FACT: apixaban (Eliquis) and rivaroxaban (Xarelto), the two leading branded DOACs, are now BOTH marketed as generics - so the frontier first-line therapy is itself generic-available.",
+        "efficacy": {
+          "endpoint": "stroke / systemic embolism (RR vs warfarin); also all-cause mortality and intracranial hemorrhage",
+          "value": 0.78,
+          "ci": [
+            0.66,
+            0.93
+          ],
+          "comparator": "dose-adjusted warfarin",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Meta-analysis of NOACs vs warfarin in AF (166,845 patients; PMC11214541 L11, L40, L46): NOACs overall reduced stroke/SE (RR 0.84, 95% CI 0.76-0.93) and all-cause mortality (RR 0.88) vs warfarin. Apixaban subgroup (ARISTOTLE): stroke/SE RR 0.78 (0.66-0.93), major bleeding RR 0.70 (0.61-0.81), mortality reduced 11%. Warfarin itself reduces stroke ~64% vs no anticoagulation (L53), so DOAC vs no-treatment is even larger; the DOAC advantage shown here is the incremental benefit over warfarin.",
+            "doi_pmid": "PMC11214541",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11214541/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "DOAC-vs-warfarin efficacy verified by direct full-text read of the 166,845-patient meta-analysis PMC11214541 (L11 abstract; L40 stroke/SE RR 0.84 overall and apixaban subgroup RR 0.78; L46 mortality; L43 apixaban major bleeding RR 0.70). Apixaban point estimate concords with the landmark ARISTOTLE trial (Granger 2011, stroke/SE 21% reduction, cited at L56/L92). Concordant across the pooled meta-analysis and the individual pivotal RCT.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "bleeding (major and clinically-relevant non-major); apixaban has LOWER major bleeding than warfarin (RR 0.70)",
+            "DOACs reduce intracranial hemorrhage vs warfarin; rivaroxaban/dabigatran raise GI bleeding",
+            "no routine INR monitoring needed (vs warfarin); specific reversal agents exist (andexanet, idarucizumab)"
+          ]
+        },
+        "cost": {
+          "wac_monthly": 20,
+          "source": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "Branded apixaban/rivaroxaban were ~US$550-600/month; with generic apixaban (Regcon ANDA209898) and generic rivaroxaban (~14 ANDA) now marketed (openFDA), the frontier DOAC is generic-priced. Order-of-magnitude generic estimate.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22apixaban%22&limit=100",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "PMC11214541: NOACs reduce stroke/SE (RR 0.84) and all-cause mortality (RR 0.88) vs warfarin; apixaban stroke/SE RR 0.78 and major bleeding RR 0.70 - the basis for guideline preference of DOACs (apixaban) over warfarin. (L11, L40, L43, L46.)",
+            "doi_pmid": "PMC11214541",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11214541/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA: apixaban = 1 marketed ANDA (Regcon, Prescription, 2.5/5 mg) and rivaroxaban = ~14 marketed ANDA => the frontier DOAC class is now generic-available.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22apixaban%22&limit=100",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "apixaban",
+            "brand": "generic apixaban (DOAC) - or generic rivaroxaban; warfarin as the older generic alternative",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: apixaban 1 marketed ANDA (Regcon), rivaroxaban ~14 marketed ANDA, dabigatran 8 marketed ANDA, warfarin sodium 3 marketed ANDA. The preferred frontier DOAC (apixaban) is itself generic; warfarin remains an even-older generic fallback.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22apixaban%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 1,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": "2025-01-01",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: apixaban = 1 marketed ANDA => generic_available true. The optimal generic-best is generic apixaban itself (same molecule as the frontier), so no efficacy is sacrificed. Warfarin (3 ANDA) is the historical generic alternative but is inferior to DOACs.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22apixaban%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic DOAC (generic apixaban, or generic rivaroxaban) - molecule-identical to the frontier. Now that apixaban and rivaroxaban are both generic, the best generic anticoagulant IS the frontier DOAC, not warfarin. R = 1 vs the frontier. (Warfarin, the subject of the brief's 'generic-best = warfarin' hypothesis, is now the second-best generic: still effective - ~64% stroke reduction vs no treatment - but inferior to DOACs on stroke/SE (DOAC RR 0.84), intracranial hemorrhage, mortality, and the burden of INR monitoring. Choosing warfarin would needlessly forfeit the DOAC advantage now that generic DOACs exist.)",
+        "efficacy": {
+          "endpoint": "stroke / systemic embolism - same molecule (generic apixaban) as frontier",
+          "value": 0.78,
+          "ci": [
+            0.66,
+            0.93
+          ],
+          "comparator": "dose-adjusted warfarin (same reference as frontier apixaban)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Generic-best is generic apixaban - the identical molecule that produced the ARISTOTLE/meta-analysis stroke/SE RR 0.78 and mortality benefit (PMC11214541 L40, L43). Efficacy retention R = 1.00 vs the frontier DOAC: same drug, same evidence. Generic availability confirmed via openFDA (apixaban 1 ANDA, rivaroxaban 14 ANDA).",
+            "doi_pmid": "PMC11214541",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11214541/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "R=1 because generic-best is molecule-identical to the frontier DOAC. Verified generic apixaban (and rivaroxaban) marketed via openFDA drugsfda; Axiom-7 second source = FDA shortage DB (no shortage). Efficacy is the same DOAC evidence (PMC11214541 L40-L46).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier (same molecule): bleeding, lower major bleeding and intracranial hemorrhage than warfarin",
+            "no INR monitoring; reversal agents available",
+            "warfarin fallback would add INR monitoring burden, food/drug interactions, and higher intracranial bleeding"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA: generic apixaban (1 marketed ANDA) and generic rivaroxaban (~14 ANDA) are marketed => the preferred frontier DOAC is generic. The generic-best regimen is the same molecule as the frontier (R=1); warfarin (3 ANDA) is an inferior older generic alternative.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22apixaban%22&limit=100",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "PMC11214541: apixaban stroke/SE RR 0.78, major bleeding RR 0.70 vs warfarin; generic apixaban delivers this identical benefit. (L40, L43.)",
+            "doi_pmid": "PMC11214541",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11214541/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "asundexian",
+              "brand": "factor XIa inhibitor (asundexian / abelacimab class) - investigational",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [
+                  {
+                    "patent_no": "investigational - not FDA-approved for AF",
+                    "expiry": "investigational"
+                  }
+                ],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "rct",
+                    "authority_tier": 3,
+                    "citation": "Factor XI/XIa inhibitors (asundexian, abelacimab) are an emerging anticoagulant class aiming to decouple thrombosis from bleeding; OCEANIC-AF (asundexian vs apixaban) was stopped early in 2023 for inferior efficacy, while abelacimab trials continue. Investigational - not approved for AF stroke prevention. openFDA returns no approved AF application.",
+                    "url": "https://clinicaltrials.gov/study/NCT05643573",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "rct",
+                    "authority_tier": 3,
+                    "citation": "Factor XIa inhibitors are investigational for AF (no FDA approval); asundexian's OCEANIC-AF was halted for inferiority vs apixaban. Pipeline only.",
+                    "url": "https://clinicaltrials.gov/study/NCT05643573",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "clinicaltrials"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "Factor XI/XIa inhibitors (asundexian, abelacimab) - investigational anticoagulants intended to reduce bleeding while preventing thrombosis. Not approved for AF; asundexian was inferior to apixaban (OCEANIC-AF, halted 2023). Left atrial appendage occlusion (Watchman device) is a separate non-pharmacologic alternative for anticoagulation-ineligible patients.",
+          "efficacy": {
+            "endpoint": "stroke/SE vs apixaban (OCEANIC-AF, terminated early for inferior efficacy)",
+            "value": null,
+            "comparator": "apixaban",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "OCEANIC-AF: asundexian was inferior to apixaban for stroke prevention and the trial was stopped early (2023); factor XIa inhibition for AF remains investigational pending abelacimab and other readouts.",
+              "url": "https://clinicaltrials.gov/study/NCT05643573",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "clinicaltrials"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "lower bleeding than DOACs in early studies, but efficacy not yet established for AF"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Factor XIa inhibitors (asundexian/abelacimab) investigational for AF; OCEANIC-AF halted for asundexian inferiority vs apixaban. Pipeline.",
+              "url": "https://clinicaltrials.gov/study/NCT05643573",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "clinicaltrials"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "stroke / systemic embolism prevention. The frontier first-line therapy is a DOAC (apixaban preferred), and as of 2025-2026 apixaban and rivaroxaban are BOTH generic. The generic-best is therefore generic apixaban - molecule-identical to the frontier - so there is NO efficacy gap. Warfarin (the brief's hypothesized generic-best) is now only the second-best generic: effective but inferior to DOACs on stroke/SE (RR 0.84), intracranial hemorrhage, mortality and monitoring burden, and need not be chosen now that generic DOACs exist.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          0.95,
+          1.0
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "2023 ACC/AHA/ACCP/HRS and 2024 ESC AF guidelines recommend DOACs over warfarin as first-line stroke prevention in non-valvular AF (apixaban preferred for bleeding profile), supported by the 166,845-patient meta-analysis (PMC11214541): NOAC stroke/SE RR 0.84, mortality RR 0.88; apixaban stroke/SE RR 0.78, major bleeding RR 0.70 vs warfarin. Both apixaban and rivaroxaban are now generic (openFDA), so the frontier == generic.",
+          "doi_pmid": "PMC11214541",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11214541/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Frontier DOAC SoC verified by direct full-text read of PMC11214541 (L11/L40/L43/L46 - DOAC superiority over warfarin on stroke/SE, mortality, apixaban bleeding) which reflects the guideline preference. Generic availability of apixaban and rivaroxaban verified independently via openFDA drugsfda (apixaban ANDA209898 marketed; rivaroxaban ~14 ANDA), cross-checked against the FDA shortage DB (none). Because the frontier DOAC is now generic, R=1 (NEGLIGIBLE); warfarin is a known inferior older generic.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA-label / openFDA confirmation that the frontier first-line DOACs are FDA-approved for non-valvular AF stroke prevention and now generic: apixaban (ANDA209898 marketed, Prescription, 2.5/5 mg) and rivaroxaban (~14 marketed ANDA); warfarin (3 ANDA) is the older generic alternative. The guideline-preferred DOAC class is generic-available.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22apixaban%22&limit=100",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda",
+          "verification": {
+            "method": "DOAC identities and generic availability cross-verified via openFDA drugsfda (apixaban ANDA209898 marketed; rivaroxaban ~14 ANDA) and shortages.json (none). Concordant.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

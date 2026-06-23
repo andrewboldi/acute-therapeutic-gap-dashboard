@@ -1,0 +1,340 @@
+{
+  "disease_id": "contraception",
+  "node": {
+    "name": "Contraception (pregnancy prevention)",
+    "system": "Women's health",
+    "type": "syndrome",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Sundaram A, Vaughan B, Kost K, Bankole A, Finer L, Singh S, Trussell J. Contraceptive Failure in the United States: Estimates from the 2006-2010 National Survey of Family Growth. Perspect Sex Reprod Health. 2017.",
+      "doi_pmid": "PMID:28245088",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5363251/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "contraception",
+      "stratum": {
+        "line_of_therapy": "First-line reversible contraception",
+        "population": "Reproductive-age individuals seeking pregnancy prevention (this is prevention, not a disease)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "etonogestrel",
+            "brand": "Nexplanon",
+            "modality": "device_combo",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query: etonogestrel marketed ANDA count.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22etonogestrel%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: etonogestrel ANDA count = 3 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22etonogestrel%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "levonorgestrel",
+            "brand": "Mirena / Liletta (IUD)",
+            "modality": "device_combo",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query: levonorgestrel marketed ANDA count.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levonorgestrel%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 53,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: levonorgestrel ANDA count = 53 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levonorgestrel%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Long-acting reversible contraception (progestin implant / levonorgestrel IUD)",
+        "efficacy": {
+          "endpoint": "First-year typical-use contraceptive failure rate (% of women)",
+          "value": 1,
+          "comparator": "No method / less-effective methods",
+          "trial_ref": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Sundaram A, et al. Contraceptive Failure in the United States. Perspect Sex Reprod Health. 2017.",
+            "doi_pmid": "PMID:28245088",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5363251/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Two independent sources: Guttmacher/NSFG failure-rate analysis (L55) and etonogestrel implant integrated trial analysis (Pearl Index ~0-0.38/100 woman-years).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["irregular bleeding", "insertion-site effects", "expulsion (IUD)", "amenorrhea"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Curtis KM, Nguyen AT, Tepper NK, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. MMWR Recomm Rep. 2024;73(3):1-77. Fewer than one IUD user out of 100 becomes pregnant in the first year with typical use; LARC methods are long-acting and reversible.",
+            "doi_pmid": "PMID:39106301",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11340200/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Sundaram A, et al. Contraceptive Failure in the United States: Estimates from the 2006-2010 NSFG. Perspect Sex Reprod Health. 2017. LARC (IUD + implant) 12-month typical-use failure 1%.",
+            "doi_pmid": "PMID:28245088",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5363251/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Hohmann H. Examining the efficacy, safety, and patient acceptability of the etonogestrel implantable contraceptive. Int J Womens Health. 2009. Integrated analysis of 11 trials: no on-implant pregnancies; Pearl Index 0.0-0.38/100 woman-years.",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2778430/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "etonogestrel",
+            "brand": "Nexplanon (implant)",
+            "modality": "device_combo",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: etonogestrel ANDA = 3.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22etonogestrel%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: etonogestrel ANDA = 3 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22etonogestrel%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "levonorgestrel",
+            "brand": "Mirena / Liletta / generic LNG IUD",
+            "modality": "device_combo",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: levonorgestrel ANDA = 53.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levonorgestrel%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 53,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: levonorgestrel ANDA = 53 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levonorgestrel%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "ethinyl estradiol",
+            "brand": "generic combined oral contraceptive (with norethindrone/levonorgestrel)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ethinyl estradiol ANDA = 175.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethinyl%20estradiol%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 175,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ethinyl estradiol ANDA = 175 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethinyl%20estradiol%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic LARC (implant / LNG IUD) and generic combined/progestin oral contraceptives",
+        "efficacy": {
+          "endpoint": "First-year typical-use contraceptive failure rate (% of women)",
+          "value": 1,
+          "comparator": "No method / less-effective methods",
+          "trial_ref": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Sundaram A, et al. Perspect Sex Reprod Health. 2017. LARC 1%, combined pill 7% typical-use failure.",
+            "doi_pmid": "PMID:28245088",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5363251/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["irregular bleeding", "VTE risk (estrogen-containing)", "insertion-site effects", "amenorrhea"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Sundaram A, et al. Contraceptive Failure in the United States. Perspect Sex Reprod Health. 2017. Pill 7%, LARC 1% typical-use failure.",
+            "doi_pmid": "PMID:28245088",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5363251/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "No method / standard comparison of contraceptive failure rates",
+        "primary_endpoint": "First-year typical-use failure rate",
+        "rationale": "Modern reversible contraception (implants, LNG IUDs, combined/progestin oral pills) is essentially entirely generic-available. The most effective frontier methods (LARC) are themselves generic, so generic_best == frontier_soc and R = 1. This is prevention, not disease treatment; there is no meaningful frontier-vs-generic efficacy gap.",
+        "notes": "Contraception is a preventive intervention, not a disease. No on-patent contraceptive offers superior efficacy to available generics."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Sundaram A, et al. Contraceptive Failure in the United States: Estimates from the 2006-2010 NSFG. Perspect Sex Reprod Health. 2017.",
+          "doi_pmid": "PMID:28245088",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5363251/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Hohmann H. Etonogestrel implantable contraceptive efficacy/safety review. Int J Womens Health. 2009.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2778430/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

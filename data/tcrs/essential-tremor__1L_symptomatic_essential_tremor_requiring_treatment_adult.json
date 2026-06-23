@@ -1,0 +1,258 @@
+{
+  "disease_id": "essential-tremor",
+  "stratum": {
+    "line_of_therapy": "1L (symptomatic essential tremor requiring treatment)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "propranolol",
+        "brand": "Inderal (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "n/a (long off-patent)",
+              "expiry": "2028-10-16",
+              "use_code": "extended-release formulation patent only; immediate-release propranolol off-patent"
+            }
+          ],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: propranolol hydrochloride - nGen 13, immediate-release long off-patent (tCliff 2028-10-16 reflects an extended-release formulation patent only). openFDA drugsfda.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propranolol%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 13,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2023-10-31",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: propranolol hydrochloride nGen 13, shortage true. Small molecule -> nGen>=1 => generic_available true; in_shortage true (kept separate from availability per brief).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propranolol%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "data/drug-facts.json propranolol hydrochloride: nGen=13, shortage=true, generic_available_strict=false (strict flag reflects the shortage, NOT absence of a generic). Per brief, generic_available = (nGen>=1) = true for a small molecule; in_shortage=true is handled by the dashboard's exclude-shortaged toggle. Propranolol is a long-generic small molecule. The co-first-line agent primidone is also generic (openFDA 7 ANDA).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "non-selective beta-adrenergic blocker (oral) - AAN Level A first-line for essential tremor; co-first-line with primidone (barbiturate antiseizure). There is NO superior on-patent pharmacotherapy for ET; refractory cases escalate to device therapy (VIM deep brain stimulation, MR-guided focused-ultrasound thalamotomy), which are procedures, not drugs. The drug frontier IS generic propranolol/primidone.",
+    "efficacy": {
+      "endpoint": "reduction in limb tremor severity/amplitude vs placebo (tremor rating scales), pooled across placebo-controlled RCTs",
+      "value": 0.5,
+      "comparator": "placebo; ~50% (up to 70%) tremor-amplitude reduction with propranolol (proportion of patients with significant reduction)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Dash D, et al. Update on Medical Treatments for Essential Tremor: An International Parkinson and Movement Disorder Society Evidence-Based Medicine Review. Mov Disord 2026 (4 propranolol + 3 primidone placebo-controlled RCTs).",
+        "doi_pmid": "PMC13067321",
+        "url": "https://citations.gxl.ai/papers/PMC13067321#L14",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "MDS evidence-based review (PMC13067321), read verbatim (L14-L15): 'a statistically significant benefit of propranolol over placebo in reducing tremor severity' across 4 placebo-controlled RCTs (120-240 mg/day); L16-L17: 'a statistically significant benefit of primidone over placebo in reducing tremor severity' across 3 crossover RCTs (125-750 mg/day). Magnitude cross-confirmed in the ET review (PMC11141324 L24, verbatim): propranolol up to 360 mg/day 'demonstrated up to 70% effectiveness in reducing limb tremors... Approximately half of the patients experienced a significant decrease in the tremor intensity'; L26: 'primidone is equivalent to propranolol in terms of efficacy.' value set to ~0.5 (proportion with significant tremor reduction). Both drugs generic.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "bradycardia",
+        "bronchospasm (caution in asthma/COPD)",
+        "hypotension / fatigue (propranolol)",
+        "for primidone: sedation, fatigue, nausea, imbalance (discontinuation up to 42%)"
+      ],
+      "discontinuation_rate": 0.1
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Zesiewicz TA, Elble RJ, Louis ED, et al. Evidence-based guideline update: treatment of essential tremor: report of the Quality Standards Subcommittee of the American Academy of Neurology. Neurology 2011;77:1752-1755 (Level A: propranolol, primidone) (reproduced in PMC11141324).",
+        "doi_pmid": "22013182",
+        "url": "https://citations.gxl.ai/papers/PMC11141324#L24",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ET therapeutics review (PMC11141324) reproduces the controlling guideline verbatim (L24): 'The first-line treatment is pharmacotherapy in the form of propranolol and primidone. Both were reiterated as Level A, effective in an updated guideline from 2011 [11]' (= Zesiewicz 2011 AAN guideline, PMID 22013182, cited at L74); topiramate is second-line (L28); DBS/MRgFUS reserved for refractory cases (L14, L63). The MDS Ferreira 2019 review (cited at L75, PMID 31046186) concurs. Both Level A drugs are generic. Concurs with the MDS RCT synthesis (PMC13067321).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Dash D, et al. Update on Medical Treatments for Essential Tremor: An MDS Evidence-Based Medicine Review. Mov Disord 2026.",
+        "doi_pmid": "PMC13067321",
+        "url": "https://citations.gxl.ai/papers/PMC13067321#L14,L52",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "propranolol",
+        "brand": "Inderal (and generics)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: propranolol hydrochloride nGen 13 (generic). Co-first-line primidone also generic (7 ANDA). openFDA drugsfda.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22primidone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 13,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2023-10-31",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "propranolol nGen 13 (generic, in shortage); primidone 7 ANDA (generic); topiramate 29 ANDA (generic second-line). The AAN Level A first-line drugs are generic, so generic_best == frontier_soc.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propranolol%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "propranolol (drug-facts.json nGen 13) and primidone (openFDA 7 ANDA, programmatic) are both generic; topiramate (29 ANDA) and gabapentin (44 ANDA) provide generic second-line. The MDS 2026 review states verbatim (PMC13067321 L52): 'classical options, such as propranolol and primidone, remain relatively low-cost and widely available.' The entire ET drug frontier is generic. R=1.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "non-selective beta-blocker (propranolol) / barbiturate antiseizure (primidone), with topiramate as generic second-line - IDENTICAL to frontier_soc because the AAN Level A first-line ET drugs are generic",
+    "efficacy": {
+      "endpoint": "limb tremor severity reduction (same drugs as frontier_soc; R=1 by identity)",
+      "value": 0.5,
+      "comparator": "placebo (identical molecules to frontier)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Dash D, et al. MDS Evidence-Based Review of medical treatments for essential tremor. Mov Disord 2026.",
+        "doi_pmid": "PMC13067321",
+        "url": "https://citations.gxl.ai/papers/PMC13067321#L14",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic_best uses the SAME molecules as frontier_soc (propranolol + primidone, both AAN Level A and both generic; topiramate generic second-line). Because there is no superior on-patent ET drug, frontier_soc == generic_best and efficacy_retention=1, gap_class NEGLIGIBLE per brief rule 5. MDS 2026 (PMC13067321 L52) explicitly notes these classical options are 'low-cost and widely available.'",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "bradycardia",
+        "bronchospasm",
+        "fatigue (propranolol)",
+        "sedation, ataxia (primidone)"
+      ],
+      "discontinuation_rate": 0.1
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Zesiewicz TA, et al. AAN evidence-based guideline update: treatment of essential tremor. Neurology 2011;77:1752-1755 (Level A: propranolol, primidone) (reproduced in PMC11141324).",
+        "doi_pmid": "22013182",
+        "url": "https://citations.gxl.ai/papers/PMC11141324#L24",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "The AAN Level A first-line ET drugs (propranolol, primidone) are both generic (PMC11141324 L24; propranolol drug-facts.json nGen 13; primidone openFDA 7 ANDA). The generic toolkit reproduces the frontier with the SAME molecules. Concurs with the MDS RCT review (PMC13067321).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Limb tremor-severity reduction in symptomatic essential tremor. The AAN Level A first-line ET drugs - propranolol (drug-facts.json nGen 13) and primidone (openFDA 7 ANDA) - are both generic, as is second-line topiramate (29 ANDA). There is no superior on-patent pharmacotherapy for ET (the MDS 2026 review calls these classical options 'low-cost and widely available'); refractory escalation is to device therapy (DBS, MRgFUS thalamotomy), not a drug. frontier_soc == generic_best; no frontier-to-generic efficacy gap.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Zesiewicz TA, Elble RJ, Louis ED, et al. Evidence-based guideline update: treatment of essential tremor (AAN Quality Standards Subcommittee). Neurology 2011;77:1752-1755 (reproduced in PMC11141324; MDS review Ferreira 2019, Mov Disord 34:950-958 concurs).",
+      "doi_pmid": "22013182",
+      "url": "https://citations.gxl.ai/papers/PMC11141324#L24,L74,L75",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "PMC11141324 (L24, L74, L75) reproduces the AAN 2011 guideline (Level A: propranolol + primidone first-line; topiramate second-line; PMID 22013182 at L74) and the MDS Ferreira 2019 review (PMID 31046186 at L75). Both Level A drugs are generic. Concurs with the MDS 2026 RCT synthesis (PMC13067321 L14-L17, L52).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Dash D, et al. Update on Medical Treatments for Essential Tremor: An MDS Evidence-Based Medicine Review. Mov Disord 2026.",
+      "doi_pmid": "PMC13067321",
+      "url": "https://citations.gxl.ai/papers/PMC13067321#L14,L16,L52",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

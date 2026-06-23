@@ -1,0 +1,337 @@
+{
+  "disease_id": "chagas-disease",
+  "node": {
+    "name": "Chagas disease (American trypanosomiasis, Trypanosoma cruzi infection)",
+    "system": "Infectious",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": 10000,
+    "evidence": {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "World Health Organization. Chagas disease (American trypanosomiasis) fact sheet. WHO; updated 2025. (~8 million people infected worldwide, mostly Latin America; >10,000 deaths every year.)",
+      "doi_pmid": null,
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Read verbatim from the WHO Chagas disease fact sheet: 'About 8 million people worldwide, mostly in Latin America, are estimated to be infected', and the disease is 'leading to more than 10 000 deaths every year'. mortality field = 10000 absolute global annual deaths (WHO standard estimate; conservative integer for the '>10,000/year' figure, dominated by chronic Chagas cardiomyopathy). dalys field = null because there is no clean published GBD 2021 absolute global DALY integer accessible for the 'Chagas disease' cause in the corpus (the dedicated GBD Chagas analysis available in the corpus, PMC9414802, is a 1990-2019 preprint reporting prevalence/DALY trends, not a citable GBD 2021 absolute DALY integer); rather than guess, dalys is set null. Second concurring source: the Rassi & Marin-Neto Chagas cardiomyopathy review (PMC5319366 L6, read verbatim) confirms 'Chagas cardiomyopathy is the most frequent and most severe manifestation of chronic Chagas disease, and is one of the leading causes of morbidity and death in Latin America', and Kann et al. 2024 (PMC11084551 L14) confirms Chagas has the second-highest disease burden among neglected tropical diseases in Latin America.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "chagas-disease",
+      "stratum": {
+        "line_of_therapy": "1L etiologic (antitrypanosomal)",
+        "stage": "acute / recently-acquired / congenital / chronic-indeterminate Trypanosoma cruzi infection (etiologic treatment of T. cruzi)",
+        "population": "patient with confirmed T. cruzi infection eligible for antiparasitic therapy"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "benznidazole",
+            "brand": "Benznidazole (Chemo Research / LAFEPE / Abarax)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA/openFDA: benznidazole is an old (1970s) off-patent nitroimidazole. It received US FDA accelerated approval in 2017 (first US approval; NDA209570, Chemo Research SL) for Chagas disease in children 2-12 years; no unexpired patent blocks the molecule. The US barrier is market exclusivity/single-source supply, not a patent. Resolved directly via openFDA (benznidazole not in data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22benznidazole%22&limit=20",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: benznidazole has 0 marketed US ANDA and 1 NDA (NDA209570, Chemo Research SL, accelerated approval 2017). Globally, benznidazole is a fully generic, off-patent old molecule that is widely manufactured and used routinely in endemic Latin America (e.g. LAFEPE/Brazil, ELEA-Abarax/Argentina, Exeltis). generic_available=true reflects the globally generic, off-patent reality (the standard etiologic drug, not displaced by any newer molecule); n_anda_marketed=0 transparently records the US single-source/market-exclusivity access gap. The honest story is ACCESS, not a patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22benznidazole%22&limit=20",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Antitrypanosomal nitroimidazole (benznidazole): bioreductive activation generates reactive metabolites that damage Trypanosoma cruzi DNA/proteins, killing the parasite. First-line etiologic therapy per WHO/PAHO; benznidazole (or the alternative nifurtimox) cures T. cruzi infection if given early (acute, congenital, or recently-acquired infection - near-100% parasitological cure), and is recommended for chronic-phase patients to reduce parasite load, though it does not arrest established cardiomyopathy (BENEFIT trial). The molecule is old and off-patent; the US barrier is single-source supply, not a patent.",
+        "efficacy": {
+          "endpoint": "Parasitological cure of acute / recently-acquired / congenital T. cruzi infection (etiologic treatment)",
+          "value": [0.6, 1.0],
+          "comparator": "no antiparasitic treatment / placebo (cure proportion is stage-dependent: near 100% in acute/congenital/recent infection; lower and serology-defined in long-standing chronic infection)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Morillo CA, Marin-Neto JA, Avezum A, et al.; BENEFIT Investigators. Randomized Trial of Benznidazole for Chronic Chagas' Cardiomyopathy. N Engl J Med. 2015;373(14):1295-1306.",
+            "doi_pmid": "26323937",
+            "url": "https://www.nejm.org/doi/10.1056/NEJMoa1507574",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "BENEFIT trial (Morillo et al., NEJM 2015;373:1295-1306; ~2854 patients with established chronic Chagas cardiomyopathy). NUANCE recorded accurately: benznidazole significantly reduced serum-parasite (PCR) detection but did NOT significantly reduce the primary composite of clinical cardiac deterioration (death, resuscitated cardiac arrest, sustained VT, new HF, etc.) versus placebo. Verified verbatim against the Rassi & Marin-Neto review (PMC5319366 L6, read directly): 'according to the results of the BENEFIT trial, benznidazole seems to have no benefit for arresting disease progression in patients with chronic Chagas cardiomyopathy.' By contrast, for ACUTE / recently-acquired / congenital infection benznidazole IS clearly curative (WHO Chagas fact sheet, read verbatim: benznidazole or nifurtimox 'are fully effective in curing the disease if given early, in the acute phase'). The efficacy value [0.6,1.0] encodes this stage-dependent etiologic cure (near 1.0 acute/congenital; lower in long-standing chronic infection where the BENEFIT primary clinical endpoint was not met). Kann et al. 2024 (PMC11084551 L64, read verbatim) corroborate strong antiparasitic effect (rapid PCR negativization) for both benznidazole and nifurtimox. No conflicting source on the antiparasitic effect; the BENEFIT clinical-endpoint nuance is faithfully reported.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "cutaneous hypersensitivity/exanthema and urticaria (common; occasionally severe purpura)",
+            "gastrointestinal: nausea, vomiting, abdominal pain, anorexia",
+            "peripheral neuropathy/paresthesia (dose- and duration-related)",
+            "bone marrow suppression: leukopenia, rarely agranulocytosis",
+            "frequent adverse events over the 60-day course (>=65% report at least one AE), but generally milder/shorter than nifurtimox"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "World Health Organization. Chagas disease (American trypanosomiasis) fact sheet. WHO; updated 2025. (Treatment with benznidazole or nifurtimox; fully effective in curing the disease if given early, in the acute phase.)",
+            "doi_pmid": null,
+            "url": "https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim from the WHO Chagas disease fact sheet: 'Chagas disease can be treated with benznidazole or nifurtimox. Both medicines kill the parasite and are fully effective in curing the disease if given early, in the acute phase', with effectiveness diminishing the longer infection has been present. This is the Tier-1 frontier anchor identifying benznidazole (or nifurtimox) as the antitrypanosomal standard of care. Concurs with PAHO/WHO guidance and the Bern et al. expert guidance that benznidazole is generally preferred first-line, confirmed by Kann et al. 2024 (PMC11084551 L15/L69, read verbatim: 'only two drugs are routinely available: benznidazole and nifurtimox ... this study suggests that BNZ should be considered as a first-line drug for CD treatment').",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Kann S, Concha G, Frickmann H, et al. Chagas Disease: Comparison of Therapy with Nifurtimox and Benznidazole in Indigenous Communities in Colombia. J Clin Med. 2024;13(9):2565.",
+            "doi_pmid": "38731093",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11084551/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (PMC11084551 L15, L34, L64, L69): for Chagas disease 'only two drugs are routinely available: benznidazole (BNZ) and nifurtimox (NFX)'; both are old generic molecules supplied as Abarax (BNZ) and Lampit (NFX); both produced rapid T. cruzi PCR negativization (good antiparasitic effect), with BNZ having a significantly milder/shorter/less-frequent adverse-event profile, supporting BNZ as first-line. This Tier-5 source confirms the two-drug etiologic armamentarium and the first-line preference for benznidazole. No conflict.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "benznidazole",
+            "brand": "Benznidazole (LAFEPE / ELEA-Abarax / Exeltis)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA/openFDA: benznidazole is a long off-patent nitroimidazole (US accelerated approval 2017, NDA209570). No unexpired patent; the US barrier is single-source market exclusivity, not a patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22benznidazole%22&limit=20",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: benznidazole has 0 marketed US ANDA (1 NDA, NDA209570 accelerated 2017). Globally a fully generic, off-patent molecule manufactured and used routinely in endemic Latin America (LAFEPE/Brazil, ELEA-Abarax/Argentina, Exeltis). generic_available=true reflects the globally generic off-patent reality; the off-patent molecule IS itself the standard of care, so generic_best == frontier_soc and R=1. n_anda_marketed=0 transparently records the US single-source/market-exclusivity access gap, NOT a patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22benznidazole%22&limit=20",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: benznidazole is itself an old, off-patent generic molecule (and the alternative nifurtimox likewise). It is the first-line antitrypanosomal standard of care; generic_best == frontier_soc. There is no newer on-patent regimen that displaces it - the only barrier is ACCESS (US single-source/market-exclusivity supply via NDA209570 and access programs; ex-US it is cheaply generic), NOT a patent or efficacy gap.",
+        "efficacy": {
+          "endpoint": "Parasitological cure of acute / recently-acquired / congenital T. cruzi infection (etiologic treatment)",
+          "value": [0.6, 1.0],
+          "comparator": "same as frontier (the generic molecule IS the frontier molecule; no superior comparator)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Morillo CA, Marin-Neto JA, Avezum A, et al.; BENEFIT Investigators. Randomized Trial of Benznidazole for Chronic Chagas' Cardiomyopathy. N Engl J Med. 2015;373(14):1295-1306.",
+            "doi_pmid": "26323937",
+            "url": "https://www.nejm.org/doi/10.1056/NEJMoa1507574",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical to frontier (same molecule): cutaneous hypersensitivity, GI intolerance, peripheral neuropathy, leukopenia/rare agranulocytosis over the 60-day course"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "World Health Organization. Chagas disease (American trypanosomiasis) fact sheet. WHO; updated 2025.",
+            "doi_pmid": null,
+            "url": "https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because the first-line antitrypanosomal molecules (benznidazole, alternatively nifurtimox) are themselves old, off-patent generics, generic_best is molecule-identical to frontier_soc and R=1 by construction (rule 5). Confirmed by the WHO Chagas fact sheet (benznidazole/nifurtimox are the treatment, fully curative in the acute phase) and Kann et al. 2024 (PMC11084551, read verbatim, the only two routinely-available drugs, both generic). No newer on-patent regimen exists to define an efficacy gap; the only barrier is access (US single-source/market exclusivity for benznidazole NDA209570 and nifurtimox NDA213464; cheaply generic ex-US).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "nifurtimox",
+              "brand": "Lampit",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "FDA/openFDA: nifurtimox (Lampit, Bayer) is an old off-patent nitrofuran, FDA-approved 2020 (NDA213464) for Chagas disease in children. No unexpired patent; US single-source. Listed here as the alternative antitrypanosomal (second-line to benznidazole on tolerability), not a superior frontier.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nifurtimox%22&limit=20",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "orange_book"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA drugsfda: nifurtimox has 0 marketed US ANDA (1 NDA, NDA213464 Bayer/Lampit, approved 2020) -> US strict generic_available=false (single-source); globally generic. Recorded as the alternative antitrypanosomal with a US access gap, not a superior frontier (it is comparably effective but with a more severe adverse-event profile than benznidazole).",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nifurtimox%22&limit=20",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Antitrypanosomal nitrofuran (nifurtimox) - the alternative etiologic drug to benznidazole, used when benznidazole is contraindicated or not tolerated. Comparable antiparasitic efficacy but a more severe/frequent adverse-event profile (Kann et al. 2024). Listed in emerging as an alternative with a US single-source access gap, NOT a frontier that displaces benznidazole.",
+          "efficacy": {
+            "endpoint": "Parasitological cure of T. cruzi infection (alternative antitrypanosomal); no superiority over benznidazole",
+            "value": null,
+            "comparator": "benznidazole"
+          },
+          "safety": {
+            "key_toxicities": ["gastrointestinal: anorexia, weight loss, nausea", "neuropsychiatric: agitation, sleep disturbance, headache", "peripheral neuropathy", "higher rate of therapy discontinuation due to adverse events than benznidazole"]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Kann S, Concha G, Frickmann H, et al. Chagas Disease: Comparison of Therapy with Nifurtimox and Benznidazole in Indigenous Communities in Colombia. J Clin Med. 2024;13(9):2565. (BNZ and NFX comparable antiparasitic efficacy by PCR; NFX adverse events more frequent, more severe, longer-lasting.)",
+              "doi_pmid": "38731093",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11084551/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Etiologic (antitrypanosomal) cure of T. cruzi infection. The frontier first-line molecules (benznidazole, alternatively nifurtimox) ARE old off-patent generics, so frontier == generic.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1],
+        "rationale": "The first-line antitrypanosomal agents for Chagas disease - benznidazole (and the alternative nifurtimox) - are old, off-patent molecules, generic and cheap in endemic Latin America (benznidazole via LAFEPE/Brazil, ELEA-Abarax/Argentina, Exeltis; nifurtimox via Bayer/Lampit). They are the sole etiologic standard of care, are fully curative when given early (acute/congenital/recently-acquired infection, per WHO), and generic_best == frontier_soc, so R=1 (NEGLIGIBLE). There is no newer on-patent regimen to retreat from, hence no efficacy gap. The honest barriers are ACCESS, not patents: in the US benznidazole (NDA209570, accelerated 2017) and nifurtimox (NDA213464, 2020) are single-source/market-exclusivity products with 0 ANDA generics, and access historically depended on CDC-managed supply. An accurately-recorded clinical nuance (NOT an efficacy gap between frontier and generic, since they are the same molecule): the BENEFIT trial showed benznidazole reduces parasite burden but does NOT halt established chronic Chagas cardiomyopathy - so its clearest benefit is etiologic treatment of acute/recent/congenital/indeterminate infection.",
+        "verification": {
+          "method": "Axiom 7: frontier == generic confirmed by the WHO Chagas fact sheet (Tier 1, read verbatim: benznidazole or nifurtimox are the treatment, fully curative in the acute phase) and Kann et al. 2024 (PMC11084551 L15/L69, Tier 5, read verbatim: the only two routinely-available drugs, both old generics, BNZ first-line). openFDA confirms both molecules are US single-source (benznidazole NDA209570 0 ANDA; nifurtimox NDA213464 0 ANDA) while being generic ex-US - an access gap, not a patent. The BENEFIT trial nuance (no arrest of established cardiomyopathy) is independently corroborated by the Rassi & Marin-Neto review (PMC5319366 L6, read verbatim). No conflicting source on frontier==generic. R=1 by rule 5.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "World Health Organization. Chagas disease (American trypanosomiasis) fact sheet. WHO; updated 2025. (Benznidazole or nifurtimox; fully effective in curing the disease if given early, in the acute phase.)",
+          "doi_pmid": null,
+          "url": "https://www.who.int/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "WHO Chagas disease fact sheet (controlling global guidance), read verbatim: 'Chagas disease can be treated with benznidazole or nifurtimox. Both medicines kill the parasite and are fully effective in curing the disease if given early, in the acute phase.' Benznidazole is generally preferred first-line (PAHO/WHO and Bern et al. expert guidance), corroborated by Kann et al. 2024 (PMC11084551 L69, read verbatim). The BENEFIT trial (Morillo et al., NEJM 2015) clarifies that benznidazole does not arrest established chronic cardiomyopathy but is etiologically curative in acute/recent/congenital infection (corroborated verbatim in PMC5319366 L6).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Kann S, Concha G, Frickmann H, et al. Chagas Disease: Comparison of Therapy with Nifurtimox and Benznidazole in Indigenous Communities in Colombia. J Clin Med. 2024;13(9):2565.",
+          "doi_pmid": "38731093",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11084551/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Read verbatim (PMC11084551 L15, L69): benznidazole and nifurtimox are the only two routinely-available antitrypanosomal drugs for Chagas disease; benznidazole should be considered first-line on the basis of a milder/shorter/less-frequent adverse-event profile with comparable antiparasitic efficacy. Concurs with the WHO Chagas fact sheet. Both are old generic molecules.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

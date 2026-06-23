@@ -1,0 +1,333 @@
+{
+  "disease_id": "schistosomiasis",
+  "node": {
+    "name": "Schistosomiasis (bilharzia, Schistosoma infection)",
+    "system": "Infectious",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 1746333,
+    "mortality": 14353,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Zheng J-X, Liu Y, Guan S-Y, et al. Global, regional, and national burden of neglected tropical diseases and malaria in the general population, 1990-2021: Systematic analysis of the global burden of disease study 2021. J Adv Res. 2025. (in press)",
+      "doi_pmid": "40194698",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12766246/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Read verbatim from the GBD 2021 NTD analysis Table 1 (PMC12766246 L34): for the clean GBD cause 'Schistosomiasis', global 2021 DALYs = 1,746,333 (95% UI 1,038,122-2,984,204) and prevalence = 151,376,744 cases (ICD-10 B65-B65.9). dalys field = 1746333 absolute global GBD 2021 DALYs. mortality field = 14353 absolute annual global deaths, taken verbatim from the WHO schistosomiasis fact sheet ('Deaths due to schistosomiasis are currently estimated at 14 353 globally per year'), which uses the current GBD-aligned estimate; this concurs in magnitude with the GBD 2021 Africa schistosomiasis mortality of 11,222 deaths (= 87.28% of the global total, implying ~12,857 global) read verbatim from PMC11860299 L31. NOTE A LARGE HISTORICAL DISCREPANCY: older WHO/literature figures cited ~280,000 deaths/year (PMC11860299 L12: 'about 280,000 deaths annually', ~779 million affected) and the often-quoted ~200,000/year; the modern GBD-based estimate (~11,500-14,400) is far lower because most schistosomiasis burden is chronic morbidity (YLD: bladder/kidney disease, hepatic/intestinal fibrosis, female genital schistosomiasis) rather than direct death. The integer 14353 is the current WHO/GBD figure; the discrepancy is flagged here honestly.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "schistosomiasis",
+      "stratum": {
+        "line_of_therapy": "1L curative / preventive chemotherapy (WHO)",
+        "population": "all Schistosoma species (S. haematobium, S. mansoni, S. japonicum, S. mekongi, S. intercalatum); adults and school-aged children"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "praziquantel",
+            "brand": "Biltricide",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: praziquantel (Biltricide, originally Bayer NDA018714) is a long off-patent pyrazinoisoquinoline (developed in the 1970s); no unexpired patent/exclusivity blocker. A marketed ANDA generic (ANDA208820, PH Health) exists. Resolved directly via openFDA drugsfda (praziquantel not in data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22praziquantel%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 1,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda returns 2 applications for praziquantel: NDA018714 (Biltricide, Bayer) + ANDA208820 (PH Health) = 1 marketed ANDA generic -> generic_available=true. openFDA shortages.json returns no records for praziquantel -> in_shortage=false. Globally praziquantel is massively generic (manufactured by many WHO-prequalified suppliers) and is donated at scale: the WHO schistosomiasis fact sheet states a 'significant amount of praziquantel - enough to treat more than 100 million school-aged children per year - has been pledged by the private sector and development partners' (Merck KGaA's praziquantel donation programme). The barrier worldwide is delivery/coverage of preventive chemotherapy (mass drug administration), NOT patents or cost.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22praziquantel%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Praziquantel single oral dose (40 mg/kg) - the sole WHO-recommended treatment for all forms of schistosomiasis. Praziquantel is a pyrazinoisoquinoline active against adult worms of all schistosome species (S. haematobium, S. mansoni, S. japonicum, S. mekongi, S. intercalatum); it acts rapidly, is well tolerated, can be given as a single dose, and has paediatric formulations. WHO control strategy is periodic targeted preventive chemotherapy (large-scale/mass drug administration) of at-risk populations, primarily school-aged children. Praziquantel is an old, off-patent generic small molecule donated at scale; there is NO newer on-patent drug that displaces it as first-line therapy.",
+        "efficacy": {
+          "endpoint": "Parasitological cure / treatment failure (proportion still excreting eggs) and egg reduction after a single 40 mg/kg dose vs placebo, S. haematobium (urinary schistosomiasis)",
+          "value": 0.58,
+          "ci": [0.41, 0.71],
+          "comparator": "placebo (no antischistosomal treatment)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Kramer CV, Zhang F, Sinclair D, Olliaro PL. Drugs for treating urinary schistosomiasis. Cochrane Database Syst Rev. 2014;(8):CD000053.",
+            "doi_pmid": "25099517",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4447116/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (PMC4447116 L21): 'On average, a single 40 mg/kg dose of praziquantel reduced the proportion of people still excreting eggs in their urine by around 60% compared to placebo at one to two months after treatment (treatment failure: RR 0.42, 95% CI 0.29 to 0.59, 864 participants, seven trials, high quality evidence). The proportion of people cured with praziquantel varied substantially between trials, from 22.5% to 83.3%, but was higher than 60% in five of the seven trials. At one to two months following praziquantel treatment at 40 mg/kg, the mean number of schistosome eggs in the urine was reduced by over 95% in five out of six trials.' value/ci encode the relative reduction in treatment failure (cure efficacy) = 1 - RR = 0.58 (95% CI 1-0.59 to 1-0.29 = 0.41-0.71). L57: praziquantel 'is well-tolerated, can be given as a single dose ... and activity against adult worms of all schistosome species'. L30: 'Praziquantel 40 mg/kg is the most studied drug for treating urinary schistosomiasis, and has the strongest evidence base.' Concurs with the WHO schistosomiasis fact sheet ('Praziquantel ... is effective, safe and low-cost') and with the systematic review showing efficacy maintained over four decades (1977-2018) without clinically relevant resistance.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "praziquantel: transient mild abdominal pain/cramps, nausea, headache, dizziness, urticaria; generally mild and self-limiting (related to dying worms / antigen release, more frequent with high worm burden)",
+            "may provoke transient eosinophilia and, in neuroschistosomiasis, inflammatory reactions; not recommended in the first trimester of pregnancy by some labels though WHO permits use in pregnancy/lactation given benefit"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "World Health Organization. WHO guideline on control and elimination of human schistosomiasis. Geneva: WHO; 2022. ISBN 978-92-4-004160-8.",
+            "doi_pmid": null,
+            "url": "https://www.who.int/publications/i/item/9789240041608",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "WHO guideline on control and elimination of human schistosomiasis (published 14 February 2022, ISBN 978-92-4-004160-8), confirmed via the WHO publications page, is the controlling global guideline. It provides evidence-based recommendations on prevalence thresholds, target age groups and frequency of preventive chemotherapy with praziquantel. The recommended treatment is a single oral dose of praziquantel 40 mg/kg for all forms of schistosomiasis. Recommendation content cross-confirmed verbatim by the WHO schistosomiasis fact sheet ('Praziquantel is the recommended treatment against all forms of schistosomiasis. It is effective, safe and low-cost'; 'The WHO strategy for schistosomiasis control focuses on reducing disease through periodic, targeted treatment with praziquantel through the large-scale treatment (preventive chemotherapy) of affected populations'; 'at least 253.7 million people required preventive treatment for schistosomiasis in 2024'). Two independent WHO/Tier-1 sources concur on praziquantel as the single recommended drug.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "World Health Organization. Schistosomiasis fact sheet. WHO; updated 2025. (Praziquantel is the recommended treatment against all forms of schistosomiasis; deaths estimated at 14 353 globally per year; >100 million doses pledged annually by private sector/development partners.)",
+            "doi_pmid": null,
+            "url": "https://www.who.int/news-room/fact-sheets/detail/schistosomiasis",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim from the WHO schistosomiasis fact sheet: 'Praziquantel is the recommended treatment against all forms of schistosomiasis. It is effective, safe and low-cost.' 'The WHO strategy for schistosomiasis control focuses on reducing disease through periodic, targeted treatment with praziquantel through the large-scale treatment (preventive chemotherapy) of affected populations.' 'A significant amount of praziquantel - enough to treat more than 100 million school-aged children per year - has been pledged by the private sector and development partners.' 'Estimates show that at least 253.7 million people required preventive treatment for schistosomiasis in 2024, out of which more than 100.5 million people were reported to have been treated.' 'Deaths due to schistosomiasis are currently estimated at 14 353 globally per year.' This is the load-bearing 'honest story' source: praziquantel is a single, off-patent, donated generic and the gap is ACCESS/coverage of preventive chemotherapy, not patents or cost. Concurs with the WHO 2022 guideline.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "praziquantel",
+            "brand": "Biltricide",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA/openFDA: praziquantel long off-patent; no unexpired blocker. Marketed ANDA generic exists (ANDA208820).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22praziquantel%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 1,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 1 marketed ANDA generic of praziquantel (ANDA208820, PH Health) plus Biltricide NDA -> generic_available=true; no shortage records -> in_shortage=false. Globally massively generic and donated (Merck KGaA praziquantel donation; >100 million doses pledged annually).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22praziquantel%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: praziquantel 40 mg/kg single oral dose IS itself a generic small molecule and is the sole curative standard of care. generic_best == frontier_soc; there is no newer branded alternative to retreat from. The honest caveat is ACCESS - delivering preventive chemotherapy (mass drug administration) to the ~253.7 million people who need it - not any efficacy gap or patent.",
+        "efficacy": {
+          "endpoint": "Parasitological cure / treatment failure (proportion still excreting eggs) and egg reduction after a single 40 mg/kg dose vs placebo, S. haematobium",
+          "value": 0.58,
+          "ci": [0.41, 0.71],
+          "comparator": "placebo (same Cochrane comparison as frontier)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Kramer CV, Zhang F, Sinclair D, Olliaro PL. Drugs for treating urinary schistosomiasis. Cochrane Database Syst Rev. 2014;(8):CD000053.",
+            "doi_pmid": "25099517",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4447116/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical safety profile to frontier (same molecule): praziquantel transient mild abdominal pain, nausea, headache, dizziness, urticaria; generally mild and self-limiting"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "World Health Organization. WHO guideline on control and elimination of human schistosomiasis. Geneva: WHO; 2022. ISBN 978-92-4-004160-8.",
+            "doi_pmid": null,
+            "url": "https://www.who.int/publications/i/item/9789240041608",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because the single WHO-recommended drug (praziquantel) is generic-available (1 US ANDA, no shortage; massively generic and donated worldwide), generic_best is molecule-identical to frontier_soc and R=1 by construction. Confirmed by the WHO 2022 guideline and WHO fact sheet. No newer regimen exists to define a gap; the only barrier is preventive-chemotherapy coverage/access.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "artesunate-based combinations / artesunate-mefloquine (investigational adjuncts to praziquantel)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Antimalarial artemisinin derivatives (artesunate, artesunate-mefloquine) have antischistosomal activity against immature worms that praziquantel misses, and are studied as combination partners or alternatives; these are generic antimalarials repurposed as candidates, not a frontier that displaces single-dose praziquantel for routine treatment.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10803269/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Artemisinin-based combinations (all generic antimalarials) are investigated to cover praziquantel's gap against immature schistosomes and to address potential resistance; not standard first-line, listed in emerging only as a research direction, not a superior frontier.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10803269/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Artemisinin-derivative (artesunate-mefloquine, artesunate-sulfalene/pyrimethamine) combinations with praziquantel - investigated to cover immature schistosomes that praziquantel does not kill and to guard against resistance. Relevant only as a research/combination direction, NOT a frontier that displaces the donated generic single-dose praziquantel for routine treatment.",
+          "efficacy": {
+            "endpoint": "Cure / egg reduction in schistosomiasis (no completed head-to-head superiority RCT establishing displacement of praziquantel; trials show non-inferiority at best)",
+            "value": null,
+            "comparator": "praziquantel 40 mg/kg"
+          },
+          "safety": {
+            "key_toxicities": ["artemisinin/mefloquine: neuropsychiatric effects, GI upset, QT effects (mefloquine)"]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Bottieau E, Mbow M, Brosius I, et al. Antimalarial artesunate-mefloquine versus praziquantel in African children with schistosomiasis: an open-label, randomized controlled trial. (artesunate-mefloquine noninferior to praziquantel)",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10803269/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Parasitological cure of schistosomiasis with WHO-recommended single-dose praziquantel 40 mg/kg. Frontier standard of care IS the generic regimen, so frontier == generic.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1],
+        "rationale": "Praziquantel 40 mg/kg single oral dose is the sole WHO-recommended treatment for all forms of schistosomiasis and is itself an old, off-patent generic small molecule (1 US ANDA; massively generic worldwide and donated at scale by Merck KGaA, >100 million doses/year pledged). generic_best == frontier_soc, so R=1 (NEGLIGIBLE). There is no newer on-patent regimen to retreat from, hence no efficacy gap. The honest barriers are (a) ACCESS - delivering preventive chemotherapy / mass drug administration to the ~253.7 million people who require treatment (only ~100.5 million treated in 2024), and (b) reinfection in endemic settings and the need for repeat rounds - neither is a patent or efficacy gap.",
+        "verification": {
+          "method": "Axiom 7: frontier == generic confirmed by the WHO 2022 schistosomiasis guideline (Tier 1) and the WHO schistosomiasis fact sheet (praziquantel is the single recommended drug, donated/low-cost), which concur; the Cochrane review (PMC4447116, Tier 4, read verbatim L21) independently confirms praziquantel 40 mg/kg efficacy (treatment failure RR 0.42, >95% egg reduction, high-quality evidence). openFDA confirms generic availability (1 ANDA, no shortage). No conflicting source. R=1 by rule 5.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "World Health Organization. WHO guideline on control and elimination of human schistosomiasis. Geneva: WHO; 2022. ISBN 978-92-4-004160-8.",
+          "doi_pmid": null,
+          "url": "https://www.who.int/publications/i/item/9789240041608",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "WHO 2022 controlling guideline: single oral dose praziquantel 40 mg/kg for all forms of schistosomiasis, delivered through preventive chemotherapy to at-risk populations. Verified against the WHO schistosomiasis fact sheet (same drug, strategy, donation) and the Cochrane review (PMC4447116, read verbatim L21). Three concurring sources.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "World Health Organization. Schistosomiasis fact sheet. WHO; updated 2025.",
+          "doi_pmid": null,
+          "url": "https://www.who.int/news-room/fact-sheets/detail/schistosomiasis",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "WHO fact sheet confirms praziquantel as the recommended treatment against all forms of schistosomiasis, delivered by preventive chemotherapy, donated at scale; 253.7 million required treatment in 2024. Concurs with the WHO 2022 guideline and the Cochrane efficacy review.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

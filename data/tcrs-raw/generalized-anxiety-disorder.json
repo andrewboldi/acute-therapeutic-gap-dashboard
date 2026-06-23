@@ -1,0 +1,287 @@
+{
+  "disease_id": "generalized-anxiety-disorder",
+  "node": {
+    "name": "Generalized Anxiety Disorder",
+    "system": "Mental health",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 42509645,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Fan Y, Fan A, Yang Z, Fan D. Global burden of mental disorders in 204 countries and territories, 1990-2021: results from the Global Burden of Disease Study 2021. 2025.",
+      "doi_pmid": "PMC12080068",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080068/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBD 2021 absolute DALY count for anxiety disorders (the GBD cause encompassing generalized anxiety disorder) read verbatim from Table 3 (L46): 42,509,645 DALYs; concurring narrative at L61 ('approximately 42.51 million DALYs in 2021'). Anxiety disorders were the second-highest-burden mental disorder and the fastest-rising. Mortality set null: GBD does not attribute deaths to anxiety disorders as a cause.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "generalized-anxiety-disorder",
+      "stratum": { "line_of_therapy": "1L", "population": "adult, generalized anxiety disorder" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "escitalopram",
+            "brand": "Lexapro",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: escitalopram is off-patent with 16 ANDA (generic) applications; no unexpired innovator patent blocker.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 16 ANDA applications for escitalopram (generic widely available). Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "duloxetine",
+            "brand": "Cymbalta",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: duloxetine off-patent with 16 ANDA (generic) applications; SNRI approved for GAD.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22duloxetine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 16 ANDA applications for duloxetine. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22duloxetine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "SSRI/SNRI antidepressant (first-line for GAD); buspirone and pregabalin as alternatives",
+        "efficacy": {
+          "endpoint": "Remission (HAM-A <=7), odds ratio vs placebo",
+          "value": [1.74, 2.28],
+          "comparator": "placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Slee A, et al. Comparative Remission Rates and Tolerability of Drugs for Generalised Anxiety Disorder: a systematic review and network meta-analysis of double-blind RCTs. 2020.",
+            "doi_pmid": "PMC7741609",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7741609/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia/somnolence", "discontinuation syndrome (esp. venlafaxine/paroxetine)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "GAD network meta-analysis (32 RCTs, 13,338 patients): for remission, duloxetine (OR 1.88), escitalopram (OR 2.03), paroxetine (OR 1.74), venlafaxine (OR 2.28) and quetiapine (OR 1.88) were superior to placebo. All first-line GAD molecules are generic.",
+            "doi_pmid": "PMC7741609",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7741609/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "GAD pharmacotherapy efficacy read verbatim from network meta-analysis PMC7741609 L12/L53 (remission ORs: escitalopram 2.03, venlafaxine 2.28, duloxetine 1.88, paroxetine 1.74) and confirmed [OK] in paperclip repo wave-mental-health. Every first-line GAD agent is generic per openFDA (escitalopram 16 ANDA, duloxetine 16, venlafaxine 30, paroxetine 16, buspirone 16, pregabalin 27). Frontier first-line regimen is entirely generic.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "escitalopram",
+            "brand": "Lexapro",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: escitalopram 16 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 16 ANDA applications for escitalopram. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "buspirone",
+            "brand": "Buspar",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: buspirone 16 ANDA; generic available. Non-sedating 5-HT1A partial agonist, a generic alternative/adjunct for GAD.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22buspirone%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 16 ANDA applications for buspirone hydrochloride. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22buspirone%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "SSRI/SNRI antidepressant (+ buspirone/pregabalin alternatives); identical to frontier",
+        "efficacy": {
+          "endpoint": "Remission (HAM-A <=7); identical to frontier (same molecules)",
+          "value": [1.74, 2.28],
+          "comparator": "placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "GAD network meta-analysis remission ORs (escitalopram 2.03, venlafaxine 2.28, duloxetine 1.88).",
+            "doi_pmid": "PMC7741609",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7741609/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia", "discontinuation syndrome", "buspirone: dizziness, low abuse potential"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Every first-line GAD pharmacotherapy (SSRIs, SNRIs, buspirone, pregabalin) is generic. generic_best == frontier_soc, R = 1.",
+            "doi_pmid": "PMC7741609",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7741609/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "Generalized anxiety disorder pharmacotherapy is entirely generic. First-line SSRIs (escitalopram, paroxetine, sertraline) and SNRIs (venlafaxine, duloxetine), plus the generic alternatives buspirone and pregabalin, all carry guideline/RCT support. Frontier == generic, so efficacy retention R = 1. Generics fully cover GAD care."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Slee A, et al. Comparative Remission Rates and Tolerability of Drugs for Generalised Anxiety Disorder: network meta-analysis of double-blind RCTs. 2020.",
+          "doi_pmid": "PMC7741609",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7741609/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Generaldo C, et al. Does pregabalin offer potential as a first-line therapy for generalized anxiety disorder? A meta-analysis of efficacy, safety, and cost-effectiveness. 2025.",
+          "doi_pmid": "PMC11842937",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11842937/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "disease_id": "spasticity",
+  "node": {
+    "name": "Spasticity (chronic, post-stroke and multiple-sclerosis)",
+    "system": "Neurological",
+    "type": "symptom",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Zeng H, Chen J, Guo Y, Tan S. Prevalence and Risk Factors for Spasticity After Stroke: A Systematic Review and Meta-Analysis. Front Neurol 2021;11:616097.",
+      "doi_pmid": "PMC7855612",
+      "url": "https://citations.gxl.ai/papers/PMC7855612#L7",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Spasticity is a SYMPTOM/sequela (of stroke, MS, cerebral palsy, spinal cord/brain injury), not a standalone GBD cause, and has essentially zero direct attributable mortality, so dalys=null and mortality=null are correct (prevalence recorded in citation text only, per brief). Read verbatim (PMC7855612 L7): 'The pooled prevalence of spasticity after stroke was 25.3% and that after the first-ever stroke was 26.7%. The incidence of spasticity after the first-ever stroke with paresis was 39.5%. The prevalence of disabling or severe spasticity (MAS >= 3)... was 9.4%.' 2nd source: the spasticity treatment review (PMC3858699 L9) confirms spasticity arises from upper-motor-neuron lesions in MS, stroke, cerebral palsy and spinal cord/brain injury; MS spasticity is highly prevalent (>~80% of MS patients over the disease course). No citable absolute global death/DALY integer exists for spasticity as such.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "spasticity",
+      "stratum": { "line_of_therapy": "1L (generalized chronic spasticity, mild-to-moderate)", "population": "adult (post-stroke / multiple sclerosis)" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "baclofen",
+            "brand": "Lioresal (and generics)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda: baclofen (Lioresal, NDA 017851) long off-patent with 21 marketed ANDA holders. Verified June 2026.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22baclofen%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 21,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda (application_number:ANDA*) for baclofen returns 21 marketed ANDA applications; small molecule -> nGen>=1 => generic_available true. Co-first-line oral agent tizanidine also generic (14 ANDA), as is dantrolene.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22baclofen%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA-filtered counts (programmatic, 2026-06-23): baclofen=21, tizanidine=14. Both generic; no active shortage. The oral antispasticity first-line for generalized spasticity (baclofen, tizanidine, +/- dantrolene, diazepam) is entirely generic. Intrathecal baclofen for severe refractory cases uses the SAME generic molecule (device-delivered).",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "GABA-B receptor agonist (oral) - first-line for generalized spasticity, with tizanidine (alpha-2 agonist), dantrolene, and diazepam as alternatives; severe refractory generalized spasticity escalates to intrathecal baclofen (GRADE A, SISTERS trial). For FOCAL/multifocal spasticity the guideline-preferred agent is botulinum toxin A (GRADE A) - a biologic with NO biosimilar, so it is frontier-only. The oral generalized-spasticity frontier IS generic.",
+        "efficacy": {
+          "endpoint": "reduction in muscle tone / Modified Ashworth Scale and spastic hypertonia (oral antispastics and intrathecal baclofen vs comparator)",
+          "value": 1,
+          "comparator": "conventional medical management / placebo; the first-line oral antispastics are themselves generic so R=1 for generalized spasticity",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Creamer M, Cloud G, Kossmehl P, et al. Intrathecal baclofen therapy versus conventional medical management for severe poststroke spasticity (SISTERS): a multicentre, randomised, controlled, open-label trial. J Neurol Neurosurg Psychiatry 2018;89:642-650.",
+            "doi_pmid": "29326296",
+            "url": "https://citations.gxl.ai/papers/PMC10892074#L55",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Post-stroke spasticity scoping review (PMC10892074), read verbatim (L55): SISTERS was 'a multicenter, open-label randomized controlled trial to evaluate the efficacy and safety of ITB therapy versus conventional medical management (CMM) with oral antispastic medications in sixty participants with generalized, severe post-stroke spasticity... There was a significant effect of treatment with ITB therapy over CMM for reduction of spastic hypertonia and muscle tone in the lower limb... over a 6-month follow-up.' Intrathecal baclofen uses generic baclofen. L64 (verbatim) gives the step strategy: 'in focal spasticity... phenol/alcohol neurolysis or botulinum toxins would be chosen; in generalized spasticity, mild-to-moderate cases are typically treated with oral medications; if these fail, or in cases of severe generalized spasticity, intrathecal baclofen or surgical intervention.' 2nd source (PMC3858699 L9, L21): oral baclofen is the established generalized-spasticity treatment in MS and stroke. The first-line oral antispastics (baclofen, tizanidine) are generic.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["sedation / drowsiness", "muscle weakness (can worsen function if tone is supporting posture)", "dizziness", "hepatotoxicity (tizanidine, dantrolene - LFT monitoring)", "abrupt-withdrawal syndrome (oral and intrathecal baclofen - can be life-threatening)", "for intrathecal baclofen: pump/catheter complications, infection"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Suputtitada A, Chatromyen S, Chen CPC, Simpson DM. Best Practice Guidelines for the Management of Patients with Post-Stroke Spasticity: A Modified Scoping Review. Toxins (Basel) 2024;16:98.",
+            "doi_pmid": "PMC10892074",
+            "url": "https://citations.gxl.ai/papers/PMC10892074#L64,L88",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "PMC10892074 (L64, L88, verbatim) sets out the management framework: focal spasticity -> botulinum toxin A / phenol-alcohol neurolysis (GRADE A); generalized mild-moderate -> oral medications (diazepam, baclofen, eperisone, tizanidine, L88); severe/refractory -> intrathecal baclofen (GRADE A) or surgery. botulinum toxin A and intrathecal baclofen are the two GRADE-A pharmacologic interventions. Concurs with the SISTERS ITB RCT (L55) and the spasticity treatment review (PMC3858699).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "baclofen",
+            "brand": "Lioresal (and generics)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda: baclofen 21 ANDA, tizanidine 14 ANDA - both generic (oral and intrathecal baclofen). Verified June 2026.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tizanidine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 21,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "baclofen 21 ANDA (oral + intrathecal), tizanidine 14 ANDA, dantrolene generic - the oral/intrathecal generalized-spasticity armamentarium is generic. generic_best == frontier_soc for generalized spasticity.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22baclofen%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda ANDA counts (programmatic): baclofen 21, tizanidine 14. The generic toolkit covers first-line generalized spasticity (oral baclofen/tizanidine) AND severe refractory generalized spasticity (intrathecal baclofen, same generic molecule). The ONLY frontier element NOT generic-assemblable is botulinum toxin A (Botox/Dysport - biologics with no biosimilar) for FOCAL spasticity; for generalized spasticity the generic regimen is complete (R=1), but for focal spasticity the generic regimen loses the GRADE-A botulinum-toxin option, so efficacy retention is high-but-not-complete in focal cases.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "GABA-B agonist (oral or intrathecal baclofen) + alpha-2 agonist tizanidine + dantrolene - IDENTICAL to frontier_soc for generalized spasticity. NOTE: for FOCAL spasticity the frontier botulinum toxin A (no biosimilar) is unavailable generically, so the generic regimen substitutes oral antispastics / phenol-alcohol neurolysis with somewhat lower focal efficacy.",
+        "efficacy": {
+          "endpoint": "muscle tone / Modified Ashworth Scale reduction (same generic molecules as frontier for generalized spasticity; R=1 by identity for generalized, high-but-<1 for focal)",
+          "value": 1,
+          "comparator": "conventional medical management / placebo (identical molecules to frontier for generalized spasticity)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Creamer M, et al. Intrathecal baclofen vs conventional medical management for severe poststroke spasticity (SISTERS). J Neurol Neurosurg Psychiatry 2018;89:642-650.",
+            "doi_pmid": "29326296",
+            "url": "https://citations.gxl.ai/papers/PMC10892074#L55",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "For generalized spasticity, generic_best uses the SAME molecules as frontier_soc (oral baclofen/tizanidine first-line, generic; intrathecal baclofen [generic molecule] for severe refractory, SISTERS RCT PMC10892074 L55). So R=1 for generalized spasticity. The single gap is focal spasticity, where the GRADE-A frontier agent botulinum toxin A is a biologic with no biosimilar and cannot enter a generic regimen; generic substitutes (oral antispastics, phenol/alcohol neurolysis) retain useful but lower focal efficacy. Overall efficacy retention is therefore HIGH (NEGLIGIBLE-to-low-MODERATE gap depending on focal vs generalized mix).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["sedation", "muscle weakness", "dizziness", "hepatotoxicity (tizanidine, dantrolene)", "abrupt-withdrawal syndrome (baclofen)"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Suputtitada A, et al. Best Practice Guidelines for the Management of Patients with Post-Stroke Spasticity: A Modified Scoping Review. Toxins 2024;16:98.",
+            "doi_pmid": "PMC10892074",
+            "url": "https://citations.gxl.ai/papers/PMC10892074#L64",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "The first-line oral antispastics for generalized spasticity (baclofen, tizanidine) and intrathecal baclofen for severe cases are all generic (PMC10892074 L64, L88; openFDA baclofen 21 / tizanidine 14 ANDA). The generic toolkit reproduces the frontier for generalized spasticity. The focal-spasticity exception (botulinum toxin A, no biosimilar) is the only non-generic frontier element. Concurs with SISTERS (L55).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Reduction in muscle tone / Modified Ashworth Scale and spastic hypertonia in chronic spasticity. For GENERALIZED spasticity the frontier (oral baclofen/tizanidine first-line; intrathecal baclofen for severe refractory, SISTERS) is entirely generic (baclofen 21 ANDA, tizanidine 14 ANDA) -> frontier_soc == generic_best, no gap. The single non-generic frontier element is botulinum toxin A (Botox/Dysport, biologics with NO biosimilar), which is the GRADE-A preferred agent for FOCAL/multifocal spasticity; the generic regimen substitutes oral antispastics or phenol-alcohol neurolysis there, retaining useful but lower focal efficacy. Net: efficacy retention is HIGH (NEGLIGIBLE gap for the generalized-spasticity majority; a modest gap only for focal spasticity where botulinum toxin is preferred). efficacy_retention bracketed [0.85, 1] to reflect the focal-vs-generalized mix.",
+        "efficacy_retention": [0.85, 1],
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [0.75, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Suputtitada A, Chatromyen S, Chen CPC, Simpson DM. Best Practice Guidelines for the Management of Patients with Post-Stroke Spasticity: A Modified Scoping Review. Toxins (Basel) 2024;16:98 (GRADE-A interventions; framework consistent with AAN botulinum-toxin spasticity guideline, Simpson 2016, Neurology 86:1818-1826).",
+          "doi_pmid": "PMC10892074",
+          "url": "https://citations.gxl.ai/papers/PMC10892074#L64,L65,L88",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "PMC10892074 (L64, L65, L88) defines the controlling management framework: focal spasticity -> botulinum toxin A / phenol-alcohol neurolysis (GRADE A); generalized mild-moderate -> oral antispastics (baclofen, tizanidine, dantrolene, diazepam); severe refractory -> intrathecal baclofen (GRADE A) or surgery. Oral and intrathecal antispastics are generic; botulinum toxin A (frontier-only for focal spasticity) has no biosimilar. Concurs with the SISTERS ITB RCT (L55) and the spasticity treatment review (PMC3858699).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

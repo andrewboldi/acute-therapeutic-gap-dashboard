@@ -1,0 +1,353 @@
+{
+  "disease_id": "polycystic-ovary-syndrome",
+  "node": {
+    "name": "Polycystic ovary syndrome (PCOS)",
+    "system": "Women's health",
+    "type": "syndrome",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": true
+  },
+  "burden": {
+    "dalys": 576050,
+    "mortality": 0,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Zheng X, et al. Global burden of polycystic ovary syndrome in women of reproductive age, 1990-2021: Analysis of the GBD study 2021 with projections to 2050. PLoS One. 2025. Global PCOS DALYs (= YLDs) 576,050 in 2021; prevalent cases 65.8 million; GBD models PCOS mortality as zero (chronic, non-fatal).",
+      "doi_pmid": "PMID:41056244",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12503323/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd"
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "polycystic-ovary-syndrome",
+      "stratum": {
+        "line_of_therapy": "Management of metabolic features, menstrual irregularity, and hyperandrogenism",
+        "population": "Reproductive-age women with PCOS (Rotterdam criteria), not currently seeking fertility"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "lifestyle modification",
+            "brand": "diet, exercise, weight management (first-line, non-pharmacologic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "guideline",
+                  "authority_tier": 1,
+                  "citation": "Teede HJ, et al. 2023 International Evidence-based Guideline for PCOS. J Clin Endocrinol Metab. 2023. Lifestyle is foundational/first-line for PCOS metabolic features.",
+                  "doi_pmid": "PMID:37580314",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10505534/",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "guideline",
+                  "authority_tier": 1,
+                  "citation": "Lifestyle is behavioral/non-pharmacologic; no drug product. Universally available.",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10505534/",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "ethinyl estradiol",
+            "brand": "generic combined oral contraceptive (first-line pharmacologic for menstrual irregularity / hyperandrogenism)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ethinyl estradiol marketed ANDA count.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethinyl%20estradiol%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 175,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ethinyl estradiol ANDA = 175 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethinyl%20estradiol%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "metformin",
+            "brand": "generic metformin (for metabolic / insulin-resistance features)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: metformin hydrochloride marketed ANDA count.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metformin%20hydrochloride%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 65,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: metformin hydrochloride ANDA = 65 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metformin%20hydrochloride%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Lifestyle modification (first-line) plus generic pharmacotherapy: combined oral contraceptive (menstrual/androgen) and metformin (metabolic)",
+        "efficacy": {
+          "endpoint": "Guideline-recommended standard of care (lifestyle first-line; COC + metformin pharmacologic mainstays)",
+          "value": 1,
+          "comparator": "No treatment / placebo",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Teede HJ, et al. 2023 International Evidence-based Guideline for PCOS. J Clin Endocrinol Metab. 2023. Combined oral contraceptive pills are first-line pharmacological treatment for menstrual irregularity and hyperandrogenism; metformin recommended primarily for metabolic features.",
+            "doi_pmid": "PMID:37580314",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10505534/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Single controlling guideline (2023 International Evidence-Based PCOS Guideline, Teede et al), which is the global consensus; pharmacologic agents (COC, metformin) cross-confirmed as generic via openFDA.",
+              "concurring_sources": 1,
+              "conflicting_sources": 0,
+              "status": "single"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["COC: VTE risk, nausea; metformin: GI intolerance, rare lactic acidosis"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Teede HJ, et al. Recommendations From the 2023 International Evidence-based Guideline for the Assessment and Management of PCOS. J Clin Endocrinol Metab. 2023. Lifestyle foundational/first-line; COC first-line pharmacologic for menstrual irregularity/hyperandrogenism; metformin for metabolic features.",
+            "doi_pmid": "PMID:37580314",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10505534/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "ethinyl estradiol",
+            "brand": "generic combined oral contraceptive",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ethinyl estradiol ANDA = 175.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethinyl%20estradiol%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 175,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ethinyl estradiol ANDA = 175 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethinyl%20estradiol%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "metformin",
+            "brand": "generic metformin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: metformin hydrochloride ANDA = 65.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metformin%20hydrochloride%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 65,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: metformin hydrochloride ANDA = 65 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metformin%20hydrochloride%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "spironolactone",
+            "brand": "generic spironolactone (anti-androgen for hirsutism)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: spironolactone marketed ANDA count.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: spironolactone ANDA = 14 marketed generics (one record flagged 'To Be Discontinued'; remains generic-available).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic pharmacotherapy identical to frontier: combined oral contraceptive, metformin, +/- spironolactone for hirsutism",
+        "efficacy": {
+          "endpoint": "Guideline-recommended standard of care (same agents as frontier)",
+          "value": 1,
+          "comparator": "No treatment / placebo",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Teede HJ, et al. 2023 International Evidence-based Guideline for PCOS. J Clin Endocrinol Metab. 2023. Same COC + metformin mainstays - all generic.",
+            "doi_pmid": "PMID:37580314",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10505534/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["COC: VTE risk, nausea; metformin: GI intolerance; spironolactone: hyperkalemia (avoid in pregnancy)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Teede HJ, et al. 2023 International Evidence-based Guideline for PCOS. J Clin Endocrinol Metab. 2023. All pharmacologic mainstays (COC, metformin) are generic; no on-patent breakthrough drug for PCOS.",
+            "doi_pmid": "PMID:37580314",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10505534/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "No treatment / placebo (same regimen in both columns)",
+        "primary_endpoint": "Guideline standard of care",
+        "rationale": "PCOS is lifestyle_modifiable: the genuine first-line for metabolic features is behavioral (diet, exercise, weight management), with pharmacotherapy as adjunct/second-line per the 2023 International Evidence-Based Guideline. The pharmacologic mainstays - combined oral contraceptives (first-line for menstrual irregularity/hyperandrogenism) and metformin (metabolic features), plus spironolactone for hirsutism - are entirely generic. There is no on-patent breakthrough drug for PCOS, so frontier_soc == generic_best and R = 1 pharmacologically.",
+        "notes": "lifestyle_modifiable true: lifestyle is the first-line frontier; pharmacotherapy is adjunct and fully generic."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Teede HJ, Tay CT, Laven JJE, Dokras A, Moran LJ, et al. Recommendations From the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome. J Clin Endocrinol Metab. 2023.",
+          "doi_pmid": "PMID:37580314",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10505534/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

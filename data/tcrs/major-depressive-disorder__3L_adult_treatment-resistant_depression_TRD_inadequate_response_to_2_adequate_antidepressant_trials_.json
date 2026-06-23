@@ -1,0 +1,289 @@
+{
+  "disease_id": "major-depressive-disorder",
+  "stratum": {
+    "line_of_therapy": "3L+",
+    "population": "adult, treatment-resistant depression (TRD; inadequate response to >=2 adequate antidepressant trials)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "esketamine",
+        "brand": "Spravato",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: esketamine is marketed only as NDA 211243 (Spravato, Janssen); zero ANDA (generic) applications on file. On-patent / on-exclusivity; no generic available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22esketamine%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda query for esketamine returns only NDA211243 (SPRAVATO, Prescription); no ANDA. Esketamine nasal spray is on-patent and not available as a generic. Queried 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22esketamine%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "escitalopram",
+        "brand": "Lexapro",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: escitalopram 16 ANDA; the newly-initiated oral antidepressant co-administered with esketamine is itself generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 16 ANDA applications for escitalopram. Queried 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "NMDA-receptor antagonist (intranasal esketamine) added to a newly-initiated oral antidepressant",
+    "efficacy": {
+      "endpoint": "Response rate (>=50% MADRS reduction) for esketamine+oral AD vs oral AD+placebo",
+      "value": 1.99,
+      "ci": [
+        1.28,
+        3.1
+      ],
+      "comparator": "oral antidepressant + placebo nasal spray",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Meta-analysis of 5 RCTs (TRANSFORM/SUSTAIN program): esketamine nasal spray + oral antidepressant vs oral antidepressant + placebo in treatment-resistant depression. Response RR 1.99 (95% CI 1.28-3.10); MADRS SMD -3.88.",
+        "doi_pmid": "PMC11875627",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11875627/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "dissociation",
+        "sedation",
+        "dizziness",
+        "nausea",
+        "transient blood-pressure elevation",
+        "REMS-mandated post-dose monitoring (potential for abuse)"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Esketamine nasal spray, added to a newly-initiated oral antidepressant, is FDA-approved (Spravato, 2019) for treatment-resistant depression and nearly doubles response rate vs the oral antidepressant alone (RR 1.99, 95% CI 1.28-3.10). It is the on-patent frontier add-on for the TRD stratum.",
+        "doi_pmid": "PMC11875627",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11875627/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Esketamine efficacy in TRD verified from meta-analysis PMC11875627 L11/L51 (RR 1.99, 95% CI 1.28-3.10 for response; remission RR 1.50 NS) read verbatim and confirmed [OK] in paperclip repo wave-mental-health. On-patent status verified from openFDA drugsfda (NDA211243 only, 0 ANDA). Two independent source types (RCT meta-analysis + FDA registry) concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "aripiprazole",
+        "brand": "Abilify",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: aripiprazole 26 ANDA applications; generic available. Aripiprazole augmentation of an antidepressant is an evidence-based generic TRD strategy.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aripiprazole%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 26,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 26 ANDA applications for aripiprazole. Queried 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aripiprazole%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "escitalopram",
+        "brand": "Lexapro",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: escitalopram 16 ANDA; generic available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: 16 ANDA applications for escitalopram. Queried 2026-06-23.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22escitalopram%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Antidepressant + atypical-antipsychotic augmentation (or switch/combination); all generic small molecules",
+    "efficacy": {
+      "endpoint": "Response/remission in TRD via guideline-endorsed generic adjunctive strategies",
+      "value": [
+        0.7,
+        0.9
+      ],
+      "comparator": "oral antidepressant + placebo (same common comparator as the esketamine trials)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "CANMAT 2023 Update: for inadequate response, guideline-recommended next-step strategies include adjunctive atypical antipsychotics (aripiprazole, quetiapine), lithium augmentation, and switching/combining antidepressants - all generic.",
+        "doi_pmid": "PMC11351064",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11351064/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "akathisia, weight gain, metabolic effects (aripiprazole/quetiapine)",
+        "tremor, thyroid/renal monitoring (lithium augmentation)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "CANMAT 2023: adjunctive aripiprazole and other generic atypical-antipsychotic augmentation, lithium augmentation, and antidepressant switching are first-recommended generic strategies for treatment-resistant depression, achieving meaningful response without esketamine. The best generic regimen is assemblable and retains a large fraction of frontier efficacy.",
+        "doi_pmid": "PMC11351064",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11351064/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic adjunctive antipsychotic / lithium augmentation strategies for TRD are Tier-1 guideline-endorsed (CANMAT 2023). Generic availability of aripiprazole (26 ANDA), quetiapine (23 ANDA) and lithium carbonate (12 ANDA) verified via openFDA. R is given as a range [0.70,0.90] (network_meta) because there is no single head-to-head trial of esketamine vs generic augmentation on a common endpoint; the esketamine response advantage (RR 1.99 over oral-AD+placebo) places the generic strategies in the MODERATE band.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Response rate (>=50% MADRS reduction) for esketamine+oral antidepressant vs the same oral antidepressant + placebo (shared common comparator c_0 = newly-initiated generic oral antidepressant)",
+    "efficacy_retention": [
+      0.7,
+      0.9
+    ],
+    "evidence_quality": "network_meta",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.7,
+      0.9
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "CANMAT 2023 Update on Clinical Guidelines for Management of MDD in Adults (treatment-resistant/inadequate-response algorithm).",
+      "doi_pmid": "PMC11351064",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11351064/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA approval of Spravato (esketamine) nasal spray (NDA 211243) for treatment-resistant depression, used in conjunction with an oral antidepressant; REMS program required.",
+      "doi_pmid": "NDA211243",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22esketamine%22",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "openfda"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

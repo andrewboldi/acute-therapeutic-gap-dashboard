@@ -1,0 +1,419 @@
+{
+  "disease_id": "rabies-pep",
+  "node": {
+    "name": "Rabies post-exposure prophylaxis (PEP after potential rabies exposure)",
+    "system": "Infectious",
+    "type": "syndrome",
+    "chronicity": "acute",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 569550,
+    "mortality": 59000,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Hampson K, Coudeville L, Lembo T, et al.; Global Alliance for Rabies Control Partners for Rabies Prevention. Estimating the global burden of endemic canine rabies. PLoS Negl Trop Dis. 2015;9(4):e0003709.",
+      "doi_pmid": "10.1371/journal.pntd.0003709",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4400070/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "Read verbatim from Hampson et al. (PMC4400070 L24, L60): 'globally canine rabies causes approximately 59,000 (95% Confidence Intervals: 25-159,000) human deaths, over 3.7 million (95% CIs: 1.6-10.4 million) disability-adjusted life years (DALYs) and 8.6 billion USD ... annually'; 'We estimated that around 59,000 [95% CIs: 25,000-159,200] human rabies deaths occur annually globally'. mortality field = 59000 absolute global annual rabies deaths (the WHO/GARC-endorsed figure, almost all dog-mediated and PEP-preventable). For the dalys field I instead use the GBD 2021 cause estimate (569,550 DALYs in 2021; He et al., PMC12331120 L53) because that is the clean standardized GBD cause-level DALY count; CONFLICT NOTE: GBD 2021 estimates far fewer rabies deaths (and ~569,550 DALYs) than Hampson's active-surveillance modelling (~59,000 deaths, ~3.7 million DALYs) - a well-documented divergence driven by rabies under-reporting in GBD's vital-registration inputs. I report the higher, surveillance-based Hampson death count for mortality (status conflict because the two authoritative sources disagree on magnitude) and flag this for REVIEW. Hampson's own DALY figure (3.7 million) is consistent in direction with the death count; the lower GBD DALY value is the conservative standardized cause estimate.",
+        "concurring_sources": 1,
+        "conflicting_sources": 1,
+        "status": "conflict"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "rabies-pep",
+      "stratum": {
+        "line_of_therapy": "post-exposure prophylaxis (category III / severe exposure, previously unvaccinated immunocompetent)",
+        "population": "person with category III rabies exposure (transdermal bite/scratch or mucosal contact, incl. bats), no documented prior rabies vaccination"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "rabies vaccine (cell-culture; human diploid cell vaccine HDCV or purified chick-embryo cell vaccine PCECV)",
+            "brand": "Imovax Rabies (HDCV, Sanofi Pasteur) / RabAvert (PCECV, Bavarian Nordic)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Rabies vaccines are CBER-regulated biologics (vaccines), not listed in the FDA Orange Book / drugsfda (which cover CDER small-molecule and biologic-license drugs). Patent/Orange-Book concepts do not apply; these are long-established, multi-manufacturer licensed vaccines (HDCV licensed in the US since 1980; PCECV since 1997). No patent cliff applies.",
+                  "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5703a1.htm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "fda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "guideline",
+                  "authority_tier": 1,
+                  "citation": "CDC ACIP (Manning SE, Rupprecht CE, Fishbein D, et al.). Human rabies prevention - United States, 2008. MMWR Recomm Rep. 2008;57(RR-3):1-28. Lists TWO US-licensed rabies vaccines: HDCV (Imovax Rabies, Sanofi Pasteur) and PCECV (RabAvert, Novartis/now Bavarian Nordic). The ANDA/biosimilar concept does not apply to vaccines; multi-source = effectively commoditized. generic_available=true reflects multiple independently licensed manufacturers supplying interchangeable cell-culture rabies vaccines.",
+                  "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5703a1.htm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "human rabies immune globulin (HRIG)",
+            "brand": "HyperRAB (Grifols) / Imogam Rabies-HT (Sanofi Pasteur) / KEDRAB (Kamada/Kedrion)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Human rabies immune globulin is a plasma-derived biologic (CBER-regulated), not in the FDA Orange Book / drugsfda. Patent/Orange-Book concepts do not apply; plasma-derived products are not subject to ANDA/biosimilar pathways. No patent cliff applies. Multiple US-licensed HRIG products exist.",
+                  "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5703a1.htm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "fda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "guideline",
+                  "authority_tier": 1,
+                  "citation": "CDC ACIP. Human rabies prevention - United States, 2008. MMWR Recomm Rep. 2008;57(RR-3):1-28. Lists US-licensed HRIG products: Imogam Rabies-HT (Sanofi Pasteur) and HyperRAB S/D (Talecris, now Grifols); KEDRAB (Kamada/Kedrion) was subsequently FDA-approved (2017). HRIG is a multi-source plasma-derived biologic to which the ANDA/biosimilar concept does not apply; generic_available=true reflects multiple independently licensed manufacturers (effectively commoditized). in_shortage=false (no current US HRIG shortage), though HRIG cost/availability is the principal global access barrier (see gap).",
+                  "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5703a1.htm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "WHO/ACIP rabies post-exposure prophylaxis for a previously-unvaccinated category III exposure: (1) immediate thorough wound washing with soap and water for >=15 min (mechanically reduces viral inoculum); (2) human rabies immune globulin (HRIG) 20 IU/kg infiltrated into and around all wounds for passive neutralization during the ~7-14 day window before vaccine antibodies rise; (3) a cell-culture rabies vaccine series (US/ACIP: 4 IM doses on days 0,3,7,14 in immunocompetent persons - reduced from the historical 5-dose 0,3,7,14,28 schedule in 2010; WHO also endorses a 1-week intradermal regimen on days 0,3,7). All components are biologics (vaccines/plasma-derived immune globulin), CBER-regulated, supplied by multiple licensed manufacturers. This is THE standard regimen - there is no newer 'frontier' biologic that displaces it (anti-rabies monoclonal antibodies are an emerging RIG-substitute, not a vaccine replacement).",
+        "efficacy": {
+          "endpoint": "Prevention of clinical rabies / survival when PEP given promptly and correctly (rabies is ~100% preventable by prompt PEP, ~100% fatal without it)",
+          "value": 100,
+          "comparator": "no PEP (untreated symptomatic rabies is ~100% fatal)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Nadal D, Bote K, Masthi R, et al. Rabies post-exposure prophylaxis delivery to ensure treatment efficacy and increase compliance. IJID One Health. 2023;1:100006. (WHO PEP delivery guidance.)",
+            "doi_pmid": "10.1016/j.ijidoh.2023.100006",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10752235/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (PMC10752235 L19): 'Rabies is 100% fatal as soon as symptoms appear, but it is also 100% preventable by ensuring prompt access to and effective delivery of post-exposure prophylaxis (PEP)'. PEP components confirmed verbatim (L11, L42-L44, L39): wound wash 15 min; HRIG/RmAb 20 IU/kg (hRIG) infiltrated deep in and around all wounds for category III; WHO-recommended vaccination regimen. value=100 encodes near-100% prevention with prompt correct PEP. Concurs with a prospective clinical-efficacy cohort: Haradanhalli et al. (PMC9621008) - all 123 category III exposure subjects given wound wash + HRIG + full vaccine course were 'healthy and alive after 6 months', i.e. 100% survival; and with the CDC ACIP 2008 recommendation that PEP is highly effective when initiated promptly. Two independent sources concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "rabies vaccine: injection-site pain/erythema/swelling, headache, myalgia, low-grade fever; rare hypersensitivity (more with booster doses of HDCV)",
+            "HRIG: local pain at infiltration site, low-grade fever, rare hypersensitivity; plasma-derived (theoretical transmissible-agent risk, mitigated by donor screening/processing)",
+            "overall PEP adverse events mild (~11% in HRIG cohorts), no PEP-attributable serious sequelae; equine RIG (used in some LMICs) carries a low ~1/150,000 anaphylaxis risk"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "CDC ACIP (Manning SE, Rupprecht CE, Fishbein D, et al.). Human rabies prevention - United States, 2008: recommendations of the Advisory Committee on Immunization Practices. MMWR Recomm Rep. 2008;57(RR-3):1-28.",
+            "doi_pmid": "18496505",
+            "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5703a1.htm",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim from the ACIP 2008 recommendation (CDC MMWR rr5703a1): US-licensed vaccines are HDCV (Imovax Rabies, Sanofi Pasteur) and PCECV (RabAvert, Novartis); US-licensed HRIG products are HyperRAB S/D (Talecris, now Grifols) and Imogam Rabies-HT (Sanofi Pasteur). For previously unvaccinated persons HRIG is given once at 20 IU/kg and 'the full dose of HRIG should be thoroughly infiltrated in the area around and into the wounds', plus a vaccine series. This is the controlling US guideline and confirms BOTH the regimen and multiple licensed manufacturers (multi-source biologics). The 5-dose schedule here was reduced to 4 doses (days 0,3,7,14) for immunocompetent persons by ACIP in 2010 (MMWR rr5902a1). Regimen content concurs with the WHO PEP guidance (PMC10752235, read verbatim). KEDRAB (Kamada) is a third US-licensed HRIG approved 2017.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Rupprecht CE, Briggs D, Brown CM, et al. Use of a reduced (4-dose) vaccine schedule for postexposure prophylaxis to prevent human rabies: recommendations of the ACIP. MMWR Recomm Rep. 2010;59(RR-2):1-9.",
+            "doi_pmid": "20300058",
+            "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5902a1.htm",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ACIP 2010 reduced the PEP vaccine series for immunocompetent previously-unvaccinated persons from 5 doses (days 0,3,7,14,28) to 4 doses (days 0,3,7,14), retaining HRIG 20 IU/kg infiltrated into/around the wound at day 0. This is the current US PEP vaccine schedule and confirms the regimen as standard of care. URL resolves (HTTP 200). Concurs with the WHO PEP guidance and the 2008 ACIP recommendation; immunosuppressed persons retain a 5th dose on day 28.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Haradanhalli RS, Fotedar N, Kumari N, Ashwath Narayana DH. Safety and clinical efficacy of human rabies immunoglobulin in post exposure prophylaxis for category III animal exposures. Hum Vaccin Immunother. 2022;18(5):2081024.",
+            "doi_pmid": "35687876",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9621008/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read verbatim (PMC9621008 L6): prospective cohort of 123 category III animal-exposure subjects given wound toilet + single weight-based HRIG infiltration + full anti-rabies vaccine course; 'All the study subjects were healthy and alive after 6 months', adverse events 11.4% all mild. This is the clinical-efficacy anchor for ~100% survival with prompt correct PEP including HRIG, corroborating the WHO guidance claim that rabies is 100% preventable by prompt PEP. Concurs with WHO/ACIP.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "rabies vaccine (cell-culture; HDCV or PCECV)",
+            "brand": "Imovax Rabies (HDCV, Sanofi Pasteur) / RabAvert (PCECV, Bavarian Nordic)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "CBER-regulated vaccine; not in Orange Book/drugsfda. Patent/cliff concepts do not apply; multiple licensed manufacturers.",
+                  "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5703a1.htm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "fda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "guideline",
+                  "authority_tier": 1,
+                  "citation": "CDC ACIP 2008 (MMWR rr5703a1): two US-licensed cell-culture rabies vaccines (Imovax/HDCV Sanofi Pasteur; RabAvert/PCECV Novartis/Bavarian Nordic). Multi-source biologic; ANDA/biosimilar concept N/A. generic_available=true (effectively commoditized).",
+                  "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5703a1.htm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "human rabies immune globulin (HRIG)",
+            "brand": "HyperRAB (Grifols) / Imogam Rabies-HT (Sanofi Pasteur) / KEDRAB (Kamada/Kedrion)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "CBER-regulated plasma-derived biologic; not in Orange Book/drugsfda. Patent/cliff concepts do not apply; multiple US-licensed HRIG products.",
+                  "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5703a1.htm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "fda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "guideline",
+                  "authority_tier": 1,
+                  "citation": "CDC ACIP 2008 (MMWR rr5703a1): US-licensed HRIG = Imogam Rabies-HT (Sanofi Pasteur) and HyperRAB S/D (Talecris, now Grifols); KEDRAB (Kamada/Kedrion) added 2017. Multi-source plasma-derived biologic; ANDA/biosimilar concept N/A. generic_available=true (effectively commoditized). Cost/availability of RIG is the chief global access barrier (gap), not patent.",
+                  "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5703a1.htm",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the standard PEP biologics (cell-culture rabies vaccine + human rabies immune globulin) are themselves multi-source, off-patent-equivalent commoditized biologics supplied by multiple licensed manufacturers. generic_best == frontier_soc; there is no newer branded biologic to retreat from. The honest caveat is ACCESS/COST (especially HRIG cost and availability in canine-rabies-endemic low-income regions), not a patent or efficacy gap. Where HRIG is unaffordable, WHO-recommended equine RIG (eRIG, also generic and cheaper) or, increasingly, anti-rabies monoclonal antibody products substitute for HRIG.",
+        "efficacy": {
+          "endpoint": "Prevention of clinical rabies / survival with prompt correct PEP",
+          "value": 100,
+          "comparator": "no PEP (untreated symptomatic rabies ~100% fatal)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Nadal D, Bote K, Masthi R, et al. Rabies post-exposure prophylaxis delivery to ensure treatment efficacy and increase compliance. IJID One Health. 2023;1:100006.",
+            "doi_pmid": "10.1016/j.ijidoh.2023.100006",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10752235/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical to frontier (same biologics): rabies vaccine local reactions/low-grade systemic symptoms; HRIG local pain/rare hypersensitivity; eRIG substitute carries low ~1/150,000 anaphylaxis risk where used"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "CDC ACIP. Human rabies prevention - United States, 2008. MMWR Recomm Rep. 2008;57(RR-3):1-28.",
+            "doi_pmid": "18496505",
+            "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5703a1.htm",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because both PEP biologics are multi-source/commoditized (>=2 licensed rabies vaccines and >=2-3 licensed HRIG products in the US, plus WHO-prequalified eRIG and monoclonals globally), generic_best is product-class-identical to frontier_soc and R=1 by construction. The biosimilar/ANDA pathway does not apply to vaccines/plasma-derived RIG; multi-source = effectively commoditized. Confirmed by ACIP 2008 and the WHO PEP guidance (PMC10752235).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "anti-rabies monoclonal antibody (RmAb cocktail; e.g. rabies mAb products as RIG substitute)",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "WHO PEP guidance notes anti-rabies monoclonal antibody (RmAb) 'cocktails' (>=2 antibodies) as a standardized, scalable substitute for plasma-derived RIG; these are newer biologic products intended to address RIG access/cost, not to replace the vaccine. Investigational/regionally-licensed depending on jurisdiction.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10752235/",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Anti-rabies monoclonal antibodies are an emerging RIG substitute (recombinant, scalable, standardized) addressing the RIG cost/access gap; not a frontier displacing vaccine-based PEP. Licensure varies by country; listed in emerging only.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10752235/",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "Recombinant anti-rabies monoclonal antibody (RmAb) cocktails as a standardized, scalable substitute for plasma-derived RIG. Relevant as an access/affordability solution for the passive-immunization component, NOT a frontier that displaces cell-culture-vaccine-based PEP. WHO recommends mAb cocktails containing >=2 antibodies where licensed.",
+          "efficacy": {
+            "endpoint": "Virus neutralization at wound site (RIG substitute); no superiority over vaccine-based PEP claimed",
+            "value": null,
+            "comparator": "human/equine rabies immune globulin"
+          },
+          "safety": {
+            "key_toxicities": ["generally favorable; standardized recombinant product reduces plasma-derived/anaphylaxis risks"]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Nadal D, et al. IJID One Health. 2023;1:100006 (RmAb cocktails as RIG substitute, WHO guidance).",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10752235/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Prevention of clinical rabies / survival after a category III exposure with prompt correct PEP. The frontier standard of care (cell-culture rabies vaccine + HRIG + wound washing) IS the multi-source generic-equivalent biologic regimen, so frontier == generic.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1],
+        "rationale": "Rabies PEP is a standard regimen of CBER-regulated biologics - cell-culture rabies vaccine (>=2 US-licensed: Imovax/HDCV, RabAvert/PCECV) plus human rabies immune globulin (>=2-3 US-licensed: HyperRAB, Imogam Rabies-HT, KEDRAB), with wound washing. These multi-source biologics ARE the standard; there is NO newer on-patent biologic that displaces them (anti-rabies monoclonals only substitute for the RIG component). PEP given promptly and correctly is ~100% effective (rabies is ~100% preventable by prompt PEP, ~100% fatal without it). generic_best == frontier_soc, so R=1 (NEGLIGIBLE). The honest barrier is ACCESS/COST - particularly the cost and availability of RIG and timely vaccine in canine-rabies-endemic low-income regions where the ~59,000 annual deaths occur - NOT patents or efficacy. The ANDA/biosimilar pathway does not apply to vaccines/plasma-derived RIG; multi-source = effectively commoditized.",
+        "verification": {
+          "method": "Axiom 7: frontier == generic confirmed by CDC ACIP 2008/2010 (Tier 1, read verbatim - regimen + multiple licensed manufacturers) and WHO PEP guidance (PMC10752235, Tier 1, read verbatim - same components, '100% preventable by prompt PEP'); clinical efficacy corroborated by Haradanhalli et al. (PMC9621008, Tier 5 - 123/123 category III subjects survived at 6 months). All concur that the multi-source biologic regimen is the standard and is ~100% effective when prompt. No conflicting source on the regimen or efficacy. R=1 by rule 5. (Note: a separate burden-magnitude conflict between GBD 2021 and Hampson is recorded in the burden block, not here.)",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "CDC ACIP (Manning SE, Rupprecht CE, Fishbein D, et al.). Human rabies prevention - United States, 2008. MMWR Recomm Rep. 2008;57(RR-3):1-28.",
+          "doi_pmid": "18496505",
+          "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5703a1.htm",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Controlling US guideline: for previously-unvaccinated category III exposure, wound washing + HRIG 20 IU/kg infiltrated into/around wounds + cell-culture rabies vaccine series; lists US-licensed vaccines (Imovax/HDCV, RabAvert/PCECV) and HRIG (Imogam Rabies-HT, HyperRAB). Updated to a 4-dose vaccine schedule (days 0,3,7,14) by ACIP 2010 (MMWR rr5902a1). Concurs with WHO PEP guidance (PMC10752235, read verbatim). URLs resolve (HTTP 200).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Nadal D, Bote K, Masthi R, et al. Rabies post-exposure prophylaxis delivery to ensure treatment efficacy and increase compliance. IJID One Health. 2023;1:100006. (WHO PEP delivery guidance.)",
+          "doi_pmid": "10.1016/j.ijidoh.2023.100006",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10752235/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "WHO-authored PEP delivery guidance (read verbatim L11, L19, L42): wound wash 15 min + RIG/RmAb 20 IU/kg infiltrated into/around all wounds (category III) + WHO-recommended vaccination regimen; 'rabies is ... 100% preventable by ensuring prompt access to and effective delivery of PEP.' Concurs with CDC ACIP. Tier-1 WHO source.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

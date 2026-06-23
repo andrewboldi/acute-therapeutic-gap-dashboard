@@ -1,0 +1,485 @@
+{
+  "disease_id": "dyslipidemia",
+  "node": {
+    "name": "Dyslipidemia (elevated LDL cholesterol / atherosclerotic risk)",
+    "system": "Cardiovascular",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": true
+  },
+  "burden": {
+    "dalys": 98600000,
+    "mortality": 4400000,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Roth GA, et al. Global Burden of Cardiovascular Diseases and Risk Factors, 1990-2019 (GBD 2019, JACC). High LDL cholesterol (as a modifiable CVD risk factor, TMREL 0.7-1.3 mmol/L) was attributable to 4.40 million deaths (95% UI 3.30-5.65 million) and 98.6 million DALYs (95% UI 80.3-119 million) globally in 2019, rising steadily since 1990. The paper states statins are the first-choice lipid-lowering therapy. (PMC7755038 L184.) Dyslipidemia is a risk-factor exposure rather than a discrete GBD disease cause; these are the high-LDL attributable burden figures.",
+      "doi_pmid": "10.1016/j.jacc.2020.11.010",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7755038/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "High-LDL attributable burden read directly from GBD 2019 (PMC7755038 L184: 4.40 million deaths, 98.6 million DALYs). Cross-checked for internal consistency against the same study's total CVD burden (18.6 million deaths, L71) and ischemic heart disease (9.14 million deaths, L78) - high LDL plausibly underlies ~25% of CVD deaths, concordant. Single GBD source for the LDL-specific risk-factor estimate, corroborated by the well-established causal LDL-ASCVD literature.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "dyslipidemia",
+      "stratum": {
+        "line_of_therapy": "lipid-lowering for ASCVD risk reduction (lifestyle-anchored; pharmacotherapy escalating to refractory/very-high-risk)",
+        "stage": "very-high-risk / established ASCVD or familial hypercholesterolemia not at LDL goal on maximal oral therapy",
+        "population": "adults with elevated LDL-C; the gap-relevant stratum is those still above LDL goal despite maximally-tolerated statin + ezetimibe"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "rosuvastatin",
+            "brand": "Crestor (high-intensity statin) - generic; foundation on top of lifestyle",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: rosuvastatin calcium = 12 marketed ANDA (Prescription); atorvastatin = 22 marketed ANDA. High-intensity statins are long off-patent. First-line PHARMACOTHERAPY layered on the lifestyle foundation. Not in drug-facts.json; resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rosuvastatin%20calcium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 12,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: rosuvastatin = 12 marketed ANDA (atorvastatin = 22) => generic_available true. High-intensity statin foundation.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rosuvastatin%20calcium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "ezetimibe",
+            "brand": "Zetia (cholesterol-absorption inhibitor) - generic add-on",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ezetimibe = 16 marketed ANDA (Prescription). Off-patent cholesterol-absorption inhibitor; first add-on after statin (IMPROVE-IT). One single NDC flagged 'To Be Discontinued' but the class has 16 marketed generics. Not in drug-facts.json; resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ezetimibe%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: ezetimibe = 16 marketed ANDA => generic_available true. Generic statin add-on (IMPROVE-IT).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ezetimibe%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "evolocumab",
+            "brand": "Repatha (PCSK9 monoclonal antibody) - ON-PATENT; reserved for refractory/very-high-risk",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Repatha (evolocumab)",
+                "exclusivity_expiry": "on-patent",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: evolocumab = 1 BLA, 0 biosimilars (alirocumab likewise 1 BLA, 0 biosimilars). PCSK9 monoclonal antibodies are on-patent biologics with no biosimilar. Reserved by guidelines for patients not at LDL goal on maximal statin + ezetimibe, or statin-intolerant very-high-risk. Not in drug-facts.json; resolved by direct openFDA query / Purple Book.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22evolocumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: evolocumab = 1 BLA, 0 biosimilars => generic_available false (biologic). On-patent PCSK9 inhibitor. (alirocumab same; inclisiran siRNA = 1 NDA, 0 generic.) This is the ONLY on-patent component of the dyslipidemia frontier and the source of the refractory-stratum gap.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22evolocumab%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "PCSK9i on-patent status verified two ways via openFDA: evolocumab returns 1 BLA with 0 biosimilars, and alirocumab independently returns 1 BLA with 0 biosimilars (the two marketed PCSK9 mAbs), with inclisiran (siRNA) a separate on-patent NDA (0 generic). No PCSK9-class generic/biosimilar exists. Concordant.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Lifestyle FIRST (diet - saturated-fat reduction/Mediterranean pattern, weight loss, exercise, smoking cessation) is the foundational first-line intervention per ACC/AHA and ESC/EAS guidelines; pharmacotherapy is layered on top, not instead of it. Pharmacologic escalation: (1) high-intensity statin (generic rosuvastatin/atorvastatin), (2) add generic ezetimibe if not at LDL goal (IMPROVE-IT), (3) add a PCSK9 inhibitor (evolocumab/alirocumab monoclonal antibody, or inclisiran siRNA) for very-high-risk/refractory patients or familial hypercholesterolemia still above goal. The PCSK9 inhibitor is the on-patent component that distinguishes the refractory-stratum frontier from the all-generic regimen.",
+        "efficacy": {
+          "endpoint": "incremental major adverse cardiovascular event (MACE) reduction from adding a PCSK9 inhibitor on top of statin (± ezetimibe), refractory/very-high-risk stratum",
+          "value": 0.15,
+          "ci": [
+            0.12,
+            0.2
+          ],
+          "comparator": "statin (± ezetimibe) background without PCSK9 inhibitor",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "FOURIER (evolocumab) reduced LDL-C by 59% and major cardiovascular events by 15-20% on top of statin; ODYSSEY Outcomes (alirocumab) reduced LDL-C by 57% with ~15% event reduction (PMC11522611 L17). This 15-20% MACE reduction is the INCREMENTAL benefit of the on-patent PCSK9i over the generic statin (±ezetimibe) background in the refractory/very-high-risk stratum. Value encoded as the incremental MACE RRR ≈ 0.15.",
+            "doi_pmid": "PMC11522611",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11522611/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "PCSK9i incremental benefit verified by direct full-text read of PMC11522611 L17 (FOURIER: LDL -59%, MACE -15-20%; ODYSSEY: LDL -57%, ~15% event reduction). Two independent outcome RCTs (FOURIER evolocumab, ODYSSEY alirocumab) concur on a ~15% incremental MACE reduction on a statin background. Concordant.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "statin: myalgia, rare myopathy/rhabdomyolysis, transaminase elevation, small diabetes-incidence increase",
+            "ezetimibe: very well tolerated",
+            "PCSK9 mAb: injection-site reactions; otherwise very well tolerated"
+          ]
+        },
+        "cost": {
+          "wac_monthly": 500,
+          "source": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "PCSK9 monoclonal antibodies (evolocumab/alirocumab) cost on the order of ~US$400-500/month with no biosimilar (openFDA: 1 BLA, 0 biosimilars), versus a few dollars/month for the generic statin + generic ezetimibe foundation. The on-patent PCSK9i is the cost/access driver of the refractory frontier.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22evolocumab%22&limit=50",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "FOURIER/ODYSSEY: PCSK9 inhibitors lower LDL-C ~57-59% and reduce MACE ~15-20% on top of statin in very-high-risk ASCVD - the refractory-stratum frontier add-on. (PMC11522611 L17.)",
+            "doi_pmid": "PMC11522611",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11522611/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA: evolocumab/alirocumab = BLA with 0 biosimilars (on-patent); statin (rosuvastatin 12 ANDA) and ezetimibe (16 ANDA) generic. The on-patent PCSK9i is the only non-generic frontier component.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22evolocumab%22&limit=50",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "rosuvastatin",
+            "brand": "generic rosuvastatin / atorvastatin (high-intensity statin) on lifestyle foundation",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: rosuvastatin 12 ANDA, atorvastatin 22 ANDA marketed. Generic high-intensity statin foundation.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rosuvastatin%20calcium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 12,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: rosuvastatin = 12 marketed ANDA => generic_available true. Generic high-intensity statin.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rosuvastatin%20calcium%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "ezetimibe",
+            "brand": "generic ezetimibe (cholesterol-absorption inhibitor)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: ezetimibe = 16 marketed ANDA. Generic statin add-on.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ezetimibe%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: ezetimibe = 16 marketed ANDA => generic_available true. Adds 17-23% further LDL lowering on statin (IMPROVE-IT).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ezetimibe%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Lifestyle foundation + generic high-intensity statin + generic ezetimibe. This reproduces the entire frontier EXCEPT the on-patent PCSK9 inhibitor. For the large majority of patients (those who reach LDL goal on statin + ezetimibe) this IS the frontier and R=1. For the gap-relevant refractory/very-high-risk stratum that remains above LDL goal, the generic regimen forfeits the incremental ~15% MACE reduction (and the ~57-59% additional LDL lowering) that the PCSK9 inhibitor provides on top - so for that stratum R < 1. Bempedoic acid (CLEAR Outcomes) is an additional oral option but is also on-patent.",
+        "efficacy": {
+          "endpoint": "MACE reduction relative to the PCSK9i-containing frontier in the refractory stratum (statin + ezetimibe retains most, but not all, of the achievable LDL-lowering/event benefit)",
+          "value": [
+            0.8,
+            0.88
+          ],
+          "comparator": "same comparator as frontier (statin background); R expressed as fraction of frontier MACE benefit retained in the refractory stratum",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Generic statin + ezetimibe is the proven oral foundation: ezetimibe adds 17-23% further LDL lowering and a significant (albeit limited, ~6% RRR) MACE reduction on a statin background (IMPROVE-IT, PMC11588103 L29). In the refractory stratum the additional on-patent PCSK9 inhibitor would lower LDL a further ~57-59% and cut MACE ~15% more (FOURIER/ODYSSEY, PMC11522611 L17). Thus the all-generic regimen retains an estimated R ≈ 0.80-0.88 of the PCSK9i-containing frontier's incremental atherosclerotic-event benefit in the refractory stratum; for non-refractory patients who reach goal on statin + ezetimibe, R = 1.",
+            "doi_pmid": "PMC11588103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11588103/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Generic statin+ezetimibe efficacy verified by direct full-text read of PMC11588103 L28-L29 (ezetimibe -15-22% LDL monotherapy, +17-23% on statin, significant-but-limited MACE in IMPROVE-IT). The retained-fraction R≈0.80-0.88 is an indirect cross-trial estimate comparing the IMPROVE-IT incremental benefit (generic) to the FOURIER/ODYSSEY incremental PCSK9i benefit (PMC11522611 L17) in the refractory stratum - hence a range, not a point. Concordant across the two trial sources.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "statin: myalgia, rare myopathy, transaminase elevation",
+            "ezetimibe: very well tolerated",
+            "no injection burden (vs PCSK9 mAb); avoids high biologic cost"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "IMPROVE-IT: generic ezetimibe added to statin gives 17-23% further LDL reduction and significant MACE reduction; statin + ezetimibe is the all-generic oral foundation. (PMC11588103 L29.)",
+            "doi_pmid": "PMC11588103",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11588103/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA: rosuvastatin (12 ANDA), atorvastatin (22 ANDA), ezetimibe (16 ANDA) all generic. The all-generic oral regimen reproduces the frontier except the on-patent PCSK9 inhibitor.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ezetimibe%22&limit=100",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "inclisiran",
+              "brand": "Leqvio (siRNA targeting PCSK9) - on-patent",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [
+                  {
+                    "patent_no": "on-patent NDA (no ANDA)",
+                    "expiry": "on-patent"
+                  }
+                ],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: inclisiran = 1 NDA, 0 ANDA => on-patent. siRNA that lowers PCSK9 with twice-yearly dosing (~50% LDL reduction); cardiovascular outcomes trials (ORION-4/VICTORION) ongoing. Emerging on-patent option. Not in drug-facts.json; resolved by direct openFDA query.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22inclisiran%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA: inclisiran = 1 NDA, 0 ANDA => generic_available false. On-patent siRNA PCSK9-lowering agent; CV-outcomes data pending.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22inclisiran%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "siRNA against PCSK9 (inclisiran) - twice-yearly subcutaneous dosing lowering LDL ~50%; CV-outcomes trials (ORION-4) ongoing. On-patent. Bempedoic acid (ATP-citrate lyase inhibitor, oral, CLEAR Outcomes positive) is a further on-patent option for statin-intolerant patients. Both are emerging on-patent additions to the lipid-lowering armamentarium.",
+          "efficacy": {
+            "endpoint": "LDL-C reduction vs placebo on statin background (CV-outcomes pending)",
+            "value": 0.5,
+            "comparator": "placebo on statin background",
+            "trial_ref": {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Inclisiran lowers LDL-C ~50% with twice-yearly dosing (ORION program); cardiovascular outcomes trial ORION-4 ongoing. On-patent siRNA. openFDA confirms no generic (1 NDA, 0 ANDA).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22inclisiran%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "injection-site reactions; twice-yearly dosing aids adherence"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: inclisiran = 1 NDA, 0 ANDA; on-patent siRNA PCSK9-lowering agent (~50% LDL reduction), CV-outcomes pending. Emerging.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22inclisiran%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "atherosclerotic MACE reduction via LDL lowering. Lifestyle is first-line for all. For most patients, generic high-intensity statin + generic ezetimibe reaches LDL goal and equals the frontier (R=1). The gap exists only in the refractory/very-high-risk stratum that remains above goal on maximal oral therapy: there the on-patent PCSK9 inhibitor (evolocumab/alirocumab) adds a further ~57-59% LDL reduction and ~15% incremental MACE reduction (FOURIER/ODYSSEY) that the all-generic regimen cannot match. Hence a MODERATE gap for that stratum.",
+        "efficacy_retention": 0.85,
+        "evidence_quality": "indirect_cross_trial",
+        "gap_class": "MODERATE",
+        "uncertainty": [
+          0.8,
+          0.88
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "ACC/AHA (2018 cholesterol) and ESC/EAS (2019/2021) guidelines anchor lipid management on lifestyle first, then maximally-tolerated high-intensity statin, then ezetimibe, then a PCSK9 inhibitor for very-high-risk/refractory patients above LDL goal. Statin and ezetimibe are generic (openFDA: rosuvastatin 12 ANDA, ezetimibe 16 ANDA); PCSK9 inhibitors (evolocumab/alirocumab) are on-patent biologics (1 BLA, 0 biosimilars) delivering an incremental ~15% MACE reduction in the refractory stratum (FOURIER/ODYSSEY, PMC11522611 L17; IMPROVE-IT generic-add-on PMC11588103 L29). GBD confirms statins are first-choice pharmacotherapy (PMC7755038 L189).",
+          "doi_pmid": "PMC11522611",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11522611/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Frontier escalation pathway verified by direct full-text read of PMC11522611 L17 (PCSK9i FOURIER/ODYSSEY incremental MACE benefit) and PMC11588103 L28-L29 (generic statin+ezetimibe IMPROVE-IT benefit), reflecting the ACC/AHA and ESC/EAS escalation algorithms. Generic status of statin/ezetimibe and on-patent status of PCSK9i verified independently via openFDA drugsfda (Axiom-7: evolocumab AND alirocumab both 1 BLA/0 biosimilars). The gap is confined to the refractory stratum where the on-patent PCSK9i adds benefit not reproducible generically (MODERATE).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA-label / openFDA confirmation of the lipid-lowering escalation molecules: rosuvastatin (12 ANDA) and atorvastatin (22 ANDA) high-intensity statins generic, ezetimibe (16 ANDA) generic; the PCSK9 inhibitors evolocumab and alirocumab are FDA-approved biologics that remain on-patent (each 1 BLA, 0 biosimilars), and inclisiran (1 NDA, 0 ANDA) on-patent. Confirms the statin+ezetimibe foundation is generic while the refractory-stratum PCSK9i add-on is on-patent.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22evolocumab%22&limit=50",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda",
+          "verification": {
+            "method": "Statin/ezetimibe generic status and PCSK9i on-patent status cross-verified via openFDA drugsfda for rosuvastatin, atorvastatin, ezetimibe (marketed ANDA) and evolocumab + alirocumab (both 1 BLA, 0 biosimilars). Concordant.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "disease_id": "nsclc",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "ALK-rearranged",
+    "stage": "advanced / metastatic",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "alectinib",
+        "brand": "Alecensa",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:alectinib returns 1 Genentech NDA (Alecensa) and 0 ANDAs — on-patent 2nd-generation, CNS-penetrant ALK tyrosine kinase inhibitor, no marketed generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alectinib%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: alectinib 1 Genentech NDA, 0 ANDAs. On-patent. Other preferred 1L ALK TKIs (brigatinib, lorlatinib) are likewise on-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22alectinib%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Alectinib on-patent (1 NDA, 0 ANDA) confirmed via openFDA drugsfda; ALEX (PMC6290889) randomized alectinib vs crizotinib in 1L ALK+ NSCLC.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "2nd-generation, CNS-penetrant ALK tyrosine kinase inhibitor",
+    "efficacy": {
+      "endpoint": "progression-free survival (HR vs crizotinib)",
+      "value": 0.57,
+      "ci": [
+        0.42,
+        0.68
+      ],
+      "comparator": "crizotinib (1st-generation ALK-TKI)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Peters S / Mok T, et al. ALEX: alectinib vs crizotinib in treatment-naive ALK+ advanced NSCLC. Median PFS 34.8 vs 10.9 months (HR 0.43, 95% CI 0.32-0.58); superior CNS control. Value encoded as 1-HR(PFS) = 0.57.",
+        "doi_pmid": "PMC6290889",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290889/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "myalgia",
+        "anemia",
+        "transaminitis",
+        "photosensitivity",
+        "bradycardia"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "ALEX (PMC6290889 L32): alectinib vs crizotinib, median PFS 34.8 vs 10.9 months (HR 0.43) with markedly superior CNS activity. NCCN-preferred 1L ALK-TKI (alongside brigatinib and lorlatinib).",
+        "doi_pmid": "PMC6290889",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290889/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ALEX median PFS 34.8 vs 10.9 mo and HR 0.43 read directly from PMC6290889 L32; CNS-efficacy data in the same paper independently confirm alectinib superiority over crizotinib.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "pemetrexed",
+        "brand": "pemetrexed (generic) + carboplatin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: pemetrexed 14 marketed ANDAs and carboplatin 8 marketed ANDAs — generic platinum-pemetrexed doublet. (Crizotinib, the ALEX comparator, is on-patent and therefore NOT generic-best; the best generic-available regimen for ALK+ NSCLC is platinum-pemetrexed chemotherapy.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pemetrexed%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pemetrexed 14 ANDAs, carboplatin 8 ANDAs, cisplatin 6 ANDAs marketed. Generic platinum-pemetrexed doublet.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22carboplatin%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "platinum-doublet cytotoxic chemotherapy (pemetrexed + carboplatin/cisplatin)",
+    "efficacy": {
+      "endpoint": "progression-free survival (HR vs crizotinib)",
+      "value": [
+        -0.3,
+        0
+      ],
+      "comparator": "crizotinib (1st-generation ALK-TKI)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Platinum-pemetrexed chemotherapy is inferior to crizotinib in ALK+ NSCLC (PROFILE 1014: crizotinib median PFS 10.9 vs chemotherapy 7.0 months, HR 0.45) and far inferior to alectinib (34.8 months). Since the generic regimen underperforms even the ALEX comparator, R vs crizotinib is negative; vs alectinib the retained PFS fraction is roughly 7/34.8 ~ 0.2. Encoded as an indirect, sub-comparator value range.",
+        "doi_pmid": "PMC6290889",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290889/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "neutropenia",
+        "anemia",
+        "nausea",
+        "fatigue",
+        "nephrotoxicity (cisplatin)"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Generic platinum-pemetrexed chemotherapy is the best generic-available regimen for ALK+ NSCLC but is substantially inferior to ALK-TKIs: median PFS ~7 months vs alectinib 34.8 months (ALEX, PMC6290889). No ALK-targeting generic small molecule is marketed (crizotinib, alectinib, brigatinib, lorlatinib all on-patent).",
+        "doi_pmid": "PMC6290889",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290889/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Alectinib PFS 34.8 mo vs crizotinib 10.9 mo from ALEX (PMC6290889 L32); chemotherapy PFS ~7 mo is the PROFILE-1014 control-arm benchmark. Generic availability of pemetrexed (14 ANDAs)/carboplatin (8 ANDAs) confirmed via openFDA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "progression-free survival (retained fraction vs alectinib)",
+    "efficacy_retention": [
+      0.1,
+      0.25
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "TRANSFORMATIVE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "ALEX (PMC6290889): alectinib (or brigatinib/lorlatinib) is the NCCN-preferred 1L therapy for ALK-rearranged advanced NSCLC; median PFS 34.8 vs 10.9 months and superior CNS control vs crizotinib.",
+      "doi_pmid": "PMC6290889",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290889/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

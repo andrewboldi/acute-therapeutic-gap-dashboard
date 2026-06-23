@@ -1,0 +1,211 @@
+{
+  "disease_id": "nsclc",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "PD-L1 high (TPS >= 50%), driver-negative (no EGFR/ALK)",
+    "stage": "advanced / metastatic",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "pembrolizumab",
+        "brand": "Keytruda",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Keytruda (pembrolizumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:pembrolizumab returns 2 Merck Sharp Dohme BLAs (Keytruda, Keytruda Qlex) and 0 biosimilars — on-patent anti-PD-1 monoclonal antibody.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pembrolizumab 2 Merck BLAs, 0 biosimilars. On-patent. (Other 1L PD-(L)1 options atezolizumab, cemiplimab also on-patent.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pembrolizumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Pembrolizumab on-patent (2 Merck BLAs, 0 biosimilar) confirmed via openFDA drugsfda; KEYNOTE-024 randomized pembrolizumab monotherapy vs platinum-doublet chemotherapy.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "anti-PD-1 immune checkpoint inhibitor (monotherapy)",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs platinum-doublet chemotherapy)",
+      "value": 0.38,
+      "ci": [
+        0.19,
+        0.52
+      ],
+      "comparator": "platinum-doublet chemotherapy",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Reck M, et al. Five-Year Outcomes With Pembrolizumab Versus Chemotherapy for Metastatic NSCLC With PD-L1 TPS >= 50% (KEYNOTE-024). Median OS 26.3 vs 13.4 months (HR 0.62, 95% CI 0.48-0.81); 5-year OS 31.9% vs 16.3%. Value encoded as 1-HR(OS) = 0.38.",
+        "doi_pmid": "PMC8280089",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280089/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "immune-mediated adverse events (pneumonitis, colitis, thyroid, hepatitis)",
+        "fatigue",
+        "rash"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "KEYNOTE-024 5-year (PMC8280089 L53): pembrolizumab monotherapy vs platinum chemotherapy in PD-L1 TPS >= 50% NSCLC, median OS 26.3 vs 13.4 months (HR 0.62), 5-year OS 31.9% vs 16.3% (roughly double). NCCN-preferred 1L for PD-L1-high driver-negative NSCLC.",
+        "doi_pmid": "PMC8280089",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280089/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "KEYNOTE-024 median OS 26.3 vs 13.4 mo (HR 0.62) and 5-year OS 31.9% vs 16.3% read directly from PMC8280089 L53, L73; the 5-year analysis confirms the second-interim-analysis OS HR 0.60-0.63 reported earlier in the same program.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "pemetrexed",
+        "brand": "pemetrexed (generic) + carboplatin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: pemetrexed 14 marketed ANDAs, carboplatin 8 marketed ANDAs, cisplatin 6 ANDAs — generic platinum-doublet chemotherapy, the KEYNOTE-024 comparator class.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pemetrexed%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: pemetrexed 14 ANDAs, carboplatin 8 ANDAs, cisplatin 6 ANDAs, paclitaxel 11 ANDAs marketed. Platinum-doublet chemotherapy is fully generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cisplatin%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "platinum-doublet cytotoxic chemotherapy",
+    "efficacy": {
+      "endpoint": "overall survival (HR vs platinum-doublet chemotherapy)",
+      "value": 0,
+      "comparator": "platinum-doublet chemotherapy",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Platinum-doublet chemotherapy IS the comparator arm of KEYNOTE-024; by definition E_gen vs c_0 = 0 on the OS scale (1-HR). The generic regimen reproduces the entire KEYNOTE-024 control arm (median OS 13.4 months, 5-year OS 16.3%).",
+        "doi_pmid": "PMC8280089",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280089/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "neutropenia",
+        "anemia",
+        "nausea",
+        "nephrotoxicity (cisplatin)",
+        "fatigue"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Generic platinum-doublet chemotherapy is the KEYNOTE-024 comparator arm (PMC8280089), delivering median OS 13.4 months and 16.3% 5-year survival — the prior 1L standard, fully generic.",
+        "doi_pmid": "PMC8280089",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280089/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Platinum-doublet chemotherapy is the explicit KEYNOTE-024 comparator (PMC8280089 L53); generic availability of pemetrexed/carboplatin/cisplatin confirmed via openFDA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "overall survival (1 - HR)",
+    "efficacy_retention": [
+      0,
+      0
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "SUBSTANTIAL"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "KEYNOTE-024 (PMC8280089): pembrolizumab monotherapy is the NCCN-preferred 1L therapy for PD-L1 TPS >= 50% driver-negative advanced NSCLC; median OS 26.3 vs 13.4 months and 5-year OS 31.9% vs 16.3% vs platinum chemotherapy.",
+      "doi_pmid": "PMC8280089",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8280089/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

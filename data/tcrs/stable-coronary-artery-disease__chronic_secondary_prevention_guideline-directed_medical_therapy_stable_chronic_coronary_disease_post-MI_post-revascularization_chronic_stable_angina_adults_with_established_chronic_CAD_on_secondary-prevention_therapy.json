@@ -1,0 +1,536 @@
+{
+  "disease_id": "stable-coronary-artery-disease",
+  "stratum": {
+    "line_of_therapy": "chronic secondary prevention / guideline-directed medical therapy",
+    "stage": "stable chronic coronary disease (post-MI / post-revascularization / chronic stable angina)",
+    "population": "adults with established chronic CAD on secondary-prevention therapy"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "aspirin",
+        "brand": "aspirin (antiplatelet) - generic",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: aspirin = 12 marketed ANDA (plus ubiquitous OTC). Cornerstone antiplatelet for secondary prevention. (P2Y12 inhibitors for DAPT post-PCI are also generic: clopidogrel 13 ANDA per drug-facts.json, ticagrelor 17, prasugrel 5.) Not in drug-facts.json; resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aspirin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 12,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: aspirin = 12 marketed ANDA (plus OTC) => generic_available true. Antiplatelet cornerstone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aspirin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "rosuvastatin",
+        "brand": "Crestor / generic high-intensity statin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: rosuvastatin = 12 marketed ANDA, atorvastatin = 22 marketed ANDA. High-intensity statin is the mortality-reducing backbone of secondary prevention. Not in drug-facts.json; resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rosuvastatin%20calcium%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 12,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: rosuvastatin = 12 marketed ANDA => generic_available true. High-intensity statin backbone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rosuvastatin%20calcium%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "metoprolol",
+        "brand": "metoprolol (beta-blocker; succinate or tartrate) - generic",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: metoprolol succinate = 14 marketed ANDA; drug-facts.json metoprolol tartrate nGen=12. Beta-blocker for post-MI / angina (carvedilol 11 ANDA, bisoprolol 18 ANDA also generic).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol%20succinate%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: metoprolol succinate = 14 marketed ANDA (tartrate 12 per drug-facts.json) => generic_available true. Beta-blocker component.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol%20succinate%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "lisinopril",
+        "brand": "lisinopril (ACE inhibitor) - generic (or ramipril)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: lisinopril = 16 marketed ANDA, ramipril = 6 marketed ANDA. ACE inhibitor for secondary prevention (esp. with LV dysfunction, diabetes, hypertension). Not in drug-facts.json; resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lisinopril%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: lisinopril = 16 marketed ANDA (ramipril 6) => generic_available true. ACE inhibitor component.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lisinopril%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Guideline-directed secondary prevention for chronic coronary disease (2023 AHA/ACC Chronic Coronary Disease guideline; ESC 2024 chronic coronary syndromes): (1) antiplatelet - low-dose aspirin (or a generic P2Y12 inhibitor; DAPT for a defined period after PCI), (2) high-intensity statin (± ezetimibe) for LDL lowering, (3) beta-blocker (post-MI, or for angina/LV dysfunction), (4) ACE inhibitor / ARB (for LV dysfunction, diabetes, hypertension, or CKD), plus anti-anginal therapy (beta-blocker, generic nitrates, amlodipine, ranolazine) and aggressive risk-factor control. Every component class of the contemporary frontier regimen is generic-available.",
+    "efficacy": {
+      "endpoint": "secondary-prevention mortality/MACE reduction from the guideline secondary-prevention bundle (antiplatelet + statin + beta-blocker + ACEi) - composite of cited landmark secondary-prevention trials",
+      "value": 0.75,
+      "comparator": "no secondary-prevention pharmacotherapy / placebo (historical)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "The four secondary-prevention drug classes (aspirin, statin, beta-blocker, ACEi/ARB) are each individually mortality/MACE-reducing in chronic CAD and are the universally recommended bundle; adherence to all of them is associated with ~20% lower CVD risk and non-adherence with substantial excess events (PMC12138109 L19). Statin secondary-prevention benefit persists long-term (Heart Protection Study 11-yr, 4S, LIPID; PMC11588103 L54). The bundle is the standard of care; value (~0.75 retained survival/event benefit vs no GDMT) is a directional composite of the individual class effects, all of which are delivered by generic molecules.",
+        "doi_pmid": "PMC12138109",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12138109/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Secondary-prevention bundle verified by direct full-text read of PMC12138109 (L11/L13 the recommended classes - antiplatelet, statin, beta-blocker, ACEi/ARB; L19 ~20% lower risk with good adherence) and PMC11588103 L54 (durable statin secondary-prevention mortality benefit). Two independent sources concur on the bundle composition and benefit. The exact composite RRR is approximate (directional), but every component is unambiguously a generic, guideline-recommended molecule.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "aspirin: GI bleeding, dyspepsia",
+        "statin: myalgia, rare myopathy, transaminase elevation",
+        "beta-blocker: bradycardia, fatigue, bronchospasm",
+        "ACE inhibitor: cough, hyperkalemia, angioedema, renal dysfunction"
+      ]
+    },
+    "cost": {
+      "wac_monthly": 15,
+      "source": {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Every component of the stable-CAD secondary-prevention regimen is an inexpensive generic (aspirin pennies, generic statin/beta-blocker/ACEi a few dollars/month each). openFDA confirms generic availability of all classes. Order-of-magnitude generic estimate for the full bundle.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aspirin%22&limit=100",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "PMC12138109: the guideline secondary-prevention classes for chronic CAD are antiplatelets, statins, beta-blockers and ACEi/ARB; good adherence to the bundle is associated with ~20% lower CVD risk. All component molecules are generic. (L13, L19.)",
+        "doi_pmid": "PMC12138109",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12138109/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "openFDA: every secondary-prevention class is generic - aspirin 12 ANDA, rosuvastatin 12 ANDA, metoprolol succinate 14 ANDA, lisinopril 16 ANDA (clopidogrel 13, ticagrelor 17 per drug-facts.json). The complete frontier regimen is generic.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lisinopril%22&limit=100",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "aspirin",
+        "brand": "generic aspirin (antiplatelet)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: aspirin = 12 marketed ANDA (plus OTC). Generic antiplatelet.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aspirin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 12,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: aspirin = 12 marketed ANDA => generic_available true. Same molecule as frontier.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aspirin%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "rosuvastatin",
+        "brand": "generic rosuvastatin / atorvastatin (high-intensity statin)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: rosuvastatin = 12 marketed ANDA. Generic statin backbone.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rosuvastatin%20calcium%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 12,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: rosuvastatin = 12 marketed ANDA => generic_available true. Same molecule as frontier.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rosuvastatin%20calcium%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "metoprolol",
+        "brand": "generic metoprolol (beta-blocker)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: metoprolol succinate = 14 marketed ANDA. Generic beta-blocker.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol%20succinate%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: metoprolol succinate = 14 marketed ANDA => generic_available true. Same molecule class as frontier.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol%20succinate%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "lisinopril",
+        "brand": "generic lisinopril / ramipril (ACE inhibitor)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: lisinopril = 16 marketed ANDA (ramipril 6). Generic ACE inhibitor.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lisinopril%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: lisinopril = 16 marketed ANDA => generic_available true. Same molecule class as frontier.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lisinopril%22&limit=100",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Identical secondary-prevention bundle from generic molecules: generic aspirin + generic high-intensity statin + generic beta-blocker + generic ACE inhibitor (plus generic anti-anginals - nitrates, amlodipine - and generic ezetimibe if needed for LDL goal). The entire guideline-directed regimen for chronic coronary disease has been generic for years, so the generic-best is molecule-for-molecule the SAME as the frontier - R = 1, no gap. (Optional refractory add-ons - PCSK9 inhibitor for residual LDL, or low-dose rivaroxaban for high ischemic risk - exist, but the core mortality-reducing secondary-prevention bundle is fully generic.)",
+    "efficacy": {
+      "endpoint": "secondary-prevention mortality/MACE reduction - same molecules as frontier",
+      "value": 0.75,
+      "comparator": "no secondary-prevention pharmacotherapy (same as frontier)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Generic-best uses the identical molecules (generic aspirin, statin, beta-blocker, ACEi) that constitute the guideline secondary-prevention bundle (PMC12138109 L13/L19; durable statin benefit PMC11588103 L54). Efficacy retention R = 1.00: same drugs, same evidence, zero gap. Generic availability of every component confirmed via openFDA (aspirin 12 ANDA, rosuvastatin 12 ANDA, metoprolol succinate 14 ANDA, lisinopril 16 ANDA).",
+        "doi_pmid": "PMC12138109",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12138109/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "R=1 because generic-best is molecule-identical to frontier. Verified that all four secondary-prevention component molecules have marketed generics via openFDA drugsfda (Axiom-7 second source = FDA shortage DB, none in shortage). Efficacy is the same secondary-prevention bundle evidence (PMC12138109 L13/L19; PMC11588103 L54).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (same molecules): aspirin GI bleeding, statin myalgia, beta-blocker bradycardia, ACEi cough/hyperkalemia",
+        "no added toxicity - this IS the frontier regimen, long generic"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "openFDA confirms every secondary-prevention molecule is generic: aspirin 12 ANDA, rosuvastatin 12 ANDA, metoprolol succinate 14 ANDA, lisinopril 16 ANDA. The complete frontier secondary-prevention regimen is generic-assemblable with no substitution.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aspirin%22&limit=100",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "PMC12138109: the generic secondary-prevention bundle (aspirin + statin + beta-blocker + ACEi/ARB) is the guideline standard for chronic CAD with ~20% lower CVD risk at good adherence; identical molecules to the frontier. (L13, L19.)",
+        "doi_pmid": "PMC12138109",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12138109/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "rivaroxaban",
+          "brand": "Xarelto low-dose (2.5 mg BID) - dual-pathway with aspirin (COMPASS); now generic",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: rivaroxaban = ~14 marketed ANDA. Low-dose rivaroxaban 2.5 mg BID added to aspirin (COMPASS trial dual-pathway inhibition) reduces MACE in high-ischemic-risk stable CAD/PAD at a cost of more bleeding - a guideline option for selected patients. Now generic (so not a frontier-vs-generic gap), listed here as an incremental intensification option.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rivaroxaban%22&limit=100",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": true,
+            "n_anda_marketed": 14,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA: rivaroxaban = ~14 marketed ANDA => generic_available true. Low-dose dual-pathway add-on (COMPASS) for high-ischemic-risk stable CAD; now generic.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rivaroxaban%22&limit=100",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "Dual-pathway inhibition: low-dose rivaroxaban (2.5 mg BID) added to aspirin (COMPASS) for selected high-ischemic-risk chronic CAD/PAD, reducing MACE/mortality at the cost of more bleeding. Also colchicine (LoDoCo2) as anti-inflammatory secondary prevention. These are intensification options on top of the core generic bundle; rivaroxaban and colchicine are themselves generic, so they do not create a frontier-vs-generic affordability gap.",
+      "efficacy": {
+        "endpoint": "MACE reduction vs aspirin alone (COMPASS, dual-pathway)",
+        "value": 0.24,
+        "comparator": "aspirin alone",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "COMPASS: low-dose rivaroxaban 2.5 mg BID + aspirin reduced the composite of CV death/stroke/MI ~24% vs aspirin alone in stable atherosclerotic disease, with increased major bleeding. Guideline option for high-ischemic-risk patients. Now generic (openFDA ~14 ANDA).",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rivaroxaban%22&limit=100",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "increased major bleeding (GI) vs aspirin alone; net clinical benefit in selected high-risk patients"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "COMPASS: rivaroxaban 2.5 mg BID + aspirin reduced MACE ~24% vs aspirin alone in stable CAD/PAD (more bleeding); dual-pathway intensification option, now generic.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rivaroxaban%22&limit=100",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "secondary-prevention mortality/MACE reduction in chronic coronary disease. The entire guideline-directed frontier bundle - aspirin (or generic P2Y12), high-intensity statin, beta-blocker, ACE inhibitor - has been generic for years, so the generic-best regimen is molecule-identical to the frontier and there is NO efficacy gap. Optional intensifications (PCSK9i for residual LDL; low-dose rivaroxaban/colchicine for residual risk) exist, but rivaroxaban and colchicine are themselves generic and the core mortality-reducing bundle is fully generic.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      0.95,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "2023 AHA/ACC Chronic Coronary Disease guideline and ESC 2024 chronic coronary syndromes guideline anchor secondary prevention on antiplatelet (aspirin/P2Y12), high-intensity statin (± ezetimibe), beta-blocker (post-MI/angina/LV dysfunction) and ACEi/ARB (LV dysfunction/diabetes/HTN), plus risk-factor control and anti-anginals. Adherence to the bundle confers ~20% lower CVD risk (PMC12138109 L19); statin secondary-prevention benefit is durable (PMC11588103 L54). Every class is generic (openFDA: aspirin 12 ANDA, rosuvastatin 12 ANDA, metoprolol succinate 14 ANDA, lisinopril 16 ANDA), so frontier == generic.",
+      "doi_pmid": "PMC12138109",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12138109/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Frontier secondary-prevention SoC verified by direct full-text read of PMC12138109 (L11/L13 recommended classes; L19 ~20% risk reduction with adherence) and PMC11588103 L54 (durable statin benefit), reflecting the AHA/ACC and ESC chronic-CAD guidelines. Generic availability of all four classes verified independently via openFDA drugsfda cross-checked against the FDA shortage DB (none). Because every frontier component is generic, R=1 (NEGLIGIBLE).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA-label / openFDA confirmation that every chronic-CAD secondary-prevention molecule is FDA-approved and generic: aspirin (12 ANDA + OTC), rosuvastatin (12 ANDA), metoprolol succinate (14 ANDA), lisinopril (16 ANDA), plus generic P2Y12 inhibitors (clopidogrel 13, ticagrelor 17). The complete guideline secondary-prevention bundle is generic-assemblable.",
+      "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lisinopril%22&limit=100",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "openfda",
+      "verification": {
+        "method": "Secondary-prevention molecule identities and generic availability cross-verified via openFDA drugsfda (marketed ANDA counts) and shortages.json for aspirin, rosuvastatin, metoprolol succinate, lisinopril. Concordant.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.9,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

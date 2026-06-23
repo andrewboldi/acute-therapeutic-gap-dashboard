@@ -1,0 +1,256 @@
+{
+  "disease_id": "melanoma",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "any (BRAF wild-type or mutant)",
+    "stage": "advanced / unresectable / metastatic",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "nivolumab",
+        "brand": "Opdivo",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Opdivo (nivolumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:nivolumab returns 3 Bristol-Myers Squibb BLAs (Opdivo, Opdivo Qvantig SC, Opdualag fixed-dose nivolumab/relatlimab) and 0 biosimilars — on-patent anti-PD-1 monoclonal antibody.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nivolumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: nivolumab 3 BMS BLAs, 0 biosimilars. On-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nivolumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Nivolumab on-patent (3 BMS BLAs, 0 biosimilar) confirmed via openFDA drugsfda; CheckMate 067 (PMC12080919) is the landmark RCT establishing nivolumab-based therapy in advanced melanoma.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "ipilimumab",
+        "brand": "Yervoy",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Yervoy (ipilimumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda for openfda.generic_name:ipilimumab returns 1 Bristol-Myers Squibb BLA (Yervoy) and 0 biosimilars — on-patent anti-CTLA-4 monoclonal antibody.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ipilimumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: ipilimumab 1 BMS BLA, 0 biosimilars. On-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ipilimumab%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Ipilimumab on-patent (1 BMS BLA, 0 biosimilar) confirmed via openFDA drugsfda; combined with nivolumab in the CheckMate 067 combination arm.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "dual immune checkpoint blockade (anti-PD-1 + anti-CTLA-4)",
+    "efficacy": {
+      "endpoint": "median overall survival (months)",
+      "value": 71.9,
+      "ci": [
+        38.2,
+        114.4
+      ],
+      "comparator": "ipilimumab monotherapy (CheckMate 067 internal control)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Wolchok JD, et al. Final, 10-Year Outcomes with Nivolumab plus Ipilimumab in Advanced Melanoma (CheckMate 067). Median OS 71.9 months with nivolumab+ipilimumab vs 19.9 months with ipilimumab; HR for death 0.53 (95% CI 0.44-0.65). 10-year OS 43% vs 19%; median melanoma-specific survival >120 months (not reached) with the combination.",
+        "doi_pmid": "PMC12080919",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080919/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "grade 3-4 immune-related adverse events (colitis, hepatitis, hypophysitis, pneumonitis)",
+        "frequent treatment discontinuation for toxicity"
+      ],
+      "discontinuation_rate": 0.4
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "CheckMate 067 (PMC12080919): nivolumab+ipilimumab produced median OS 71.9 months and 43% 10-year OS in advanced melanoma — durable plateau in survival curves after 3 years. Anti-PD-1-based immunotherapy (nivolumab+ipilimumab, or single-agent anti-PD-1, or nivolumab+relatlimab) is the NCCN-preferred 1L systemic therapy for advanced melanoma.",
+        "doi_pmid": "PMC12080919",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080919/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "CheckMate 067 10-year median OS 71.9 mo and HR 0.53 read directly from PMC12080919 L10, L32; the long-term Wolchok JCO 2022 analysis (PMC8718224) of the same trial independently confirms the durable OS benefit of nivolumab+ipilimumab over ipilimumab.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "dacarbazine",
+        "brand": "DTIC-Dome (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: dacarbazine has 3 marketed ANDAs — generic alkylating cytotoxic agent. Temozolomide (7 ANDAs, oral analogue) is an equivalent generic alternative.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dacarbazine%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: dacarbazine 3 ANDAs; temozolomide 7 ANDAs. Both generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22temozolomide%22+AND+openfda.application_number:ANDA*&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "alkylating cytotoxic chemotherapy",
+    "efficacy": {
+      "endpoint": "median overall survival (months)",
+      "value": 6,
+      "comparator": "best supportive care / historical baseline",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Mulder NH, et al. Dacarbazine (DTIC)-based chemotherapy or chemoimmunotherapy of patients with disseminated malignant melanoma. Across 136 patients in 5 DTIC-based regimens the total response rate was 32% but overall survival was 6 months, with only 8% responding >6 months and 2% surviving >2 years. Single-agent dacarbazine confers no proven OS benefit and has been the generic chemotherapy standard by default.",
+        "doi_pmid": "PMC2033382",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2033382/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "nausea/vomiting",
+        "myelosuppression",
+        "flu-like syndrome"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Dacarbazine-based chemotherapy in disseminated melanoma: 32% response rate but median OS only 6 months and ~2% long-term survival (PMC2033382). Dacarbazine never demonstrated an OS benefit in randomized trials and is essentially the generic chemotherapy floor that immunotherapy and targeted therapy displaced.",
+        "doi_pmid": "PMC2033382",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2033382/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Dacarbazine median OS ~6 months and ~2% long-term survival read directly from PMC2033382 L5; corroborated by the temozolomide/dacarbazine stage-IV melanoma RCT (PMC3111207) where both arms carried poor survival. Generic availability (3 ANDAs) confirmed via openFDA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "median overall survival and long-term (10-year) survival fraction",
+    "efficacy_retention": [
+      0,
+      0.15
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "TRANSFORMATIVE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "CheckMate 067 (PMC12080919): nivolumab + ipilimumab (or single-agent anti-PD-1 / nivolumab+relatlimab) is the NCCN-preferred 1L systemic therapy for advanced cutaneous melanoma, with median OS 71.9 months and 43% 10-year survival.",
+      "doi_pmid": "PMC12080919",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080919/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.75,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

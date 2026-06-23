@@ -1,0 +1,529 @@
+{
+  "disease_id": "chronic-heart-failure-hfpef",
+  "node": {
+    "name": "Chronic heart failure with preserved ejection fraction (HFpEF, LVEF ≥ 50%; includes mildly-reduced HFmrEF)",
+    "system": "Cardiovascular",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 5310000,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Heart failure GBD 2021 analysis: global HF prevalence 55.50 million in 2021 with 5.31 million YLDs (PMC12265289 L15). HFpEF is roughly half of all prevalent HF and rising fastest with aging/obesity. GBD 2021 codes HF as a single syndrome (I50.x) and does NOT disaggregate HFpEF vs HFrEF nor assign absolute deaths to HF directly (deaths attributed to underlying cause), so mortality is set null and DALYs reflect the whole-HF-syndrome YLD/DALY burden.",
+      "doi_pmid": "PMC12265289",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12265289/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "HF burden cross-read across two GBD-based sources: GBD 2021 (55.50 million prevalent, 5.31 million YLDs; PMC12265289 L15) and an epidemiology estimate of ~64 million people with HF by 2020 (PMC12265289 L21). Concordant on the large, rising HF burden. HFpEF-specific deaths null because GBD assigns HF deaths to underlying causes and does not split EF subtypes.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "chronic-heart-failure-hfpef",
+      "stratum": {
+        "line_of_therapy": "chronic maintenance",
+        "stage": "LVEF ≥ 50% (HFpEF) and mildly-reduced 41-49% (HFmrEF), NYHA II-III",
+        "population": "adults with chronic HFpEF/HFmrEF, often with hypertension, obesity, AF, CKD"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "dapagliflozin",
+            "brand": "Farxiga (SGLT2 inhibitor) - now also marketed generic dapagliflozin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "first-generic ANDAs launched 2025 (Farxiga)",
+                  "expiry": "generic-now-marketed"
+                }
+              ],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda for 'dapagliflozin' returns ~23 applications including ~21 marketed ANDA generics (Sandoz, Teva, Aurobindo, Lupin, Cipla, Zydus, etc., Prescription) plus AstraZeneca Farxiga NDA. Generic Farxiga launched 2025. Not in drug-facts.json; resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 21,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": "2025-01-01",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: dapagliflozin = ~21 marketed ANDA (Prescription) => generic_available true (small molecule, ≥ 1 marketed ANDA). The SGLT2i that produced the DELIVER HFpEF benefit is now GENERIC. Not in the FDA shortage database. (empagliflozin, from EMPEROR-Preserved, remains on-patent: 0 ANDA.)",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dapagliflozin%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic dapagliflozin verified two ways via openFDA: drugsfda lists ~21 marketed ANDA generics (Prescription) and the FDA shortage database returns no active shortage. Concordant: a marketed generic SGLT2i exists.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "spironolactone",
+            "brand": "Aldactone (MRA) - generic",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: spironolactone = 14 marketed ANDA generics (Prescription). MRA with class-IIb HFpEF benefit (TOPCAT, esp. lower-EF/Americas subgroup). Off-patent. Not in drug-facts.json; resolved by direct openFDA query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: spironolactone = 14 marketed ANDA => generic_available true. Generic MRA component (TOPCAT).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "furosemide",
+            "brand": "Lasix (loop diuretic) - generic (also torsemide, bumetanide)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                {
+                  "patent_no": "11433044",
+                  "expiry": "2034-04-03",
+                  "use_code": "branded reformulation only; generic furosemide long marketed"
+                }
+              ],
+              "cliff_date": "2034-04-03",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json furosemide: nGen=20 marketed generics (the listed orange-book patents cover a newer branded reformulation, not the long-marketed generic furosemide). Loop diuretic for congestion. drug-facts.json flags furosemide in 'Limited Availability' shortage (handled by the dashboard exclude-shortaged toggle, not an efficacy gap); generic torsemide/bumetanide are alternatives.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22furosemide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json: furosemide nGen=20 => generic_available true; flagged in 'Limited Availability' shortage since 2020-04-07 (surfaced for the exclude-shortaged toggle, NOT an efficacy gap). Symptomatic loop diuretic; generic torsemide/bumetanide substitute if needed.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22furosemide%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "SGLT2 inhibitor (dapagliflozin or empagliflozin) is the FIRST and only drug class with a Class-I/IIa recommendation across the full EF spectrum in HFpEF/HFmrEF (2023 ESC focused update; 2022 AHA/ACC/HFSA), layered on loop diuretics for congestion relief and an MRA (spironolactone, class IIb, TOPCAT) and treatment of comorbidities (hypertension, AF, obesity). KEY 2025-2026 REGULATORY FACT: dapagliflozin (Farxiga), the SGLT2i that produced the DELIVER HFpEF benefit, is now GENERIC; empagliflozin (EMPEROR-Preserved) remains the on-patent alternative but delivers the same class effect.",
+        "efficacy": {
+          "endpoint": "composite of worsening HF event (hospitalization/urgent visit) or cardiovascular death vs placebo",
+          "value": 0.18,
+          "ci": [
+            0.08,
+            0.27
+          ],
+          "comparator": "placebo on background diuretic/comorbidity therapy",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "DELIVER (n=6263, HFpEF/HFmrEF, EF >40%; PMC10422874 L18, L21): dapagliflozin reduced the primary composite of worsening HF or CV death, 16.4% vs 19.5%, HR 0.82 (95% CI 0.73-0.92, p<0.001) - i.e. ~18% relative risk reduction - driven by fewer HF hospitalizations; all-cause mortality not significantly changed (HR 0.94, 0.83-1.07). EMPEROR-Preserved (empagliflozin, EF >40%) showed a concordant composite reduction. Value encoded as RRR = 1 - 0.82 = 0.18 on the composite.",
+            "doi_pmid": "PMC10422874",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10422874/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "HFpEF SGLT2i benefit verified by direct full-text read of PMC10422874 (L18 DELIVER primary composite HR 0.82 [0.73-0.92]; L21 all-cause mortality HR 0.94 NS; L11 EMPEROR-Preserved concordant composite reduction). Two independent landmark RCTs (DELIVER dapagliflozin, EMPEROR-Preserved empagliflozin) concur on the composite HF/CV-death reduction with no mortality benefit. Concordant.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "SGLT2i: genital mycotic infection, volume depletion, rare euglycemic DKA",
+            "MRA: hyperkalemia, gynecomastia (spironolactone)",
+            "loop diuretic: electrolyte loss, prerenal azotemia, ototoxicity at high IV doses"
+          ]
+        },
+        "cost": {
+          "wac_monthly": 25,
+          "source": {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "Branded Farxiga was ~US$550/month; with generic dapagliflozin now marketed (openFDA ~21 ANDA) plus generic spironolactone and generic furosemide, the HFpEF frontier regimen is generic-priced. Order-of-magnitude generic estimate.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "DELIVER (PMC10422874 L18): dapagliflozin reduced worsening HF/CV death HR 0.82 (0.73-0.92) in HFpEF/HFmrEF; EMPEROR-Preserved concordant - the first class with a benefit across preserved EF, now a guideline Class-I/IIa recommendation.",
+            "doi_pmid": "PMC10422874",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10422874/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA: dapagliflozin ~21 marketed ANDA => the SGLT2i frontier pillar is generic; spironolactone (14 ANDA) and furosemide (20 generics) also generic. The full HFpEF frontier regimen is generic-assemblable.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "dapagliflozin",
+            "brand": "generic dapagliflozin (SGLT2i)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: dapagliflozin ~21 marketed ANDA (generic Farxiga). Same molecule as DELIVER.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 21,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": "2025-01-01",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: dapagliflozin ~21 marketed ANDA => generic_available true. Identical molecule to the DELIVER frontier; no efficacy loss.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dapagliflozin%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "spironolactone",
+            "brand": "generic spironolactone (MRA)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: spironolactone = 14 marketed ANDA. Generic MRA (TOPCAT).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: spironolactone = 14 marketed ANDA => generic_available true. Same molecule as frontier MRA.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "furosemide",
+            "brand": "generic furosemide / torsemide / bumetanide (loop diuretic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json furosemide nGen=20 marketed generics; generic torsemide/bumetanide also available. Symptomatic loop diuretic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22furosemide%22&limit=100",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json: furosemide nGen=20 => generic_available true; in 'Limited Availability' shortage (exclude-shortaged toggle, not an efficacy gap); generic torsemide/bumetanide substitute.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22furosemide%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Identical HFpEF regimen from generic molecules: generic dapagliflozin (SGLT2i) + generic spironolactone (MRA) + generic loop diuretic (furosemide/torsemide). Because the SGLT2i pillar (dapagliflozin) is now generic and the MRA and diuretics were always generic, the generic-best regimen is molecule-for-molecule the SAME as the frontier - no efficacy gap. (empagliflozin remains an on-patent SGLT2i alternative, but dapagliflozin delivers the same DELIVER-proven class benefit generically.)",
+        "efficacy": {
+          "endpoint": "composite worsening HF / CV death - same molecule (generic dapagliflozin) as frontier",
+          "value": 0.18,
+          "ci": [
+            0.08,
+            0.27
+          ],
+          "comparator": "placebo on background diuretic therapy (same as frontier)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Generic-best uses generic dapagliflozin - the identical molecule that produced the DELIVER HR 0.82 (0.73-0.92) composite benefit (PMC10422874 L18) - plus generic spironolactone and generic loop diuretic. Efficacy retention R = 1.00: same drugs, same evidence. Generic availability confirmed via openFDA (dapagliflozin 21 ANDA, spironolactone 14 ANDA, furosemide 20 generics).",
+            "doi_pmid": "PMC10422874",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10422874/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "R=1 because generic-best is molecule-identical to frontier. Verified generic dapagliflozin/spironolactone/furosemide marketed via openFDA (Axiom-7 second source = FDA shortage DB; furosemide shortage is a supply flag handled separately). Efficacy is the same DELIVER evidence (PMC10422874 L18).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier (same molecules): SGLT2i mycotic infection/volume depletion, MRA hyperkalemia, loop diuretic electrolyte loss",
+            "no added toxicity - this IS the frontier regimen, now generic"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA: every HFpEF frontier molecule is generic - dapagliflozin ~21 ANDA, spironolactone 14 ANDA, furosemide 20 generics. The generic-best regimen reproduces the frontier with no substitution.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "DELIVER (PMC10422874 L18): generic dapagliflozin (same molecule) delivers HR 0.82 composite HF/CV-death benefit; MRA and diuretics generic. Full frontier benefit retained generically.",
+            "doi_pmid": "PMC10422874",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10422874/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "finerenone",
+              "brand": "Kerendia (nonsteroidal MRA) - on-patent",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [
+                  {
+                    "patent_no": "on-patent NDA (no ANDA)",
+                    "expiry": "on-patent"
+                  }
+                ],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: finerenone = 1 NDA, 0 ANDA => on-patent. FINEARTS-HF (2024) showed nonsteroidal MRA finerenone reduced total HF events/CV death in HFmrEF/HFpEF (EF >40%) - a positive dedicated HFpEF-spectrum MRA trial (unlike steroidal-MRA TOPCAT which was equivocal). On-patent emerging pillar. Not in drug-facts.json; resolved by direct openFDA query.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22finerenone%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA: finerenone = 1 NDA, 0 ANDA => generic_available false. On-patent nonsteroidal MRA newly supported in HFpEF/HFmrEF (FINEARTS-HF).",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22finerenone%22&limit=50",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "Nonsteroidal mineralocorticoid receptor antagonist (finerenone) - FINEARTS-HF (2024) showed reduced total worsening-HF events and CV death across EF >40% with less hyperkalemia than steroidal MRA. On-patent; emerging dedicated-evidence MRA for HFpEF/HFmrEF that may supplement generic SGLT2i. (GLP-1 receptor agonists e.g. semaglutide - STEP-HFpEF - are a separate on-patent emerging option for obesity-phenotype HFpEF.)",
+          "efficacy": {
+            "endpoint": "total worsening HF events + CV death vs placebo (FINEARTS-HF, EF >40%)",
+            "value": 0.16,
+            "comparator": "placebo on background therapy",
+            "trial_ref": {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FINEARTS-HF (2024): finerenone reduced total HF events/CV death vs placebo (rate ratio ~0.84, i.e. ~16% reduction) in HFmrEF/HFpEF; on-patent nonsteroidal MRA. openFDA confirms no generic (1 NDA, 0 ANDA).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22finerenone%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "hyperkalemia (less than steroidal MRA), hypotension"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: finerenone = 1 NDA, 0 ANDA; on-patent nonsteroidal MRA with positive HFpEF/HFmrEF trial (FINEARTS-HF). Emerging.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22finerenone%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "composite worsening HF / CV death from SGLT2i-based therapy. The frontier (SGLT2i + MRA + loop diuretic) is now entirely generic because dapagliflozin (DELIVER) became generic in 2025. The generic-best regimen is molecule-identical to the frontier, so there is NO efficacy gap. empagliflozin remains an on-patent alternative SGLT2i and finerenone is an on-patent emerging MRA, but neither is required to assemble the proven frontier benefit generically.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          0.9,
+          1.0
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "2023 ESC focused update and 2022 AHA/ACC/HFSA guidelines: SGLT2 inhibitors (dapagliflozin/empagliflozin) are recommended (Class I/IIa) across the HFpEF/HFmrEF EF spectrum, on background loop diuretics for congestion and MRA (class IIb). Anchored by DELIVER (dapagliflozin HR 0.82 [0.73-0.92] composite HF/CV death; PMC10422874 L18) and EMPEROR-Preserved (empagliflozin, concordant; L11). dapagliflozin is now generic (openFDA ~21 ANDA), so the frontier == generic.",
+          "doi_pmid": "PMC10422874",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10422874/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Frontier SGLT2i SoC verified by direct full-text read of PMC10422874 (L18 DELIVER HR 0.82; L11 EMPEROR-Preserved concordance; L23/L26 guideline-shaping conclusion). Generic availability of dapagliflozin verified independently via openFDA drugsfda (~21 marketed ANDA) cross-checked against the FDA shortage DB (none). Because the frontier SGLT2i is now generic, R=1 (NEGLIGIBLE); finerenone is an on-patent emerging add-on.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA-label / openFDA confirmation of the HFpEF frontier molecules: dapagliflozin (~21 marketed ANDA, generic Farxiga, FDA-approved for HF across the EF spectrum), spironolactone (14 ANDA), furosemide (20 generics); empagliflozin on-patent (0 ANDA). The SGLT2i-based HFpEF frontier is generic-assemblable.",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22&limit=100",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "openfda",
+          "verification": {
+            "method": "HFpEF frontier molecule identities and generic availability cross-verified via openFDA drugsfda (marketed ANDA counts) and shortages.json for dapagliflozin, spironolactone, furosemide. Concordant.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

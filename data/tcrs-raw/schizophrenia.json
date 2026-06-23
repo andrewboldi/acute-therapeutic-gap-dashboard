@@ -1,0 +1,381 @@
+{
+  "disease_id": "schizophrenia",
+  "node": {
+    "name": "Schizophrenia",
+    "system": "Mental health",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 14816611,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Fan Y, Fan A, Yang Z, Fan D. Global burden of mental disorders in 204 countries and territories, 1990-2021: results from the Global Burden of Disease Study 2021. 2025.",
+      "doi_pmid": "PMC12080068",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080068/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBD 2021 absolute DALY count for schizophrenia read verbatim from Table 3 (L46): 14,816,611 DALYs. Mortality set null at the GBD-cause level: GBD does not attribute deaths directly to schizophrenia (excess mortality is captured via comorbid causes); schizophrenia carries a standardized mortality ratio ~2.6 (PMC9243911 L18, read directly) but no clean absolute annual death count is published as a discrete GBD cause.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "schizophrenia",
+      "stratum": { "line_of_therapy": "1L", "population": "adult, acute multi-episode schizophrenia" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "risperidone",
+            "brand": "Risperdal",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: risperidone is an off-patent second-generation antipsychotic with 22 ANDA (generic) applications; no unexpired innovator patent blocker.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22risperidone%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 22 ANDA applications for risperidone (generic widely available). Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22risperidone%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "olanzapine",
+            "brand": "Zyprexa",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA (data/drug-facts.json): olanzapine, 29 marketed generics (nGen=29), not in shortage; t_cliff UNVERIFIABLE (no unexpired innovator blocker resolved).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22olanzapine%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 29,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (openFDA-resolved): olanzapine nGen=29, generic_available_strict=true, shortage=false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22olanzapine%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Second-generation (atypical) antipsychotic - D2/5-HT2A antagonist",
+        "efficacy": {
+          "endpoint": "Change in overall symptoms (PANSS/BPRS), SMD vs placebo",
+          "value": [-0.89, -0.26],
+          "comparator": "placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Huhn M, Nikolakopoulou A, Schneider-Thoma J, et al. Comparative efficacy and tolerability of 32 oral antipsychotics for the acute treatment of adults with multi-episode schizophrenia: a systematic review and network meta-analysis. Lancet 2019.",
+            "doi_pmid": "PMC6891890",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6891890/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["metabolic syndrome / weight gain (esp. olanzapine, clozapine)", "extrapyramidal symptoms (esp. high-potency agents)", "hyperprolactinemia (risperidone/paliperidone)", "sedation", "QTc prolongation"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Huhn/Leucht 2019 network meta-analysis (402 trials, 53,463 patients): all antipsychotics reduced overall schizophrenia symptoms more than placebo (SMD -0.89 clozapine to -0.03); clozapine, amisulpride, olanzapine and risperidone were most efficacious. The first-line antipsychotic armamentarium is generic.",
+            "doi_pmid": "PMC6891890",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6891890/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Antipsychotic comparative efficacy read verbatim from Huhn/Leucht 2019 full text (PMC6891890 L16, L43: SMD range -0.89 [clozapine] to -0.03; olanzapine/risperidone among most efficacious). Generic availability of every first-line agent confirmed via openFDA (risperidone 22 ANDA, olanzapine 29, quetiapine 23, aripiprazole 26, paliperidone 9, haloperidol 24). Two independent source types (RCT-level network meta-analysis + FDA registry) concur. Note: paperclip repo flagged the SMD claim [X] only due to Lancet middle-dot decimal formatting (0.89 vs the en-dash token); the numeric value was read directly from L43.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "risperidone",
+            "brand": "Risperdal",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: risperidone 22 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22risperidone%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 22 ANDA applications for risperidone. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22risperidone%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "clozapine",
+            "brand": "Clozaril",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: clozapine 6 ANDA; generic available. Clozapine is the only agent approved for treatment-resistant schizophrenia.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clozapine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 6 ANDA applications for clozapine (generic available; requires REMS for ANC monitoring). Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clozapine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Second-generation antipsychotic; clozapine for treatment-resistant disease - identical to frontier",
+        "efficacy": {
+          "endpoint": "Change in overall symptoms (PANSS/BPRS); identical to frontier (same molecules)",
+          "value": [-0.89, -0.26],
+          "comparator": "placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Huhn/Leucht 2019 network meta-analysis of 32 oral antipsychotics.",
+            "doi_pmid": "PMC6891890",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6891890/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["clozapine: agranulocytosis (REMS/ANC monitoring), myocarditis, seizures, metabolic effects", "risperidone: hyperprolactinemia, EPS"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "The entire effective antipsychotic armamentarium for schizophrenia - including the single most efficacious agent (clozapine) and the most efficacious first-line agents (olanzapine, risperidone, amisulpride) - is generic. generic_best == frontier_soc, R = 1.",
+            "doi_pmid": "PMC6891890",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6891890/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Clozapine is the only treatment approved for treatment-resistant schizophrenia (~1 in 3 patients), is more effective than other antipsychotics for TRS, and reduces all-cause mortality (mortality rate ratio 0.56, 95% CI 0.36-0.85). Clozapine is generic.",
+            "doi_pmid": "PMC9243911",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9243911/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Clozapine superiority for treatment-resistant schizophrenia and its mortality benefit (MRR 0.56, 95% CI 0.36-0.85) read verbatim from PMC9243911 L13/L20 and confirmed [OK] in paperclip repo wave-mental-health. Clozapine generic status (6 ANDA) verified via openFDA. The best generic regimen includes the gold-standard resistant-disease agent, so no efficacy is sacrificed by restricting to generics.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "xanomeline and trospium chloride",
+              "brand": "Cobenfy (KarXT)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "FDA-approved Sept 2024 as Cobenfy (xanomeline-trospium, Bristol Myers Squibb/Karuna); novel muscarinic (M1/M4) agonist mechanism. On-patent; no generic.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11531488/",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "Newly approved (2024) on-patent agent; no ANDA generic exists.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11531488/",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "Muscarinic M1/M4 receptor agonist (xanomeline) + peripheral muscarinic antagonist (trospium) - first non-dopaminergic antipsychotic",
+          "efficacy": {
+            "endpoint": "Change in PANSS total at week 5 (LS mean difference vs placebo)",
+            "value": -9.9,
+            "ci": [-12.4, -7.3],
+            "comparator": "placebo",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Kaul I, et al. Efficacy of xanomeline and trospium chloride in schizophrenia: pooled results from three 5-week, randomized, double-blind, placebo-controlled EMERGENT trials. 2024.",
+              "doi_pmid": "PMC11531488",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11531488/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["nausea", "vomiting", "constipation", "dyspepsia (muscarinic, GI-predominant, transient)", "notably free of weight gain/EPS/prolactin effects"]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Pooled EMERGENT-1/2/3 trials: xanomeline-trospium (KarXT/Cobenfy) improved PANSS total at week 5 vs placebo (LS mean difference -9.9, 95% CI -12.4 to -7.3; Cohen's d 0.65). A novel mechanism with a differentiated metabolic/EPS-sparing safety profile, but its effect size is comparable to existing generic antipsychotics rather than superior.",
+              "doi_pmid": "PMC11531488",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11531488/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "KarXT efficacy read verbatim from EMERGENT pooled analysis (PMC11531488 L9: PANSS LS mean diff -9.9, Cohen's d 0.65) and confirmed [OK] in paperclip repo wave-mental-health. Effect size (d 0.65) overlaps the range of generic antipsychotics in Huhn/Leucht 2019, so KarXT is a mechanistically novel but not more-efficacious option; it is placed in emerging, not as a frontier that beats generics.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "Schizophrenia pharmacotherapy is fully generic. The most efficacious first-line agents (olanzapine, risperidone, amisulpride) and the only agent for treatment-resistant disease (clozapine, which also reduces mortality) are all generic. The novel on-patent agent xanomeline-trospium (KarXT/Cobenfy, 2024) introduces a non-dopaminergic mechanism with a better metabolic/EPS profile, but its efficacy (Cohen's d 0.65) is comparable to generic antipsychotics, not superior - so it does not create an efficacy gap. R = 1; the differentiation is tolerability, not effectiveness."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Huhn M, et al. Comparative efficacy and tolerability of 32 oral antipsychotics for acute multi-episode schizophrenia: network meta-analysis. Lancet 2019.",
+          "doi_pmid": "PMC6891890",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6891890/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Wagner E, et al. A Guideline and Checklist for Initiating and Managing Clozapine Treatment in Patients with Treatment-Resistant Schizophrenia. 2022. (Clozapine is the only TRS-approved agent.)",
+          "doi_pmid": "PMC9243911",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9243911/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

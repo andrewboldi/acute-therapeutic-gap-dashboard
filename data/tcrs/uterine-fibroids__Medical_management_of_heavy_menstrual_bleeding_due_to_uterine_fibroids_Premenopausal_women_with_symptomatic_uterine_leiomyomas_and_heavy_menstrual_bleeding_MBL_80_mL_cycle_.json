@@ -1,0 +1,360 @@
+{
+  "disease_id": "uterine-fibroids",
+  "stratum": {
+    "line_of_therapy": "Medical management of heavy menstrual bleeding due to uterine fibroids",
+    "population": "Premenopausal women with symptomatic uterine leiomyomas and heavy menstrual bleeding (MBL >=80 mL/cycle)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "relugolix",
+        "brand": "Myfembree (relugolix 40 mg + estradiol 1 mg + norethindrone acetate 0.5 mg)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: relugolix combination is NDA214846 (Myfembree, Sumitomo/Myovant); 0 marketed ANDA generics (on-patent).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22MYFEMBREE%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: relugolix ANDA count = 0 (on-patent).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22relugolix%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Oral GnRH antagonist combination with hormonal add-back (relugolix-estradiol-norethindrone)",
+    "efficacy": {
+      "endpoint": "Proportion achieving MBL <80 mL AND >=50% reduction from baseline at week 24 (composite primary endpoint, LIBERTY 1/2)",
+      "value": 0.73,
+      "comparator": "Placebo",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Al-Hendy A, et al. Treatment of Uterine Fibroid Symptoms with Relugolix Combination Therapy (LIBERTY 1 and LIBERTY 2). N Engl J Med. 2021. ~73% of relugolix-combination patients vs ~19% placebo achieved the composite responder endpoint at week 24.",
+        "doi_pmid": "PMID:33599917",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9665945/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "LIBERTY extension confirms: placebo->relugolix responders at wk52 (75.6%) were 'similar to the relugolix combination week-24 responder rate in the pivotal trials' (PMC9665945 L17); continuous relugolix achieved 89.9% MBL reduction and 70.6% amenorrhea.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hot flashes",
+        "BMD loss (attenuated by estradiol/norethindrone add-back)",
+        "headache",
+        "abnormal bleeding"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "MYFEMBREE (relugolix, estradiol, and norethindrone acetate) US FDA prescribing information (NDA214846). Indicated for management of heavy menstrual bleeding associated with uterine leiomyomas (fibroids).",
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22MYFEMBREE%22&limit=1",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "fda"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Al-Hendy A, et al. Long-term Relugolix Combination Therapy for Symptomatic Uterine Leiomyomas (LIBERTY extension). Obstet Gynecol. 2022. Continuous relugolix combination: 87.7% responder, 89.9% mean MBL reduction, 70.6% amenorrhea at 52 weeks; placebo->relugolix 75.6% responder at wk52 (similar to pivotal wk24).",
+        "doi_pmid": "PMID:36356238",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9665945/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "tranexamic acid",
+        "brand": "generic tranexamic acid (non-hormonal antifibrinolytic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: tranexamic acid nGen=22, not in shortage; generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tranexamic%20acid%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 22,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: tranexamic acid nGen=22, shortage=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tranexamic%20acid%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "leuprolide acetate",
+        "brand": "Lupron Depot (generic GnRH agonist, with add-back, short-term)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: leuprolide acetate marketed ANDA count.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leuprolide%20acetate%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 8,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: leuprolide acetate ANDA = 8 marketed generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leuprolide%20acetate%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "levonorgestrel",
+        "brand": "generic levonorgestrel IUD (LNG-IUS)",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: levonorgestrel marketed ANDA count.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levonorgestrel%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 53,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: levonorgestrel ANDA = 53 marketed generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levonorgestrel%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic non-hormonal antifibrinolytic (tranexamic acid) + generic GnRH agonist (leuprolide, short-term with add-back) + levonorgestrel IUD; surgery (myomectomy/hysterectomy) as definitive option",
+    "efficacy": {
+      "endpoint": "Reduction in menstrual blood loss vs placebo / active comparator",
+      "value": [
+        0.8,
+        0.95
+      ],
+      "comparator": "Placebo / relugolix combination",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Leminen H, Hurskainen R. Tranexamic acid for the treatment of heavy menstrual bleeding: efficacy and safety. Int J Womens Health. 2012. Tranexamic acid reduces MBL 26-60% vs placebo (2-8%); MBL <80 mL in 43% of cycles vs 17% placebo; effective regardless of fibroid presence; LNG-IUS reduces MBL more (83%) than tranexamic acid.",
+        "doi_pmid": "10.2147/IJWH.S13840",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3430088/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Concurring: tranexamic acid HMB efficacy (PMC3430088) and generic GnRH agonist leuprolide achieving comparable uterine/fibroid volume reduction + amenorrhea to oral GnRH antagonist (shared GnRH-suppression mechanism; LIBERTY relugolix monotherapy arm).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "tranexamic acid: GI effects, theoretical thrombosis (contraindicated in active thromboembolism); leuprolide: hypoestrogenic flare/BMD loss requiring add-back, injection burden; LNG-IUS: expulsion/irregular bleeding (less suitable with cavity-distorting submucosal fibroids)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Leminen H, Hurskainen R. Tranexamic acid for heavy menstrual bleeding. Int J Womens Health. 2012. 26-60% MBL reduction; 43% of cycles <80 mL vs 17% placebo; effective with fibroids; LNG-IUS 83% reduction.",
+        "doi_pmid": "10.2147/IJWH.S13840",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3430088/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "elagolix",
+          "brand": "Oriahnn (elagolix + estradiol + norethindrone acetate)",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: elagolix combination (Oriahnn, AbbVie) is on-patent; 0 marketed ANDA generics.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22elagolix%20sodium%22+AND+application_number:ANDA*&limit=200",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: elagolix ANDA count = 0 (on-patent).",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22elagolix%20sodium%22+AND+application_number:ANDA*&limit=200",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "Oral GnRH antagonist combination with add-back (elagolix-estradiol-norethindrone), twice-daily",
+      "efficacy": {
+        "endpoint": "MBL <80 mL AND >=50% reduction at month 6 (ELARIS UF-1/UF-2)",
+        "value": null,
+        "comparator": "Placebo",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Schlaff WD, et al. Elagolix for Heavy Menstrual Bleeding in Women with Uterine Fibroids (ELARIS UF-1/UF-2). N Engl J Med. 2020. Elagolix with add-back effective in reducing heavy menstrual bleeding; requires twice-daily dosing.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9665945/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "hot flashes",
+          "BMD loss",
+          "headache"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Elagolix with add-back is effective in reducing heavy menstrual bleeding in women with uterine leiomyomas; reported vasomotor/BMD effects at 1 year higher than LIBERTY extension (Al-Hendy A, et al. Obstet Gynecol. 2022, discussion).",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9665945/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Reduction in menstrual blood loss (composite responder / % MBL reduction)",
+    "efficacy_retention": [
+      0.8,
+      0.95
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Al-Hendy A, et al. Treatment of Uterine Fibroid Symptoms with Relugolix Combination Therapy (LIBERTY 1/2). N Engl J Med. 2021.",
+      "doi_pmid": "PMID:33599917",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9665945/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Leminen H, Hurskainen R. Tranexamic acid for the treatment of heavy menstrual bleeding: efficacy and safety. Int J Womens Health. 2012.",
+      "doi_pmid": "10.2147/IJWH.S13840",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3430088/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.54,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

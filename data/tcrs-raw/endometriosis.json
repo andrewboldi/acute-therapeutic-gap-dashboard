@@ -1,0 +1,389 @@
+{
+  "disease_id": "endometriosis",
+  "node": {
+    "name": "Endometriosis",
+    "system": "Women's health",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 2050000,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Wang Z, Ouyang Y, Xue Z, Wang J, Gu W, Gu C. Global, regional, and national burden and trends of endometriosis, 1990-2021: an analysis of the Global Burden of Disease Study 2021 and forecast to 2050. BMC Womens Health. 2025. Global endometriosis DALYs rose to 2.05 million in 2021; 22.28 million prevalent cases (GBD surgically-confirmed definition); ~190 million affected globally (WHO broad estimate); essentially non-fatal (disability-driven).",
+      "doi_pmid": "PMID:41152781",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12570807/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "gbd"
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "endometriosis",
+      "stratum": {
+        "line_of_therapy": "Medical management of moderate-to-severe endometriosis-associated pain",
+        "population": "Premenopausal women with endometriosis-associated dysmenorrhea and non-menstrual pelvic pain"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "elagolix",
+            "brand": "Orilissa",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: elagolix is NDA210450 (Orilissa, AbbVie); 0 marketed ANDA generics (on-patent).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22ORILISSA%22&limit=3",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: elagolix sodium ANDA count = 0 (on-patent).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22elagolix%20sodium%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Oral gonadotropin-releasing hormone (GnRH) receptor antagonist",
+        "efficacy": {
+          "endpoint": "Clinical responders for dysmenorrhea at month 6 (Elaris EM-I, elagolix 200 mg BID)",
+          "value": 0.75,
+          "comparator": "Placebo",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Taylor HS, et al. Treatment of Endometriosis-Associated Pain with Elagolix (Elaris EM-I and EM-II). N Engl J Med. 2017. Dysmenorrhea responders at month 6: elagolix 200 mg BID 75.3% (EM-I) / 76.9% (EM-II) vs placebo 23.1% / 25.4%; NMPP responders 62.1% / 62.2% vs 34.9% / 40.6%.",
+            "doi_pmid": "PMID:28525302",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10908275/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Two independent reproductions of Taylor 2017 NEJM month-6 responder rates: review Table 1 (PMC10908275 L20) and Clinician's Guide Figure 1 (PMC8064963), giving identical values.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["hot flashes", "bone mineral density loss (dose/duration-limited)", "headache", "mood changes"]
+        },
+        "status": "approved",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "ORILISSA (elagolix) US FDA prescribing information, AbbVie (NDA210450). Indicated for management of moderate-to-severe pain associated with endometriosis.",
+            "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22ORILISSA%22&limit=1",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "fda"
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Taylor HS, et al. Elaris EM-I/EM-II. N Engl J Med. 2017 (responder rates reproduced in Othman ER, et al. Int J Womens Health. 2024). Elagolix 200 mg BID dysmenorrhea response 75-77% vs ~23-25% placebo.",
+            "doi_pmid": "PMID:38435758",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10908275/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Leyland N, et al. A Clinician's Guide to the Treatment of Endometriosis with Elagolix. J Womens Health. 2021. Elagolix reduces dysmenorrhea ~40-50% vs <20% placebo (p<=0.001).",
+            "doi_pmid": "PMID:32975461",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8064963/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "leuprolide acetate",
+            "brand": "Lupron Depot (generic GnRH agonist)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: leuprolide acetate marketed ANDA count.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leuprolide%20acetate%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 8,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: leuprolide acetate ANDA = 8 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leuprolide%20acetate%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "norethindrone acetate",
+            "brand": "generic progestin (also dienogest where available)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: norethindrone acetate marketed ANDA count.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norethindrone%20acetate%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 52,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: norethindrone acetate ANDA = 52 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norethindrone%20acetate%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "ethinyl estradiol",
+            "brand": "generic combined oral contraceptive (continuous)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ethinyl estradiol marketed ANDA count.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethinyl%20estradiol%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 175,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ethinyl estradiol ANDA = 175 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethinyl%20estradiol%22+AND+application_number:ANDA*&limit=200",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Generic hormonal suppression: GnRH agonist (leuprolide) with add-back, progestins (norethindrone/dienogest), or continuous combined oral contraceptive, plus analgesia",
+        "efficacy": {
+          "endpoint": "Endometriosis pain reduction (VAS) vs comparator; non-inferiority of GnRH agonist / progestin to oral GnRH antagonist",
+          "value": [0.9, 1.0],
+          "comparator": "Placebo / oral GnRH antagonist (relugolix) as active comparator",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Harada T, et al. Relugolix reduces endometriosis-associated pain compared with leuprorelin: a phase 3, randomized, double-blind, noninferiority study. Fertil Steril. 2022. Oral GnRH antagonist non-inferior to injectable GnRH agonist leuprorelin for pain VAS (relugolix -52.6 vs leuprorelin -57.5).",
+            "doi_pmid": "PMID:34895700",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10908275/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Concurring: Harada 2022 phase 3 non-inferiority (relugolix vs leuprorelin, pain VAS similar) and Davari Tanha 2024 RCT (dienogest vs GnRH agonist, no between-group difference in dysmenorrhea/dyspareunia/dyschezia, p<0.0001 within each).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["GnRH agonist: hypoestrogenic flare, BMD loss, hot flashes (requires add-back, limited to ~6 months); progestins: breakthrough bleeding, mood/libido changes; injection burden (leuprolide)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Harada T, et al. Fertil Steril. 2022 (reported in Othman ER, et al. Int J Womens Health. 2024). Relugolix 40 mg/day as effective as injectable depot GnRH agonist for endometriosis pain with similar side-effect profile; added therapeutic value of oral GnRH antagonist over agonist is 'not clear'.",
+            "doi_pmid": "PMID:38435758",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10908275/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Davari Tanha F, et al. The effect of dienogest and GnRH agonist on pelvic pain after laparoscopic surgery for endometriosis: An RCT. Int J Reprod Biomed. 2024. Both dienogest and GnRH agonist effective (p<0.0001); no significant between-group difference in dysmenorrhea/dyspareunia/dyschezia.",
+            "doi_pmid": "PMID:39968367",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11830921/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "relugolix",
+              "brand": "Myfembree (relugolix + estradiol + norethindrone acetate)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: relugolix is NDA214846 (Myfembree, combination) / NDA214621 (Orgovyx); 0 marketed ANDA generics (on-patent).",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22MYFEMBREE%22&limit=5",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: relugolix ANDA count = 0 (on-patent).",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22relugolix%22+AND+application_number:ANDA*&limit=200",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "Oral GnRH antagonist combination with hormonal add-back (relugolix-estradiol-norethindrone)",
+          "efficacy": {
+            "endpoint": "Endometriosis-associated pain reduction (SPIRIT 1/2 program)",
+            "value": null,
+            "comparator": "Placebo",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Becker MA, et al. Long-term relugolix combination therapy (SPIRIT open-label extension). Obstet Gynecol Clin North Am. 2024. Sustained pain reduction with maintained BMD over 2 years.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10905503/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["hot flashes", "BMD loss (attenuated by add-back)", "headache"]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Becker MA, et al. SPIRIT open-label extension. Obstet Gynecol Clin North Am. 2024.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10905503/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": [0.9, 1.0],
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "network_meta",
+        "common_comparator": "Placebo / cross-trial pain-VAS and responder comparison",
+        "primary_endpoint": "Endometriosis-associated pain reduction (responder rate / VAS change)",
+        "rationale": "The frontier on-patent oral GnRH antagonist elagolix (Orilissa) achieves strong dose-dependent pain responder rates (dysmenorrhea ~75-77% vs ~23-25% placebo). However, the generic-best regimen of GnRH agonist leuprolide depot (with add-back), generic progestins (dienogest/norethindrone), and continuous combined oral contraceptives retains comparable efficacy: in a phase 3 non-inferiority trial relugolix (oral GnRH antagonist) was non-inferior to injectable leuprorelin with a similar side-effect profile, and a head-to-head RCT showed dienogest and a GnRH agonist equally reduce pain. The added therapeutic value of oral GnRH antagonists over the generic GnRH agonist is described as 'not clear' - their advantage is oral dosing, no initial flare, and titratable partial estrogen suppression rather than greater efficacy. R is therefore high (~0.90-1.0).",
+        "notes": "Convenience/route advantage for the oral antagonist, not an efficacy gap."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Othman ER, Al-Hendy A, Mostafa R, Lambalk CB, Mijatovic V. Oral GnRH Antagonists in Combination with Estradiol and Norethindrone Acetate for Pain Relief Associated with Endometriosis. Int J Womens Health. 2024.",
+          "doi_pmid": "PMID:38435758",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10908275/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Leyland N, Estes SJ, Lessey BA, Advincula AP, Taylor HS. A Clinician's Guide to the Treatment of Endometriosis with Elagolix. J Womens Health. 2021.",
+          "doi_pmid": "PMID:32975461",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8064963/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

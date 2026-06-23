@@ -1,0 +1,348 @@
+{
+  "disease_id": "menopausal-symptoms",
+  "stratum": {
+    "line_of_therapy": "First-line treatment of moderate-to-severe vasomotor symptoms",
+    "population": "Women <60 years within 10 years of menopause, without contraindication to hormone therapy"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "estradiol",
+        "brand": "generic 17-beta estradiol (oral/transdermal)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: estradiol marketed ANDA count.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22estradiol%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 200,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: estradiol ANDA = 200 marketed generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22estradiol%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "norethindrone acetate",
+        "brand": "generic progestogen (for women with intact uterus)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: norethindrone acetate marketed ANDA count.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norethindrone%20acetate%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 52,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: norethindrone acetate ANDA = 52 marketed generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norethindrone%20acetate%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Menopausal hormone therapy (systemic estrogen +/- progestogen)",
+    "efficacy": {
+      "endpoint": "Proportion of women with abolition of hot flashes",
+      "value": 0.8,
+      "comparator": "Placebo",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Bansal R, Aggarwal N. Menopausal Hot Flashes: A Concise Review. J Midlife Health. 2019. Oral 17-beta estradiol 1 mg, transdermal estradiol 0.05 mg, conjugated estrogen 0.625 mg each abolish hot flashes in ~80% of women.",
+        "doi_pmid": "10.4103/jmh.JMH_7_19",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6459071/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Concurring: NAMS 2017 Hormone Therapy Position Statement (cited within review, ref 39) and Maclennan Cochrane review of oral estrogen vs placebo for hot flushes (ref 44, CD002978).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "VTE/stroke risk (oral)",
+        "breast tenderness",
+        "vaginal bleeding",
+        "small breast cancer risk with combined therapy"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "The 2022 hormone therapy position statement of The North American Menopause Society. Menopause. 2022;29(7):767-794. Hormone therapy remains the most effective treatment for vasomotor symptoms; benefits outweigh risks for most healthy symptomatic women younger than 60 years and within 10 years of menopause onset.",
+        "doi_pmid": "PMID:35797481",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35797481/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Bansal R, Aggarwal N. Menopausal Hot Flashes: A Concise Review. J Midlife Health. 2019. HRT recommended first-line for moderate-to-severe hot flashes; abolition in ~80% of women.",
+        "doi_pmid": "10.4103/jmh.JMH_7_19",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6459071/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "estradiol",
+        "brand": "generic 17-beta estradiol (oral/transdermal)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: estradiol ANDA = 200.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22estradiol%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 200,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: estradiol ANDA = 200 marketed generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22estradiol%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "paroxetine",
+        "brand": "generic paroxetine (low-dose, non-hormonal alternative)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: paroxetine marketed ANDA count.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paroxetine%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: paroxetine ANDA = 16 marketed generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22paroxetine%22+AND+application_number:ANDA*&limit=200",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic menopausal hormone therapy (estrogen +/- progestogen); generic non-hormonal SSRI/SNRI/gabapentin where HT contraindicated",
+    "efficacy": {
+      "endpoint": "Proportion of women with abolition of hot flashes (generic HT)",
+      "value": 0.8,
+      "comparator": "Placebo",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Bansal R, Aggarwal N. J Midlife Health. 2019. Generic estradiol/conjugated estrogen abolishes hot flashes in ~80%; SSRIs/SNRIs (paroxetine, venlafaxine) are the most effective drugs after HRT.",
+        "doi_pmid": "10.4103/jmh.JMH_7_19",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6459071/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "VTE/stroke risk (oral HT)",
+        "SSRI/SNRI adverse effects (nausea, sexual dysfunction) for non-hormonal option"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Bansal R, Aggarwal N. Menopausal Hot Flashes: A Concise Review. J Midlife Health. 2019. Hormone therapy first-line (generic); SSRIs/SNRIs most effective after HRT (paroxetine, escitalopram first choice; venlafaxine/desvenlafaxine equally effective).",
+        "doi_pmid": "10.4103/jmh.JMH_7_19",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6459071/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "fezolinetant",
+          "brand": "Veozah",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: fezolinetant is NDA216578 (Veozah, Astellas); 0 marketed ANDA generics (on-patent).",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fezolinetant%22&limit=10",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda: fezolinetant ANDA count = 0 (on-patent, approved 2023).",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fezolinetant%22+AND+application_number:ANDA*&limit=200",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "Neurokinin-3 (NK3) receptor antagonist (non-hormonal; on-patent frontier for HT-contraindicated women)",
+      "efficacy": {
+        "endpoint": "Least-squares mean change in daily VMS frequency vs placebo at week 12",
+        "value": -2.53,
+        "comparator": "Placebo",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Johnson KA, et al. Efficacy and Safety of Fezolinetant in Moderate to Severe Vasomotor Symptoms Associated With Menopause: A Phase 3 RCT (SKYLIGHT 2). J Clin Endocrinol Metab. 2023.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10348473/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "headache",
+          "asymptomatic transaminase elevations (hepatic monitoring required)"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Johnson KA, et al. SKYLIGHT 2 phase 3 RCT. J Clin Endocrinol Metab. 2023. Fezolinetant 45 mg reduced VMS frequency by -2.53 episodes/day vs placebo at week 12 (P<.001); 60.5% vs 42.5% achieved >=50% reduction.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10348473/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Reduction in vasomotor symptom frequency / hot-flash abolition",
+    "efficacy_retention": 1,
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Bansal R, Aggarwal N. Menopausal Hot Flashes: A Concise Review. J Midlife Health. 2019. HRT first-line for moderate-to-severe hot flashes (citing NAMS 2017 Hormone Therapy Position Statement).",
+      "doi_pmid": "10.4103/jmh.JMH_7_19",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6459071/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Johnson KA, et al. SKYLIGHT 2 phase 3 RCT of fezolinetant. J Clin Endocrinol Metab. 2023.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10348473/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

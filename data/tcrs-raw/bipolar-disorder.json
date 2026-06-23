@@ -1,0 +1,289 @@
+{
+  "disease_id": "bipolar-disorder",
+  "node": {
+    "name": "Bipolar Disorder",
+    "system": "Mental health",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 8007783,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Fan Y, Fan A, Yang Z, Fan D. Global burden of mental disorders in 204 countries and territories, 1990-2021: results from the Global Burden of Disease Study 2021. 2025.",
+      "doi_pmid": "PMC12080068",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080068/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBD 2021 absolute DALY count for bipolar disorder read verbatim from Table 3 (L46): 8,007,783 DALYs. Mortality set null: GBD does not attribute deaths to bipolar disorder as a cause (suicide deaths are coded under self-harm/injuries), so no clean absolute annual death count exists for bipolar disorder itself.",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "bipolar-disorder",
+      "stratum": { "line_of_therapy": "1L", "population": "adult, acute mania and maintenance" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "lithium carbonate",
+            "brand": "Lithobid",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: lithium carbonate is an off-patent mood stabilizer with 12 ANDA (generic) applications on file; no unexpired innovator patent blocker.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lithium%20carbonate%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 12,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 12 ANDA applications for lithium carbonate (generic widely available). Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lithium%20carbonate%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "quetiapine",
+            "brand": "Seroquel",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: quetiapine 23 ANDA applications; generic available. Quetiapine is a first-line agent for both mania and bipolar depression.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22quetiapine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 23,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 23 ANDA applications for quetiapine. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22quetiapine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Mood stabilizer (lithium) +/- second-generation antipsychotic; valproate as alternative",
+        "efficacy": {
+          "endpoint": "Acute mania response and relapse prevention; first-line per guideline",
+          "value": 1,
+          "comparator": "placebo",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Yatham LN, Kennedy SH, et al. CANMAT and ISBD 2018 guidelines for the management of patients with bipolar disorder. 2018.",
+            "doi_pmid": "PMC5947163",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5947163/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["lithium: tremor, polyuria, hypothyroidism, renal monitoring, narrow therapeutic index", "valproate: weight gain, teratogenicity, hepatotoxicity", "antipsychotics: metabolic syndrome, sedation"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "CANMAT/ISBD 2018 guidelines: first-line treatments for acute mania and maintenance include lithium, valproate (divalproex), quetiapine, aripiprazole, risperidone, asenapine, and lamotrigine (maintenance/bipolar depression). All first-line molecules are generic.",
+            "doi_pmid": "PMC5947163",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5947163/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "CANMAT/ISBD 2018 (Tier-1 controlling guideline) lists lithium, valproate/divalproex, and second-generation antipsychotics (quetiapine, aripiprazole, risperidone, olanzapine) plus lamotrigine as first-line. Generic availability confirmed via openFDA: lithium carbonate 12 ANDA, divalproex sodium 21 ANDA, quetiapine 23, aripiprazole 26, risperidone 22, lamotrigine 32, olanzapine 29. The frontier first-line regimen is entirely generic.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "lithium carbonate",
+            "brand": "Lithobid",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: lithium carbonate 12 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lithium%20carbonate%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 12,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 12 ANDA applications for lithium carbonate. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lithium%20carbonate%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "quetiapine",
+            "brand": "Seroquel",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: quetiapine 23 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22quetiapine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 23,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 23 ANDA applications for quetiapine. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22quetiapine%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Mood stabilizer (lithium) +/- second-generation antipsychotic; identical to frontier",
+        "efficacy": {
+          "endpoint": "Acute mania response and relapse prevention; identical to frontier (same molecules)",
+          "value": 1,
+          "comparator": "placebo",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "CANMAT/ISBD 2018 guidelines: first-line lithium / valproate / second-generation antipsychotics.",
+            "doi_pmid": "PMC5947163",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5947163/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["lithium: tremor, polyuria, hypothyroidism, renal monitoring", "antipsychotics: metabolic effects, sedation"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "CANMAT/ISBD 2018: the frontier first-line regimen for bipolar disorder is identical to the best generic-assemblable regimen because lithium, valproate, and all first-line second-generation antipsychotics are generic. generic_best == frontier_soc, R = 1.",
+            "doi_pmid": "PMC5947163",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5947163/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Acute-mania response (YMRS) and relapse prevention - frontier and generic are the identical mood stabilizers (lithium/valproate) and generic second-generation antipsychotics",
+        "efficacy_retention": 1,
+        "uncertainty": [1, 1],
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "Bipolar disorder pharmacotherapy is entirely generic: lithium and valproate (mood stabilizers) plus generic second-generation antipsychotics (quetiapine, aripiprazole, risperidone, olanzapine) and lamotrigine cover acute mania, bipolar depression, and maintenance. Frontier == generic, so efficacy retention R = 1. Note: lithium remains the gold-standard agent with anti-suicidal benefit and is one of the least expensive drugs in psychiatry."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Yatham LN, et al. CANMAT and ISBD 2018 guidelines for the management of patients with bipolar disorder. 2018.",
+          "doi_pmid": "PMC5947163",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5947163/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Overview of systematic reviews with meta-analyses: efficacy of valproate in acute mania, bipolar depression and maintenance therapy for bipolar disorder. 2024.",
+          "doi_pmid": "PMC11552594",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11552594/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

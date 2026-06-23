@@ -1,0 +1,278 @@
+{
+  "disease_id": "adhd",
+  "node": {
+    "name": "Attention-Deficit/Hyperactivity Disorder",
+    "system": "Mental health",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": 1030941,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Fan Y, Fan A, Yang Z, Fan D. Global burden of mental disorders in 204 countries and territories, 1990-2021: results from the Global Burden of Disease Study 2021. 2025.",
+      "doi_pmid": "PMC12080068",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12080068/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBD 2021 absolute DALY count for attention-deficit/hyperactivity disorder read verbatim from Table 3 (L46): 1,030,941 DALYs. Mortality set null: GBD does not attribute deaths to ADHD as a cause. (ADHD's DALYs are entirely years-lived-with-disability; the GBD figure understates real-world functional/economic burden, which other sources estimate at US$143-266 billion/year in the USA - PMC6109107 L39, read directly.)",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "adhd",
+      "stratum": { "line_of_therapy": "1L", "population": "children/adolescents and adults with ADHD" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "methylphenidate hydrochloride",
+            "brand": "Ritalin / Concerta",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: methylphenidate hydrochloride has 41 ANDA (generic) applications; long off-patent psychostimulant (immediate- and extended-release generics available).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylphenidate%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 41,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 41 ANDA applications for methylphenidate hydrochloride (generic widely available). openFDA shortages: Methylphenidate Hydrochloride Tablet, Extended Release listed with status 'Current' (last updated 06/16/2026) - the long-running US stimulant shortage. in_shortage=true; generic availability is unaffected (handled by the dashboard 'exclude shortaged' toggle). Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22methylphenidate%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "amphetamine aspartate; amphetamine sulfate; dextroamphetamine saccharate; dextroamphetamine sulfate",
+            "brand": "Adderall",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: amphetamine mixed salts (amphetamine aspartate) has 26 ANDA (generic) applications; dextroamphetamine 39 ANDA; lisdexamfetamine (Vyvanse) genericized in 2023 with 19 ANDA. Off-patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amphetamine%20aspartate%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 26,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 26 ANDA applications for amphetamine mixed salts. openFDA shortages: 'Amphetamine Aspartate Monohydrate, Amphetamine Sulfate, Dextroamphetamine Saccharate, Dextroamphetamine Sulfate Tablet' listed with status 'Current' (last updated 06/16/2026) - the well-publicized Adderall/stimulant shortage. in_shortage=true; generic availability unaffected. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22amphetamine%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Psychostimulant (methylphenidate / amphetamines); non-stimulant atomoxetine and alpha-2 agonists as alternatives",
+        "efficacy": {
+          "endpoint": "Change in ADHD core symptoms (clinicians' ratings) at ~12 weeks, SMD vs placebo",
+          "value": [-1.02, -0.45],
+          "comparator": "placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Cortese S, Adamo N, Del Giovane C, et al. Comparative efficacy and tolerability of medications for attention-deficit hyperactivity disorder in children, adolescents, and adults: a systematic review and network meta-analysis. Lancet Psychiatry 2018.",
+            "doi_pmid": "PMC6109107",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6109107/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["stimulants: appetite suppression, insomnia, increased heart rate/blood pressure, abuse/diversion potential (Schedule II)", "atomoxetine: GI upset, modest BP increase"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Cortese 2018 network meta-analysis (133 RCTs): all ADHD drugs were superior to placebo in children (clinicians' ratings) - amphetamines SMD -1.02, methylphenidate -0.78, atomoxetine -0.56; evidence supports methylphenidate as first-choice in children and amphetamines in adults. Every recommended first-line ADHD medication is generic.",
+            "doi_pmid": "PMC6109107",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6109107/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ADHD comparative efficacy read verbatim from Cortese 2018 full text (PMC6109107 L32: amphetamines SMD -1.02, methylphenidate -0.78, atomoxetine -0.56; L34: methylphenidate first-choice in children, amphetamines in adults). Generic availability of every first-line agent confirmed via openFDA: methylphenidate 41 ANDA, amphetamine mixed salts 26, dextroamphetamine 39, lisdexamfetamine 19, atomoxetine 1, guanfacine 3, clonidine 15. The only non-generic ADHD drug is viloxazine (Qelbree, NDA only), which is NOT a first-choice agent. Frontier first-line regimen is entirely generic. paperclip repo flagged the SMD claim [X] only due to Lancet middle-dot decimal formatting; values were read directly from L32.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "methylphenidate hydrochloride",
+            "brand": "Ritalin / Concerta",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: methylphenidate hydrochloride 41 ANDA; generic available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylphenidate%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 41,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 41 ANDA for methylphenidate hydrochloride; ER tablet in 'Current' shortage per openFDA shortages (06/16/2026). Generic availability unaffected. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22methylphenidate%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "atomoxetine hydrochloride",
+            "brand": "Strattera",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: atomoxetine hydrochloride has marketed generics (>=1 ANDA); non-stimulant first-line/alternative option, not in shortage.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atomoxetine%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 1,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: atomoxetine hydrochloride generic (Strattera went generic in 2017); not in openFDA shortage list. Provides a non-stimulant, non-controlled generic option unaffected by the stimulant shortage. Queried 2026-06-23.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atomoxetine%20hydrochloride%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Psychostimulant + non-stimulant (atomoxetine/alpha-2 agonists); identical to frontier",
+        "efficacy": {
+          "endpoint": "Change in ADHD core symptoms (clinicians' ratings); identical to frontier (same molecules)",
+          "value": [-1.02, -0.45],
+          "comparator": "placebo",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Cortese 2018 network meta-analysis of ADHD medications.",
+            "doi_pmid": "PMC6109107",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6109107/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["stimulants: appetite suppression, insomnia, cardiovascular, abuse potential", "atomoxetine: GI upset, modest BP increase"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Every recommended first-line ADHD medication is generic: methylphenidate and amphetamines (preferred first-choice stimulants), plus non-stimulant atomoxetine, guanfacine, and clonidine. generic_best == frontier_soc, R = 1. The clinically relevant access barrier is the ongoing US stimulant SHORTAGE (methylphenidate ER and amphetamine mixed salts both 'Current' in openFDA), NOT generic unavailability - generic atomoxetine offers a shortage-resilient non-controlled option.",
+            "doi_pmid": "PMC6109107",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6109107/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "ADHD pharmacotherapy is entirely generic. The preferred first-choice agents - methylphenidate (children) and amphetamines (adults) - plus the non-stimulants atomoxetine, guanfacine, and clonidine are all generic. Frontier == generic, R = 1. The only on-patent ADHD drug (viloxazine/Qelbree) is not first-choice and offers no efficacy advantage. IMPORTANT SHORTAGE SIGNAL: the controlled stimulants (methylphenidate ER, amphetamine mixed salts, lisdexamfetamine) are in an active, persistent US shortage (all flagged 'Current' in openFDA as of June 2026), driven by DEA quota constraints and demand - this is a supply/access problem, not a patent/generic-availability problem, and is surfaced via the in_shortage flags. Generic non-stimulant atomoxetine remains a shortage-resilient option."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Cortese S, et al. Comparative efficacy and tolerability of medications for ADHD in children, adolescents, and adults: network meta-analysis. Lancet Psychiatry 2018. (Methylphenidate first-choice in children, amphetamines in adults; basis for NICE and other guidelines.)",
+          "doi_pmid": "PMC6109107",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6109107/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}
