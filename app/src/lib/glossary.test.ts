@@ -5,6 +5,8 @@ test("lookup is case-insensitive and returns definitions", () => {
   expect(lookup("ANDA")).toMatch(/Abbreviated New Drug/);
   expect(lookup("anda")).toMatch(/Abbreviated New Drug/);
   expect(lookup("biosimilar")).toMatch(/biologic/);
+  expect(lookup("DALY")).toBeDefined();
+  expect(lookup("DALYs")).toBeDefined();
   expect(lookup("nonexistent-xyz")).toBeUndefined();
 });
 

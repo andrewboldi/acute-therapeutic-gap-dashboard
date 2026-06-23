@@ -98,9 +98,9 @@ export function DeepDive({
             <div>
               Burden:{" "}
               {node.burden.dalys != null ? (
-                <span className="num text-text">{node.burden.dalys.toLocaleString()} DALYs</span>
+                <span className="num text-text">{node.burden.dalys.toLocaleString()} <Gloss term="DALY">DALYs</Gloss></span>
               ) : (
-                <span>DALYs unverified</span>
+                <span><Gloss term="DALY">DALYs</Gloss> unverified</span>
               )}
               {node.burden.mortality != null && (
                 <span className="num"> · mortality {node.burden.mortality}</span>

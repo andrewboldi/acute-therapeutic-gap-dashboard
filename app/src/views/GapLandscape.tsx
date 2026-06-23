@@ -89,7 +89,7 @@ export function GapLandscape({
             term: "X-axis",
             def: (
               <>
-                burden weight w<sub>i</sub> (share of total DALYs)
+                burden weight w<sub>i</sub> (share of total <Gloss term="DALY">DALYs</Gloss>)
               </>
             ),
           },
@@ -182,7 +182,7 @@ export function GapLandscape({
       )}
       {noBurden.length > 0 && (
         <div className="mt-3 text-xs text-muted">
-          Burden-unverified (no GBD DALY, plotted off-axis): {noBurden.map((p) => p.name).join(", ")}
+          Burden-unverified (no GBD <Gloss term="DALY">DALY</Gloss>, plotted off-axis): {noBurden.map((p) => p.name).join(", ")}
         </div>
       )}
     </div>
