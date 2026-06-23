@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { dashboard } from "../lib/data";
 import { durationFrom, monthYear } from "../lib/format";
 import { formatR } from "../lib/gapColor";
+import { DrugLink } from "./DrugLink";
 import { Gloss, GlossText } from "./Gloss";
 import { ProvenancePopover } from "./ProvenancePopover";
 
@@ -38,14 +39,14 @@ function timing(d: DrugComponent): { node: ReactNode } | null {
   return null;
 }
 
-function DrugRow({ d }: { d: DrugComponent }) {
+function DrugRow({ d, onOpenDrug }: { d: DrugComponent; onOpenDrug: (inn: string) => void }) {
   const g = genericLabel(d);
   const t = timing(d);
   return (
     <li className="py-1.5 border-t border-line first:border-0">
       <div className="flex items-baseline justify-between gap-2">
         <span className="text-text">
-          {d.inn}
+          <DrugLink inn={d.inn} onOpenDrug={onOpenDrug} />
           {d.brand ? <span className="text-muted"> · {d.brand}</span> : null}
         </span>
         <span className="num text-xs" style={{ color: g.color }}>
@@ -84,10 +85,12 @@ export function RegimenCard({
   title,
   regimen,
   accent,
+  onOpenDrug,
 }: {
   title: string;
   regimen: Regimen | null;
   accent: string;
+  onOpenDrug: (inn: string) => void;
 }) {
   if (!regimen) {
     return (
@@ -113,7 +116,7 @@ export function RegimenCard({
       </div>
       <ul className="mb-3 text-sm">
         {regimen.drugs.map((d, i) => (
-          <DrugRow key={`${d.inn}-${i}`} d={d} />
+          <DrugRow key={`${d.inn}-${i}`} d={d} onOpenDrug={onOpenDrug} />
         ))}
       </ul>
       <dl className="text-xs space-y-1">

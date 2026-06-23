@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import type { DiseaseNode, Regimen, TCR } from "@acute/shared";
 import { ConfidenceChip } from "../components/ConfidenceChip";
+import { DrugLink } from "../components/DrugLink";
 import { EffectivenessComparison } from "../components/EffectivenessComparison";
 import { Gloss, GlossText } from "../components/Gloss";
 import { LifestyleBadge } from "../components/LifestyleBadge";
@@ -10,7 +11,13 @@ import { StateBadge } from "../components/StateBadge";
 import { gapClassColor } from "../lib/gapColor";
 import { stratumLabel } from "../lib/selectors";
 
-function EmergingBand({ regimens }: { regimens: Regimen[] }) {
+function EmergingBand({
+  regimens,
+  onOpenDrug,
+}: {
+  regimens: Regimen[];
+  onOpenDrug: (inn: string) => void;
+}) {
   if (regimens.length === 0) return null;
   return (
     <div className="mt-4 rounded-lg border border-dashed border-line p-3" style={{ background: "repeating-linear-gradient(45deg, transparent, transparent 8px, rgba(255,255,255,0.015) 8px, rgba(255,255,255,0.015) 16px)" }}>
@@ -21,7 +28,14 @@ function EmergingBand({ regimens }: { regimens: Regimen[] }) {
         {regimens.map((r, i) => (
           <li key={i} className="text-sm">
             <div className="flex items-center justify-between">
-              <span className="text-text">{r.drugs.map((d) => d.inn).join(" + ")}</span>
+              <span className="text-text">
+                {r.drugs.map((d, j) => (
+                  <span key={`${d.inn}-${j}`}>
+                    {j > 0 && " + "}
+                    <DrugLink inn={d.inn} onOpenDrug={onOpenDrug} />
+                  </span>
+                ))}
+              </span>
               <span className="num text-xs" style={{ color: "var(--gap-mid)" }}>
                 {r.status}
               </span>
@@ -41,10 +55,12 @@ export function DeepDive({
   tcr,
   node,
   onClose,
+  onOpenDrug,
 }: {
   tcr: TCR;
   node: DiseaseNode | undefined;
   onClose: () => void;
+  onOpenDrug: (inn: string) => void;
 }) {
   useEffect(() => {
     const onEsc = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -86,11 +102,11 @@ export function DeepDive({
           Regimen detail — what's in each arm
         </h3>
         <div className="flex flex-col md:flex-row gap-3">
-          <RegimenCard title="Frontier SoC" regimen={tcr.frontier_soc} accent="var(--text)" />
-          <RegimenCard title="Generic-best" regimen={tcr.generic_best} accent={gap ? gapClassColor(gap.gap_class) : "var(--gap-low)"} />
+          <RegimenCard title="Frontier SoC" regimen={tcr.frontier_soc} accent="var(--text)" onOpenDrug={onOpenDrug} />
+          <RegimenCard title="Generic-best" regimen={tcr.generic_best} accent={gap ? gapClassColor(gap.gap_class) : "var(--gap-low)"} onOpenDrug={onOpenDrug} />
         </div>
 
-        <EmergingBand regimens={tcr.emerging} />
+        <EmergingBand regimens={tcr.emerging} onOpenDrug={onOpenDrug} />
 
         {/* Burden + anchors */}
         <div className="mt-4 text-xs text-muted space-y-1">

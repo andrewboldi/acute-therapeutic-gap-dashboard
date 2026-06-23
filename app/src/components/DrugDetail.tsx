@@ -233,7 +233,7 @@ export function DrugDetail({ inn, onClose }: { inn: string | null; onClose: () =
 
   return (
     <div
-      className="fixed inset-0 z-40 flex justify-end"
+      className="fixed inset-0 z-50 flex justify-end"
       role="dialog"
       aria-modal="true"
       aria-label="Drug detail"

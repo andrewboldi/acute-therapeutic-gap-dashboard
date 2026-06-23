@@ -93,7 +93,7 @@ export function App() {
         ) : empty ? (
           <EmptyState />
         ) : view === "grid" ? (
-          <MasterGrid dashboard={dash} onSelect={setSelected} />
+          <MasterGrid dashboard={dash} onSelect={setSelected} onOpenDrug={setDrugInn} />
         ) : view === "landscape" ? (
           <GapLandscape dashboard={dash} onSelect={setSelected} />
         ) : (
@@ -113,7 +113,12 @@ export function App() {
       </footer>
 
       {selected && (
-        <DeepDive tcr={selected} node={byId.get(selected.disease_id)} onClose={() => setSelected(null)} />
+        <DeepDive
+          tcr={selected}
+          node={byId.get(selected.disease_id)}
+          onClose={() => setSelected(null)}
+          onOpenDrug={setDrugInn}
+        />
       )}
 
       <DrugDetail inn={drugInn} onClose={() => setDrugInn(null)} />

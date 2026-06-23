@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import type { Dashboard, GapClass, TCR } from "@acute/shared";
 import { ConfidenceChip } from "../components/ConfidenceChip";
+import { DrugLink } from "../components/DrugLink";
 import { GapSpectrumBar } from "../components/GapSpectrumBar";
 import { Gloss } from "../components/Gloss";
 import { LifestyleBadge } from "../components/LifestyleBadge";
@@ -27,6 +28,29 @@ function leadDrugs(tcr: TCR, which: "frontier_soc" | "generic_best"): string {
   if (!reg) return "—";
   const names = reg.drugs.map((d) => d.inn);
   return names.slice(0, 2).join(" + ") + (names.length > 2 ? " +…" : "");
+}
+
+/** Same lead-drug display as leadDrugs(), but each name is a clickable DrugLink. */
+function leadDrugLinks(
+  tcr: TCR,
+  which: "frontier_soc" | "generic_best",
+  onOpenDrug: (inn: string) => void,
+) {
+  const reg = tcr[which];
+  if (!reg) return "—";
+  const names = reg.drugs.map((d) => d.inn);
+  const shown = names.slice(0, 2);
+  return (
+    <>
+      {shown.map((inn, i) => (
+        <span key={inn}>
+          {i > 0 && " + "}
+          <DrugLink inn={inn} onOpenDrug={onOpenDrug} />
+        </span>
+      ))}
+      {names.length > 2 && " +…"}
+    </>
+  );
 }
 
 function value(row: GridRow, key: SortKey): string | number {
@@ -63,9 +87,11 @@ const COLS: { key: SortKey; label: string; className?: string }[] = [
 export function MasterGrid({
   dashboard,
   onSelect,
+  onOpenDrug,
 }: {
   dashboard: Dashboard;
   onSelect: (tcr: TCR) => void;
+  onOpenDrug: (inn: string) => void;
 }) {
   const [q, setQ] = useState("");
   const [gapFilter, setGapFilter] = useState<GapClass | "all">("all");
@@ -182,7 +208,7 @@ export function MasterGrid({
           </thead>
           <tbody>
             {sorted.map((r) => (
-              <GridRowItem key={r.key} row={r} onSelect={onSelect} />
+              <GridRowItem key={r.key} row={r} onSelect={onSelect} onOpenDrug={onOpenDrug} />
             ))}
             {sorted.length === 0 && (
               <tr>
@@ -219,9 +245,11 @@ export function MasterGrid({
 function GridRowItem({
   row: r,
   onSelect,
+  onOpenDrug,
 }: {
   row: GridRow;
   onSelect: (tcr: TCR) => void;
+  onOpenDrug: (inn: string) => void;
 }) {
   const lifestyle = !!r.node?.lifestyle_modifiable;
   return (
@@ -242,13 +270,13 @@ function GridRowItem({
         </div>
       </td>
       <td className="px-3 py-2">
-        <div className="text-muted">{leadDrugs(r.tcr, "frontier_soc")}</div>
+        <div className="text-muted">{leadDrugLinks(r.tcr, "frontier_soc", onOpenDrug)}</div>
         <div className="num text-text" style={{ fontSize: 11 }}>
           {effShort(r.tcr.frontier_soc.efficacy)}
         </div>
       </td>
       <td className="px-3 py-2">
-        <div className="text-muted">{leadDrugs(r.tcr, "generic_best")}</div>
+        <div className="text-muted">{leadDrugLinks(r.tcr, "generic_best", onOpenDrug)}</div>
         <div className="num" style={{ fontSize: 11, color: gapColor(displayR(r.tcr)) }}>
           {r.tcr.generic_best ? effShort(r.tcr.generic_best.efficacy) : "—"}
         </div>
