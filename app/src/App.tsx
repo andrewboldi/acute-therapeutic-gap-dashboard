@@ -2,24 +2,28 @@ import { useMemo, useState } from "react";
 import clsx from "clsx";
 import type { TCR } from "@acute/shared";
 import { CoverageBanner } from "./components/CoverageBanner";
+import { DrugDetail } from "./components/DrugDetail";
 import { dashboard } from "./lib/data";
 import { filterLifestyle, lifestyleCount, nodesById } from "./lib/selectors";
 import { DeepDive } from "./views/DeepDive";
+import { DrugEncyclopedia } from "./views/DrugEncyclopedia";
 import { FormularySimulator } from "./views/FormularySimulator";
 import { GapLandscape } from "./views/GapLandscape";
 import { MasterGrid } from "./views/MasterGrid";
 
-type View = "grid" | "landscape" | "simulator";
+type View = "grid" | "landscape" | "simulator" | "drugs";
 
 const TABS: { id: View; label: string }[] = [
   { id: "grid", label: "Master Grid" },
   { id: "landscape", label: "Gap Landscape" },
   { id: "simulator", label: "Formulary Simulator" },
+  { id: "drugs", label: "Drug Encyclopedia" },
 ];
 
 export function App() {
   const [view, setView] = useState<View>("grid");
   const [selected, setSelected] = useState<TCR | null>(null);
+  const [drugInn, setDrugInn] = useState<string | null>(null);
   const [showLifestyle, setShowLifestyle] = useState(false);
   const lifestyleN = lifestyleCount(dashboard);
   const dash = useMemo(() => filterLifestyle(dashboard, showLifestyle), [showLifestyle]);
@@ -84,7 +88,9 @@ export function App() {
       </header>
 
       <main className="flex-1">
-        {empty ? (
+        {view === "drugs" ? (
+          <DrugEncyclopedia onOpen={setDrugInn} />
+        ) : empty ? (
           <EmptyState />
         ) : view === "grid" ? (
           <MasterGrid dashboard={dash} onSelect={setSelected} />
@@ -109,6 +115,8 @@ export function App() {
       {selected && (
         <DeepDive tcr={selected} node={byId.get(selected.disease_id)} onClose={() => setSelected(null)} />
       )}
+
+      <DrugDetail inn={drugInn} onClose={() => setDrugInn(null)} />
     </div>
   );
 }
