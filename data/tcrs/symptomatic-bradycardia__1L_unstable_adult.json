@@ -1,0 +1,444 @@
+{
+  "disease_id": "symptomatic-bradycardia",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "unstable",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "atropine sulfate",
+        "brand": "atropine sulfate injection (generic; first-line drug per ACLS bradycardia algorithm) — FDA SHORTAGE",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (atropine sulfate: tCliff UNVERIFIABLE -> no listed Orange Book exclusivity blockers; nGen=23). Atropine is a centuries-old off-patent alkaloid supplied as a generic injectable; no patent blocks generic manufacture. cliff_date null reflects the absence of a verifiable patent cliff (no blockers), not an unknown availability.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atropine+sulfate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 23,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-01-01",
+          "shortage_note": "Unavailable — Discontinuation of the manufacture of the drug",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (atropine sulfate: nGen=23 marketed generics, shortage=true since 2012-01-01). SUPPLY ALERT: atropine, the FIRST-LINE drug of the ACLS adult bradycardia algorithm, is in active, long-standing FDA shortage despite 23 marketed generics. generic_available is true (23 ANDAs ≥ 1) and is kept SEPARATE from shortage per the brief — the shortage is handled by the dashboard exclude-shortaged toggle, not by erasing the generic. Independently re-queried openFDA shortages.json live (search generic_name 'atropine'), which returns multiple Current Atropine Sulfate Injection shortage records, confirming the supply constraint.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22atropine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-generic count (23 ANDAs) and active shortage both from FDA-resolved data/drug-facts.json (openFDA drugsfda + FDA shortages DB), then independently re-confirmed by a live openFDA shortages.json query returning multiple Current Atropine Sulfate Injection records (reasons: 'Discontinuation of the manufacture of the drug', 'Requirements related to complying with good manufacturing practices', Other). Availability and shortage kept as separate fields per brief. Concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dopamine hydrochloride",
+        "brand": "dopamine HCl injection (generic; chronotropic infusion 5-20 mcg/kg/min if atropine ineffective)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Dopamine is absent from data/drug-facts.json, so generic status was resolved by direct openFDA query. openFDA drugsfda for openfda.generic_name 'DOPAMINE HYDROCHLORIDE' returns 4 applications: NDA019615 (Baxter, premix in dextrose, marketed), ANDA207707 (Hikma, marketed generic), NDA018826 and NDA018132 (Hospira, marketed). Dopamine is a decades-old off-patent catecholamine with no Orange Book exclusivity blocking generic injectable supply; the older NDA-listed products function as multisource generics alongside the marketed ANDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22DOPAMINE+HYDROCHLORIDE%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 1,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_note": "openFDA shortages.json (live query, generic_name 'dopamine') returned multiple Current Dopamine Hydrochloride Injection records plus one To-Be-Discontinued; single-agent generic dopamine remains available but supply is partially constrained.",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Direct openFDA query (dopamine absent from drug-facts.json): drugsfda for 'DOPAMINE HYDROCHLORIDE' returns 1 marketed ANDA (Hikma ANDA207707) plus 3 multisource NDA generics (Baxter, Hospira x2) -> generic_available true (n_anda_marketed ≥ 1). A live openFDA shortages.json query (generic_name 'dopamine') returned multiple Current Dopamine Hydrochloride Injection shortage records, so in_shortage=true; availability is kept separate from shortage per brief.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dopamine%22&limit=10",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Dopamine generic availability resolved by two openFDA endpoints queried directly (drugsfda: 1 marketed ANDA + 3 NDA multisource generics; shortages.json: multiple Current Dopamine HCl Injection records). Cross-checked against the De Lazzari 2023 clinical series (PMC10744284 L10/L33) confirming dopamine is the guideline-recommended generic chronotropic infusion for unstable bradycardia. Concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "epinephrine",
+        "brand": "epinephrine injection (generic; chronotropic infusion 2-10 mcg/min, alternative to dopamine) — FDA SHORTAGE",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8367734",
+              "expiry": "2026-01-26"
+            },
+            {
+              "patent_no": "9295657",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: tCliff 2045-01-17, nGen=27, shortage=true). The listed Orange Book patents are device/formulation patents on branded epinephrine autoinjectors; the epinephrine molecule itself is unpatented and off-patent, supplied as a generic injectable for use as a chronotropic infusion in bradycardia.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-02-22",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27 marketed generics, shortage=true since 2012-02-22), resolved from openFDA drugsfda marketed-ANDA count (re-confirmed live: 28 ANDAs on page of 47 total apps) and the FDA shortages database. Epinephrine is generic-available (27 ANDAs ≥ 1) and is the ACLS-listed alternative chronotropic infusion to dopamine; it is in active FDA shortage, kept separate from availability per brief (exclude-shortaged toggle).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-generic count (27 ANDAs; live drugsfda re-query showed 28 ANDAs of 47 apps) and active shortage both from FDA-resolved drug-facts.json, re-confirmed by live openFDA shortages.json returning Current epinephrine-containing injection records. Availability and shortage kept separate per brief. Concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "AHA ACLS Adult Bradycardia-with-a-Pulse algorithm (2020 AHA ECC guidelines; 2018 ACC/AHA/HRS bradycardia guideline) for the symptomatic, hemodynamically unstable patient: (1) IV atropine is the FIRST-LINE drug (antimuscarinic; vagolytic, accelerates SA-node/AV-nodal conduction); (2) if atropine is ineffective, proceed to transcutaneous pacing AND/OR a chronotropic IV infusion — dopamine 5-20 mcg/kg/min (dopaminergic/beta-1 adrenergic) OR epinephrine 2-10 mcg/min (non-selective adrenergic); (3) transvenous (temporary) pacing is the definitive bridge to a permanent pacemaker when drugs/transcutaneous pacing fail or for high-grade His-Purkinje block. Every pharmacologic component (atropine, dopamine, epinephrine) is a generic small molecule; the only definitive escalation is a procedure (pacing), not an on-patent drug.",
+    "efficacy": {
+      "endpoint": "Restoration of adequate heart rate and hemodynamic stability (symptom/hypotension resolution) in unstable symptomatic bradycardia",
+      "value": 1,
+      "comparator": "no controlled placebo arm — guideline algorithm anchored to PrePACE (dopamine vs transcutaneous pacing, equivalent) and observational atropine/catecholamine series",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Panchal AR, Bartos JA, Cabañas JG, et al. Part 3: Adult Basic and Advanced Life Support: 2020 American Heart Association Guidelines for CPR and Emergency Cardiovascular Care. Circulation 2020;142(16_suppl_2):S366-S468. The ACLS Adult Bradycardia algorithm recommends IV atropine as the first-line agent for symptomatic/unstable bradycardia and, if atropine is ineffective, transcutaneous pacing and/or dopamine IV infusion (5-20 mcg/kg/min) or epinephrine infusion (2-10 mcg/min); these exact recommendations and doses are quoted in De Lazzari 2023 (PMC10744284 L10), citing this guideline (its ref 2). The entire drug frontier is generic.",
+        "doi_pmid": "33081529",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000916",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier-is-generic ACLS bradycardia chain cross-verified across multiple independent corpus sources: (1) De Lazzari 2023 (PMC10744284 L10) quotes the 2020 AHA ACLS guideline (Panchal, its ref 2) and the 2018 ACC/AHA/HRS bradycardia guideline (Kusumoto, its ref 1) verbatim — atropine first-line, then transcutaneous pacing and/or dopamine 5-20 mcg/kg/min or epinephrine 2-10 mcg/min, with transvenous pacing as the definitive bridge; (2) Yokose 2025 scoping review (PMC12597395 L19) independently states 'Intravenous atropine is widely recommended as the first-line treatment for symptomatic bradycardia'; (3) the BRASH case report (PMC12456856 L7/L11/L32) describes the standard ACLS bradycardia algorithm in practice (atropine then dopamine infusion and transcutaneous pacing). All three concur; atropine, dopamine and epinephrine are all generic small molecules and no on-patent drug is superior.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "atropine: paradoxical/worsening bradycardia or ventricular standstill in infranodal (His-Purkinje) block — atropine is unlikely to help and may harm high-grade AV block (De Lazzari PMC10744284 L10; Armour PMC9662156 ventricular standstill case); anticholinergic effects (tachycardia, mydriasis, urinary retention); rarely hypertensive crisis (Li PMC10789565)",
+        "dopamine: tachyarrhythmia, ventricular tachycardia/fibrillation, dose-dependent vasoconstriction, and prominent nausea/vomiting (De Lazzari PMC10744284 L10/L35 — 3 major adverse events incl. VT/VF/arrest reported with dopamine for unstable bradycardia)",
+        "epinephrine: tachyarrhythmia, hypertension, myocardial ischemia",
+        "transcutaneous pacing: painful, with occasional failure of mechanical capture (De Lazzari PMC10744284 L6) — a bridge, not definitive",
+        "SUPPLY CONSTRAINT: atropine, the FIRST-LINE bradycardia drug, is in active, long-standing FDA shortage (data/drug-facts.json shortage=true since 2012-01-01, 'Discontinuation of the manufacture of the drug') despite 23 marketed generics; epinephrine is also in FDA shortage (since 2012-02-22) and dopamine shows Current shortage records — these are supply issues surfaced via the exclude-shortaged toggle, NOT efficacy gaps"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Panchal AR, Bartos JA, Cabañas JG, et al. Part 3: Adult Basic and Advanced Life Support: 2020 AHA Guidelines for CPR and Emergency Cardiovascular Care. Circulation 2020;142(16_suppl_2):S366-S468 (DOI 10.1161/CIR.0000000000000916, PMID 33081529). ACLS Adult Bradycardia algorithm: atropine first-line for symptomatic/unstable bradycardia; if ineffective, transcutaneous pacing and/or dopamine 5-20 mcg/kg/min or epinephrine 2-10 mcg/min infusion; transvenous pacing definitive. Recommendations + doses quoted verbatim in De Lazzari 2023 (PMC10744284 L10).",
+        "doi_pmid": "33081529",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000916",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Kusumoto FM, Schoenfeld MH, Barrett C, et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay. Circulation 2019;140(8):e382-e482 (DOI 10.1161/CIR.0000000000000628, PMID 30586772). For acute symptomatic/unstable bradycardia: atropine to increase rate and improve symptoms; beta-adrenergic agonists (dopamine/epinephrine, class II) and temporary transcutaneous/transvenous pacing (IIa) as bridges to definitive permanent pacing. Cited as ref 1 in De Lazzari 2023 (PMC10744284 L10/L46), whose text confirms atropine + dopamine/epinephrine first-line and pacing as the longer-lasting/definitive therapy.",
+        "doi_pmid": "30586772",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000628",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "De Lazzari M, Martini N, Migliore F, et al. Efficacy and Safety of Isoprenaline during Unstable Third-Degree Atrioventricular Block. J Cardiovasc Dev Dis 2023;10(12):475 (PMID 38132644). L10: 'First-line therapy includes the intravenous administration of Atropine ... used as a bridge to longer-lasting therapy, such as beta-adrenergic agonists ... or transcutaneous and eventually transvenous pacing'; '... ACLS Guidelines provided by the AHA recommend, if atropine is not effective, to consider transcutaneous pacing and/or dopamine IV infusion (5 to 20 mcg/kg per minute) or epinephrine (2-10 mcg per minute)'. L35: dopamine equivalent to transcutaneous pacing for unstable bradycardia unresponsive to atropine (PrePACE RCT). Confirms the generic frontier chain and doses.",
+        "doi_pmid": "38132644",
+        "url": "https://citations.gxl.ai/papers/PMC10744284#L10",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "atropine sulfate",
+        "brand": "atropine sulfate injection (generic; first-line) — FDA SHORTAGE",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier (atropine sulfate). Off-patent alkaloid; no Orange Book exclusivity blockers in data/drug-facts.json (tCliff UNVERIFIABLE -> no blockers, nGen=23). Generic injectable atropine is the ACLS first-line bradycardia drug.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atropine+sulfate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 23,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-01-01",
+          "shortage_note": "Unavailable — Discontinuation of the manufacture of the drug",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (atropine sulfate: nGen=23, shortage=true). The first-line drug is itself generic-available, so generic_best == frontier_soc (same molecules). Atropine's active FDA shortage is surfaced separately and handled by the exclude-shortaged toggle, NOT by erasing the generic.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22atropine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dopamine hydrochloride",
+        "brand": "dopamine HCl injection (generic; chronotropic infusion 5-20 mcg/kg/min)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier (dopamine HCl). Off-patent catecholamine; openFDA drugsfda shows 1 marketed ANDA + 3 NDA multisource generics, no exclusivity blocking generic supply.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22DOPAMINE+HYDROCHLORIDE%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 1,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_note": "openFDA shortages.json (live) shows Current Dopamine Hydrochloride Injection records; generic available but partially supply-constrained.",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Direct openFDA (dopamine absent from drug-facts.json): 1 marketed ANDA + 3 NDA multisource generics -> generic_available true. Same molecule as frontier. Current shortage records present; in_shortage=true, kept separate from availability.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dopamine%22&limit=10",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "epinephrine",
+        "brand": "epinephrine injection (generic; chronotropic infusion 2-10 mcg/min) — FDA SHORTAGE",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8367734",
+              "expiry": "2026-01-26"
+            },
+            {
+              "patent_no": "9295657",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier (epinephrine). Patent cliff (2045-01-17) reflects branded autoinjector device/formulation patents per data/drug-facts.json; generic injectable epinephrine is already marketed (27 ANDAs) and used as an alternative chronotropic infusion to dopamine.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-02-22",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). Same molecule as frontier. Generic-available and the ACLS alternative chronotropic infusion; shortage handled separately by the exclude-shortaged toggle.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: ACLS Adult Bradycardia algorithm with generic IV atropine first-line, then transcutaneous pacing and/or generic chronotropic infusion (dopamine 5-20 mcg/kg/min OR epinephrine 2-10 mcg/min), with transvenous pacing as the definitive procedural bridge. The entire pharmacologic frontier is already generic, so generic_best == frontier_soc and there is no superior on-patent agent to retreat from.",
+    "efficacy": {
+      "endpoint": "Restoration of adequate heart rate and hemodynamic stability in unstable symptomatic bradycardia",
+      "value": 1,
+      "comparator": "identical to frontier (same molecules, same algorithm)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Generic atropine + generic dopamine/epinephrine + pacing IS the 2020 AHA ACLS / 2018 ACC/AHA/HRS frontier standard of care for unstable symptomatic bradycardia (Panchal Circulation 2020;142:S366-S468; Kusumoto Circulation 2019;140:e382-e482; quoted in De Lazzari PMC10744284 L10). Efficacy retention R=1 by identity — the frontier is entirely generic.",
+        "doi_pmid": "33081529",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000916",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic regimens are the identical molecules (atropine, dopamine, epinephrine — all generic), so R=1 by identity; corroborated by the 2020 AHA ACLS + 2018 ACC/AHA/HRS guidelines (via De Lazzari PMC10744284 L10) and the Yokose 2025 atropine review (PMC12597395 L19), with no superior on-patent pharmacologic alternative for unstable bradycardia. Concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (atropine paradoxical worsening in infranodal block; dopamine tachyarrhythmia/nausea; epinephrine tachyarrhythmia/ischemia; transcutaneous pacing pain/capture failure)",
+        "active FDA atropine shortage (since 2012-01-01) and epinephrine shortage (since 2012-02-22), plus Current dopamine shortage records, apply equally — supply constraints surfaced via the exclude-shortaged toggle, not efficacy gaps"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Panchal AR, et al. 2020 AHA ACLS Guidelines (Part 3). Circulation 2020;142:S366-S468 — atropine first-line, then transcutaneous pacing and/or dopamine/epinephrine infusion for unstable bradycardia; all drug components are generic small molecules, so the generic-available regimen IS the frontier.",
+        "doi_pmid": "33081529",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000916",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "De Lazzari M, et al. J Cardiovasc Dev Dis 2023;10(12):475 (PMID 38132644, L10) — quotes the guideline chain (atropine first-line; dopamine 5-20 mcg/kg/min or epinephrine 2-10 mcg/min if atropine ineffective; transcutaneous then transvenous pacing). All drugs generic, confirming generic_best == frontier_soc.",
+        "doi_pmid": "38132644",
+        "url": "https://citations.gxl.ai/papers/PMC10744284#L10",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "data/drug-facts.json + direct openFDA: atropine sulfate (nGen=23, shortage since 2012-01-01), dopamine HCl (1 ANDA + 3 NDA multisource generics, Current shortage records), epinephrine (nGen=27, shortage since 2012-02-22) are all generic-available, confirming the entire first-line unstable-bradycardia drug regimen is generic. Atropine, epinephrine and dopamine supply constraints handled separately.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22DOPAMINE+HYDROCHLORIDE%22&limit=100",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Restoration of adequate heart rate / hemodynamic stability in unstable symptomatic bradycardia",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Panchal AR, Bartos JA, Cabañas JG, et al. Part 3: Adult Basic and Advanced Life Support: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation 2020;142(16_suppl_2):S366-S468. ACLS Adult Bradycardia-with-a-Pulse algorithm: IV atropine first-line for symptomatic/unstable bradycardia; if atropine ineffective, transcutaneous pacing and/or dopamine IV infusion 5-20 mcg/kg/min or epinephrine infusion 2-10 mcg/min; transvenous pacing as the definitive bridge to permanent pacing.",
+      "doi_pmid": "33081529",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000916",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "The 2020 AHA ACLS bradycardia algorithm (Panchal, Circulation 2020) is cross-confirmed by the 2018 ACC/AHA/HRS bradycardia guideline (Kusumoto, Circulation 2019;140:e382-e482, PMID 30586772) and corroborated in the corpus by De Lazzari 2023 (PMC10744284 L10/L46/L47, quoting both guidelines verbatim with doses) and Yokose 2025 (PMC12597395 L19, atropine first-line). Two named Tier-1 guidelines concur; the entire drug frontier (atropine, dopamine, epinephrine) is generic. Concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Kusumoto FM, Schoenfeld MH, Barrett C, et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay. Circulation 2019;140(8):e382-e482. Acute symptomatic/unstable bradycardia: atropine to increase rate/improve symptoms; beta-adrenergic agonists (dopamine, epinephrine) and temporary transcutaneous/transvenous pacing as bridges to definitive permanent pacemaker implantation.",
+      "doi_pmid": "30586772",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000628",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

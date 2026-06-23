@@ -1,0 +1,581 @@
+{
+  "disease_id": "subarachnoid-hemorrhage",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "vasospasm prophylaxis + securing",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "nimodipine",
+        "brand": "Nimotop / Nymalize",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "11413277",
+              "expiry": "2038-04-16"
+            },
+            {
+              "patent_no": "12186308",
+              "expiry": "2038-04-16"
+            },
+            {
+              "patent_no": "10342787",
+              "expiry": "2038-04-16"
+            },
+            {
+              "patent_no": "10576070",
+              "expiry": "2038-04-16"
+            },
+            {
+              "patent_no": "11207306",
+              "expiry": "2038-04-16"
+            },
+            {
+              "patent_no": "11806338",
+              "expiry": "2038-04-16"
+            }
+          ],
+          "cliff_date": "2038-04-16",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (nimodipine: small_molecule, tCliff 2038-04-16, nGen 3, shortage=false, generic_available_strict=true), resolved from openFDA drugsfda + Orange Book. The listed Orange-Book patents (e.g. 10342787, 11413277) protect a branded oral-solution formulation (Nymalize); generic oral nimodipine capsules (original Nimotop molecule, off-patent) are marketed — 3 ANDAs.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nimodipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: nimodipine nGen=3 (≥1 marketed ANDA), shortage=false, generic_available_strict=true. Generic oral nimodipine is available; the 2038 cliff applies only to a newer branded oral-solution formulation, not to the generic capsule. Nimodipine IS the generic frontier molecule for aSAH.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nimodipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "nicardipine hydrochloride",
+        "brand": "Cardene IV",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "9364564",
+              "expiry": "2027-12-26"
+            },
+            {
+              "patent_no": "7612102",
+              "expiry": "2027-12-26"
+            }
+          ],
+          "cliff_date": "2027-12-26",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (nicardipine hydrochloride: small_molecule, tCliff 2027-12-26, nGen 16, shortage=false, generic_available_strict=true), resolved from openFDA drugsfda + Orange Book. The residual patents cover a premixed RTU bag; generic nicardipine injection is widely marketed (16 ANDAs).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: nicardipine hydrochloride nGen=16, shortage=false, generic_available_strict=true. First-line IV titratable antihypertensive for SAH blood-pressure control; fully generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "labetalol hydrochloride",
+        "brand": "Trandate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (labetalol hydrochloride: small_molecule, tCliff UNVERIFIABLE i.e. no unexpired Orange-Book patent blocker, nGen 16, shortage=false, generic_available_strict=true), resolved from openFDA drugsfda + Orange Book. Long off-patent IV alpha/beta-blocker.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: labetalol hydrochloride nGen=16, shortage=false, generic_available_strict=true. Alternative generic IV antihypertensive for SAH BP control; fully generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "aneurysm securing (endovascular coiling or microsurgical clipping)",
+        "brand": "coiling / clipping (procedure)",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Early definitive securing of the ruptured aneurysm by endovascular coiling or microsurgical clipping is a procedure, not a drug — no Orange-Book/Purple-Book patent gate. Multi-vendor FDA-cleared coils/clips; ISAT (Molyneux et al. Lancet 2005) established coiling's reduction in death/dependency vs clipping when both are suitable.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13151661/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Aneurysm securing is an intrinsically generic (procedure-based, multi-vendor device) intervention not gated by any single drug patent; available at every comprehensive stroke / neuro-ICU center.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13151661/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "GENERIC-IS-FRONTIER bundle for aneurysmal SAH: (1) oral nimodipine 60 mg every 4 h × 21 days — a dihydropyridine L-type calcium-channel antagonist, the ONLY pharmacological agent proven to improve neurological outcome and reduce delayed cerebral ischemia (DCI)/vasospasm after aSAH (Class I, AHA/ASA 2023); (2) titrated IV antihypertensive blood-pressure control before securing — nicardipine or labetalol (both generic) to limit rebleeding; (3) early definitive securing of the ruptured aneurysm by endovascular coiling (preferred when equally suitable) or microsurgical clipping, ideally within 24 h. Every component is generic-available or procedure-based — there is no on-patent agent superior to nimodipine.",
+    "efficacy": {
+      "endpoint": "poor outcome (severe disability or death; mRS 4-6 / GOS 1-3) vs control",
+      "value": 0.31,
+      "ci": [
+        0.22,
+        0.4
+      ],
+      "comparator": "placebo / control (no nimodipine)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Hao G, Chu G, Pan P, et al. Clinical effectiveness of nimodipine for the prevention of poor outcome after aneurysmal subarachnoid hemorrhage: a systematic review and meta-analysis. Front Neurol 2022 (13 RCTs, n=1,727) — nimodipine vs control: poor outcome RR 0.69 (95% CI 0.60-0.78, I²=29%), i.e. 31% relative risk reduction; mortality RR 0.50 (95% CI 0.32-0.78); cerebral vasospasm RR 0.68 (95% CI 0.46-0.99). Value 0.31 = RRR for poor outcome (1 − 0.69); CI [0.22,0.40] = 1 − [0.78,0.60].",
+        "doi_pmid": "PMC9533126",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9533126/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Nimodipine effect sizes read verbatim from Hao et al. 2022 meta-analysis: poor-outcome RR 0.69 (0.60-0.78) at L10/L52/L65, mortality RR 0.50 (0.32-0.78) at L59, vasospasm RR 0.68 (0.46-0.99) at L62. Cross-verified against the original British Aneurysm Nimodipine Trial (Pickard JD et al. BMJ 1989;298:636-42 — oral nimodipine 60 mg/4h reduced cerebral infarction by 34% and poor outcome) which is one of the 13 pooled RCTs, and against the controlling AHA/ASA 2023 and ESO/EANS 2026 guidelines that both grade oral nimodipine a high-evidence/Class-I recommendation. Sources concur.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hypotension (dose-limiting; halve dose if systolic falls, especially when co-administering induced hypertension for symptomatic vasospasm)",
+        "bradycardia / reflex tachycardia",
+        "nausea, headache",
+        "DO NOT administer nimodipine intravenously (fatal cardiovascular collapse) — oral / NG only",
+        "procedure-related (securing): intraprocedural rupture, thromboembolic stroke (coiling), retraction injury (clipping)"
+      ],
+      "discontinuation_rate": 0.05
+    },
+    "cost": {
+      "generic_price_monthly": 60,
+      "source": {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Generic oral nimodipine capsules are low-cost (order ~$50-100 for a 21-day course); nicardipine/labetalol IV are inexpensive generics. Indicative only — no single authoritative WAC cited.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nimodipine%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Hoh BL, Ko NU, Amin-Hanjani S, Chou SH-Y, Cruz-Flores S, Dangayach NS, Derdeyn CP, Du R, Hänggi D, Hetts SW, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. Stroke 2023;54:e314-e370 — oral nimodipine is recommended to improve neurological outcome (Class I); blood-pressure control with titratable agents before aneurysm obliteration to reduce rebleeding; and complete early obliteration of the ruptured aneurysm by coiling or clipping (coiling preferred when both are equally feasible).",
+        "doi_pmid": "37212182",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "The controlling AHA/ASA 2023 guideline (Hoh et al., Stroke 2023;54:e314-e370, doi 10.1161/STR.0000000000000436, PMID 37212182) is cited verbatim as reference 23 in Findlay's current-management review (PMC11946164 L109), which at L48 states nimodipine 'remains the only proven pharmacological agent for vasospasm prevention and remains the standard treatment for aSAH ... 60 mg every 4 h.' Independently corroborated by the ESO/EANS/ESMINT 2026 guideline (PMC13151661 L1: 'we recommend oral administration of nimodipine and regular coiling over clipping ... based on high levels of evidence'). Sources concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Vergouwen MDI, Ramos-Pachón A, Terecoasa E-O, et al. European Stroke Organisation (ESO), European Association of Neurosurgical Societies (EANS) and European Society for Minimally Invasive Neurological Therapy (ESMINT) guideline on aneurysmal subarachnoid haemorrhage. Eur Stroke J 2026 — based on high levels of evidence, recommends oral administration of nimodipine and coiling over clipping when both are equally suitable; recommends against tirilazad, statins, magnesium sulphate and endothelin receptor antagonists; case-fatality after aSAH ≈40%.",
+        "doi_pmid": "PMC13151661",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13151661/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ESO/EANS/ESMINT recommendation text read verbatim at PMC13151661 L1 ('we recommend oral administration of nimodipine and regular coiling over clipping if both aneurysm treatment options are equally suitable'). Concurs with the AHA/ASA 2023 Class-I nimodipine recommendation.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Pickard JD, Murray GD, Illingworth R, Shaw MDM, Teasdale GM, Foy PM, Humphrey PRD, Lang DA, Nelson R, Richards P, et al. Effect of oral nimodipine on cerebral infarction and outcome after subarachnoid haemorrhage: British Aneurysm Nimodipine Trial (BRANT). BMJ 1989;298:636-642 — landmark double-blind placebo-controlled RCT (n=554); oral nimodipine 60 mg every 4 h for 21 days reduced cerebral infarction by 34% (22% vs 33%) and poor outcomes by ~40%, establishing nimodipine as standard of care.",
+        "doi_pmid": "2496789",
+        "url": "https://www.bmj.com/content/298/6674/636",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "BRANT (Pickard 1989) is the anchoring landmark RCT and is one of the 13 trials pooled in the Hao et al. 2022 meta-analysis (PMC9533126), whose direction and magnitude (poor-outcome RR 0.69, mortality RR 0.50) it dominates. Its conclusion (oral nimodipine improves outcome / reduces infarction) is restated as the evidentiary basis for the Class-I recommendation in both the AHA/ASA 2023 (Hoh et al.) and ESO/EANS 2026 guidelines. Sources concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "nimodipine",
+        "brand": "generic nimodipine oral capsule",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": "2038-04-16",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (nimodipine: nGen 3, shortage=false, generic_available_strict=true). Generic oral nimodipine capsules are marketed; the 2038-04-16 Orange-Book cliff applies only to a newer branded oral-solution (Nymalize), not the generic capsule. Nimodipine IS the generic frontier — frontier_soc and generic_best are the SAME regimen.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nimodipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: nimodipine nGen=3, generic_available_strict=true, shortage=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nimodipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "nicardipine hydrochloride",
+        "brand": "generic nicardipine injection",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": "2027-12-26",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (nicardipine hydrochloride: nGen 16, shortage=false, generic_available_strict=true). Generic IV nicardipine for BP control; alternative labetalol (generic) also available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: nicardipine hydrochloride nGen=16, generic_available_strict=true, shortage=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "aneurysm securing (endovascular coiling or microsurgical clipping)",
+        "brand": "coiling / clipping (procedure)",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Procedure-based, multi-vendor device intervention; not gated by any drug patent. Coiling preferred over clipping when both equally suitable (ISAT; ESO/EANS 2026).",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13151661/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Intrinsically generic (procedure, multi-vendor cleared devices).",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13151661/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "IDENTICAL to frontier_soc — oral nimodipine 60 mg q4h × 21 days (generic capsule) + generic IV antihypertensive (nicardipine or labetalol) for pre-securing BP control + early aneurysm securing by coiling/clipping (procedure). Because nimodipine — the only outcome-improving drug in aSAH — is itself generic and there is no superior on-patent agent, the generic-best regimen IS the frontier regimen. R = 1.0.",
+    "efficacy": {
+      "endpoint": "poor outcome (severe disability or death; mRS 4-6 / GOS 1-3) vs control",
+      "value": 0.31,
+      "ci": [
+        0.22,
+        0.4
+      ],
+      "comparator": "placebo / control (no nimodipine)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Hao G, Chu G, Pan P, et al. Clinical effectiveness of nimodipine for the prevention of poor outcome after aneurysmal subarachnoid hemorrhage: a systematic review and meta-analysis. Front Neurol 2022 (13 RCTs, n=1,727) — poor outcome RR 0.69 (95% CI 0.60-0.78); mortality RR 0.50 (0.32-0.78). Same molecule as frontier, so identical efficacy (RRR 0.31).",
+        "doi_pmid": "PMC9533126",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9533126/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Identical regimen/molecule to frontier_soc; same Hao et al. 2022 meta-analysis figures (poor-outcome RR 0.69 at L52, mortality RR 0.50 at L59) read verbatim. No efficacy gap by construction.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hypotension (dose-limiting)",
+        "bradycardia",
+        "nausea, headache",
+        "DO NOT give nimodipine IV — oral / NG only",
+        "procedure-related securing complications"
+      ],
+      "discontinuation_rate": 0.05
+    },
+    "cost": {
+      "generic_price_monthly": 60,
+      "source": {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Low-cost generics throughout (oral nimodipine capsule, generic IV nicardipine/labetalol). Indicative only.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nimodipine%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Hoh BL, Ko NU, Amin-Hanjani S, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage. Stroke 2023;54:e314-e370 — oral nimodipine (Class I) to improve neurological outcome; BP control; early coiling/clipping. The entire Class-I bundle is generic / procedure-based.",
+        "doi_pmid": "37212182",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Same controlling guideline as frontier_soc (Hoh et al. 2023, cited as ref 23 in Findlay PMC11946164 L109; nimodipine 'only proven pharmacological agent ... 60 mg every 4 h' at L48). Concurs with ESO/EANS 2026 (PMC13151661 L1).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "nimodipine (intraventricular sustained-release, EG-1962)",
+          "brand": "investigational IVT nimodipine microparticles",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Emerging delivery-route research only — intraventricular / sustained-release nimodipine (e.g. EG-1962) and intra-arterial nimodipine for vasospasm; reduced angiographic vasospasm but no proven functional-outcome benefit over standard oral nimodipine.",
+                "url": "https://clinicaltrials.gov/search?cond=Subarachnoid%20Hemorrhage&intr=nimodipine",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": null,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Investigational formulation; not a standalone generic product. Listed for emerging context only.",
+                "url": "https://clinicaltrials.gov/search?cond=Subarachnoid%20Hemorrhage&intr=nimodipine",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Emerging strategies aimed at the residual DCI/vasospasm burden that oral nimodipine does not fully prevent: intraventricular / sustained-release nimodipine (EG-1962), intra-arterial calcium-channel blockers, and (largely negative) systemic adjuncts (the previously trialled endothelin antagonist clazosentan reduced angiographic vasospasm but did not improve functional outcome and is NOT recommended by AHA/ASA 2023 or ESO/EANS 2026). Investigational only.",
+      "efficacy": {
+        "endpoint": "angiographic vasospasm (surrogate); functional outcome not improved",
+        "value": 0,
+        "comparator": "oral nimodipine",
+        "trial_ref": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Kelani H, Ibrahim N, Naeem A, et al. Efficacy and safety of intraventricular nimodipine in patients with aneurysmal subarachnoid hemorrhage compared to oral nimodipine: a systematic review and meta-analysis. Neurosurg Rev 2025 — intraventricular nimodipine lowered angiographic vasospasm risk but did NOT significantly improve functional outcomes vs oral nimodipine. Emerging, not guideline-controlling.",
+          "doi_pmid": "PMC12086118",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12086118/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "intraventricular catheter-related infection/hemorrhage (IVT route)",
+          "uncertain functional benefit beyond standard oral nimodipine"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Kelani H, et al. Intraventricular vs oral nimodipine meta-analysis. Neurosurg Rev 2025 (PMC12086118) — lower angiographic vasospasm, no functional-outcome benefit. Emerging only; oral nimodipine remains the proven standard.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12086118/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "poor outcome (mRS 4-6 / GOS 1-3) vs control — frontier_soc and generic_best are the IDENTICAL regimen (oral nimodipine 60 mg q4h + generic IV BP control + coiling/clipping). Nimodipine, the only outcome-improving aSAH drug, is itself generic; no on-patent agent is superior.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Hoh BL, Ko NU, Amin-Hanjani S, Chou SH-Y, Cruz-Flores S, Dangayach NS, Derdeyn CP, Du R, Hänggi D, Hetts SW, et al. 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. Stroke 2023;54:e314-e370. Oral nimodipine recommended to improve neurological outcome (Class I); titratable BP control before obliteration; early complete aneurysm securing (coiling preferred when equally suitable).",
+      "doi_pmid": "37212182",
+      "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Controlling Tier-1 guideline (Hoh et al., Stroke 2023;54:e314-e370, doi 10.1161/STR.0000000000000436, PMID 37212182). Citation captured verbatim from Findlay current-management review reference 23 (PMC11946164 L109); nimodipine 'only proven pharmacological agent ... 60 mg every 4 h' (L48); BP control + early securing (L35). Independently corroborated by ESO/EANS/ESMINT 2026 (PMC13151661 L1) and the Sanicola overview (PMC10536590 L65-L70). Sources concur.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Vergouwen MDI, Ramos-Pachón A, Terecoasa E-O, et al. ESO/EANS/ESMINT guideline on aneurysmal subarachnoid haemorrhage. Eur Stroke J 2026 — recommends oral nimodipine and coiling over clipping (when equally suitable) on high levels of evidence; case-fatality ≈40%.",
+      "doi_pmid": "PMC13151661",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13151661/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

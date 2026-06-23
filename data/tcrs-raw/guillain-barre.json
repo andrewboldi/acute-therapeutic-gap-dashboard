@@ -1,0 +1,457 @@
+{
+  "disease_id": "guillain-barre",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Bragazzi NL, Kolahi AA, Nejadghaderi SA, et al. Global, regional, and national burden of Guillain-Barre syndrome and its underlying causes from 1990 to 2019. J Neuroinflammation 2021;18:264.",
+      "doi_pmid": "10.1186/s12974-021-02319-4",
+      "url": "https://citations.gxl.ai/papers/PMC8581128#L30,L41",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBS occurs worldwide with overall incidence 1-2 per 100,000 per year; mortality OR severe disability occurs in ~20% of patients (PMC8581128 L30, read verbatim). GBD 2019 models GBS as a YLD-only cause (disability weight 0.296, L41) with NO absolute death/DALY count, so a clean GBD integer for annual deaths and DALYs is not citable -> mortality and dalys set null per brief. Incidence cross-verified by Wachira et al. systematic review of 72 studies (0.30-6.08 per 100,000 inhabitants; PMC10445966 L13) and by Zaki et al. meta-analysis (1-2 per 100,000/yr; PMC10242495 L18). Only per-capita rates and case-fatality/severe-disability percentages are citable, which are not usable for absolute weighting.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "guillain-barre",
+      "stratum": { "line_of_therapy": "1L", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "immune globulin intravenous (human)",
+            "brand": "Gamunex-C / Privigen / Gammagard / Octagam (IVIG)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Immune Globulin Intravenous (Human) products are each licensed as standalone 351(a) reference biologics under separate BLAs (e.g., Gamunex-C BLA 125046; Privigen BLA 125350; Alyglo BLA 125743; Flebogamma; Gammagard; Octagam). Plasma-derived polyclonal IgG.",
+                "exclusivity_expiry": null,
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Purple Book (Database of Licensed Biological Products). Immune Globulin Intravenous (Human) products licensed as 351(a) reference products (e.g., Alyglo BLA 125743, Gamunex-C, Privigen, Flebogamma); no 351(k) biosimilar of any IVIG product is licensed. Verified June 2026.",
+                  "doi_pmid": null,
+                  "url": "https://purplebooksearch.fda.gov/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Purple Book. IVIG is a plasma-derived polyclonal biologic; each branded product is its own 351(a) BLA and NO licensed biosimilar exists. Branded IVIG products are not interchangeable generics. (Not in data/drug-facts.json; verified independently via Purple Book.) Verified June 2026.",
+                  "doi_pmid": null,
+                  "url": "https://purplebooksearch.fda.gov/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "FDA Purple Book search returns multiple IVIG products all under 351(a) (Alyglo BLA 125743, Gamunex-C, Privigen, Flebogamma, Gammagard, Octagam); none is a 351(k) biosimilar and no IVIG reference product has a licensed biosimilar. Corroborated by FDA Biosimilar Product Information list (no immune globulin biosimilar). IVIG is therefore a biologic with no generic/biosimilar.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "pooled polyclonal human IgG immunomodulation (Fc-receptor blockade, complement scavenging, anti-idiotype neutralization of pathogenic anti-ganglioside antibodies) — first-line disease-modifying immunotherapy",
+        "efficacy": {
+          "endpoint": "improvement of >=1 grade on Hughes disability scale at 4 weeks",
+          "value": 53,
+          "comparator": "plasma exchange (head-to-head)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "van der Meche FG, Schmitz PI (Dutch Guillain-Barre Study Group). A randomized trial comparing intravenous immune globulin and plasma exchange in Guillain-Barre syndrome. N Engl J Med 1992;326:1123-1129.",
+            "doi_pmid": "1552913",
+            "url": "https://www.nejm.org/doi/10.1056/NEJM199204233261705",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "van der Meche 1992 (Dutch GBS trial, n=147): at 4 weeks 53% of IVIG vs 34% of plasma-exchange patients improved >=1 disability grade (p=0.024) — IVIg at least as efficacious as PLEX. Reported verbatim in Zaki meta-analysis (PMC10242495 L20). Hughes 2024 review (PMC11464409 L39) states this Dutch result 'was replicated in other trials and endorsed in a Cochrane review.' The pooled meta-analysis found NO significant difference between IVIG and PLEX (OR 1.00, 95% CI 0.66-1.52, p=1.00; PMC10242495 L12), so the apparent 53-vs-34 separation is not statistically robust and the two are treated as equivalent.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["thromboembolism (arterial/venous)", "aseptic meningitis", "acute kidney injury", "hemolysis", "infusion reactions / headache", "rare anaphylaxis in IgA-deficient patients"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Hughes RAC, Wijdicks EFM, Barohn R, et al. Practice parameter: immunotherapy for Guillain-Barre syndrome — Report of the Quality Standards Subcommittee of the American Academy of Neurology. Neurology 2003;61:736-740.",
+            "doi_pmid": "14504313",
+            "url": "https://www.neurology.org/doi/10.1212/WNL.61.6.736",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "AAN practice parameter: PE and IVIg are equally effective; IVIg recommended for nonambulant adults within 2 (possibly 4) weeks of onset; PE recommended for nonambulant adults within 4 weeks. Combining the two is not beneficial. Corroborated by Hughes Cochrane/editorial (PMC3387608 L7-L8) and IVIG Cochrane (CD002063).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Hughes RAC, Swan AV, van Doorn PA. Intravenous immunoglobulin for Guillain-Barre syndrome. Cochrane Database Syst Rev 2014;(9):CD002063.",
+            "doi_pmid": "25238327",
+            "url": "https://citations.gxl.ai/papers/PMC3387608#L7",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "van der Meche FG, Schmitz PI. A randomized trial comparing intravenous immune globulin and plasma exchange in Guillain-Barre syndrome. N Engl J Med 1992;326:1123-1129.",
+            "doi_pmid": "1552913",
+            "url": "https://www.nejm.org/doi/10.1056/NEJM199204233261705",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "plasma exchange (therapeutic plasmapheresis)",
+            "brand": "therapeutic plasma exchange (TPE / PLEX) — centrifugation or membrane filtration, multi-vendor",
+            "modality": "device_combo",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "systematic_review",
+                  "authority_tier": 4,
+                  "citation": "Generic-best collapses to a PROCEDURE, not a drug: plasma exchange replaces the plasma (with albumin/saline replacement) and requires NO proprietary therapeutic molecule. The frontier alternative, IVIG, is a biologic with no licensed biosimilar (generic_available=false). Plasma exchange is delivered with multi-vendor, FDA-cleared apheresis systems and is not gated by any drug patent; it is equivalent in efficacy to IVIG (Cochrane; AAN guideline). The generic-equivalent option therefore RETAINS FULL EFFICACY.",
+                  "doi_pmid": "10.1186/cc10305",
+                  "url": "https://citations.gxl.ai/papers/PMC3387608#L8",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "systematic_review",
+                  "authority_tier": 4,
+                  "citation": "Plasma exchange is a device-based procedure available from multiple cleared apheresis manufacturers with generic albumin/saline replacement fluid — fully assemblable with NO branded biologic or proprietary drug. Cochrane and the AAN practice parameter establish it as a first-line treatment equivalent to IVIG. (Procedure, not a drug-facts.json entry.)",
+                  "doi_pmid": "10.1212/WNL.61.6.736",
+                  "url": "https://citations.gxl.ai/papers/PMC3387608#L8",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc",
+                  "verification": {
+                    "method": "Hughes Cochrane/editorial: 'Plasma exchange is therefore an acceptable treatment for GBS instead of IVIg, especially in resource-poor settings' (PMC3387608 L8, read verbatim). AAN practice parameter independently lists PE as first-line, equally effective to IVIg. No proprietary drug required.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "bulk removal of circulating pathogenic autoantibodies/complement via therapeutic plasma exchange (procedure; albumin/saline replacement) — first-line disease-modifying therapy, no proprietary molecule",
+        "efficacy": {
+          "endpoint": "improvement of >=1 grade on Hughes disability scale at 4 weeks (and time-to-walk-unaided / ventilator-free time vs supportive care)",
+          "value": 34,
+          "comparator": "IVIG (head-to-head); plasma exchange vs supportive care in foundational trials",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "van der Meche FG, Schmitz PI (Dutch Guillain-Barre Study Group). A randomized trial comparing intravenous immune globulin and plasma exchange in Guillain-Barre syndrome. N Engl J Med 1992;326:1123-1129.",
+            "doi_pmid": "1552913",
+            "url": "https://www.nejm.org/doi/10.1056/NEJM199204233261705",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Head-to-head Dutch trial (n=147): PLEX 34% vs IVIG 53% improved >=1 grade at 4 weeks (p=0.024), but pooled meta-analysis of 20 studies shows NO significant difference (curative effect OR 1.00, 95% CI 0.66-1.52, p=1.00; PMC10242495 L12). Foundational PLEX efficacy vs supportive care: North American trial (n=245) cut time-to-walk-unaided from median 85 to 53 days and halved ventilator time 48->24 days (Hughes 2024 review PMC11464409 L39, verbatim). Hence PLEX retains full efficacy relative to IVIG (R=1).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["hemodynamic instability / hypotension", "central venous catheter complications (infection, pneumothorax, thrombosis)", "hypocalcemia from citrate anticoagulation", "coagulopathy / bleeding", "more procedural adverse events than IVIG in Cochrane-reviewed trials"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Hughes RAC, Wijdicks EFM, Barohn R, et al. Practice parameter: immunotherapy for Guillain-Barre syndrome — Report of the Quality Standards Subcommittee of the American Academy of Neurology. Neurology 2003;61:736-740.",
+            "doi_pmid": "14504313",
+            "url": "https://www.neurology.org/doi/10.1212/WNL.61.6.736",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "AAN practice parameter: 'PE and IVIg are equally effective'; PE recommended for nonambulant adults presenting within 4 weeks of onset (and considered for ambulant patients within 2 weeks). Independent of and concurring with Cochrane review (PMC3387608) and the van der Meche RCT.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Hughes RAC. Give or take? Intravenous immunoglobulin or plasma exchange for Guillain-Barre syndrome (Cochrane Neuromuscular commentary). Crit Care 2011;15:174.",
+            "doi_pmid": "10.1186/cc10305",
+            "url": "https://citations.gxl.ai/papers/PMC3387608#L7,L8",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Verbatim L7-L8: 'plasma exchange and IVIg have equivalent efficacy in terms of improvement in disability after 4 weeks ... duration of ventilation and long-term disability'; 'corticosteroids are ineffective'; 'Plasma exchange is therefore an acceptable treatment for GBS instead of IVIg, especially in resource-poor settings.'",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Zaki HA, Iftikhar H, Najam M, et al. Plasma exchange (PE) versus intravenous immunoglobulin (IVIG) for the treatment of Guillain-Barre syndrome (GBS) in patients with severe symptoms: a systematic review and meta-analysis. Heliyon 2023;9:e16517.",
+            "doi_pmid": "37255983",
+            "url": "https://citations.gxl.ai/papers/PMC10242495#L12,L14",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "eculizumab",
+              "brand": "Soliris",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Hughes RAC. Guillain-Barre syndrome: History, pathogenesis, treatment, and future directions. Eur J Neurol / J Peripher Nerv Syst 2024 (narrative review): complement-pathway blockade and antibody elimination remain investigational; trials should continue.",
+                    "doi_pmid": "38751009",
+                    "url": "https://citations.gxl.ai/papers/PMC11464409#L44",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Hughes RAC. GBS future directions: complement blockade investigational in GBS. J Peripher Nerv Syst 2024.",
+                    "doi_pmid": "38751009",
+                    "url": "https://citations.gxl.ai/papers/PMC11464409#L44",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "terminal complement (C5) inhibition to limit complement-mediated nerve injury — investigational add-on to standard immunotherapy in GBS",
+          "efficacy": {
+            "endpoint": "ability to run / disability improvement at 4 weeks (investigational; not established for GBS)",
+            "value": [0, 0],
+            "comparator": "IVIG + placebo",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Hughes RAC. GBS: future directions (complement blockade and antibody-elimination trials should continue). J Peripher Nerv Syst 2024.",
+              "doi_pmid": "38751009",
+              "url": "https://citations.gxl.ai/papers/PMC11464409#L44",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": { "key_toxicities": ["meningococcal infection risk", "other encapsulated-organism infection"], "discontinuation_rate": null },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Hughes RAC. Guillain-Barre syndrome: History, pathogenesis, treatment, and future directions. J Peripher Nerv Syst 2024.",
+              "doi_pmid": "38751009",
+              "url": "https://citations.gxl.ai/papers/PMC11464409#L44",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        },
+        {
+          "drugs": [
+            {
+              "inn": "rituximab",
+              "brand": "Rituxan / biosimilars",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Hughes RAC. GBS future directions: patients with panneurofascin antibodies are severely affected, do not respond to IVIg, but respond to rituximab in small series — response should be confirmed in formal trials. J Peripher Nerv Syst 2024.",
+                    "doi_pmid": "38751009",
+                    "url": "https://citations.gxl.ai/papers/PMC11464409#L44",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Hughes RAC. Rituximab in panneurofascin-antibody GBS reported only in small series; not validated. J Peripher Nerv Syst 2024.",
+                    "doi_pmid": "38751009",
+                    "url": "https://citations.gxl.ai/papers/PMC11464409#L44",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "anti-CD20 B-cell depletion for the panneurofascin-antibody (nodopathy) subgroup that is refractory to IVIG — investigational, small case series only",
+          "efficacy": {
+            "endpoint": "clinical response in panneurofascin-antibody GBS (uncontrolled small series)",
+            "value": [0, 0],
+            "comparator": "none (uncontrolled)",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Hughes RAC. GBS future directions: panneurofascin-antibody patients respond to rituximab in small series. J Peripher Nerv Syst 2024.",
+              "doi_pmid": "38751009",
+              "url": "https://citations.gxl.ai/papers/PMC11464409#L44",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": { "key_toxicities": ["infusion reactions", "infection / hypogammaglobulinemia", "reactivation of latent infection"], "discontinuation_rate": null },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Hughes RAC. Guillain-Barre syndrome: History, pathogenesis, treatment, and future directions. J Peripher Nerv Syst 2024.",
+              "doi_pmid": "38751009",
+              "url": "https://citations.gxl.ai/papers/PMC11464409#L44",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Improvement of >=1 grade on Hughes disability scale at 4 weeks (and duration of mechanical ventilation / long-term disability) — IVIG vs plasma exchange, head-to-head",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Hughes RAC, Wijdicks EFM, Barohn R, et al. Practice parameter: immunotherapy for Guillain-Barre syndrome — Report of the Quality Standards Subcommittee of the American Academy of Neurology. Neurology 2003;61:736-740.",
+          "doi_pmid": "14504313",
+          "url": "https://www.neurology.org/doi/10.1212/WNL.61.6.736",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "AAN practice parameter (Quality Standards Subcommittee): PE and IVIg are equally effective and both first-line for adult GBS; combining them is not beneficial; corticosteroids are NOT recommended. Concurs with Hughes Cochrane review/editorial (PMC3387608) and van der Meche 1992 RCT.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Hughes RAC. Give or take? Intravenous immunoglobulin or plasma exchange for Guillain-Barre syndrome (Cochrane Neuromuscular). Crit Care 2011;15:174. [IVIG Cochrane: Hughes RAC, Swan AV, van Doorn PA. Cochrane Database Syst Rev 2014;CD002063]",
+          "doi_pmid": "10.1186/cc10305",
+          "url": "https://citations.gxl.ai/papers/PMC3387608#L7,L8",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Verbatim (PMC3387608 L7-L8): Cochrane review concluded plasma exchange and IVIg have EQUIVALENT efficacy (disability at 4 weeks, ventilation duration, long-term disability); adding IVIg after plasma exchange made no significant difference; 'corticosteroids are ineffective'; plasma exchange is an acceptable treatment instead of IVIg. Hughes 2024 review (PMC11464409 L10,L39) independently states corticosteroid efficacy is 'illusory' (Cochrane CD001446) and IVIg is 'at least as efficacious as plasma exchange.'",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

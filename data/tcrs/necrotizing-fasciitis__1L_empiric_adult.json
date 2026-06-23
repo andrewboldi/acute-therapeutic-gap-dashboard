@@ -1,0 +1,559 @@
+{
+  "disease_id": "necrotizing-fasciitis",
+  "stratum": {
+    "line_of_therapy": "1L empiric",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "emergent surgical debridement",
+        "brand": "radical/serial surgical debridement (necrosectomy, fasciotomy)",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Emergent surgical debridement is a PROCEDURE, not a drug, and is the single most important modifiable determinant of survival in necrotizing fasciitis (Guliyeva G, et al. Plast Reconstr Surg Glob Open. 2024;12(1):e5533, L30/L32). It is not gated by any drug patent and is performed at every US hospital; no on-patent device is required.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10798703/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Surgical debridement is a standard operative procedure with no single-vendor/patent gate; universally available. Not a regulated drug, so n_anda_marketed/biosimilars_marketed are null.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10798703/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "piperacillin",
+        "brand": "Zosyn (piperacillin-tazobactam)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Orange Book: no unexpired blocking patents for piperacillin/piperacillin-tazobactam (tCliff UNVERIFIABLE, no tCliffBlockers), resolved in data/drug-facts.json.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages marketed-generic count for piperacillin (nGen=14 ANDAs, not in shortage), resolved in data/drug-facts.json.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "vancomycin",
+        "brand": "Vancocin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "10188697",
+              "expiry": "2035-11-06"
+            },
+            {
+              "patent_no": "10039804",
+              "expiry": "2035-11-06"
+            }
+          ],
+          "cliff_date": "2035-11-06",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Orange Book patents on a reformulated vancomycin product (latest 10188697/10039804, expiry 2035-11-06) do not block the long-marketed generic IV powder; tCliff per data/drug-facts.json.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 33,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages marketed-generic count for vancomycin hydrochloride (nGen=33 ANDAs, not in shortage), resolved in data/drug-facts.json.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "clindamycin",
+        "brand": "Cleocin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Orange Book: no unexpired blocking patents for clindamycin (tCliff UNVERIFIABLE, no tCliffBlockers), resolved in data/drug-facts.json.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clindamycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 61,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2023-03-21",
+          "shortage_note": "Available — Civica Label",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: clindamycin has 61 marketed ANDAs (generic available) AND is currently on the FDA drug-shortage list (since 2023-03-21, 'Available - Civica label'), resolved in data/drug-facts.json. Generic availability and shortage are tracked separately: a marketed generic exists, but supply is constrained, so the dashboard 'exclude shortaged' toggle applies. Injectable clindamycin shortage is a real operational risk for the antitoxin component of empiric NSTI therapy; linezolid (also generic, 16 ANDAs, not in shortage) is an alternative protein-synthesis-inhibitor antitoxin.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22clindamycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Emergent source control (radical surgical debridement) PLUS broad-spectrum empiric antibiotics: anti-pseudomonal beta-lactam/beta-lactamase inhibitor (piperacillin-tazobactam) for gram-negative/anaerobic + polymicrobial coverage; glycopeptide (vancomycin) for MRSA; lincosamide (clindamycin) as antiribosomal antitoxin to suppress streptococcal/staphylococcal exotoxin production (Eagle effect).",
+    "efficacy": {
+      "endpoint": "In-hospital mortality / survival in necrotizing soft tissue infection (the controlling guideline regimen; no superior on-patent comparator exists)",
+      "value": 1,
+      "comparator": "Same generic empiric regimen (surgical debridement + broad-spectrum antibiotics) — IDSA 2014 standard of care",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Urbina T, Razazi K, Ourghanlian C, Woerther PL, Chosidow O, Lepeule R, de Prost N. Antibiotics in Necrotizing Soft Tissue Infections. Antibiotics (Basel). 2021;10(9):1104.",
+        "doi_pmid": "34572686",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8466904/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "surgical: blood loss, need for serial debridement/amputation, large soft-tissue defects requiring reconstruction",
+        "vancomycin: nephrotoxicity, infusion reaction (vancomycin flushing), need for therapeutic drug monitoring",
+        "piperacillin-tazobactam: acute kidney injury (esp. with vancomycin), C. difficile, hypersensitivity",
+        "clindamycin: Clostridioides difficile colitis, diarrhea, rash"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Stevens DL, Bisno AL, Chambers HF, Dellinger EP, Goldstein EJC, Gorbach SL, Hirschmann JV, Kaplan SL, Montoya JG, Wade JC. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2014;59(2):e10-e52. (IDSA recommends prompt aggressive surgical debridement for necrotizing fasciitis PLUS empiric broad-spectrum antibiotics covering aerobes/anaerobes including MRSA; for documented/suspected group A Streptococcus, penicillin PLUS clindamycin; vancomycin/linezolid plus piperacillin-tazobactam or a carbapenem is recommended empiric coverage.)",
+        "doi_pmid": "24973422",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24973422/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "IDSA 2014 SSTI guideline (Stevens, CID, doi:10.1093/cid/ciu296, PMID 24973422) is the controlling US Tier-1 guideline; bibliographic record confirmed via PubMed (resolves 200). Its empiric recommendations for necrotizing fasciitis are reproduced verbatim in two independent in-corpus full-text reviews I read line-by-line: Urbina PMC8466904 L57/L58 ('broad-spectrum beta-lactam (e.g., piperacillin-tazobactam) ... coverage of MRSA by glycopeptides or daptomycin ... clindamycin adjunction ... in the case of proven or suspected GAS infection') and Guliyeva PMC10798703 L51 ('A carbapenem ... or piperacillin-tazobactam plus vancomycin or daptomycin ... plus clindamycin (for toxin-elaborating strains of GAS and S. aureus)'). Both cite IDSA recommendations; two independent Tier-1-derived sources concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Urbina T, et al. Antibiotics in Necrotizing Soft Tissue Infections. Antibiotics (Basel). 2021;10(9):1104. ('In practice, a broad-spectrum beta-lactam antibiotic (e.g., piperacillin-tazobactam) is the mainstay of empirical therapy ... decrease toxin production, typically using a clindamycin combination, mainly in proven or suspected group A streptococcus infections'; surgical debridement is a cornerstone and key modifiable prognostic factor.)",
+        "doi_pmid": "34572686",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8466904/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim from Urbina PMC8466904 content.lines L13, L17, L57, L58. Claim added to paperclip repo wave-necfasc (PMC8466904) and verified [OK] on commit. Concurs with Guliyeva PMC10798703 L51 (same empiric regimen) read line-by-line.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "emergent surgical debridement",
+        "brand": "radical/serial surgical debridement (necrosectomy, fasciotomy)",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Procedure, not a drug; universally available, not patent-gated. Most important modifiable determinant of survival (Guliyeva PMC10798703 L30/L32).",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10798703/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Standard operative procedure, universally available, no patent gate.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10798703/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "piperacillin",
+        "brand": "Zosyn (piperacillin-tazobactam)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Orange Book: no unexpired blocking patents for piperacillin (data/drug-facts.json). Generic IV powder long marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA marketed-generic count for piperacillin (nGen=14, not in shortage), data/drug-facts.json. Carbapenem (meropenem, nGen=9, generic, not in shortage) is an equally-generic alternative.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "vancomycin",
+        "brand": "Vancocin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "10188697",
+              "expiry": "2035-11-06"
+            },
+            {
+              "patent_no": "10039804",
+              "expiry": "2035-11-06"
+            }
+          ],
+          "cliff_date": "2035-11-06",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Reformulation patents (10188697/10039804) do not block the long-marketed generic IV powder; tCliff per data/drug-facts.json.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 33,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA marketed-generic count for vancomycin hydrochloride (nGen=33, not in shortage), data/drug-facts.json. Linezolid (16 generic ANDAs per openFDA, not in shortage) is an equally-generic MRSA/antitoxin alternative.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "clindamycin",
+        "brand": "Cleocin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Orange Book: no unexpired blocking patents for clindamycin (data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22clindamycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 61,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2023-03-21",
+          "shortage_note": "Available — Civica Label",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: clindamycin 61 marketed ANDAs (generic available) but currently on FDA shortage list (since 2023-03-21). Availability and shortage tracked separately; 'exclude shortaged' toggle applies. Linezolid (generic, 16 ANDAs per openFDA, not in shortage) is an alternative protein-synthesis-inhibitor antitoxin if clindamycin supply is constrained.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22clindamycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier_soc — the entire IDSA 2014 empiric regimen (surgical debridement + piperacillin-tazobactam + vancomycin + clindamycin) is assembled wholly from generic-available molecules plus a non-patent-gated procedure. No on-patent agent is superior; generic_best == frontier_soc.",
+    "efficacy": {
+      "endpoint": "In-hospital mortality / survival in necrotizing soft tissue infection (same molecules as frontier_soc)",
+      "value": 1,
+      "comparator": "Frontier standard of care (identical regimen)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Urbina T, et al. Antibiotics in Necrotizing Soft Tissue Infections. Antibiotics (Basel). 2021;10(9):1104.",
+        "doi_pmid": "34572686",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8466904/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier_soc (surgical, vancomycin nephrotoxicity, AKI with pip-tazo, clindamycin C. difficile)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Guliyeva G, Huayllani MT, Sharma NT, Janis JE. Practical Review of Necrotizing Fasciitis: Principles and Evidence-based Management. Plast Reconstr Surg Glob Open. 2024;12(1):e5533. ('A carbapenem (imipenem, meropenem, or ertapenem) or piperacillin-tazobactam plus vancomycin or daptomycin ... plus clindamycin (for toxin-elaborating strains of GAS and S. aureus) are typically selected'; emergency surgical debridement is the mainstay and the timing/extent of first debridement is the most important determinant of mortality.)",
+        "doi_pmid": "38250213",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10798703/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim from Guliyeva PMC10798703 content.lines L30, L32, L51. Every component (debridement, piperacillin-tazobactam, vancomycin, clindamycin) is generic-available per data/drug-facts.json and openFDA, so generic_best is identical to frontier_soc with full efficacy retention. Concurs with Urbina PMC8466904 L57/L58 read line-by-line. Two independent full-text sources concur on the empiric regimen.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "human immunoglobulin G",
+          "brand": "IVIG (intravenous immunoglobulin)",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "systematic_review",
+                "authority_tier": 4,
+                "citation": "IVIG is a pooled-plasma biologic; multiple licensed products. Listed as ADJUNCTIVE and uncertain for streptococcal toxic shock / NSTI, NOT part of the controlling empiric regimen.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8417895/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": null,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "systematic_review",
+                "authority_tier": 4,
+                "citation": "IVIG generic/biosimilar status not resolved in data/drug-facts.json (pooled-plasma product, not a single INN with an ANDA/biosimilar count); set null. Adjunctive only.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8417895/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Adjunctive immunomodulation: pooled human IgG neutralizes streptococcal superantigens/exotoxins for streptococcal toxic shock syndrome accompanying necrotizing fasciitis. Adjunct to (not replacement for) surgery + antibiotics; benefit uncertain.",
+      "efficacy": {
+        "endpoint": "Mortality in necrotizing soft tissue infection (adjunctive IVIG vs placebo, on top of surgery + antibiotics)",
+        "value": 0.2,
+        "ci": [
+          -0.59,
+          0.6
+        ],
+        "comparator": "Placebo (added to surgical debridement + antibiotics)",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Madsen MB, Hjortrup PB, Hansen MB, et al. Immunoglobulin G for patients with necrotising soft tissue infection (INSTINCT): a randomised, blinded, placebo-controlled trial. Intensive Care Med. 2017;43(11):1585-1593. (n=100 adults with NSTI; IVIG showed no significant effect on mortality, RR 0.80, 95% CI 0.40-1.59, p=0.65, nor on 6-month physical functioning.)",
+          "doi_pmid": "28421246",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28421246/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "anaphylaxis/hypersensitivity",
+          "volume overload (large fluid load, caution in hemodynamically unstable patients)",
+          "high cost"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Laho D, Blumental S, Botteaux A, Smeesters PR. Invasive Group A Streptococcal Infections: Benefit of Clindamycin, Intravenous Immunoglobulins and Secondary Prophylaxis. Front Pediatr. 2021;9:697938. (IVIG benefit in invasive GAS/NSTI is controversial; a blinded, randomized, placebo-controlled trial of IVIG vs placebo in 100 adults with necrotizing soft tissue infections did not demonstrate an effect on mortality, RR 0.80, 95% CI 0.40-1.59, p=0.65.)",
+          "doi_pmid": "34490159",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8417895/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Read verbatim from Laho PMC8417895 content.lines L22 (the n=100 NSTI IVIG RCT, RR 0.80 [0.40-1.59], p=0.65, no mortality effect) and L25 (recommendations vary; IVIG considered for STSS/NF with organ failure). The underlying RCT is INSTINCT (Madsen 2017, ICM, PMID 28421246). IVIG is adjunctive/uncertain and correctly placed in emerging, never in a SoC cell.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "In-hospital mortality / survival in adult necrotizing fasciitis under the IDSA 2014 empiric regimen (surgical debridement + piperacillin-tazobactam + vancomycin + clindamycin)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Stevens DL, Bisno AL, Chambers HF, Dellinger EP, Goldstein EJC, Gorbach SL, Hirschmann JV, Kaplan SL, Montoya JG, Wade JC. Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2014;59(2):e10-e52.",
+      "doi_pmid": "24973422",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24973422/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Controlling US Tier-1 guideline (IDSA 2014 SSTI, Stevens; doi:10.1093/cid/ciu296, PMID 24973422 resolves 200 on PubMed). For necrotizing fasciitis IDSA recommends prompt aggressive surgical debridement PLUS empiric broad-spectrum antibiotics (vancomycin or linezolid PLUS piperacillin-tazobactam or a carbapenem), and for proven/suspected group A Streptococcus, penicillin PLUS clindamycin. Recommendations reproduced verbatim in two in-corpus full-text reviews read line-by-line (Urbina PMC8466904 L57/L58; Guliyeva PMC10798703 L51), which cite IDSA. Two independent Tier-1-derived sources concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Urbina T, Razazi K, Ourghanlian C, Woerther PL, Chosidow O, Lepeule R, de Prost N. Antibiotics in Necrotizing Soft Tissue Infections. Antibiotics (Basel). 2021;10(9):1104.",
+      "doi_pmid": "34572686",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8466904/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Read verbatim L57/L58 (empiric beta-lactam e.g. piperacillin-tazobactam + MRSA glycopeptide + clindamycin for suspected GAS) and L32/L33 (clindamycin suppresses SPE-A/SPE-B exotoxins and is NOT subject to the inoculum-size Eagle effect, unlike penicillin). Verified [OK] in paperclip repo wave-necfasc.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

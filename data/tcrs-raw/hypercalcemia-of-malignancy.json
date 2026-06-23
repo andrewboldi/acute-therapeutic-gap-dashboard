@@ -1,0 +1,591 @@
+{
+  "disease_id": "hypercalcemia-of-malignancy",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Almuradova E, Cicin I. Cancer-related hypercalcemia and potential treatments. Front Endocrinol (Lausanne) 2023;14:1039490 — HCM occurs in ~20-30% of advanced-cancer patients and is a marker of poor prognosis (death attributed to the underlying malignancy, not coded as a discrete cause of death). No clean standalone GBD cause exists; absolute annual deaths are not separately enumerable, so mortality is set null and HCM is treated as a complication of advanced malignancy.",
+      "doi_pmid": "PMC10073684",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10073684/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "20-30% incidence in advanced cancer and 'poor prognosis' framing cross-confirmed in Sternlicht & Glezerman 2015 (PMC4675637) and Mirrakhimov 2015 (PMC4683803); none report HCM as a discrete cause-of-death statistic, supporting mortality:null as a cancer complication",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "hypercalcemia-of-malignancy",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "sodium chloride",
+            "brand": "0.9% Sodium Chloride Injection (isotonic saline)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Isotonic (0.9%) sodium chloride injection is a long-marketed multisource sterile fluid; volume expansion is the universally recommended first step in HCM and is not a patented product.",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4675637/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "0.9% sodium chloride injection is a generic, multisource commodity sterile fluid (no innovator exclusivity).",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4675637/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "zoledronic acid",
+            "brand": "Zometa",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "7932241", "expiry": "2028-02-05" },
+                { "patent_no": "7932241*PED", "expiry": "2028-08-05" }
+              ],
+              "cliff_date": "2028-08-05",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved in data/drug-facts.json from openFDA drugsfda + Orange Book (zoledronic acid: nGen=17, tCliff 2028-08-05, not in shortage).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22zoledronic+acid%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 17,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (zoledronic acid: nGen=17, generic_available_strict=true, shortage=false). openFDA shortages query returns no active zoledronic-acid shortage record.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22zoledronic+acid%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "calcitonin salmon",
+            "brand": "Miacalcin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drug/drugsfda query for generic_name:calcitonin salmon returns 10 distinct marketed ANDA applications (e.g. ANDA216294, ANDA215864, ANDA213766, ANDA212675, ANDA212416, ANDA209358, ANDA215715, ANDA219196 — injectable) plus the reference NDA017808 (Miacalcin). Salmon calcitonin is fully off-patent and multisource. Retrieved 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22calcitonin+salmon%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 10 distinct non-discontinued ANDA applications for calcitonin salmon (7 injectable, prescription); 0 active shortage records. Generic available, not in shortage. Retrieved 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22calcitonin+salmon%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "denosumab",
+            "brand": "Xgeva",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Xgeva (denosumab), BLA 125320, Amgen — licensed 351(a) reference product; HCM-refractory indication added to label section 1.3",
+                "biosimilars": [
+                  "Wyost / Jubbonti (denosumab-bbdz), BLA 761362, Sandoz",
+                  "Ospomyv / Xbryk (denosumab-dssb), BLA 761392, Samsung Bioepis",
+                  "Conexxence / Bomyntra, BLA 761398, Fresenius Kabi",
+                  "Osenvelt / Stoboclo, BLA 761404, Celltrion",
+                  "Aukelso / Bosaya, BLA 761436, Biocon",
+                  "Enoby / Xtrenbo, BLA 761439, Hikma",
+                  "Bildyos / Bilprevda, BLA 761444, Henlius",
+                  "Boncresa, BLA 761456, Amneal",
+                  "Oziltus, BLA 761457, Amneal"
+                ]
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drug/drugsfda query for generic_name:denosumab returns the Amgen reference (BLA125320, Prolia/Xgeva) plus 9 distinct biosimilar BLAs (Sandoz BLA761362, Samsung Bioepis BLA761392, Fresenius Kabi BLA761398, Celltrion BLA761404, Biocon BLA761436, Hikma BLA761439, Henlius BLA761444, Amneal BLA761456 & BLA761457). Denosumab biosimilars are FDA-licensed/marketed. Retrieved 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22denosumab%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 9,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Wyost (denosumab-bbdz), BLA761362 (Sandoz), is an FDA-licensed biosimilar to the Xgeva reference product (verified via openFDA label: same RANKL-inhibitor indications for SRE prevention and giant cell tumor of bone). Nine denosumab biosimilar BLAs are on file (drug-facts.json marked biosimilarsMarketed UNVERIFIABLE; resolved here directly via openFDA). Denosumab as a molecule is now biosimilar-available, but Xgeva/biosimilar denosumab remains the premium agent reserved for bisphosphonate-refractory HCM.",
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22WYOST%22&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda enumerates 9 denosumab biosimilar BLAs distinct from Amgen BLA125320; Wyost (BLA761362) openFDA label confirms biosimilar RANKL-inhibitor with matching indications — two concurring openFDA endpoints (drugsfda + label)",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "aggressive isotonic saline volume expansion (restores GFR/calciuresis, ~2 mg/dL drop) + IV nitrogen-containing bisphosphonate zoledronic acid 4 mg (osteoclast farnesyl-/geranylgeranyl-diphosphate synthase inhibition; definitive antiresorptive) + calcitonin salmon (rapid 4-6 h temporizing bridge) + RANKL monoclonal antibody denosumab reserved for bisphosphonate-refractory / renal-failure cases",
+        "efficacy": {
+          "endpoint": "albumin-corrected serum calcium normalization rate by day 10 (zoledronic acid 4 mg backbone; denosumab adds rescue in the bisphosphonate-refractory subset)",
+          "value": 88,
+          "ci": [80, 94],
+          "comparator": "pamidronate 90 mg (Major 2001 pooled RCT comparator arm, 70%)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Major P, Lortholary A, Hon J, Abdi E, Mills G, Menssen HD, et al. Zoledronic acid is superior to pamidronate in the treatment of hypercalcemia of malignancy: a pooled analysis of two randomized, controlled clinical trials. J Clin Oncol 2001;19(2):558-567 — n=275; by day 10, 88% (4 mg zoledronic acid) vs 70% (90 mg pamidronate) achieved normal calcium; normocalcemia duration 32 vs 18 days.",
+            "doi_pmid": "11208851",
+            "url": "https://ascopubs.org/doi/10.1200/JCO.2001.19.2.558",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Major 2001 day-10 normalization (88% zoledronic 4mg vs 70% pamidronate 90mg) read verbatim in Sternlicht & Glezerman 2015 review (PMC4675637 L36); citation independently reproduced in Almuradova 2023 (PMC10073684 L155)",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "bisphosphonate nephrotoxicity (zoledronate-associated acute tubular necrosis; dose/infusion-time dependent)",
+            "hypocalcemia (greater with denosumab, especially in renal failure)",
+            "acute-phase reaction: fever / bone pain during bisphosphonate infusion (~15%)",
+            "osteonecrosis of the jaw (~1% with prolonged antiresorptive exposure)",
+            "calcitonin tachyphylaxis after ~48-72 h (limits it to a bridge)",
+            "volume overload from aggressive saline in cardiac/renal impairment"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Sternlicht H, Glezerman IG. Hypercalcemia of malignancy and new treatment options. Ther Clin Risk Manag 2015;11:1779-1788 — temporizing volume expansion + calcitonin with concurrent bisphosphonate (zoledronic acid 4 mg preferred); denosumab for bisphosphonate-refractory disease.",
+            "doi_pmid": "PMC4675637",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4675637/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Saline + calcitonin bridge + bisphosphonate (+ denosumab if refractory) sequence concordant in Almuradova 2023 (PMC10073684 L6) and Mirrakhimov 2015 (PMC4683803)",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "XGEVA (denosumab) US Prescribing Information, Amgen, BLA125320 — Indications 1.3: 'Treatment of hypercalcemia of malignancy refractory to bisphosphonate therapy.'",
+            "doi_pmid": "BLA125320",
+            "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22XGEVA%22&limit=1",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "openFDA Xgeva label indication 1.3 (HCM refractory to bisphosphonate) read verbatim; corroborated by Hu 2014 primary RCT and Sternlicht 2015 review describing denosumab as the bisphosphonate-refractory option",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Hu MI, Glezerman I, Leboulleux S, Insogna K, Gucalp R, Misiorowski W, et al. Denosumab for patients with persistent or relapsed hypercalcemia of malignancy despite recent bisphosphonate treatment. J Natl Cancer Inst 2013;105(18):1417-1420 (study often cited as Hu, JCEM 2014) — denosumab response 80% (95% CI 52-96) by day 10, 67% complete response, median duration 26 days.",
+            "doi_pmid": "PMC3776443",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3776443/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "sodium chloride",
+            "brand": "0.9% Sodium Chloride Injection (isotonic saline)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "0.9% sodium chloride injection — generic multisource commodity sterile fluid; no exclusivity.",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4675637/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Isotonic saline is a generic commodity fluid.",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4675637/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "zoledronic acid",
+            "brand": "Zometa",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "7932241", "expiry": "2028-02-05" },
+                { "patent_no": "7932241*PED", "expiry": "2028-08-05" }
+              ],
+              "cliff_date": "2028-08-05",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved in data/drug-facts.json from openFDA drugsfda + Orange Book (zoledronic acid: nGen=17, tCliff 2028-08-05, not in shortage).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22zoledronic+acid%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 17,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (zoledronic acid: nGen=17, generic_available_strict=true, shortage=false).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22zoledronic+acid%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "calcitonin salmon",
+            "brand": "Miacalcin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 10 distinct marketed ANDA applications for calcitonin salmon + reference NDA017808 (Miacalcin). Off-patent multisource. Retrieved 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22calcitonin+salmon%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 10,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 10 non-discontinued calcitonin salmon ANDA applications (7 injectable); 0 active shortage records.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22calcitonin+salmon%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "isotonic saline volume expansion + IV zoledronic acid 4 mg (definitive bisphosphonate antiresorptive) + calcitonin salmon rapid bridge — entire guideline first-line backbone, every component generic-available; denosumab (reserved for bisphosphonate-refractory cases) is the only element not in this generic regimen",
+        "efficacy": {
+          "endpoint": "albumin-corrected serum calcium normalization rate by day 10 (zoledronic acid 4 mg)",
+          "value": 88,
+          "ci": [80, 94],
+          "comparator": "pamidronate 90 mg (Major 2001 pooled RCT comparator arm, 70%)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Major P, et al. Zoledronic acid is superior to pamidronate in the treatment of hypercalcemia of malignancy: a pooled analysis of two randomized, controlled clinical trials. J Clin Oncol 2001;19(2):558-567 — zoledronic acid 4 mg normalized calcium in 88% by day 10 (vs 70% pamidronate); both arms generic-available molecules.",
+            "doi_pmid": "11208851",
+            "url": "https://ascopubs.org/doi/10.1200/JCO.2001.19.2.558",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "88% day-10 normalization for zoledronic 4mg read verbatim in Sternlicht 2015 (PMC4675637 L36); citation reproduced in Almuradova 2023 (PMC10073684 L155)",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "zoledronate-associated acute tubular necrosis / nephrotoxicity (dose- and infusion-time-dependent; caution if SCr >4.5 mg/dL)",
+            "hypocalcemia",
+            "acute-phase reaction: fever / bone pain (~15%)",
+            "osteonecrosis of the jaw with prolonged exposure (~1%)",
+            "calcitonin tachyphylaxis after ~48-72 h (bridge only)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Almuradova E, Cicin I. Cancer-related hypercalcemia and potential treatments. Front Endocrinol 2023;14:1039490 — mainstays of HCM treatment are IV hydration, bisphosphonates and calcitonin; denosumab is reserved as second-line for bisphosphonate-resistant disease.",
+            "doi_pmid": "PMC10073684",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10073684/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Saline + bisphosphonate + calcitonin first-line backbone (denosumab reserved for refractory) concordant with Sternlicht 2015 (PMC4675637 L33-L36)",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Sternlicht H, Glezerman IG. Hypercalcemia of malignancy and new treatment options. Ther Clin Risk Manag 2015;11:1779-1788 — calcitonin lowers serum calcium ~2 mg/dL beginning within 4-6 h (bridge); zoledronic acid 4 mg is the preferred bisphosphonate.",
+            "doi_pmid": "PMC4675637",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4675637/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "denosumab",
+              "brand": "Xgeva",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": {
+                  "ref_product": "Xgeva (denosumab), BLA 125320, Amgen",
+                  "biosimilars": [
+                    "Wyost (denosumab-bbdz), BLA 761362, Sandoz"
+                  ]
+                },
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Denosumab (Xgeva BLA125320) with 9 marketed biosimilar BLAs; positioned here as the frontier add-on for bisphosphonate-refractory HCM (already part of frontier_soc).",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22denosumab%22&limit=100",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 9,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Denosumab biosimilars (e.g. Wyost, BLA761362) are FDA-licensed; denosumab in the bisphosphonate-refractory salvage role is captured in frontier_soc. Listed in emerging only to flag the refractory-rescue evidence (Hu 2014) as the frontier-distinguishing benefit.",
+                    "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22WYOST%22&limit=1",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "RANKL monoclonal antibody — bisphosphonate-refractory / renal-failure salvage (no renal dose adjustment); rescues calcium normalization in patients failing/relapsing on IV bisphosphonate",
+          "efficacy": {
+            "endpoint": "albumin-corrected serum calcium response (CSC <=11.5 mg/dL) by day 10 in bisphosphonate-refractory HCM",
+            "value": 80,
+            "ci": [52, 96],
+            "comparator": "recent IV bisphosphonate (failed/relapsed; single-arm proof-of-concept)",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Hu MI, et al. Denosumab for patients with persistent or relapsed hypercalcemia of malignancy despite recent bisphosphonate treatment. J Natl Cancer Inst 2013;105(18):1417-1420 — 80% responded (95% CI 52-96), 67% complete response, median duration 26 days.",
+              "doi_pmid": "PMC3776443",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3776443/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "80% day-10 response (CI 52-96), 67% CR, 26-day duration read verbatim from Hu abstract full text (PMC3776443 L5); brief's '~64% rescue' is a more conservative point within the same CI band",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "hypocalcemia (higher than bisphosphonates, especially in renal failure)",
+              "osteonecrosis of the jaw",
+              "rebound hypercalcemia / accelerated bone turnover on discontinuation"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Hu MI, et al. JNCI 2013;105(18):1417-1420 — denosumab achieves 80% calcium response in bisphosphonate-refractory HCM; this refractory-rescue benefit is what distinguishes the frontier regimen from the all-generic backbone.",
+              "doi_pmid": "PMC3776443",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3776443/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "albumin-corrected serum calcium normalization by day 10. The generic-best regimen (saline + zoledronic acid 4 mg + calcitonin) IS the entire guideline first-line backbone and normalizes ~88% (Major 2001). The frontier regimen adds denosumab ONLY for the bisphosphonate-refractory subset (~10-30% who fail/relapse), where it rescues ~64-80% (Hu). Population-level efficacy retention is therefore high; the gap is confined to the refractory tail.",
+        "efficacy_retention": 0.93,
+        "evidence_quality": "network_meta",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [0.85, 0.97]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Sternlicht H, Glezerman IG. Hypercalcemia of malignancy and new treatment options. Ther Clin Risk Manag 2015;11:1779-1788 — controlling management framework: isotonic saline volume expansion + calcitonin (temporizing) + concurrent bisphosphonate (zoledronic acid 4 mg preferred); denosumab for bisphosphonate-refractory disease. (UpToDate-cited synthesis of Endocrine Society / ASCO supportive-care practice.)",
+          "doi_pmid": "PMC4675637",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4675637/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Saline + calcitonin + bisphosphonate (+ denosumab if refractory) algorithm concordant across Sternlicht 2015, Almuradova 2023 (PMC10073684) and Mirrakhimov 2015 (PMC4683803)",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "XGEVA (denosumab) US Prescribing Information, Amgen, BLA125320 — Indications 1.3: treatment of hypercalcemia of malignancy refractory to bisphosphonate therapy (regulatory anchor for the frontier-distinguishing denosumab cell).",
+          "doi_pmid": "BLA125320",
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:%22XGEVA%22&limit=1",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Major P, et al. Zoledronic acid is superior to pamidronate in the treatment of hypercalcemia of malignancy: a pooled analysis of two randomized, controlled clinical trials. J Clin Oncol 2001;19(2):558-567 (PMID 11208851) — landmark head-to-head establishing zoledronic acid 4 mg (88% day-10 normalization) as the preferred IV bisphosphonate over pamidronate (70%).",
+          "doi_pmid": "11208851",
+          "url": "https://ascopubs.org/doi/10.1200/JCO.2001.19.2.558",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

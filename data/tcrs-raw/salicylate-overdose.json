@@ -1,0 +1,524 @@
+{
+  "disease_id": "salicylate-overdose",
+  "burden": {
+    "dalys": null,
+    "mortality": 60,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Absolute annual US salicylate-poisoning deaths (~50-70/year). Sidlak AM, Spadaro A, Koyfman A, Long B. Acute Salicylate Toxicity: A Narrative Review for Emergency Clinicians. Cureus 2025;17(9):e91505 (PMC12491073, paperclip line-read L21): in a ~14,000-admission series in-hospital mortality was 1%, and in 2022 salicylate toxicity was among the 25 most common causes of poison-center-reported death, representing 2.2% of all single-substance reported fatalities. Cross-anchored to Mirrakhimov AE, et al. The Role of Renal Replacement Therapy in the Management of Pharmacologic Poisonings (PMC5155094, paperclip line-read L54): salicylate poisoning caused 34 of 2,113 poisoning deaths reported to US poison centers in 2013. Public sources (StatPearls 'Salicylate Toxicity' NBK499879; Medscape 1009987): ~20,000-27,644 US salicylate exposures/year with ~50-70 fatalities/year (and ~0.4% overall mortality in 2018; 63 aspirin-only deaths in 2007). mortality=60 is the rounded absolute annual US figure within the converging 34-70/year range; dalys=null (no clean standalone GBD 2021 'salicylate poisoning' cause).",
+      "doi_pmid": "10.7759/cureus.91505",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12491073/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Absolute annual US salicylate-poisoning death burden cross-read across four independent sources: Sidlak 2025 (PMC12491073 L21, paperclip line-verified: 1% in-hospital mortality in ~14,000 admissions; 2.2% of 2022 single-substance poison-center fatalities) vs Mirrakhimov 2016 (PMC5155094 L54, paperclip line-verified: 34 of 2,113 US poisoning deaths in 2013) vs StatPearls 'Salicylate Toxicity' (NBK499879: ~20,000 exposures and 50-70 fatalities/year) vs Medscape (article 1009987: 27,644 exposures in 2018, ~0.4% mortality; 63 aspirin-only deaths in 2007). Concordant on the order of magnitude (tens of US deaths/year, ~34-70). 60 used as the rounded absolute annual US figure. No clean GBD 2021 cause matches 'salicylate poisoning', so dalys=null.",
+        "concurring_sources": 4,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "salicylate-overdose",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "sodium bicarbonate",
+            "brand": "generic sodium bicarbonate injection (8.4% / 4.2%); serum + urine alkalinization. IN FDA SHORTAGE.",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved in data/drug-facts.json (sodium bicarbonate: tCliff UNVERIFIABLE, no Orange Book patent blockers, nGen=22 marketed generics, shortage=true since 2017-03-01). Sodium bicarbonate is a long-off-patent generic small molecule with no patent cliff; cliff_date=null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20bicarbonate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (sodium bicarbonate: nGen=22 marketed generics, shortage=true, shortage_since 2017-03-01, note 'Unavailable - Next Delivery: October 2026; Estimated Recovery: December 2026; Manufacturing Delay'). Small molecule with nGen>=1, so generic_available=true; ACTIVE FDA SHORTAGE so in_shortage=true. Confirmed directly via openFDA drug/shortages: multiple 'Sodium Bicarbonate Injection' records 'Current / Unavailable' (initial posting 03/01/2017, updated 06/2026), plus newer 'To Be Discontinued' entry (11/2025). The antidote-equivalent agent for salicylate alkalinization is itself in shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium%20bicarbonate%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Marketed-generic count (22 ANDAs) and active shortage both confirmed across two independent sources: FDA-resolved drug-facts.json (openFDA drugsfda + FDA shortages database, shortage=true since 2017-03-01) and a direct live openFDA drug/shortages.json query (Sodium Bicarbonate Injection 'Current / Unavailable', updated 06/2026). Small molecule with nGen>=1, so generic_available=true independent of the shortage.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "dextrose",
+            "brand": "generic dextrose injection (D50W / D10W / D5W); for hypoglycemia and hypoglycorrhachia / neuroglycopenia",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Dextrose (glucose) is a long-off-patent generic small molecule (not separately listed in data/drug-facts.json). Live openFDA drugsfda query: 76 marketed dextrose products, of which 24 are marketed ANDA generics; no patent cliff. cliff_date=null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dextrose%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved by own cited openFDA query (not in drug-facts.json): 24 marketed dextrose ANDA generics (openFDA drugsfda), so generic_available=true. Some concentrations (Dextrose Monohydrate 70%/10%/5% Injection) show scattered 'Current' shortage entries in openFDA drug/shortages, but multiple generic dextrose presentations remain marketed; net in_shortage=false for the agent overall.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dextrose%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "potassium chloride",
+            "brand": "generic potassium chloride injection / oral; repletion to maintain normokalemia (required for urinary alkalinization)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "12539314", "expiry": "2039-03-07", "use_code": null }
+              ],
+              "cliff_date": "2039-03-07",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved in data/drug-facts.json (potassium chloride: tCliff 2039-03-07 reflects a single branded modified-release formulation patent 12539314; nGen=58 marketed generics; shortage=false; generic_available_strict=true). The molecule is long off-patent; the residual Orange Book patent covers a specific branded formulation only and does not block the 58 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium%20chloride%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 58,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (potassium chloride: nGen=58 marketed generics, shortage=false, generic_available_strict=true), resolved from openFDA drugsfda marketed-ANDA count and the FDA drug shortages database. Small molecule with nGen>=1, so generic_available=true; not in shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22potassium%20chloride%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "activated charcoal",
+            "brand": "generic activated charcoal oral suspension / powder (OTC monograph drug); GI decontamination, 1 g/kg up to 100 g",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Activated charcoal is a non-patented OTC-monograph decontaminant (not an NDA/ANDA product, so it returns no openFDA drugsfda application records; not in data/drug-facts.json). Widely available generically/OTC; no patent cliff. cliff_date=null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22activated%20charcoal%22&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Activated charcoal is a generic/OTC-monograph decontaminant with no patent protection and no single innovator NDA (openFDA drugsfda returns no application records, consistent with OTC-monograph status), so generic_available=true with n_anda_marketed=null. openFDA drug/shortages shows some 'Activated Charcoal Oral Suspension' entries flagged 'To Be Discontinued' (formulation-specific), but the powder/suspension remains a generic decontaminant; in_shortage=false for the agent overall.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22charcoal%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Supportive antidote-free regimen for acute salicylate poisoning (there is NO specific antidote). Core components, all generic small molecules plus hemodialysis: (1) SERUM + URINE ALKALINIZATION with sodium bicarbonate - bolus 1-2 mEq/kg hypertonic NaHCO3 then isotonic infusion (150 mEq NaHCO3 in 1 L D5W at 2-3 cc/kg/h) to raise serum pH to 7.50-7.55 (shifts salicylate out of CNS/tissue into serum) and urine pH >7.5 (ion-traps salicylate, enhancing renal elimination); (2) DEXTROSE for hypoglycemia / CNS hypoglycorrhachia / neuroglycopenia (0.5-1 g/kg IV, even when serum glucose is normal); (3) POTASSIUM repletion (40-60 mEq, added to the bicarbonate infusion) because urinary alkalinization cannot be achieved while hypokalemic; (4) ACTIVATED CHARCOAL 1 g/kg up to 100 g (single- or multi-dose) for GI decontamination/enterohepatic interruption; plus aggressive crystalloid volume resuscitation. (5) HEMODIALYSIS (intermittent HD preferred) for severe poisoning per the EXTRIP workgroup criteria (altered mental status, hypoxia/non-cardiogenic pulmonary edema, pH<7.20, very high serum salicylate, or failure of/intolerance to alkalinization). Every component is a generic small molecule or a procedure (dialysis), so this regimen is entirely generic-assemblable.",
+        "efficacy": {
+          "endpoint": "survival / prevention of severe in-hospital outcome (death, coma, intubation) in acute salicylate poisoning",
+          "value": 1,
+          "comparator": "no treatment / inadequate supportive care (no antidote-vs-placebo RCT is ethical or exists; efficacy of bicarbonate alkalinization + hemodialysis established by EXTRIP systematic review and toxicology cohorts vs untreated/under-treated controls). These generic agents + dialysis ARE the standard of care; there is no on-patent antidote to retain efficacy against.",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Juurlink DN, Gosselin S, Kielstein JT, Ghannoum M, Lavergne V, Nolin TD, Hoffman RS; EXTRIP Workgroup. Extracorporeal Treatment for Salicylate Poisoning: Systematic Review and Recommendations From the EXTRIP Workgroup. Ann Emerg Med 2015;66(2):165-181 (PMID 25986310). Recommends intermittent hemodialysis as the preferred extracorporeal modality for severe salicylate poisoning (indications: altered mental status, hypoxemia requiring O2, salicylate above threshold concentrations, pH<7.20, or failure of standard therapy). Citation/volume/pages/PMID confirmed verbatim in two independent paperclip-line-read reference lists: Sidlak 2025 (PMC12491073 L100) and Mirrakhimov 2016 (PMC5155094 L98). In intubated severely poisoned patients (>80 mg/dL), all who were not dialyzed died vs 83.3% survival in those dialyzed (PMC12491073 L43).",
+            "doi_pmid": "25986310",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25986310/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Antidote-free SoC (bicarbonate serum+urine alkalinization, dextrose, potassium, activated charcoal, hemodialysis for severe) cross-verified across three independent sources read directly by line: Sidlak 2025 narrative review (PMC12491073 L39-L43, paperclip line-verified: GI decontamination/charcoal, alkalinization to serum pH 7.50-7.55 and urine pH >7.5 with sodium bicarbonate, potassium repletion to permit alkalinization, IV dextrose for hypoglycemia/hypoglycorrhachia, EXTRIP hemodialysis for severe cases), Mirrakhimov 2016 (PMC5155094 L52-L56, paperclip line-verified: EXTRIP recommends intermittent hemodialysis for severe salicylate toxicity), and the EXTRIP/Juurlink 2015 guideline itself (Ann Emerg Med 2015;66:165-181, PMID 25986310, cited verbatim in both L100/L98). Concur. value=1 because these generics + dialysis ARE the standard of care and there is no specific antidote / no superior on-patent frontier agent (Axiom 5: frontier == generic).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "sodium bicarbonate: hypernatremia, volume overload / worsening pulmonary edema, hypokalemia (intracellular K+ shift), metabolic alkalosis / overshoot, hypocalcemia",
+            "CRITICAL ACCESS RISK: sodium bicarbonate injection is in active FDA shortage (since 2017-03-01, 'Unavailable - next delivery Oct 2026'); the alkalinizing agent that IS the de facto antidote may be unavailable, directly threatening the cornerstone of therapy",
+            "potassium chloride: hyperkalemia / cardiac arrhythmia if over-repleted or with renal failure; infusion-site pain",
+            "dextrose: hyperglycemia, hyperosmolality, fluid overload; extravasation injury with hypertonic D50W",
+            "activated charcoal: aspiration pneumonitis (esp. with altered mental status / unprotected airway), vomiting, constipation/obstruction with multi-dose",
+            "hemodialysis: vascular-access complications, hypotension, anticoagulation-related bleeding; salicylate REBOUND after HD requires repeat dialysis (PMC11093619)",
+            "intubation/sedation is high-risk: any apneic period drops serum pH and can precipitate rapid deterioration; minute ventilation must be matched aggressively"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Juurlink DN, Gosselin S, Kielstein JT, Ghannoum M, Lavergne V, Nolin TD, Hoffman RS; EXTRIP Workgroup. Extracorporeal Treatment for Salicylate Poisoning: Systematic Review and Recommendations From the EXTRIP Workgroup. Ann Emerg Med 2015;66(2):165-181. PMID 25986310. Tier-1 international consensus (EXTRIP = Extracorporeal Treatments In Poisoning): intermittent hemodialysis is the preferred extracorporeal treatment for severe salicylate poisoning; recommendations are strong though the supporting evidence is graded low (level D). Citation confirmed verbatim in two independent paperclip-line-read reference lists (PMC12491073 L100; PMC5155094 L98).",
+            "doi_pmid": "25986310",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25986310/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "EXTRIP/Juurlink 2015 as the controlling guideline for hemodialysis in salicylate poisoning is corroborated by two independent reviews that read and cite it: Sidlak 2025 (PMC12491073 L43 'The Extracorporeal Treatment in Poisoning Workgroup (EXTRIP) makes specific recommendations for when HD should be performed for salicylate toxicity'; citation at L100, paperclip line-verified) and Mirrakhimov 2016 (PMC5155094 L56 'Recent consensus panel guidelines... recommend intermittent hemodialysis over other modalities'; citation at L98, paperclip line-verified). Concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Sidlak AM, Spadaro A, Koyfman A, Long B. Acute Salicylate Toxicity: A Narrative Review for Emergency Clinicians. Cureus 2025;17(9):e91505. doi:10.7759/cureus.91505. Comprehensive current-evidence ED review (paperclip line-verified): acute treatment = GI decontamination with activated charcoal (1 g/kg up to 100 g, L39), aggressive serum alkalinization with sodium bicarbonate to serum pH 7.50-7.55 and urine pH >7.5 (bolus 1-2 mEq/kg then 150 mEq NaHCO3 in 1 L D5W at 2-3 cc/kg/h, L40-L41), potassium repletion 40-60 mEq to enable urinary alkalinization (L41), IV dextrose 0.5-1 g/kg for hypoglycemia/hypoglycorrhachia even when euglycemic (L42), and hemodialysis per EXTRIP for severe cases (L43). No reliable salicylate nomogram and no specific antidote (L37).",
+            "doi_pmid": "10.7759/cureus.91505",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12491073/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Mirrakhimov AE, Barbaryan A, Gray A, Ayach T. The Role of Renal Replacement Therapy in the Management of Pharmacologic Poisonings. Int J Nephrol 2016;2016:3047329 (PMC5155094). Review of RRT in poisoning (paperclip line-verified): recent consensus (EXTRIP/Juurlink 2015) recommends intermittent hemodialysis over other extracorporeal modalities for severe salicylate toxicity, strongly considered for altered mental status, pulmonary edema/hypoxemia, fluid overload, inability to give sodium bicarbonate (e.g. CHF/renal failure), high salicylate levels (>90 mg/dL acute / >80 mg/dL with renal impairment), or failure of standard management (L56). Salicylate poisoning caused 34 of 2,113 US poison-center poisoning deaths in 2013 (L54).",
+            "doi_pmid": "10.1155/2016/3047329",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5155094/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Peketi SH, Upadrista PK, Cadet B, Cadet J, Cadet N. Salicylate Poisoning and Rebound Toxicity. Cureus 2024;16(5):e60219 (PMC11093619, paperclip line-verified L8): 'As there is no specific antidote for aspirin, the goals of therapy depend primarily on limiting the absorption of salicylate, enhancing elimination, and providing supportive care... Aggressive hydration to maintain euvolemia, alkalinization, aggressive replenishment of potassium and magnesium, activated charcoal to decrease absorption, and hemodialysis remain the cornerstones of treatment.' Case demonstrates salicylate rebound after HD requiring repeat dialysis. Confirms there is no antidote and the cornerstone agents are all generic.",
+            "doi_pmid": "10.7759/cureus.60219",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11093619/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "sodium bicarbonate",
+            "brand": "generic sodium bicarbonate injection (8.4% / 4.2%); serum + urine alkalinization. IN FDA SHORTAGE since 2017.",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as frontier. Sodium bicarbonate is a long-off-patent generic small molecule with no Orange Book patent blockers (data/drug-facts.json, nGen=22). cliff_date=null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium%20bicarbonate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json + live openFDA drug/shortages (sodium bicarbonate: nGen=22, generic_available_strict=false because the strict flag down-weights an in-shortage agent, but per the brief a marketed generic exists so generic_available=true; shortage=true since 2017-03-01, 'Unavailable - next delivery Oct 2026'). The alkalinizing agent that functions as the de facto antidote IS generic but IS in active FDA shortage - the shortage is surfaced separately (in_shortage=true) and handled by the dashboard's exclude-shortaged toggle, not by erasing the generic.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium%20bicarbonate%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "dextrose",
+            "brand": "generic dextrose injection (D50W / D10W / D5W)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as frontier. Dextrose is a long-off-patent generic small molecule; 24 marketed ANDA generics via live openFDA drugsfda. cliff_date=null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dextrose%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own cited openFDA query: 24 marketed dextrose ANDA generics, generic_available=true; net not in shortage (some single concentrations have scattered shortage entries, but multiple generic presentations remain marketed).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dextrose%22+AND+application_number:ANDA*&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "potassium chloride",
+            "brand": "generic potassium chloride injection / oral",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "12539314", "expiry": "2039-03-07", "use_code": null }
+              ],
+              "cliff_date": "2039-03-07",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as frontier. data/drug-facts.json (potassium chloride: nGen=58, generic_available_strict=true); residual patent 12539314 (2039-03-07) covers a branded modified-release formulation only and does not block the 58 marketed generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium%20chloride%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 58,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (potassium chloride: nGen=58, shortage=false, generic_available_strict=true). Small molecule with nGen>=1, so generic_available=true; not in shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22potassium%20chloride%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "activated charcoal",
+            "brand": "generic activated charcoal oral suspension / powder (OTC monograph)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same as frontier. Activated charcoal is a non-patented OTC-monograph decontaminant with no innovator NDA / no patent cliff. cliff_date=null.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22activated%20charcoal%22&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Activated charcoal is generic/OTC (OTC monograph, no innovator NDA - openFDA drugsfda returns no application records), so generic_available=true with n_anda_marketed=null; in_shortage=false for the agent overall.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22charcoal%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier - the entire standard of care for acute salicylate poisoning is assembled from generic small molecules (sodium bicarbonate for serum + urine alkalinization, dextrose for neuroglycopenia, potassium chloride repletion, activated charcoal decontamination) plus the procedure of hemodialysis (intermittent HD) for severe poisoning per EXTRIP. There is NO specific antidote and NO on-patent agent, so the best generic regimen IS the frontier regimen. Efficacy retention is 1 by identity. The one caveat is supply, not science: sodium bicarbonate injection - the de facto antidote - is in active FDA shortage.",
+        "efficacy": {
+          "endpoint": "survival / prevention of severe in-hospital outcome (death, coma, intubation) in acute salicylate poisoning",
+          "value": 1,
+          "comparator": "no treatment / inadequate supportive care (identical to frontier; same generic molecules + dialysis). Generic sodium bicarbonate alkalinization + hemodialysis ARE the standard of care; efficacy retention is 1 by identity.",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Juurlink DN, et al; EXTRIP Workgroup. Extracorporeal Treatment for Salicylate Poisoning: Systematic Review and Recommendations From the EXTRIP Workgroup. Ann Emerg Med 2015;66(2):165-181. PMID 25986310. The recommended therapy (sodium bicarbonate alkalinization + intermittent hemodialysis for severe cases) is built entirely from generic agents and a procedure - the generic regimen is the frontier regimen, R=1. Cited verbatim in PMC12491073 L100 and PMC5155094 L98 (paperclip line-verified).",
+            "doi_pmid": "25986310",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25986310/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Frontier and generic regimens are identical (same generic molecules: sodium bicarbonate, dextrose, potassium chloride, activated charcoal + hemodialysis), so R=1 by identity. Corroborated by Sidlak 2025 (PMC12491073 L39-L43, paperclip line-verified management), Mirrakhimov 2016 (PMC5155094 L56, paperclip line-verified EXTRIP HD), and Peketi 2024 (PMC11093619 L8, paperclip line-verified 'no specific antidote for aspirin'). No superior on-patent antidote exists.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier (sodium bicarbonate: hypernatremia, volume overload, hypokalemia, alkalosis; potassium: hyperkalemia/arrhythmia if over-repleted; dextrose: hyperglycemia/hyperosmolality; charcoal: aspiration; hemodialysis: access complications, hypotension, salicylate rebound)",
+            "KEY SUPPLY CAVEAT: sodium bicarbonate injection - the cornerstone alkalinizing agent - is in active FDA shortage (since 2017-03-01, 'Unavailable - next delivery Oct 2026'); availability of the de facto antidote is the principal real-world threat to this otherwise fully generic regimen"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Juurlink DN, et al; EXTRIP Workgroup. Extracorporeal Treatment for Salicylate Poisoning: Systematic Review and Recommendations From the EXTRIP Workgroup. Ann Emerg Med 2015;66(2):165-181. PMID 25986310. The recommended regimen (sodium bicarbonate serum/urine alkalinization + intermittent hemodialysis for severe poisoning) is entirely generic-assemblable, so generic_best == frontier_soc and there is no on-patent antidote to retain efficacy against. Cited verbatim in PMC12491073 L100 and PMC5155094 L98 (paperclip line-verified).",
+            "doi_pmid": "25986310",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25986310/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Peketi SH, et al. Salicylate Poisoning and Rebound Toxicity. Cureus 2024;16(5):e60219 (PMC11093619, paperclip line-verified L8): 'As there is no specific antidote for aspirin,' the cornerstones are aggressive hydration, alkalinization, aggressive potassium and magnesium repletion, activated charcoal, and hemodialysis - all generic. Confirms the generic regimen is the entire standard of care.",
+            "doi_pmid": "10.7759/cureus.60219",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11093619/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "data/drug-facts.json + live openFDA: every component is generic-available (sodium bicarbonate nGen=22 [in shortage], potassium chloride nGen=58, dextrose 24 ANDAs, activated charcoal OTC-monograph). The first-line standard of care is itself entirely generic, so generic_best == frontier_soc with R=1.",
+            "doi_pmid": null,
+            "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium%20bicarbonate%22&limit=5",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "survival / prevention of severe in-hospital outcome in acute salicylate poisoning - frontier and generic are the SAME regimen (sodium bicarbonate serum + urine alkalinization, dextrose, potassium repletion, activated charcoal, plus hemodialysis for severe per EXTRIP/Juurlink 2015). There is NO specific antidote and NO on-patent agent; the generic supportive regimen + dialysis IS the standard of care. The only real-world gap is supply, not efficacy: sodium bicarbonate injection (the de facto antidote) is in active FDA shortage.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Juurlink DN, Gosselin S, Kielstein JT, Ghannoum M, Lavergne V, Nolin TD, Hoffman RS; EXTRIP Workgroup. Extracorporeal Treatment for Salicylate Poisoning: Systematic Review and Recommendations From the EXTRIP Workgroup. Ann Emerg Med 2015;66(2):165-181. doi:10.1016/j.annemergmed.2015.03.031. PMID 25986310. The controlling international consensus guideline on extracorporeal treatment (hemodialysis) for salicylate poisoning: intermittent hemodialysis is the preferred modality for severe poisoning (altered mental status, hypoxemia, pH<7.20, threshold serum concentrations, or failure of standard alkalinization therapy); recommendations strong though evidence graded low. Anchors the hemodialysis component of the standard of care.",
+          "doi_pmid": "25986310",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25986310/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "EXTRIP/Juurlink 2015 as the Tier-1 controlling guideline cross-verified by direct line-reading of two independent reviews that cite it verbatim: Sidlak 2025 (PMC12491073 L43 + reference L100, paperclip line-verified: 'EXTRIP makes specific recommendations for when HD should be performed for salicylate toxicity'; Ann Emerg Med 2015;66:165-181, PMID 25986310) and Mirrakhimov 2016 (PMC5155094 L56 + reference L98, paperclip line-verified: consensus recommends intermittent hemodialysis over other modalities; same citation/PMID). Concur on the guideline identity, recommendation content, and citation metadata.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Sidlak AM, Spadaro A, Koyfman A, Long B. Acute Salicylate Toxicity: A Narrative Review for Emergency Clinicians. Cureus 2025;17(9):e91505. doi:10.7759/cureus.91505 (PMC12491073). Current-evidence ED management standard (paperclip line-verified): activated charcoal decontamination (L39), sodium bicarbonate serum alkalinization to pH 7.50-7.55 and urine pH >7.5 (L40-L41), potassium repletion to enable alkalinization (L41), IV dextrose for hypoglycemia/hypoglycorrhachia (L42), and EXTRIP-guided hemodialysis for severe cases - altered mental status, hypoxia, pH<7.20 (L43). No salicylate nomogram, no specific antidote (L37).",
+          "doi_pmid": "10.7759/cureus.91505",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12491073/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

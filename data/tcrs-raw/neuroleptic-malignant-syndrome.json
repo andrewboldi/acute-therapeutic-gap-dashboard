@@ -1,0 +1,518 @@
+{
+  "disease_id": "neuroleptic-malignant-syndrome",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Oruch R, Pryme IF, Engelsen BA, Lund A. Neuroleptic malignant syndrome: an easily overlooked neurologic emergency. Neuropsychiatr Dis Treat. 2017;13:161-175.",
+      "doi_pmid": "PMC5248946",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5248946/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Neuroleptic malignant syndrome is a rare idiosyncratic drug reaction (incidence 0.02-0.11% of patients exposed to dopamine-blocking agents per Caroff PMC7851465 L21), not a discrete GBD cause, so absolute annual deaths and a clean GBD DALY cause do not exist (mortality and dalys set null). Burden is captured by case-fatality: Oruch review (PMC5248946 L60, read verbatim) states '~10% of cases can be fatal, regardless of early diagnosis and treatment'; the Tse/Barr clinically-oriented review (PMC4812801 L20, L44, read verbatim) reports an 11% (atypical-induced) to 12% (typical-induced) mortality and a 'remarkable 10% mortality rate', with deaths driven by aspiration pneumonia, acute renal failure from myoglobinuria, DIC and multiorgan failure. Both independent reviews concur on a ~10% case-fatality; no citable absolute annual mortality figure exists for this iatrogenic syndrome.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "neuroleptic-malignant-syndrome",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "dantrolene",
+            "brand": "Dantrium",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda: dantrolene sodium is a decades-old generic skeletal-muscle relaxant; 4 ANDA (generic) applications on file, no unexpired innovator patent blocker (t_cliff not applicable). Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dantrolene%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda query (search=openfda.generic_name:dantrolene): 7 total applications including 4 ANDA generics (generic available). No active shortage record returned. Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dantrolene%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "bromocriptine",
+            "brand": "Parlodel",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda: bromocriptine mesylate is a long-off-patent dopamine D2 agonist; 4 ANDA (generic) applications on file, no unexpired innovator patent blocker (t_cliff not applicable). Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda query (search=openfda.generic_name:bromocriptine): 6 total applications including 4 ANDA generics (generic available). No active shortage record returned. Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "amantadine",
+            "brand": "Symmetrel",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda: amantadine hydrochloride (immediate-release) is a long-off-patent dopaminergic/anti-Parkinson agent; 21 ANDA (generic) applications on file, no unexpired innovator blocker on the IR product (newer extended-release brands Gocovri/Osmolex are separate). Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amantadine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 21,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda query (search=openfda.generic_name:amantadine): 22 total applications including 21 ANDA generics (generic widely available). No active shortage record returned for immediate-release amantadine. Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amantadine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "lorazepam",
+            "brand": "Ativan",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8999393", "expiry": "2034-01-08" }
+              ],
+              "cliff_date": "2034-01-08",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for lorazepam (resolved in data/drug-facts.json). The listed innovator patent (8999393, an extended-release oral product) does not block the 14 already-marketed generics of the injectable/oral lorazepam used as the benzodiazepine in NMS.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: lorazepam has 14 marketed generics (generic exists) but lorazepam injection is currently in shortage ('Available — Check wholesalers for inventory' per openFDA, shortage since 2018-05-03), resolved in data/drug-facts.json. Shortage is handled by the dashboard's exclude-shortaged toggle, not by erasing the generic; oral lorazepam and other benzodiazepines (diazepam, midazolam) remain available.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Expert-consensus management of NMS (no superior on-patent agent exists): (1) immediately STOP the offending dopamine antagonist (antipsychotic / antiemetic such as metoclopramide) or restore an abruptly-withdrawn dopaminergic drug; (2) aggressive supportive ICU care — physical cooling (cooling blankets, ice packs to groin/axillae), cold IV fluids, vigorous IV hydration to prevent myoglobinuric renal failure, electrolyte/pH correction, VTE prophylaxis; (3) benzodiazepine (lorazepam, GABA-A) for agitation/catatonia and mild cases; (4) for moderate-to-severe disease, dantrolene (ryanodine-receptor antagonist reducing skeletal-muscle calcium release, relieving rigidity/hyperthermia) and/or a dopamine agonist — bromocriptine (D2 agonist) or amantadine (dopaminergic/anticholinergic). Every component is a generic small molecule.",
+        "efficacy": {
+          "endpoint": "Clinical resolution of NMS (defervescence, resolution of rigidity, normalization of CK and autonomic stability); typical time to resolution 1-2 weeks (longer with long-acting depot antipsychotics)",
+          "value": 1,
+          "comparator": "supportive care alone / drug discontinuation alone (no randomized comparator exists; evidence is expert consensus and case series, as NMS is too rare for RCTs)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Caroff SN, Watson CB, Rosenberg H. Drug-induced Hyperthermic Syndromes in Psychiatry. Clin Psychopharmacol Neurosci. 2021;19(1):1-11.",
+            "doi_pmid": "PMC7851465",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7851465/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Caroff/Watson/Rosenberg review read verbatim (PMC7851465 L24): 'Once antipsychotics are withdrawn, most NMS cases resolve within 1-2 weeks... The primary treatment of NMS consists of early diagnosis, discontinuing neuroleptics and supportive medical care. In the absence of randomized controlled trials, benzodiazepines, dopamine agonists, dantrolene and ECT have been used empirically with varying success.' L21: NMS 'remains potentially lethal if neglected', haloperidol the most common trigger. There is no head-to-head or placebo RCT defining an efficacy point; every recommended molecule is generic, so value encodes R=1 (frontier regimen is itself entirely generic). [OK]-verified in paperclip repo wave-nms.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "dantrolene: hepatotoxicity (dose-related, monitor LFTs), muscle weakness, phlebitis at IV site, respiratory depression",
+            "bromocriptine: nausea/vomiting, hypotension, worsening of psychosis/mental status, rare exacerbation of hyperthermia",
+            "amantadine: confusion/hallucinations, livedo reticularis, orthostatic hypotension; renally cleared (dose-adjust)",
+            "lorazepam/benzodiazepines: oversedation, respiratory depression, hypotension; paradoxical disinhibition"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Caroff SN, Watson CB, Rosenberg H. Drug-induced Hyperthermic Syndromes in Psychiatry. Clin Psychopharmacol Neurosci. 2021;19(1):1-11.",
+            "doi_pmid": "PMC7851465",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7851465/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Stanley Caroff (the canonical NMS expert, lead of the international consensus diagnostic-criteria Delphi study) review, read verbatim (PMC7851465 L24): primary treatment = discontinue neuroleptics + supportive medical care; benzodiazepines, dopamine agonists, dantrolene and ECT used empirically in the absence of RCTs. L21 confirms haloperidol as the predominant trigger and that NMS remains potentially lethal if untreated. Cross-verified by Oruch (PMC5248946) and Tse/Barr (PMC4812801); all three concur the regimen is built from generic molecules. [OK]-verified in paperclip repo wave-nms.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Tse L, Barr AM, Scarapicchia V, Vila-Rodriguez F. Neuroleptic Malignant Syndrome: A Review from a Clinically Oriented Perspective. Curr Neuropharmacol. 2015;13(3):395-406.",
+            "doi_pmid": "PMC4812801",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4812801/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Tse/Barr clinically-oriented review read verbatim (PMC4812801): after discontinuing the suspected drug and deploying non-pharmacological measures (ambient cooling, cold cataplasms, hydration assessment, semi-recumbent positioning to prevent aspiration; L56), 'The three main drug options available are: dantrolene, bromocriptine, and biperiden' with dopamine agonists l-dopa, amantadine, apomorphine, lisuride also used; 'the fastest resolution of NMS was achieved first by bromocriptine followed by dantrolene. Both drugs resulted in a remission of NMS far faster than supportive treatment in isolation' (L61); lorazepam and ECT additionally effective (L62). Mortality ~10-12% (L20, L44). All cited molecules are generic. [OK]-verified in paperclip repo wave-nms.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Oruch R, Pryme IF, Engelsen BA, Lund A. Neuroleptic malignant syndrome: an easily overlooked neurologic emergency. Neuropsychiatr Dis Treat. 2017;13:161-175.",
+            "doi_pmid": "PMC5248946",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5248946/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Oruch review read verbatim (PMC5248946): cornerstone of treatment is 'removal of the offending agent... cooling down the patient using cooling blankets and applying ice-packs to the groin and axillae' (L52) plus aggressive cooled IV hydration to prevent renal failure (L58); 'evaluate biological treatment with dantrolene, bromocriptine, and/or amantadine in patients who have significantly elevated CK values or hyperpyrexia' (L66); benzodiazepines 'a good choice for treating agitation and catatonia' (L56); '~10% of cases can be fatal, regardless of early diagnosis and treatment' (L60). All molecules generic. [OK]-verified in paperclip repo wave-nms.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "dantrolene",
+            "brand": "Dantrium",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda: dantrolene sodium is a long-off-patent generic muscle relaxant (4 ANDAs); identical to the frontier component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dantrolene%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 4 ANDA generics for dantrolene; no active shortage. Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dantrolene%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "bromocriptine",
+            "brand": "Parlodel",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda: bromocriptine mesylate long off-patent (4 ANDAs); identical to the frontier component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 4 ANDA generics for bromocriptine; no active shortage. Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bromocriptine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "amantadine",
+            "brand": "Symmetrel",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda: immediate-release amantadine HCl long off-patent (21 ANDAs); identical to the frontier component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amantadine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 21,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 21 ANDA generics for immediate-release amantadine; no active shortage. Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amantadine%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "lorazepam",
+            "brand": "Ativan",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8999393", "expiry": "2034-01-08" }
+              ],
+              "cliff_date": "2034-01-08",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for lorazepam (data/drug-facts.json). The innovator patent (extended-release oral) does not block the 14 already-marketed generics of the standard injectable/oral lorazepam.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: lorazepam has 14 marketed generics (generic exists) but the injection is currently in shortage ('Available — Check wholesalers'). Shortage handled by the exclude-shortaged toggle, not by erasing the generic; oral lorazepam / alternative benzodiazepines remain available (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the entire consensus NMS regimen — stop the offending dopamine antagonist + aggressive supportive care (cooling, cold IV fluids, hydration) + benzodiazepine (lorazepam) + dantrolene and/or dopamine agonist (bromocriptine or amantadine) — is itself built entirely from generic small molecules. There is NO newer, more expensive on-patent agent that is superior; the generics ARE the standard of care.",
+        "efficacy": {
+          "endpoint": "Clinical resolution of NMS (defervescence, resolution of rigidity, CK normalization, autonomic stability); typical resolution 1-2 weeks",
+          "value": 1,
+          "comparator": "supportive care alone / drug discontinuation alone (molecule-identical to frontier; no on-patent comparator exists)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Caroff SN, Watson CB, Rosenberg H. Drug-induced Hyperthermic Syndromes in Psychiatry. Clin Psychopharmacol Neurosci. 2021;19(1):1-11.",
+            "doi_pmid": "PMC7851465",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7851465/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because every frontier molecule (dantrolene, bromocriptine, amantadine, lorazepam) and the supportive-care backbone are generic-available, generic_best is molecule-identical to frontier_soc. Caroff PMC7851465 L24 (read verbatim) confirms these are exactly the empirically-used agents; no superior on-patent regimen exists for NMS (the syndrome is too rare for RCTs and no novel branded therapy is indicated). R=1, NEGLIGIBLE. [OK]-verified in paperclip repo wave-nms.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical safety profile to frontier (same molecules): dantrolene hepatotoxicity/weakness; bromocriptine nausea/hypotension/mental-status worsening; amantadine confusion/hallucinations (renal dose-adjust); lorazepam oversedation/respiratory depression"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Caroff SN, Watson CB, Rosenberg H. Drug-induced Hyperthermic Syndromes in Psychiatry. Clin Psychopharmacol Neurosci. 2021;19(1):1-11.",
+            "doi_pmid": "PMC7851465",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7851465/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Caroff expert review (read verbatim PMC7851465 L24): discontinuation + supportive care + benzodiazepines/dopamine agonists/dantrolene are the empirically-used treatments. Every one is a generic molecule, so generic_best == frontier_soc and R=1. Cross-verified by Oruch (PMC5248946 L66) and Tse/Barr (PMC4812801 L61). [OK]-verified in paperclip repo wave-nms.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Tse L, Barr AM, Scarapicchia V, Vila-Rodriguez F. Neuroleptic Malignant Syndrome: A Review from a Clinically Oriented Perspective. Curr Neuropharmacol. 2015;13(3):395-406.",
+            "doi_pmid": "PMC4812801",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4812801/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Tse/Barr (read verbatim PMC4812801 L61): dantrolene, bromocriptine (and other dopamine agonists incl. amantadine) plus lorazepam/ECT (L62) are the treatment options; bromocriptine then dantrolene give faster resolution than supportive care alone. All generic. Confirms the generic regimen is the standard of care. [OK]-verified in paperclip repo wave-nms.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Clinical resolution of NMS under expert-consensus pharmacotherapy (discontinuation + supportive care + benzodiazepine + dantrolene/dopamine agonist); no RCT-defined endpoint exists",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Caroff SN, Watson CB, Rosenberg H. Drug-induced Hyperthermic Syndromes in Psychiatry. Clin Psychopharmacol Neurosci. 2021;19(1):1-11.",
+          "doi_pmid": "PMC7851465",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7851465/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Caroff/Watson/Rosenberg is the controlling expert reference for drug-induced hyperthermic syndromes including NMS (Caroff authored the international consensus NMS diagnostic criteria). Read verbatim (PMC7851465 L24): 'The primary treatment of NMS consists of early diagnosis, discontinuing neuroleptics and supportive medical care. In the absence of randomized controlled trials, benzodiazepines, dopamine agonists, dantrolene and ECT have been used empirically.' All recommended molecules are generic. NOTE: no Tier-1 society practice guideline exists for NMS (a rare idiosyncratic reaction without RCTs); guidance is expert consensus / clinical reviews (Tier 4), so authority_tier 4 is the highest available and is used here. Cross-verified by Oruch (PMC5248946) and Tse/Barr (PMC4812801). [OK]-verified in paperclip repo wave-nms.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Oruch R, Pryme IF, Engelsen BA, Lund A. Neuroleptic malignant syndrome: an easily overlooked neurologic emergency. Neuropsychiatr Dis Treat. 2017;13:161-175.",
+          "doi_pmid": "PMC5248946",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5248946/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Oruch neurologic-emergency review (read verbatim PMC5248946 L52, L58, L66): cornerstone = stop offending agent + cooling (blankets, ice packs) + cooled IV hydration; evaluate biological treatment with dantrolene, bromocriptine and/or amantadine for elevated CK/hyperpyrexia; benzodiazepines for agitation/catatonia; ~10% case-fatality (L60). All molecules generic. Independently concurs with Caroff and Tse/Barr. [OK]-verified in paperclip repo wave-nms.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

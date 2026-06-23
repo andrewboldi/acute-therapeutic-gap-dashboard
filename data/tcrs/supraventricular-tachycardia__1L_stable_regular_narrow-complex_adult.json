@@ -1,0 +1,564 @@
+{
+  "disease_id": "supraventricular-tachycardia",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "stable, regular narrow-complex",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "adenosine",
+        "brand": "Adenocard",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (Orange Book / openFDA, retrieved 2026-06-23): adenosine tCliff UNVERIFIABLE, no listed Orange Book blockers (tCliffBlockers empty), nGen=10 marketed generics, not in shortage. IV adenosine (Adenocard) is long off-patent and multi-source.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adenosine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 10,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: adenosine nGen=10 (generic_available_strict=true), shortage=false. Small molecule with nGen>=1 => generic_available=true. IV adenosine 6 mg rapid push (then 12 mg) is the guideline first-line pharmacologic agent for stable regular narrow-complex SVT when vagal maneuvers fail.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adenosine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "diltiazem hydrochloride",
+        "brand": "Cardizem",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (retrieved 2026-06-23): diltiazem hydrochloride tCliff UNVERIFIABLE, no Orange Book blockers (tCliffBlockers empty), nGen=30, not in shortage. IV diltiazem is long off-patent and multi-source. FDA-labeled for IV control of ventricular rate in atrial fibrillation/flutter and for paroxysmal supraventricular tachycardia.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diltiazem+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 30,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: diltiazem hydrochloride nGen=30 (generic_available_strict=true), shortage=false. Small molecule with nGen>=1 => generic_available=true. Non-dihydropyridine calcium-channel blocker; IV diltiazem (Class IIa, LOE B per 2019 ESC) is used if vagal maneuvers and adenosine fail in stable narrow-QRS SVT.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diltiazem+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "verapamil hydrochloride",
+        "brand": "Isoptin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Verapamil is NOT in data/drug-facts.json, so generic status was resolved by direct openFDA query (drugsfda) on 2026-06-22: among marketed verapamil HUMAN PRESCRIPTION DRUG products, 23 are ANDA (generic) applications and the rest NDA — verapamil is long off-patent and multi-source (no active Orange Book exclusivity blocking generics). IV verapamil is the classic non-dihydropyridine CCB for SVT termination (the original Class I, LOE A agent in pre-2019 ESC/ACC guidance).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22verapamil%22+AND+openfda.product_type:%22HUMAN+PRESCRIPTION+DRUG%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 23,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Direct openFDA drugsfda query (2026-06-22): 23 marketed ANDA (generic) verapamil products => generic_available=true (small molecule, nGen>=1). Separate openFDA shortages query returned a record for 'Verapamil Hydrochloride Injection' with status 'To Be Discontinued' — flagged in_shortage=true (handled by the dashboard's exclude-shortaged toggle; oral and other IV non-DHP CCBs/beta-blockers remain available, and diltiazem (the co-equal IV non-DHP CCB) is not in shortage). Generic availability is independent of this shortage flag.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22verapamil%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic count (23 ANDAs) and shortage status ('Verapamil Hydrochloride Injection' To Be Discontinued) both obtained by direct openFDA queries on 2026-06-22 because verapamil is absent from data/drug-facts.json. Independently corroborated as an established off-patent SVT agent by the 2019 ESC guideline review (PMC6955050 L12): IV verapamil/diltiazem were Class I, LOE A in prior guidelines, now Class IIa, LOE B. Status concur — marketed generic verapamil exists; injection form flagged in shortage.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "metoprolol tartrate",
+        "brand": "Lopressor",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (retrieved 2026-06-23): metoprolol tartrate tCliff UNVERIFIABLE, no Orange Book blockers, nGen=12, not in shortage. Off-patent multi-source IV beta-blocker.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol+tartrate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 12,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: metoprolol tartrate nGen=12 (generic_available_strict=true), shortage=false. Small molecule with nGen>=1 => generic_available=true. IV beta-blocker (esmolol or metoprolol) is Class IIa per 2019 ESC for stable narrow-QRS SVT/AVNRT if vagal maneuvers and adenosine fail.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol+tartrate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Acute termination of hemodynamically STABLE, regular narrow-complex (re-entrant) SVT, in a stepwise generic-only algorithm from the controlling guidelines (2015 ACC/AHA/HRS; 2019 ESC). STEP 1 — vagal maneuvers, preferably the modified Valsalva (supine with passive leg raise) (Class I, LOE B). STEP 2 — IV adenosine 6 mg rapid push, repeat 12 mg if needed (Class IIa), provided no pre-excitation. STEP 3 — if vagal maneuvers and adenosine fail: IV non-dihydropyridine calcium-channel blocker (verapamil OR diltiazem; Class IIa, LOE B) OR an IV beta-blocker (esmolol or metoprolol; Class IIa). Non-DHP CCBs and beta-blockers are avoided in hemodynamic instability, HFrEF, or pre-excited/wide-complex tachycardia. HEMODYNAMICALLY UNSTABLE SVT (out of this stable stratum) is treated with immediate synchronized electrical cardioversion (a procedure). Every pharmacologic component of this frontier — adenosine, diltiazem, verapamil, metoprolol/esmolol — is a marketed generic small molecule; there is NO on-patent agent that is superior for in-hospital acute termination.",
+    "efficacy": {
+      "endpoint": "return to sinus rhythm (cardioversion) at ~1 min after a vagal (modified Valsalva) maneuver, before any drug; modified vs standard Valsalva",
+      "value": [
+        0.3,
+        0.43
+      ],
+      "comparator": "standard (semirecumbent) Valsalva maneuver",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Appelboam A, Reuben A, Mann C, et al. Postural modification to the standard Valsalva manoeuvre for emergency treatment of supraventricular tachycardias (REVERT): a randomised controlled trial. Lancet 2015;386:1747-1753 (PMID 26314489) — multicentre RCT in 10 UK EDs in stable adults with regular narrow-complex SVT, comparing a standard semirecumbent Valsalva with a modified Valsalva (supine + passive leg raise after the strain); primary outcome was sinus rhythm at 1 min. The modified maneuver substantially increased cardioversion versus standard Valsalva and reduced the need for adenosine and other emergency treatment. Protocol and rationale (baseline standard-VM success ~15-17%; target modified-VM cardioversion in the ~27-43% range) read in full at the REVERT protocol paper, Appelboam A, et al. BMJ Open 2014;4:e004525 (PMID 24622951; PMC3963093) L24, L31, L37, L69, L75. value encoded as an indicative cardioversion-rate range [0.30, 0.43] for the modified Valsalva (the published Lancet headline figure is ~43% modified vs ~17% standard); this is a comparison of two GENERIC, drug-free physical maneuvers — both first-line and fully generic.",
+        "doi_pmid": "10.1016/S0140-6736(15)61485-4",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3963093/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "REVERT design and the low standard-Valsalva baseline (5-20% in practice, ~15-17% local audit) read verbatim at the protocol paper PMC3963093 L24, L37, L69, L75. The superiority and safety of the modified Valsalva over the standard Valsalva (significantly higher cardioversion success, no increase in adverse events) is independently confirmed in full text by the meta-analysis Lu Z, Zhu J, et al., J Int Med Res 2024;52 (PMID 38235710; PMC10798081) L18, L54, which pools REVERT (its reference 20) with multiple subsequent RCTs. Status concur — both compared maneuvers are generic/drug-free.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "adenosine: transient asystole/AV block, flushing, chest tightness, dyspnea, sense of impending doom (very short-lived; t1/2 < 10 s); avoid or use caution with pre-excitation and severe coronary disease/bronchospasm",
+        "verapamil/diltiazem: hypotension, bradycardia/AV block; contraindicated in hemodynamic instability, HFrEF/LV systolic dysfunction, suspected VT, and pre-excited AF",
+        "beta-blockers (esmolol/metoprolol): hypotension, bradycardia, bronchospasm; avoid in decompensated HF; caution combining with IV non-DHP CCBs (risk of severe hypotension/bradycardia)",
+        "vagal maneuvers (modified Valsalva): very safe; no increase in adverse events vs standard Valsalva"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Page RL, Joglar JA, Caldwell MA, et al. 2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. Circulation 2016;133:e471-e505 (PMID 26399662) — the controlling US guideline for acute management of stable regular narrow-complex SVT: vagal maneuvers and IV adenosine are recommended first-line (Class I); IV beta-blockers, diltiazem, or verapamil are reasonable for acute treatment when adenosine/vagal maneuvers are ineffective or not feasible; synchronized cardioversion is recommended for hemodynamically unstable SVT and for stable SVT when drug therapy fails. Every recommended pharmacologic agent is available as a generic.",
+        "doi_pmid": "10.1161/CIR.0000000000000310",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000310",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "The 2015 ACC/AHA/HRS acute SVT algorithm (vagal maneuvers + adenosine first-line; IV beta-blocker/diltiazem/verapamil next; synchronized cardioversion for instability or drug failure) is corroborated in full text by the 2019 ESC guideline review by Okutucu S, Gorenek B, Anatol J Cardiol 2019 (PMID 31789617; PMC6955050 L12-L13, L30): vagal maneuvers (supine + leg elevation) Class I LOE B; adenosine considered if vagal fails (Class IIa); IV verapamil/diltiazem (Class IIa, LOE B) and IV esmolol/metoprolol (Class IIa) if vagal maneuvers and adenosine fail. The same generic vagal/beta-blocker/CCB algorithm is independently restated as standard PSVT acute management in Desai NR, et al. 2026 (PMC13055564 L4). The exact 2015 ACC/AHA/HRS citation (Page RL, Joglar JA, et al. Circulation 2016;133:e471-e505) is itself listed as reference 7 in PMC13055564 (L32). Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Brugada J, Katritsis DG, Arbelo E, et al. 2019 ESC Guidelines for the management of patients with supraventricular tachycardia. Eur Heart J 2020;41:655-720 — for acute management of stable narrow-QRS tachycardia and AVNRT: vagal maneuvers (preferably supine with leg elevation) are recommended (Class I, LOE B); IV adenosine should be considered if vagal maneuvers fail and there is no pre-excitation (Class IIa); IV verapamil or diltiazem should be considered if vagal maneuvers and adenosine fail (Class IIa, LOE B); IV beta-blockers (esmolol or metoprolol) should be considered if vagal maneuvers and adenosine fail (Class IIa); synchronized electrical cardioversion is recommended for hemodynamically unstable patients and when drug therapy fails to convert or control the tachycardia (Class I). All recommended drugs are generic.",
+        "doi_pmid": "10.1093/eurheartj/ehz467",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6955050/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "2019 ESC acute narrow-QRS/AVNRT recommendations read verbatim in the official ESC guideline review (PMC6955050): L12 (verapamil/diltiazem Class IIa LOE B if vagal + adenosine fail; original Class I LOE A in prior guidelines), L13 (beta-blockers i.v. esmolol or metoprolol Class IIa LOE B if vagal + adenosine fail), L18 (adenosine upgraded to Class IIa if vagal maneuvers fail and no pre-excitation), L30 (AVNRT: vagal maneuvers supine with leg elevation Class I LOE B). Concurs with the 2015 ACC/AHA/HRS algorithm above (same generic stepwise pathway). Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Appelboam A, Reuben A, Mann C, et al. Postural modification to the standard Valsalva manoeuvre for emergency treatment of supraventricular tachycardias (REVERT): a randomised controlled trial. Lancet 2015;386:1747-1753 (PMID 26314489) — landmark ED RCT establishing the modified Valsalva (supine + passive leg raise) as the preferred first-line vagal maneuver for stable adult SVT, with substantially higher cardioversion than the standard Valsalva and reduced need for adenosine.",
+        "doi_pmid": "10.1016/S0140-6736(15)61485-4",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3963093/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "adenosine",
+        "brand": "Adenocard",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: adenosine tCliff UNVERIFIABLE, no Orange Book blockers, nGen=10, shortage=false. Off-patent multi-source.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adenosine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 10,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: adenosine nGen=10, shortage=false => generic_available=true. First-line pharmacologic agent (after vagal maneuvers) for stable regular narrow-complex SVT.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22adenosine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "diltiazem hydrochloride",
+        "brand": "Cardizem",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: diltiazem hydrochloride tCliff UNVERIFIABLE, no Orange Book blockers, nGen=30, shortage=false. Off-patent multi-source.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diltiazem+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 30,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: diltiazem hydrochloride nGen=30, shortage=false => generic_available=true. IV non-DHP CCB if vagal maneuvers and adenosine fail.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diltiazem+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "verapamil hydrochloride",
+        "brand": "Isoptin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Verapamil not in data/drug-facts.json; direct openFDA drugsfda query (2026-06-22) found 23 marketed ANDA (generic) verapamil products and no active Orange Book exclusivity blocking generics => off-patent, multi-source.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22verapamil%22+AND+openfda.product_type:%22HUMAN+PRESCRIPTION+DRUG%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 23,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Direct openFDA drugsfda query (2026-06-22): 23 marketed ANDA generics => generic_available=true. openFDA shortages query flags 'Verapamil Hydrochloride Injection' as 'To Be Discontinued' => in_shortage=true (kept separate from availability; diltiazem, the co-equal IV non-DHP CCB, is not in shortage, so the generic regimen is fully assemblable).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22verapamil%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "metoprolol tartrate",
+        "brand": "Lopressor",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: metoprolol tartrate tCliff UNVERIFIABLE, no Orange Book blockers, nGen=12, shortage=false. Off-patent multi-source.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol+tartrate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 12,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: metoprolol tartrate nGen=12, shortage=false => generic_available=true. IV beta-blocker option if vagal maneuvers and adenosine fail (esmolol, also generic, nGen=8, is the alternative IV beta-blocker).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol+tartrate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to the frontier — the entire controlling-guideline acute pathway for stable regular narrow-complex SVT is generic. Modified Valsalva (drug-free) first, then IV adenosine, then IV diltiazem/verapamil (non-DHP CCB) or IV metoprolol/esmolol (beta-blocker); synchronized cardioversion (a procedure) for the unstable case outside this stratum. generic_best == frontier_soc: there is no on-patent acute-termination agent to retain efficacy against, so R = 1.0. (The only on-patent agent, intranasal etripamil/CARDAMYST, is a self-administered OUT-of-hospital convenience option that reduces ED visits — it is not superior in efficacy for in-hospital acute termination and is captured under emerging.)",
+    "efficacy": {
+      "endpoint": "return to sinus rhythm (cardioversion) at ~1 min after a vagal (modified Valsalva) maneuver; modified vs standard Valsalva",
+      "value": [
+        0.3,
+        0.43
+      ],
+      "comparator": "standard (semirecumbent) Valsalva maneuver — both arms generic/drug-free",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Appelboam A, Reuben A, Mann C, et al. (REVERT). Lancet 2015;386:1747-1753 (PMID 26314489). Same evidence as frontier — the modified Valsalva maneuver and every downstream drug (adenosine, diltiazem, verapamil, metoprolol/esmolol) are generic, so the generic regimen IS the frontier regimen.",
+        "doi_pmid": "10.1016/S0140-6736(15)61485-4",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3963093/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Same source as frontier (REVERT, PMC3963093); all compared maneuvers/agents are generic per data/drug-facts.json and the direct openFDA verapamil query. Modified-VM superiority over standard VM independently confirmed by meta-analysis PMC10798081 L18, L54. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "adenosine: transient asystole/AV block, flushing, sense of impending doom (very short-lived); avoid with pre-excitation",
+        "verapamil/diltiazem: hypotension, bradycardia/AV block; avoid in instability, HFrEF, suspected VT, pre-excited AF",
+        "beta-blockers (esmolol/metoprolol): hypotension, bradycardia, bronchospasm; avoid in decompensated HF; caution with concomitant IV non-DHP CCB",
+        "vagal maneuvers: very safe; no increase in adverse events vs standard Valsalva"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Page RL, Joglar JA, Caldwell MA, et al. 2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia. Circulation 2016;133:e471-e505 (PMID 26399662) — first-line vagal maneuvers + IV adenosine (Class I); IV beta-blockers/diltiazem/verapamil when adenosine/vagal fail; synchronized cardioversion for instability or drug failure. Every recommended agent is a marketed generic — the generic regimen reproduces the controlling guideline in full.",
+        "doi_pmid": "10.1161/CIR.0000000000000310",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000310",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic-only acute SVT algorithm confirmed verbatim via the 2019 ESC guideline review (PMC6955050 L12-L13, L18, L30) and independently restated as standard PSVT acute management in Desai NR, et al. 2026 (PMC13055564 L4). All agents (adenosine, diltiazem, verapamil, metoprolol/esmolol) are generic per data/drug-facts.json + direct openFDA query for verapamil. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "etripamil",
+          "brand": "Cardamyst",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Etripamil (CARDAMYST) intranasal spray, a short-acting L-type calcium-channel blocker developed by Milestone Pharmaceuticals, was recently approved by the US FDA for conversion of acute symptomatic episodes of paroxysmal SVT to sinus rhythm in adults (reported in Desai NR, et al. 2026, PMC13055564 L27). It is NOT in data/drug-facts.json; as a newly approved, on-patent branded product it has no marketed generic (generic_available=false). It is an out-of-hospital, patient self-administered convenience agent that reduces ED visits — it is not established as superior in efficacy to the generic in-hospital pathway (vagal + adenosine + IV CCB/beta-blocker), so it does not change the frontier-vs-generic efficacy retention.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13055564/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Etripamil (CARDAMYST) is a newly FDA-approved on-patent branded product (Milestone Pharmaceuticals); no marketed generic exists => generic_available=false. Self-administered intranasal CCB for out-of-hospital PSVT termination.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13055564/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Intranasal short-acting L-type calcium-channel blocker for patient self-administration during a PSVT episode at home/out-of-hospital (NODE-1/RAPID program), aiming to terminate the episode and avoid an ED visit. Adjacent to — not superior to — the in-hospital generic acute pathway; relevance is convenience/site-of-care, not efficacy gain.",
+      "efficacy": {
+        "endpoint": "self-administered conversion of acute PSVT to sinus rhythm / reduction in ED visits",
+        "value": null,
+        "comparator": "placebo nasal spray",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Pokorney SD, Camm AJ, Dorian P, et al. Self-Administered Etripamil and Emergency Department Visits in Supraventricular Tachycardia. (analysis reported 2025; PMC11983288) — self-administration of intranasal etripamil for PSVT at home was associated with a reduced need for emergency department visits. Etripamil was first described for SVT in the 2019 ESC guidelines based on the NODE-1 trial (Efficacy and Safety of Intranasal MSP-2017 [etripamil] for the Conversion of PSVT to Sinus Rhythm), where it showed high efficacy for rapid termination and was generally well tolerated (PMC6955050 L14).",
+          "doi_pmid": "PMC11983288",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11983288/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "nasal congestion/discomfort and local administration-site reactions",
+          "transient hypotension and bradycardia (calcium-channel blockade)",
+          "first-degree AV block"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Pokorney SD, Camm AJ, Dorian P, et al. Self-Administered Etripamil and Emergency Department Visits in Supraventricular Tachycardia. 2025 (PMC11983288) — self-administered intranasal etripamil reduced ED visits for PSVT episodes. Now FDA-approved as CARDAMYST (per PMC13055564 L27). On-patent; no generic. Listed as emerging (site-of-care/convenience), not as a superior in-hospital SoC agent.",
+          "doi_pmid": "PMC11983288",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11983288/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "acute termination of hemodynamically stable, regular narrow-complex SVT (return to sinus rhythm). The frontier standard of care from the controlling guidelines (2015 ACC/AHA/HRS; 2019 ESC) is itself composed entirely of generic interventions: modified Valsalva (drug-free), then IV adenosine, then IV diltiazem/verapamil or IV metoprolol/esmolol, with synchronized cardioversion (a procedure) for the unstable case outside this stratum. There is NO on-patent agent that is superior for in-hospital acute termination — the only on-patent drug, intranasal etripamil (CARDAMYST), is an out-of-hospital self-administered convenience option that reduces ED visits, not an efficacy advance over the generic pathway. generic_best == frontier_soc, so efficacy retention is exactly 1.0 by construction.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Page RL, Joglar JA, Caldwell MA, Calkins H, Conti JB, Deal BJ, et al. 2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. Circulation 2016;133:e471-e505 (acute management of stable regular narrow-complex SVT: vagal maneuvers + IV adenosine first-line; IV beta-blockers, diltiazem, or verapamil next; synchronized cardioversion for instability/drug failure).",
+      "doi_pmid": "10.1161/CIR.0000000000000310",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000310",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Controlling US Tier-1 guideline. Acute SVT algorithm confirmed verbatim through the 2019 ESC guideline review read in full (PMC6955050 L12 verapamil/diltiazem Class IIa LOE B; L13 beta-blockers esmolol/metoprolol Class IIa; L18 adenosine Class IIa; L30 AVNRT vagal supine+leg-elevation Class I LOE B) and independently restated as standard PSVT acute care in Desai NR, et al. 2026 (PMC13055564 L4); the 2015 ACC/AHA/HRS document is cited as reference 7 there (L32). Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Brugada J, Katritsis DG, Arbelo E, Arribas F, Bax JJ, Blomstrom-Lundqvist C, et al. 2019 ESC Guidelines for the management of patients with supraventricular tachycardia. Eur Heart J 2020;41:655-720 — acute stable narrow-QRS SVT/AVNRT: vagal maneuvers (supine, leg elevation) Class I LOE B; adenosine Class IIa if vagal fails and no pre-excitation; IV verapamil/diltiazem Class IIa LOE B and IV esmolol/metoprolol Class IIa if vagal + adenosine fail; synchronized cardioversion Class I for instability or drug failure.",
+      "doi_pmid": "10.1093/eurheartj/ehz467",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6955050/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "2019 ESC acute-management recommendations read verbatim in the official ESC guideline review (PMC6955050 L12-L13, L18, L30). Concurs with the 2015 ACC/AHA/HRS algorithm (same generic stepwise pathway). Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

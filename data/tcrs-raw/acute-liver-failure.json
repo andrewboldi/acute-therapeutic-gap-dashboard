@@ -1,0 +1,368 @@
+{
+  "disease_id": "acute-liver-failure",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Fernandez J, Bassegoda O, Toapanta D, Bernal W. Acute liver failure: A practical update. JHEP Rep 2024;6(9):101131. Acute liver failure (ALF) is rare, with a reported yearly incidence of 1-6 cases per million population in developed countries (and higher in developing countries with limited hepatitis-virus vaccination); paracetamol/acetaminophen overdose is the single most common cause of ALF in the US (46% of cases) and UK (60%). Reported only as a per-million incidence rate (not absolute annual deaths), so mortality is set null per weighting rules; no clean standalone GBD 2021 cause matches 'acute liver failure', so dalys=null. Anchored to the US Acute Liver Failure Study Group registry (Ostapowicz G, et al. Ann Intern Med 2002;137:947-954, PMID 12484709) showing acetaminophen as the leading US ALF etiology.",
+      "doi_pmid": "39247179",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11337735/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "ALF burden cross-read across three independent sources: Fernandez 2024 (PMC11337735 L16, paperclip line-verified: 'A yearly incidence of 1-6 cases per million population has been reported in developed countries'; L21 paracetamol is the most common US cause at 46%), the US Acute Liver Failure Study Group prospective registry (Ostapowicz 2002, Ann Intern Med 137:947-954, PMID 12484709, cited in Licata 2022 PMC9399785 L141 - acetaminophen the leading US ALF cause), and Licata 2022 (PMC9399785 L17, paperclip line-verified: 'an intentional overdose of APAP is the most common cause of acute liver failure (ALF)' in the US, ~60,000 hospitalized/yr). Sources concur on incidence order-of-magnitude and on acetaminophen as the dominant US etiology. Only a per-million incidence rate is citable (no absolute annual ALF death count), so mortality=null; no clean GBD 2021 'acute liver failure' cause, so dalys=null.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "acute-liver-failure",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "acetaminophen-induced",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "acetylcysteine",
+            "brand": "ACETADOTE (acetylcysteine) injection 20% IV, NDA021539; generic acetylcysteine IV and oral solution (N-acetylcysteine, NAC) - the etiology-specific antidote for acetaminophen-induced ALF",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8747894", "expiry": "2032-05-08", "use_code": null },
+                { "patent_no": "9327028", "expiry": "2031-07-21", "use_code": null },
+                { "patent_no": "9561204", "expiry": "2032-05-08", "use_code": null },
+                { "patent_no": "8722738", "expiry": "2032-04-06", "use_code": null }
+              ],
+              "cliff_date": "2032-05-08",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved in data/drug-facts.json from FDA Orange Book + openFDA (acetylcysteine: tCliff 2032-05-08 reflects branded ACETADOTE/Cetylev formulation patents, nGen=15 marketed generics, shortage=false, generic_available_strict=true). The acetylcysteine molecule is long off-patent (in clinical use as a paracetamol antidote since the 1970s); the residual Orange Book patents cover specific branded IV/effervescent formulations and do not block the 15 marketed generic acetylcysteine products.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetylcysteine%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (acetylcysteine: nGen=15 marketed generics, shortage=false, generic_available_strict=true), resolved from openFDA drugsfda marketed-ANDA count and the FDA drug shortages database. Acetylcysteine is a small molecule with 15 marketed generics, so generic_available=true; not in shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22acetylcysteine%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Marketed-generic count (15 ANDAs) and not-in-shortage status both taken from FDA-resolved drug-facts.json (openFDA drugsfda + FDA shortages database). Small molecule with nGen>=1, so generic_available=true.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Acetaminophen-induced ALF is treated with the etiology-specific antidote N-acetylcysteine (NAC) - a glutathione precursor / sulfhydryl donor that replenishes hepatic glutathione and scavenges the toxic NAPQI metabolite - layered on ICU supportive care and transplant evaluation. The ACG 2023 guideline and AASLD/European practice recommend: IV NAC in ALL cases of acetaminophen overdose/ALF (e.g. 150 mg/kg over 1 h, 50 mg/kg over 4 h, 100 mg/kg over 16 h, continued for days while encephalopathic); ICU admission for serial neuro checks; intracranial-hypertension management (raise head >30 deg, core temp <37 C, mannitol or hypertonic saline, continuous renal replacement therapy [CRRT] to keep ammonia <100 umol/L, intubation/sedation for grade 3-4 HE); norepinephrine as the vasopressor of choice for shock; and early listing/transfer for emergency liver transplantation per King's College criteria. NAC also improves transplant-free survival in EARLY-stage (coma grade 1-2) NON-acetaminophen ALF (Lee 2009).",
+        "efficacy": {
+          "endpoint": "transplant-free survival / prevention of progression of acetaminophen-induced acute liver failure",
+          "value": 1,
+          "comparator": "no antidote / untreated acetaminophen overdose (no NAC-vs-placebo RCT is ethical in nomogram-positive or hepatotoxic patients; efficacy established by the Keays 1991 fulminant-hepatic-failure RCT, national multicenter cohorts vs historical untreated controls, the FDA Acetadote label, and the ACG 2023 guideline). NAC IS the antidote; there is no superior on-patent agent for acetaminophen-induced ALF.",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Licata A, Minissale MG, Stankeviciute S, et al. N-Acetylcysteine for Preventing Acetaminophen-Induced Liver Injury: A Comprehensive Review. Front Pharmacol 2022;13:828565. Systematic review of 34 studies / 19,580 patients: NAC prevents mortality and liver injury; only 2,376/19,580 developed hepatotoxicity. In Keays 1991, NAC was a safe and effective treatment for fulminant hepatic failure after APAP overdose (mortality 52% with NAC vs 80% in controls) (L60); NAC efficacy is time-dependent, with treatment within 8 h and no later than 24 h preventing/minimizing hepatotoxicity (L13, L78).",
+            "doi_pmid": "36034846",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399785/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "NAC-as-antidote for acetaminophen-induced ALF cross-verified across the ACG 2023 guideline (Tier 1: Am J Gastroenterol 2023;118(7):1128-1153, PMID 37377263, NAC for acetaminophen hepatotoxicity/ALF), an FDA-cleared comprehensive review (Licata 2022, PMC9399785 L13/L60/L78, paperclip line-verified: NAC prevents mortality/hepatotoxicity; Keays RCT 52% vs 80% mortality), and the European/AASLD practice update (Fernandez 2024, PMC11337735 L21/L38/L41, paperclip line-verified: paracetamol ALF self-limits with supportive therapy + NAC; NAC in all cases of paracetamol overdose). Concur. value=1 denotes NAC IS the antidote/standard of care with no superior on-patent frontier agent (per task and Axiom 5: frontier == generic).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "anaphylactoid (non-immune, histamine-mediated) reactions with IV NAC - flushing, urticaria, rarely bronchospasm and hypotension; managed by pausing/slowing the infusion and antihistamines",
+            "nausea/vomiting (more prominent with the 72-h oral regimen)",
+            "the supportive-care bundle carries its own risks: CRRT/line complications, intracranial-pressure-monitoring bleeding, vasopressor-related ischemia, ventilator-associated pneumonia and high infection susceptibility (bacterial infection in 60-80% of ALF patients)",
+            "NAC does not reverse established acetaminophen-induced ALF in all patients - massive overdoses may progress to grade 3-4 hepatic encephalopathy and death despite prompt NAC, which is why emergency transplant evaluation is integral",
+            "rare deaths from IV NAC dosing/calculation errors with multi-ampoule formulations"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Shingina A, Mukhtar N, Wakim-Fleming J, et al. Acute Liver Failure Guidelines. Am J Gastroenterol 2023;118(7):1128-1153. ACG Clinical Guideline (GRADE methodology) on the diagnosis and management of acute liver failure: N-acetylcysteine is recommended for acetaminophen-induced hepatotoxicity/ALF (with activated charcoal coadministration improving outcomes when given early), alongside ICU supportive care, management of complications (intracranial hypertension, infection, AKI), and timely evaluation/listing for emergency liver transplantation.",
+            "doi_pmid": "37377263",
+            "url": "https://journals.lww.com/ajg/fulltext/2023/07000/acute_liver_failure_guidelines.14.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Controlling-guideline status and content cross-verified: the ACG 2023 ALF guideline (Am J Gastroenterol 2023;118(7):1128-1153) citation, journal, volume/issue/pages, year and PMID 37377263 confirmed via NCBI PubMed and the journal full-text page (journals.lww.com/ajg, July 2023), with NAC-for-acetaminophen and transplant recommendations corroborated by the ACG-guideline highlights paper (PMC10885416) and by the European/AASLD practice update Fernandez 2024 (PMC11337735 L38/L41, paperclip line-verified: NAC in all cases of paracetamol overdose; aetiological treatment + ICU support + emergency transplant). Concur.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Fernandez J, Bassegoda O, Toapanta D, Bernal W. Acute liver failure: A practical update. JHEP Rep 2024;6(9):101131. European/AASLD-aligned practice update: paracetamol-related ALF usually self-limits with supportive therapy and N-acetylcysteine (L21); IV NAC is given in all cases of paracetamol overdose and improves transplant-free survival in non-paracetamol ALF with early (grade 1-2) hepatic encephalopathy (L38); ICU bundle (Table 3, L39) includes intracranial-pressure management (mannitol/hypertonic saline, non-invasive ICP monitoring), continuous renal replacement therapy to keep ammonia <100 umol/L, and norepinephrine as the vasopressor of choice; emergency liver transplantation for irreversible disease.",
+            "doi_pmid": "39247179",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11337735/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "ACETADOTE (acetylcysteine) injection, for intravenous use. Prescribing information, NDA021539 (Cumberland Pharmaceuticals). Acetylcysteine IV is indicated to prevent or lessen hepatic injury after ingestion of a potentially hepatotoxic quantity of acetaminophen; given as a weight-based three-bag regimen over 21 h (150 mg/kg over 1 h, then 50 mg/kg over 4 h, then 100 mg/kg over 16 h); treatment decisions use the Rumack-Matthew nomogram and are most efficacious when started within 8-10 h of ingestion; warns of anaphylactoid reactions during the loading dose.",
+            "doi_pmid": null,
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/021539s029lbl.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "FDA Acetadote label (NDA021539) read directly in the paperclip /fda/us corpus (doc fda_63921bc83ccd and fda_34d116339618): acetylcysteine IV is the antidote for acetaminophen overdose to prevent/reduce hepatic injury, weight-based three-bag 21-h regimen, Rumack-Matthew nomogram, 8-h window, anaphylactoid-reaction warning. Concurs with the ACG 2023 guideline and Licata 2022 review.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "acetylcysteine",
+            "brand": "generic acetylcysteine (N-acetylcysteine, NAC) IV 20% solution and oral solution (15 marketed ANDAs); supportive-care molecules (norepinephrine, mannitol, hypertonic saline, CRRT) are likewise generic",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8747894", "expiry": "2032-05-08", "use_code": null },
+                { "patent_no": "9327028", "expiry": "2031-07-21", "use_code": null },
+                { "patent_no": "9561204", "expiry": "2032-05-08", "use_code": null },
+                { "patent_no": "8722738", "expiry": "2032-04-06", "use_code": null }
+              ],
+              "cliff_date": "2032-05-08",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as frontier (acetylcysteine / NAC). The molecule is long off-patent and 15 generic acetylcysteine products (IV and oral) are marketed (data/drug-facts.json nGen=15, generic_available_strict=true); residual Orange Book patents (tCliff 2032-05-08) cover specific branded formulations only and do not block the marketed generics. The supportive-care agents in the bundle (norepinephrine bitartrate, mannitol, hypertonic saline) are also generic-available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetylcysteine%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (acetylcysteine: nGen=15, shortage=false). The first-line frontier regimen for acetaminophen-induced ALF is itself entirely generic-available, so generic_best == frontier_soc (same antidote, N-acetylcysteine, plus a generic ICU supportive-care bundle). NAC IS the antidote and IS generic - there is no superior on-patent frontier to retain efficacy against.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22acetylcysteine%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier - the etiology-specific antidote N-acetylcysteine (IV or oral, glutathione precursor / NAPQI scavenger) plus generic ICU supportive care (norepinephrine vasopressor, mannitol/hypertonic saline for intracranial hypertension, CRRT for ammonia control) and emergency transplant evaluation. Every pharmacologic component is a generic small molecule, so there is no separate 'best generic' to assemble; the frontier standard of care IS generic.",
+        "efficacy": {
+          "endpoint": "transplant-free survival / prevention of progression of acetaminophen-induced acute liver failure",
+          "value": 1,
+          "comparator": "no antidote / untreated overdose (identical to frontier; same molecule and same supportive-care bundle, all generic-available)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Licata A, Minissale MG, Stankeviciute S, et al. N-Acetylcysteine for Preventing Acetaminophen-Induced Liver Injury: A Comprehensive Review. Front Pharmacol 2022;13:828565. Both IV and oral acetylcysteine regimens are efficacious and both are generic-available, so the generic regimen is identical in efficacy to the frontier antidote; in fulminant hepatic failure from APAP, NAC reduced mortality (52% vs 80% in Keays 1991, L60). Generic N-acetylcysteine IS the standard antidote; efficacy retention is 1 by identity.",
+            "doi_pmid": "36034846",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399785/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Frontier and generic are the same molecule (N-acetylcysteine) plus a generic supportive-care bundle, so R=1 by identity. Corroborated by Licata 2022 (PMC9399785 L60/L78, paperclip line-verified: NAC prevents mortality/hepatotoxicity, oral and IV regimens efficacious), Fernandez 2024 (PMC11337735 L21/L38, paperclip line-verified: paracetamol ALF managed with NAC + supportive care; norepinephrine the vasopressor of choice), and drug-facts.json (15 marketed acetylcysteine generics, not in shortage). No superior on-patent frontier exists.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier (anaphylactoid reactions with IV NAC; nausea/vomiting more prominent with oral; CRRT/line and ICP-monitoring complications; vasopressor ischemia; high infection susceptibility)",
+            "not in shortage (drug-facts.json shortage=false); 15 marketed generic acetylcysteine ANDAs (IV and oral); supportive-care agents also generic"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Shingina A, Mukhtar N, Wakim-Fleming J, et al. Acute Liver Failure Guidelines. Am J Gastroenterol 2023;118(7):1128-1153. The ACG 2023 ALF guideline recommends N-acetylcysteine for acetaminophen-induced hepatotoxicity/ALF plus ICU supportive care and emergency transplant evaluation; the antidote and the supportive-care molecules are all generic-available, so the generic-available regimen IS the frontier standard of care - no superior on-patent agent exists.",
+            "doi_pmid": "37377263",
+            "url": "https://journals.lww.com/ajg/fulltext/2023/07000/acute_liver_failure_guidelines.14.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "data/drug-facts.json - acetylcysteine has 15 marketed generic ANDAs (IV and oral, generic_available true), confirming the etiology-specific antidote molecule for acetaminophen-induced ALF is generic-available; not in shortage.",
+            "doi_pmid": null,
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetylcysteine%22&limit=50",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "fomepizole",
+              "brand": "ANTIZOL / generic fomepizole (4-methylpyrazole), CYP2E1 inhibitor used off-label as an adjunct in massive acetaminophen overdose / acetaminophen-induced ALF",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": "2027-06-30",
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Fomepizole (4-methylpyrazole) is FDA-approved for methanol/ethylene glycol poisoning and is generic (data/drug-facts.json fomepizole: nGen=4, generic_available_strict=true, tCliff 2027-06-30); its use in acetaminophen overdose / acetaminophen-induced ALF is off-label/adjunctive (inhibits CYP2E1, reducing NAPQI formation). Surfaced as emerging because adjunctive fomepizole use in severe APAP poisoning has risen but is NOT a replacement for NAC and lacks RCT support.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fomepizole%22&limit=50",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "orange_book"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": 4,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "data/drug-facts.json (fomepizole: nGen=4, shortage=false, generic_available_strict=true). Fomepizole is a generic small molecule (approved as ANTIZOL for toxic alcohols), used adjunctively/off-label with NAC in massive acetaminophen overdose / acetaminophen-induced ALF. Surfaced as an emerging adjunct, not a frontier replacement for NAC.",
+                    "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22fomepizole%22&limit=5",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Adjunctive CYP2E1 inhibitor (fomepizole / 4-methylpyrazole) added to NAC in massive/refractory acetaminophen overdose at risk of progressing to ALF, to reduce formation of the toxic NAPQI metabolite; combined with NAC and, in extreme cases, hemodialysis. An off-label adjunct, NOT a replacement for NAC and without controlled-trial efficacy support in acetaminophen-induced ALF.",
+          "efficacy": {
+            "endpoint": "prevention of hepatotoxicity / progression to ALF in massive acetaminophen overdose (adjunct to NAC); mechanistic/observational only",
+            "value": null,
+            "comparator": "NAC alone (no RCT; supported by mechanistic data and case reports/series; not validated for established acetaminophen-induced ALF)",
+            "trial_ref": {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Popescu M, Bratu A, Agapie M, et al. The Use and Potential Benefits of N-Acetylcysteine in Non-Acetaminophen Acute Liver Failure: An Etiology-Based Review. Biomedicines 2024;12(3):676. Notes adjuncts beyond NAC (including fomepizole as a CYP2E1 inhibitor reducing NAPQI formation) in severe acetaminophen toxicity; evidence is mechanistic/case-based and not established for reversing acetaminophen-induced ALF, where NAC plus supportive care and transplant remain standard.",
+              "doi_pmid": "38540289",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10967777/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "generally well tolerated; headache, nausea, dizziness, mild infusion-site reactions",
+              "adjunct only - does not replace NAC; evidence base is mechanistic/observational, no controlled efficacy trial in acetaminophen-induced ALF"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Popescu M, Bratu A, Agapie M, et al. The Use and Potential Benefits of N-Acetylcysteine in Non-Acetaminophen Acute Liver Failure: An Etiology-Based Review. Biomedicines 2024;12(3):676. Fomepizole (CYP2E1 inhibitor) is an off-label adjunct to NAC in severe acetaminophen toxicity; mechanistic/case-based evidence only, not a frontier replacement and unvalidated for established acetaminophen-induced ALF.",
+              "doi_pmid": "38540289",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10967777/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "transplant-free survival / prevention of progression of acetaminophen-induced acute liver failure - frontier and generic are the SAME regimen (N-acetylcysteine, the etiology-specific antidote, IV or oral, plus a generic ICU supportive-care bundle and emergency transplant evaluation). NAC IS the antidote and IS generic-available; the supportive-care molecules (norepinephrine, mannitol, hypertonic saline, CRRT) are also generic. There is no superior on-patent frontier agent.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Shingina A, Mukhtar N, Wakim-Fleming J, et al. Acute Liver Failure Guidelines. Am J Gastroenterol 2023;118(7):1128-1153. PMID 37377263. ACG Clinical Guideline (GRADE) for diagnosis and management of acute liver failure: N-acetylcysteine for acetaminophen-induced hepatotoxicity/ALF (activated charcoal coadministration improves outcomes early), ICU supportive care, management of intracranial hypertension/infection/AKI, and timely evaluation/listing for emergency liver transplantation. The controlling US guideline for ALF.",
+          "doi_pmid": "37377263",
+          "url": "https://journals.lww.com/ajg/fulltext/2023/07000/acute_liver_failure_guidelines.14.aspx",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Controlling-guideline status cross-verified across the ACG 2023 ALF guideline (Am J Gastroenterol 2023;118(7):1128-1153, PMID 37377263, citation/journal/pages/year confirmed via NCBI PubMed and journals.lww.com full-text), the European/AASLD practice update Fernandez 2024 (PMC11337735 L38/L41, paperclip line-verified: NAC in all cases of paracetamol overdose, aetiological treatment + ICU support + emergency transplant), and the FDA Acetadote label (NDA021539, read in /fda/us corpus: IV acetylcysteine to prevent/lessen acetaminophen hepatic injury). Concur.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Lee WM, Hynan LS, Rossaro L, Fontana RJ, Stravitz RT, Larson AM, et al. Intravenous N-Acetylcysteine Improves Transplant-free Survival in Early Stage Non-acetaminophen Acute Liver Failure. Gastroenterology 2009;137(3):856-864, 864.e1. PMID 19524577. Landmark placebo-controlled US Acute Liver Failure Study Group RCT: in non-acetaminophen ALF, IV NAC significantly improved transplant-free survival in patients with EARLY (coma grade 1-2) hepatic encephalopathy (no benefit at grade 3-4), supporting NAC use across ALF etiologies; for the acetaminophen-induced stratum NAC is the unequivocal etiology-specific antidote.",
+          "doi_pmid": "19524577",
+          "url": "https://doi.org/10.1053/j.gastro.2009.06.006",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Lee 2009 non-APAP-ALF NAC benefit cross-verified: the Lee 2009 Gastroenterology RCT (137(3):856-864, PMID 19524577, doi 10.1053/j.gastro.2009.06.006) citation confirmed verbatim from the Licata 2022 bibliography (PMC9399785 L133, paperclip line-verified) and the Fernandez 2024 bibliography (PMC11337735 L120, paperclip line-verified, ref 28); its finding (IV NAC improves transplant-free survival in early-stage non-acetaminophen ALF) is stated in Licata 2022 L81 and Fernandez 2024 L38 (benefit only at HE grade 1-2), and is reinforced by the Amjad 2022 systematic review/meta-analysis (PMC8942009: NAC improved transplant-free survival in non-acetaminophen ALF). Concur.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

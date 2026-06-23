@@ -1,0 +1,824 @@
+{
+  "disease_id": "status-migrainosus",
+  "stratum": {
+    "line_of_therapy": "1L ED",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "prochlorperazine",
+        "brand": "Compazine",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: no unexpired patent/exclusivity blockers resolved for prochlorperazine (t_cliff UNVERIFIABLE in data/drug-facts.json); long-established generic injectable antidopaminergic.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 19,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages marketed-generic count for prochlorperazine (nGen=19, not in shortage), resolved in data/drug-facts.json.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prochlorperazine%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "metoclopramide hydrochloride",
+        "brand": "Reglan",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "11020361",
+              "expiry": "2029-12-22"
+            },
+            {
+              "patent_no": "8334281",
+              "expiry": "2030-05-16"
+            },
+            {
+              "patent_no": "12377064",
+              "expiry": "2038-11-17"
+            }
+          ],
+          "cliff_date": "2038-11-17",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent data for metoclopramide hydrochloride (resolved in data/drug-facts.json). Newer formulation patents do not block the long-marketed IV metoclopramide ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages marketed-generic count for metoclopramide hydrochloride (nGen=3, not in shortage), resolved in data/drug-facts.json; generic IV metoclopramide widely available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoclopramide%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "ketorolac tromethamine",
+        "brand": "Toradol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: ketorolac tromethamine injection is off-patent (long-established generic NSAID); no unexpired blockers. Drug not present in data/drug-facts.json, so availability resolved by direct openFDA query.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 30,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: ketorolac tromethamine has ~30 marketed ANDA generics including multiple injectable applications (e.g. ANDA040453). openFDA shortages: ketorolac injection is on the Current FDA shortage list (multiple 15/30/60 mg NDCs, some 'Available', some 'Unavailable') — generic exists and shortage is independent of availability.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ketorolac%20tromethamine%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Two openFDA endpoints queried directly: drugsfda returned 30 ANDA applications for ketorolac tromethamine (injectable forms present); shortages.json returned status 'Current' across multiple injectable NDCs with mixed Available/Unavailable presentations. Marketed generic exists (generic_available=true); in_shortage=true recorded separately per brief.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "magnesium sulfate",
+        "brand": "(generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "CGT-exclusivity",
+              "expiry": "2026-02-01"
+            }
+          ],
+          "cliff_date": "2026-02-01",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: only a competitive-generic-therapy (CGT) exclusivity tag (expiry 2026-02-01) resolved for magnesium sulfate; the molecule itself is a ubiquitous off-patent electrolyte (data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages marketed-generic count for magnesium sulfate (nGen=20, not in shortage), resolved in data/drug-facts.json.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium%20sulfate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dihydroergotamine mesylate",
+        "brand": "D.H.E. 45",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: the injectable dihydroergotamine mesylate (D.H.E. 45) reference product is off-patent; remaining patents/NDAs cover newer nasal/inhaled formulations, not the IV ergot. Drug not in data/drug-facts.json; availability resolved by direct openFDA query.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: dihydroergotamine mesylate has multiple marketed ANDA injectable generics (e.g. ANDA040453, ANDA206621, ANDA216747 — dosage_form INJECTABLE); shortages.json returns no active shortage record for the injection. Generic IV DHE available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dihydroergotamine%20mesylate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda returned 9 ANDA applications for dihydroergotamine mesylate, of which ANDA040453/ANDA206621/ANDA216747 carry INJECTABLE dosage forms (the IV/IM ergot used in the ED); shortages.json returned no current shortage for the injection. Generic_available=true confirmed by direct query (drug absent from drug-facts.json).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dexamethasone",
+        "brand": "Decadron",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "10028965",
+              "expiry": "2034-05-23"
+            },
+            {
+              "patent_no": "8563027",
+              "expiry": "2030-02-12"
+            }
+          ],
+          "cliff_date": "2041-04-26",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent/exclusivity for dexamethasone (resolved in data/drug-facts.json). Listed patents cover newer specialty products (e.g. ophthalmic/implant); they do not block the 49 already-marketed dexamethasone ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 49,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2019-02-08",
+          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages: dexamethasone has 49 marketed generics (generic exists) but appears on the FDA shortage list (data/drug-facts.json). Shortage is handled by the dashboard's exclude-shortaged toggle, not by erasing the generic.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Parenteral multimodal ED migraine protocol (American Headache Society 2016): IV antidopaminergic (prochlorperazine OR metoclopramide, D2 antagonist) + IV ketorolac (NSAID) + IV magnesium sulfate + IV fluids, with diphenhydramine co-administered to prevent akathisia/dystonia, optional IV dihydroergotamine (ergot 5-HT1B/1D agonist) for refractory attacks, and a single dose of dexamethasone to reduce 24-72h recurrence. Opioids deliberately avoided. Every component is a generic small molecule.",
+    "efficacy": {
+      "endpoint": "Change in migraine pain (numeric rating scale) at 30-60 min in the ED; sustained relief / freedom from recurrence at 24-72h",
+      "value": [
+        3,
+        4.5
+      ],
+      "comparator": "head-to-head among the generic antidopaminergics (prochlorperazine vs metoclopramide vs magnesium); no superior on-patent ED comparator",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Kandil M, Jaber S, Desai D, et al. MAGraine: Magnesium compared to conventional therapy for treatment of migraines. Am J Emerg Med. 2021;39:28-33.",
+        "doi_pmid": "10.1016/j.ajem.2020.09.033",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489225/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "MAGraine double-blind RCT (PMC7489225, read full text L6/L27-L38): adults with ED migraine randomized to IV magnesium 2g, metoclopramide 10mg, or prochlorperazine 10mg. Median NRS decrease −3 across all arms at 30 min (p=0.71); at 60 min −4 (Mg) / −3 (metoclopramide) / −4.5 (prochlorperazine) (p=0.27); 120 min p=0.66; no significant difference in ED LOS, rescue analgesia, or adverse events; post-hoc magnesium non-inferior to both antidopaminergics. >70% received IV diphenhydramine for akathisia prophylaxis and concomitant dexamethasone/NSAIDs/ondansetron were used. Independently corroborated by the Friedman 2008 (Ann Emerg Med, PMID 18006188) and Jones 1996 (Am J Emerg Med, PMID 8639197) randomized head-to-head prochlorperazine-vs-metoclopramide trials cited in the Jiang systematic review (PMC6750235 L98,L102). status:concur.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "antidopaminergics (prochlorperazine/metoclopramide): akathisia and acute dystonia (mitigated by co-administered IV diphenhydramine), drowsiness, QT prolongation",
+        "ketorolac: GI bleeding/ulceration, renal impairment (avoid in renal failure/volume depletion)",
+        "dihydroergotamine: vasoconstriction (chest tightness, leg cramps, paresthesias); contraindicated in pregnancy, recent triptan use (<24h), uncontrolled hypertension, and coronary/peripheral vascular disease",
+        "magnesium: flushing, hypotension with rapid infusion",
+        "dexamethasone (single dose): transient hyperglycemia, well tolerated"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Orr SL, Friedman BW, Christie S, et al. Management of Adults With Acute Migraine in the Emergency Department: The American Headache Society Evidence Assessment of Parenteral Pharmacotherapies. Headache. 2016;56(6):911-940.",
+        "doi_pmid": "10.1111/head.12835",
+        "url": "https://doi.org/10.1111/head.12835",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "AHS 2016 evidence assessment gives a 'should offer' (favorable) recommendation to IV prochlorperazine, IV metoclopramide, and subcutaneous sumatriptan for acute migraine in the ED, and supports IV/IM ketorolac, IV magnesium (for migraine with aura), dihydroergotamine, and dexamethasone (to prevent recurrence) while explicitly recommending against routine opioids (hydromorphone/morphine). Independently corroborated by Zarei et al. comprehensive ED review (PMC10016134, [OK] on commit; read full text L12/L50-L53): 'The European Federation for Neurological Sciences (EFNS) and the American Headache Society (AHS) have recommended using DHE'; ketorolac 30-60mg with 'No significant difference ... between ketorolac, dexamethasone, metoclopramide, and chlorpromazine'; dexamethasone and magnesium prevent recurrence/severe attacks; opioids 'not recommended as a routine treatment method, especially in the emergency department'. status:concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Zarei M, Hajipoor Kashgsaray N, Asheghi M, et al. Non-opioid Intravenous Drugs for Pain Management in Patients Presenting with Acute Migraine Pain in the Emergency Department: A Comprehensive Literature Review. Anesth Pain Med. 2022;12(5):e132904.",
+        "doi_pmid": "10.5812/aapm-132904",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10016134/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read full text (L12, L35, L49-L53): confirms the generic ED armamentarium — NSAIDs (incl. ketorolac), dihydroergotamine, antidopaminergics (prochlorperazine/metoclopramide/haloperidol), magnesium sulfate, and dexamethasone — and that AHS/EFNS recommend DHE; ketorolac equivalent to dexamethasone/metoclopramide/chlorpromazine; dexamethasone+magnesium prevent recurrence; opioids not recommended routinely. Verified [OK] on repo commit (paperclip repo wave-status-migrainosus).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Friedman BW, Esses D, Solorzano C, et al. A randomized controlled trial of prochlorperazine versus metoclopramide for treatment of acute migraine. Ann Emerg Med. 2008;52(4):399-406.",
+        "doi_pmid": "18006188",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18006188/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Landmark ED head-to-head: IV prochlorperazine vs IV metoclopramide (both with diphenhydramine) for acute migraine; both produce substantial pain relief, establishing the two generic antidopaminergics as interchangeable first-line ED agents. Reference identified and cross-cited verbatim in the Jiang metoclopramide systematic review (PMC6750235 L102) and the Jones 1996 trial (PMID 8639197, PMC6750235 L98); both confirm the prochlorperazine-vs-metoclopramide head-to-head body of evidence. status:concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "prochlorperazine",
+        "brand": "Compazine",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: no unexpired blockers for prochlorperazine; 19 marketed generics (data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 19,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: prochlorperazine has 19 marketed generics and is not in shortage (data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prochlorperazine%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "metoclopramide hydrochloride",
+        "brand": "Reglan",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8334281",
+              "expiry": "2030-05-16"
+            }
+          ],
+          "cliff_date": "2038-11-17",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent data for metoclopramide (data/drug-facts.json); newer-formulation patents do not block the 3 marketed IV metoclopramide ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: metoclopramide hydrochloride has 3 marketed generics and is not in shortage (data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoclopramide%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "ketorolac tromethamine",
+        "brand": "Toradol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: ketorolac tromethamine injection is off-patent. Availability resolved by direct openFDA query (drug absent from data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 30,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: ~30 ANDA generics (injectable forms present); shortages.json status 'Current' on multiple injectable NDCs (some Available, some Unavailable). Generic exists; shortage tracked separately via the dashboard toggle.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22ketorolac%20tromethamine%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "magnesium sulfate",
+        "brand": "(generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "CGT-exclusivity",
+              "expiry": "2026-02-01"
+            }
+          ],
+          "cliff_date": "2026-02-01",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: only a CGT exclusivity tag for magnesium sulfate; ubiquitous off-patent electrolyte (data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: magnesium sulfate has 20 marketed generics and is not in shortage (data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium%20sulfate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dihydroergotamine mesylate",
+        "brand": "D.H.E. 45",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: injectable DHE (D.H.E. 45) is off-patent; remaining patents cover newer nasal/inhaled products. Availability resolved by direct openFDA query.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: dihydroergotamine mesylate has multiple INJECTABLE ANDA generics (ANDA040453/ANDA206621/ANDA216747); no active injection shortage. Generic IV DHE available (direct query; drug absent from data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dihydroergotamine%20mesylate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dexamethasone",
+        "brand": "Decadron",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": "2041-04-26",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: listed dexamethasone patents cover specialty products and do not block the 49 marketed dexamethasone ANDAs (data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 49,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2019-02-08",
+          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: dexamethasone has 49 marketed generics (generic exists) but is on the FDA shortage list (data/drug-facts.json). Shortage handled by the exclude-shortaged toggle, not by erasing the generic.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: the AHS 2016 first-line parenteral ED migraine regimen (antidopaminergic + ketorolac + magnesium + fluids ± DHE + dexamethasone, with diphenhydramine prophylaxis) is composed ENTIRELY of generic small molecules. The frontier here is NOT a newer on-patent drug; the generics ARE the standard of care. On-patent CGRP gepants (e.g. ubrogepant/rimegepant) and lasmiditan are outpatient/abortive agents, not the ED status-migrainosus frontier.",
+    "efficacy": {
+      "endpoint": "Change in migraine pain (numeric rating scale) at 30-60 min in the ED; sustained relief / freedom from recurrence at 24-72h",
+      "value": [
+        3,
+        4.5
+      ],
+      "comparator": "head-to-head among the generic antidopaminergics (same MAGraine comparison as frontier)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Kandil M, Jaber S, Desai D, et al. MAGraine: Magnesium compared to conventional therapy for treatment of migraines. Am J Emerg Med. 2021;39:28-33.",
+        "doi_pmid": "10.1016/j.ajem.2020.09.033",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489225/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "Identical safety profile to frontier (same molecules): antidopaminergic akathisia/dystonia (diphenhydramine prophylaxis); ketorolac GI/renal; DHE vasoconstriction (pregnancy/CAD/recent-triptan contraindications); magnesium flushing/hypotension; dexamethasone transient hyperglycemia"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Kandil M, Jaber S, Desai D, et al. MAGraine: Magnesium compared to conventional therapy for treatment of migraines. Am J Emerg Med. 2021;39:28-33.",
+        "doi_pmid": "10.1016/j.ajem.2020.09.033",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489225/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Because every component of the AHS 2016 ED regimen is generic-available, generic_best is molecule-identical to frontier_soc. MAGraine (PMC7489225, read full text) shows the generic antidopaminergics and magnesium are statistically equivalent (no superior arm), so R=1. Cross-verified by Zarei review (PMC10016134, [OK]) confirming the entire effective ED armamentarium is generic and by the Friedman 2008 / Jones 1996 head-to-head prochlorperazine-vs-metoclopramide trials (PMC6750235 L98,L102).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Orr SL, Friedman BW, Christie S, et al. Management of Adults With Acute Migraine in the Emergency Department: The American Headache Society Evidence Assessment of Parenteral Pharmacotherapies. Headache. 2016;56(6):911-940.",
+        "doi_pmid": "10.1111/head.12835",
+        "url": "https://doi.org/10.1111/head.12835",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "AHS 2016 'should offer' agents for ED migraine (prochlorperazine, metoclopramide, sumatriptan) plus supported ketorolac, magnesium, DHE and recurrence-preventing dexamethasone are all generic small molecules — confirming the generic regimen is the guideline standard, not a degraded substitute. Corroborated by Zarei et al. (PMC10016134, [OK]).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "ubrogepant",
+          "brand": "Ubrelvy",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "On-patent oral CGRP-receptor antagonist (gepant) approved for acute migraine; an outpatient/abortive agent, not an ED parenteral status-migrainosus therapy.",
+                "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "orange_book"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Branded oral gepant (ubrogepant); no marketed generic. Not part of the ED status-migrainosus frontier (oral abortive used in the outpatient setting).",
+                "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "orange_book"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Oral CGRP-receptor antagonist (gepant) — outpatient acute/abortive migraine therapy; NOT the parenteral ED status-migrainosus standard of care",
+      "efficacy": {
+        "endpoint": "2-h pain freedom in outpatient acute migraine (not an ED status-migrainosus endpoint)",
+        "value": 0,
+        "comparator": "placebo (outpatient single-attack)"
+      },
+      "safety": {
+        "key_toxicities": [
+          "nausea",
+          "somnolence"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "CGRP gepants (ubrogepant, rimegepant) and the ditan lasmiditan are FDA-approved oral acute migraine drugs positioned in the outpatient setting; they are not established as parenteral ED status-migrainosus therapy and are placed here as emerging/adjacent rather than ED frontier.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10016134/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    },
+    {
+      "drugs": [
+        {
+          "inn": "lasmiditan",
+          "brand": "Reyvow",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "On-patent oral 5-HT1F agonist (ditan) for acute migraine; outpatient abortive, not an ED parenteral status-migrainosus therapy.",
+                "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "orange_book"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Branded oral ditan (lasmiditan); no marketed generic; outpatient acute migraine, not ED status-migrainosus frontier.",
+                "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "orange_book"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Oral 5-HT1F receptor agonist (ditan) — outpatient acute/abortive migraine therapy; NOT the parenteral ED status-migrainosus standard of care",
+      "efficacy": {
+        "endpoint": "2-h pain freedom in outpatient acute migraine (not an ED status-migrainosus endpoint)",
+        "value": 0,
+        "comparator": "placebo (outpatient single-attack)"
+      },
+      "safety": {
+        "key_toxicities": [
+          "dizziness",
+          "driving impairment / CNS depression"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Lasmiditan is an FDA-approved oral 5-HT1F agonist for acute migraine in the outpatient setting; not established as parenteral ED status-migrainosus therapy. Placed as emerging/adjacent.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10016134/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Change in migraine pain (NRS) at 30-60 min in the ED among the generic antidopaminergics/magnesium (MAGraine, adults)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Orr SL, Friedman BW, Christie S, et al. Management of Adults With Acute Migraine in the Emergency Department: The American Headache Society Evidence Assessment of Parenteral Pharmacotherapies. Headache. 2016;56(6):911-940.",
+      "doi_pmid": "10.1111/head.12835",
+      "url": "https://doi.org/10.1111/head.12835",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Controlling US guideline (American Headache Society / endorsed by AAN methodology) for parenteral ED migraine management: favorable recommendation for IV prochlorperazine, IV metoclopramide and SC sumatriptan; support for ketorolac, magnesium (with aura), DHE and dexamethasone for recurrence; recommends against routine opioids. All recommended agents are generic. Independently corroborated by Zarei et al. comprehensive review (PMC10016134, [OK] on commit; full text L12/L50-L53).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Zarei M, Hajipoor Kashgsaray N, Asheghi M, et al. Non-opioid Intravenous Drugs for Pain Management in Patients Presenting with Acute Migraine Pain in the Emergency Department: A Comprehensive Literature Review. Anesth Pain Med. 2022;12(5):e132904.",
+      "doi_pmid": "10.5812/aapm-132904",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10016134/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Read full text (L12, L49-L53): independently confirms the generic ED regimen and AHS/EFNS recommendations (DHE; ketorolac equivalent to dexamethasone/metoclopramide/chlorpromazine; dexamethasone+magnesium prevent recurrence; opioids not recommended routinely). [OK] on repo commit (wave-status-migrainosus).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

@@ -1,0 +1,547 @@
+{
+  "disease_id": "myasthenic-crisis",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Sciancalepore F, Lombardi N, Valdiserra G, et al. Prevalence, Incidence, and Mortality of Myasthenia Gravis and Myasthenic Syndromes: A Systematic Review. Neuroepidemiology 2024. NOTE: only a per-capita mortality rate is citable (mean 1.4 per million person-years, 95% CI 0.8-2.1, range 0.5-3.5, 16 studies); no absolute annual death count and no clean GBD cause exist, so mortality and dalys are set null per weighting rules.",
+      "doi_pmid": "39380477",
+      "url": "https://citations.gxl.ai/papers/PMC12500283#L16,L55,L68",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Systematic review (94 studies, 1952-2022): MG mortality rate mean 1.4/million person-years (95% CI 0.8-2.1). Corroborated by the included Westerberg & Punga (Sweden) and Alshekhlee (US hospital MG-crisis) mortality series cited therein; both report low/stable per-capita MG mortality. Per-capita rate is NOT usable for absolute-deaths weighting, hence mortality=null.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "myasthenic-crisis",
+      "stratum": { "line_of_therapy": "1L", "stage": "respiratory failure", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "human immune globulin",
+            "brand": "IVIG (e.g., Privigen, Gammagard, Gamunex-C)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Immune globulin intravenous (human), licensed under BLAs (e.g., Privigen BLA 125350, Gamunex-C BLA 125046); not an Orange Book / ANDA product",
+                "exclusivity_expiry": null,
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "guideline",
+                  "authority_tier": 1,
+                  "citation": "Sanders DB, Wolfe GI, Benatar M, et al. International consensus guidance for management of myasthenia gravis: Executive summary. Neurology 2016;87:419-425. IVIg is a plasma-derived biologic used as short-term crisis therapy; it has no small-molecule generic.",
+                  "doi_pmid": "27358333",
+                  "url": "https://citations.gxl.ai/papers/PMC4977114#L50,L55",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA. Immune globulin intravenous (human) products are licensed as biologics (BLAs) with no ANDA generic and no licensed biosimilar pathway invoked; openFDA drugsfda returns no immune-globulin ANDA record. Verified June 2026.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22immune+globulin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda query for immune globulin returns zero ANDA/Orange Book products (biologic, not in drug-facts.json); IVIG is a plasma-derived biologic with no interchangeable generic. Brand-to-brand IVIG products are distinct BLAs, not generics of one another.",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "prednisone",
+            "brand": "Deltasone (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8168218", "expiry": "2028-01-07" },
+                { "patent_no": "9504699", "expiry": "2027-08-03" }
+              ],
+              "cliff_date": "2028-01-07",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Orange Book / openFDA. Prednisone (small molecule); residual delayed-release formulation patents to 2028 (Rayos), but multiple immediate-release generics marketed. Per data/drug-facts.json.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA marketed-generic count for prednisone (nGen=22), not in shortage. Per data/drug-facts.json (retrieved 2026-06-23).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "polyvalent immunomodulation (pooled human IgG: anti-idiotype/FcRn saturation/complement modulation) plus corticosteroid immunosuppression, with airway/ventilatory support and withholding of acetylcholinesterase inhibitors during crisis",
+        "efficacy": {
+          "endpoint": "change in Quantitative Myasthenia Gravis (QMG) score in moderate-to-severe MG (rescue therapy)",
+          "value": 0,
+          "comparator": "plasma exchange (PLEX)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Barth D, Nabavi Nouri M, Ng E, Nwe P, Bril V. Comparison of IVIg and PLEX in patients with myasthenia gravis. Neurology 2011;76:2017-2023.",
+            "doi_pmid": "21555730",
+            "url": "https://www.neurology.org/doi/10.1212/WNL.0b013e31821e5505",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Barth 2011 RCT (n=84, moderate-severe MG) found no significant difference between IVIG and PLEX in QMG improvement. Cross-verified by Pavlekovics 2023 meta-analysis (PMC10740589, which includes Barth as study [38]): pooled QMG mean difference -2.8 (95% CI -5.614 to 0.113, p=0.0596, NS) and all included RCTs concluded IVIG and PLEX equally effective in the long run.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["thromboembolism (arterial/venous, esp. elderly, hyperviscosity)", "aseptic meningitis", "acute renal failure (sucrose-containing products)", "anaphylaxis in IgA deficiency", "volume overload/headache; corticosteroids may cause transient myasthenic worsening in the first days"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Sanders DB, Wolfe GI, Benatar M, et al. International consensus guidance for management of myasthenia gravis: Executive summary. Neurology 2016;87:419-425.",
+            "doi_pmid": "27358333",
+            "url": "https://citations.gxl.ai/papers/PMC4977114#L52,L55",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Consensus (verbatim L55): 'PLEX and IVIg are the mainstay of management in myasthenic crisis'; used as short-term treatment for impending/manifest crisis with significant respiratory or bulbar dysfunction; corticosteroids often started concurrently; crisis requires ICU admission for respiratory failure. Claim [OK] in paperclip repo wave-mg.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Narayanaswami P, Sanders DB, Wolfe G, et al. International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update. Neurology 2021;96:114-122.",
+            "doi_pmid": "33144515",
+            "url": "https://citations.gxl.ai/papers/PMC7884987#L1",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Pavlekovics M, Engh MA, Lugosi K, et al. Plasma Exchange versus Intravenous Immunoglobulin in Worsening Myasthenia Gravis: A Systematic Review and Meta-Analysis. Biomedicines 2023;11:3180.",
+            "doi_pmid": "38137401",
+            "url": "https://citations.gxl.ai/papers/PMC10740589#L62,L71",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Meta-analysis of RCTs: QMG mean difference IVIG vs PLEX -2.8 (95% CI -5.614 to 0.113, p=0.0596, NS); adverse-event OR 1.04 (95% CI 0.25-4.27); all suitable RCTs concluded the two were equally effective in the long run (L71). Corroborated by Ipe 2021 TPE meta-analysis (PMC8439193).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "plasma exchange (therapeutic plasmapheresis)",
+            "brand": "procedure (no proprietary drug; albumin/saline replacement)",
+            "modality": "device_combo",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "guideline",
+                  "authority_tier": 1,
+                  "citation": "Sanders DB, Wolfe GI, Benatar M, et al. International consensus guidance for management of myasthenia gravis. Neurology 2016;87:419-425. PLEX is a procedure (apheresis with albumin replacement) requiring no proprietary or patented drug; generic-equivalent and not subject to a drug patent cliff.",
+                  "doi_pmid": "27358333",
+                  "url": "https://citations.gxl.ai/papers/PMC4977114#L51,L55",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "guideline",
+                  "authority_tier": 1,
+                  "citation": "PLEX is a therapeutic procedure, not a branded molecule; it is universally available at apheresis-capable hospitals with generic consumables (replacement albumin/saline), so generic-availability is intrinsic. Per 2016 MGFA consensus.",
+                  "doi_pmid": "27358333",
+                  "url": "https://citations.gxl.ai/papers/PMC4977114#L55",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "prednisone",
+            "brand": "Deltasone (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8168218", "expiry": "2028-01-07" },
+                { "patent_no": "9504699", "expiry": "2027-08-03" }
+              ],
+              "cliff_date": "2028-01-07",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Orange Book / openFDA. Prednisone — multiple immediate-release generics marketed (nGen=22). Per data/drug-facts.json.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA marketed-generic count for prednisone (nGen=22), not in shortage. Per data/drug-facts.json (retrieved 2026-06-23).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "therapeutic plasma exchange (bulk removal of pathogenic anti-AChR/anti-MuSK autoantibodies) plus generic corticosteroid immunosuppression, with airway/ventilatory support and withholding of acetylcholinesterase inhibitors during crisis",
+        "efficacy": {
+          "endpoint": "change in Quantitative Myasthenia Gravis (QMG) score in moderate-to-severe MG (rescue therapy)",
+          "value": 0,
+          "comparator": "IVIG",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Pavlekovics M, Engh MA, Lugosi K, et al. Plasma Exchange versus Intravenous Immunoglobulin in Worsening Myasthenia Gravis: A Systematic Review and Meta-Analysis. Biomedicines 2023;11:3180.",
+            "doi_pmid": "38137401",
+            "url": "https://citations.gxl.ai/papers/PMC10740589#L62,L71,L75",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Pooled QMG mean difference -2.8 (95% CI -5.614 to 0.113, p=0.0596) FAVORS PLEX numerically but NS; consensus and meta both conclude PLEX>=IVIG with PLEX possibly faster. Generic-best (PLEX) therefore retains full efficacy (R approx 1). Corroborated by Ipe 2021 (PMC8439193) showing TPE response rate >= IVIG in acute MG.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["hemodynamic instability/hypotension", "central venous access complications (pneumothorax, infection, thrombosis)", "hypocalcemia (citrate)", "coagulopathy/transient fibrinogen depletion", "cannot be used in active sepsis; corticosteroids may cause transient myasthenic worsening early"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Sanders DB, Wolfe GI, Benatar M, et al. International consensus guidance for management of myasthenia gravis. Neurology 2016;87:419-425.",
+            "doi_pmid": "27358333",
+            "url": "https://citations.gxl.ai/papers/PMC4977114#L51,L52,L55",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Consensus (L55 no.3): 'clinical trials suggest that IVIg and PLEX are equally effective in the treatment of impending or manifest myasthenic crisis, [though] expert consensus suggests that PLEX is more effective and works more quickly.' PLEX is a procedure needing no proprietary drug, so generic-best retains frontier efficacy. Claim [OK] in paperclip repo wave-mg.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Ipe TS, Davis AR, Raval JS. Therapeutic Plasma Exchange in Myasthenia Gravis: A Systematic Literature Review and Meta-Analysis of Comparative Evidence. Front Neurol 2021;12:662856.",
+            "doi_pmid": "34531809",
+            "url": "https://citations.gxl.ai/papers/PMC8439193#L1",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "efgartigimod alfa",
+              "brand": "Vyvgart",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": {
+                  "ref_product": "Vyvgart (efgartigimod alfa-fcab), BLA 761195",
+                  "exclusivity_expiry": null,
+                  "biosimilars": []
+                },
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Howard JF Jr, Bril V, Vu T, et al. (ADAPT). Safety, efficacy, and tolerability of efgartigimod in patients with generalised myasthenia gravis (ADAPT): a multicentre, randomised, placebo-controlled, phase 3 trial. Lancet Neurol 2021;20:526-536. (FcRn antagonist for chronic generalized MG, NOT first-line crisis.)",
+                    "doi_pmid": "34146511",
+                    "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(21)00159-9/fulltext",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Efgartigimod (Vyvgart) is an on-patent recombinant FcRn-antagonist biologic with no biosimilar; approved for chronic generalized AChR-Ab+ MG maintenance, not crisis. Lancet Neurol 2021 (ADAPT).",
+                    "doi_pmid": "34146511",
+                    "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(21)00159-9/fulltext",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "neonatal Fc receptor (FcRn) antagonist (accelerates IgG/autoantibody catabolism) — investigational/emerging for myasthenic crisis; approved indication is chronic generalized MG maintenance",
+          "efficacy": {
+            "endpoint": "MG-ADL responder rate over a treatment cycle (chronic generalized MG, NOT crisis)",
+            "value": [0, 0],
+            "comparator": "placebo",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Howard JF Jr, Bril V, Vu T, et al. Efgartigimod in generalised myasthenia gravis (ADAPT). Lancet Neurol 2021;20:526-536.",
+              "doi_pmid": "34146511",
+              "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(21)00159-9/fulltext",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": { "key_toxicities": ["headache", "infections (urinary/respiratory)", "infusion reactions", "hypoalbuminemia/IgG lowering"], "discontinuation_rate": null },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Howard JF Jr, Bril V, Vu T, et al. Safety, efficacy, and tolerability of efgartigimod in generalised myasthenia gravis (ADAPT). Lancet Neurol 2021;20:526-536. Emerging FcRn antagonist; crisis use is off-label/under study, not first-line per MGFA guidance.",
+              "doi_pmid": "34146511",
+              "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(21)00159-9/fulltext",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        },
+        {
+          "drugs": [
+            {
+              "inn": "eculizumab",
+              "brand": "Soliris",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": {
+                  "ref_product": "Soliris (eculizumab), BLA 125166",
+                  "exclusivity_expiry": null,
+                  "biosimilars": ["Bkemv (eculizumab-aeeb)", "Epysqli (eculizumab-aagh)"]
+                },
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Howard JF Jr, Utsugisawa K, Benatar M, et al. (REGAIN). Safety and efficacy of eculizumab in anti-acetylcholine receptor antibody-positive refractory generalised myasthenia gravis. Lancet Neurol 2017;16:976-986. (Complement C5 inhibitor for REFRACTORY generalized MG, NOT first-line crisis.)",
+                    "doi_pmid": "29066163",
+                    "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(17)30369-1/fulltext",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 2,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Eculizumab (Soliris) C5 inhibitor; indicated for refractory AChR-Ab+ generalized MG (REGAIN), addressed in the 2021 MGFA update as a refractory-MG option, not first-line crisis. Eculizumab biosimilars (Bkemv, Epysqli) are FDA-licensed but irrelevant to crisis SoC.",
+                    "doi_pmid": "29066163",
+                    "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(17)30369-1/fulltext",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "terminal complement (C5) inhibitor — emerging/case-level use in refractory myasthenic crisis; guideline-positioned for refractory generalized MG, not first-line crisis",
+          "efficacy": {
+            "endpoint": "change in MG-ADL in refractory generalized MG (NOT crisis)",
+            "value": [0, 0],
+            "comparator": "placebo",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Howard JF Jr, Utsugisawa K, Benatar M, et al. Eculizumab in refractory generalised myasthenia gravis (REGAIN). Lancet Neurol 2017;16:976-986.",
+              "doi_pmid": "29066163",
+              "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(17)30369-1/fulltext",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": { "key_toxicities": ["meningococcal infection (boxed warning; vaccination required)", "headache", "upper respiratory infection", "nasopharyngitis"], "discontinuation_rate": null },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Howard JF Jr, Utsugisawa K, Benatar M, et al. Eculizumab in anti-AChR antibody-positive refractory generalised MG (REGAIN). Lancet Neurol 2017;16:976-986. Complement inhibitor positioned for refractory generalized MG; crisis use is emerging/case-level, not first-line per MGFA.",
+              "doi_pmid": "29066163",
+              "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(17)30369-1/fulltext",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "moderate-to-severe MG rescue (IVIG vs PLEX, QMG endpoint)",
+        "endpoint": "change in Quantitative Myasthenia Gravis (QMG) score",
+        "summary": "Frontier crisis therapy is PLEX OR IVIG (co-equal mainstays per MGFA consensus) plus corticosteroids and airway support. IVIG is a plasma-derived biologic with no generic; PLEX is a procedure that needs no proprietary drug and is generic-equivalent. Head-to-head RCT (Barth 2011) and meta-analysis (Pavlekovics 2023: QMG mean difference -2.8, 95% CI -5.614 to 0.113, p=0.0596, NS; AE OR 1.04) show IVIG and PLEX are equally effective, with PLEX numerically favored/faster. The generic-best regimen (PLEX + generic prednisone) therefore retains full efficacy: R approx 1, NEGLIGIBLE gap. No proprietary-drug advantage exists in first-line crisis; FcRn/complement biologics (efgartigimod, eculizumab, rozanolixizumab) are for refractory/chronic generalized MG and placed in emerging.",
+        "verification": {
+          "method": "R derived from a head-to-head endpoint (QMG, IVIG vs PLEX). Barth 2011 RCT (no significant difference) corroborated by Pavlekovics 2023 meta-analysis (4 RCTs, equally effective long-term, PLEX trend faster) and Ipe 2021 TPE meta-analysis (TPE response >= IVIG in acute MG). Sources concur; PLEX (generic procedure) >= IVIG (biologic), so retention = 1.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Sanders DB, Wolfe GI, Benatar M, et al. International consensus guidance for management of myasthenia gravis: Executive summary. Neurology 2016;87:419-425.",
+          "doi_pmid": "27358333",
+          "url": "https://citations.gxl.ai/papers/PMC4977114#L52,L54,L55",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "MGFA consensus crisis section (L52-L55): PLEX and IVIg are the mainstay of myasthenic crisis management; corticosteroids/IS started concurrently; ICU admission for respiratory failure; excessive cholinesterase inhibitor cannot be excluded as a cause of worsening and ChEIs increase airway secretions (L54) -> basis for withholding AChE-I in crisis. Claims [OK] in paperclip repo wave-mg.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Narayanaswami P, Sanders DB, Wolfe G, et al. International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update. Neurology 2021;96:114-122.",
+          "doi_pmid": "33144515",
+          "url": "https://citations.gxl.ai/papers/PMC7884987#L1",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "2021 MGFA/AAN update retains PLEX/IVIG crisis recommendations and adds rituximab, eculizumab, methotrexate; eculizumab is positioned for refractory generalized MG (not first-line crisis). Confirms emerging biologics are not first-line crisis SoC.",
+            "concurring_sources": 1,
+            "conflicting_sources": 0,
+            "status": "single"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

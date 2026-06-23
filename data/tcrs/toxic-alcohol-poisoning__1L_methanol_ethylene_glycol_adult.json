@@ -1,0 +1,581 @@
+{
+  "disease_id": "toxic-alcohol-poisoning",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "methanol / ethylene glycol",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "fomepizole",
+        "brand": "ANTIZOL (fomepizole, 4-methylpyrazole) injection / generic fomepizole (4 marketed ANDAs)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "7553863",
+              "expiry": "2027-06-30"
+            }
+          ],
+          "cliff_date": "2027-06-30",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Generic-availability resolved in data/drug-facts.json from FDA Orange Book + openFDA (fomepizole: tCliff 2027-06-30 from residual Orange Book patent 7553863, nGen=4 marketed generic ANDAs, shortage=false, generic_available_strict=true). The original branded NDA (ANTIZOL, NDA020696) is discontinued; only the 4 generic ANDAs are now marketed. The fomepizole molecule (4-methylpyrazole) is long off-patent; the residual patent does not block the marketed generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fomepizole%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "first_generic_date": "2007-12-14",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (fomepizole: nGen=4 marketed generics, shortage=false, generic_available_strict=true), cross-verified by a direct openFDA drugsfda query returning exactly 4 marketed ANDAs (ANDA078368 American Regent, first ORIG approval 2007-12-14; ANDA078639 Mylan Institutional 2008-03-03; ANDA078537 Navinta 2008-03-06; ANDA216791 Gland 2023-07-06), all 'Prescription' status, with 0 NDAs returned (original ANTIZOL NDA discontinued) and no record in the FDA shortages database. Small molecule with nGen>=1, so generic_available=true; not in shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22fomepizole%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Fomepizole marketed-generic count cross-verified between two independent FDA sources: data/drug-facts.json (openFDA-resolved nGen=4, shortage=false) and a direct openFDA drugsfda.json query (4 ANDAs: American Regent 2007-12-14, Mylan Institutional 2008-03-03, Navinta 2008-03-06, Gland 2023-07-06; 0 NDAs; no shortages record). Both concur: fomepizole is generic-available (4 ANDAs) and not in shortage. This is the decisive finding driving R=1 / NEGLIGIBLE - the preferred frontier antidote is itself fully generic.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "folinic acid",
+        "brand": "leucovorin calcium (folinic acid) injection - cofactor for METHANOL poisoning (24 marketed ANDAs)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Folinic acid (leucovorin calcium) is a long off-patent small molecule. Direct openFDA drugsfda query (openfda.generic_name:'leucovorin calcium') returns 25 applications, 24 of which are marketed ANDAs - generic-available. Used as an adjunct cofactor in methanol poisoning (folate analogue accelerating formate metabolism to CO2). Not separately tracked in data/drug-facts.json; resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin+calcium%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Direct openFDA drugsfda query (openfda.generic_name:'leucovorin calcium'): 25 total applications, 24 marketed ANDAs + 1 NDA. Small molecule with nGen>=1, so generic_available=true. Folinic acid/leucovorin is the recommended cofactor for methanol poisoning (per AACT methanol guideline and Megarbane review).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin+calcium%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "pyridoxine",
+        "brand": "pyridoxine hydrochloride (vitamin B6) injection - cofactor for ETHYLENE GLYCOL poisoning (6 marketed ANDAs)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Pyridoxine (vitamin B6) is a long off-patent vitamin. Direct openFDA drugsfda query (openfda.generic_name:'pyridoxine hydrochloride') returns 9 applications, 6 marketed ANDAs - generic-available. Used with thiamine as an adjunct cofactor in ethylene glycol poisoning (shunts glyoxylate toward non-toxic glycine). Not separately tracked in data/drug-facts.json; resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyridoxine+hydrochloride%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Direct openFDA drugsfda query (openfda.generic_name:'pyridoxine hydrochloride'): 9 total applications, 6 marketed ANDAs. Small molecule with nGen>=1, so generic_available=true. Pyridoxine (and thiamine, 12 ANDAs) are recommended adjunct cofactors for ethylene glycol poisoning (per AACT ethylene glycol guideline and Megarbane review).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyridoxine+hydrochloride%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "sodium bicarbonate",
+        "brand": "sodium bicarbonate injection 8.4% - for severe metabolic acidemia (pH < 7.3); 22 marketed ANDAs (intermittent shortage)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Generic-availability resolved in data/drug-facts.json (sodium bicarbonate: tCliff UNVERIFIABLE/no blocking patents, nGen=22 marketed generic ANDAs, shortage=true [shortage_since 2017-03-01, next delivery Oct 2026], generic_available_strict reported false ONLY because of the active shortage flag). Sodium bicarbonate is a long off-patent small molecule with 22 marketed generics; the shortage is handled by the dashboard's exclude-shortaged toggle and does not erase generic existence (per AGENT_BRIEF availability rule: generic_available = nGen>=1 independent of shortage).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+bicarbonate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 22,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2017-03-01",
+          "shortage_note": "Unavailable — Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (sodium bicarbonate: nGen=22 marketed generics, shortage=true). Per AGENT_BRIEF, generic_available is kept SEPARATE from shortage: a small molecule with nGen>=1 is generic_available=true even while in_shortage=true (the shortage is surfaced via in_shortage, handled by the dashboard's exclude-shortaged toggle). Sodium bicarbonate is given for severe academia (pH < 7.3) per the AACT guidelines and Megarbane review.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+bicarbonate%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Alcohol dehydrogenase (ADH) blockade + metabolite clearance + cofactor therapy. Fomepizole (4-methylpyrazole) is a potent competitive ADH inhibitor that prevents methanol -> formate and ethylene glycol -> glycolate/oxalate, the toxic-metabolite step; it is the recommended first-line antidote in North America and Western Europe (easy fixed weight-based IV dosing: 15 mg/kg load, then 10 mg/kg q12h, no concentration monitoring, far safer/easier than ethanol). Adjuncts per the controlling AACT practice guidelines: sodium bicarbonate for severe metabolic acidemia (pH < 7.3); folinic acid (leucovorin)/folate for methanol (accelerates formate -> CO2); thiamine + pyridoxine for ethylene glycol (shunt glyoxylate toward non-toxic metabolites). HEMODIALYSIS is added for severe poisoning (severe acidosis, end-organ injury, renal failure, very high alcohol levels, or visual symptoms in methanol) to remove the parent alcohol and its toxic metabolites. The historical alternative antidote is IV ethanol (also an ADH substrate/competitor) - equally an ADH blocker but harder and riskier to dose (requires serum-ethanol titration, causes inebriation, hypoglycemia, more ICU/nursing burden); fomepizole is preferred. Treat empirically on history + anion-gap metabolic acidosis/osmolar gap while awaiting alcohol levels.",
+    "efficacy": {
+      "endpoint": "prevention of toxic-metabolite formation and end-organ injury (EG-related renal failure; methanol-related visual/neurologic injury) and survival when given early",
+      "value": 1,
+      "comparator": "no ADH-blocking antidote / untreated toxic-alcohol ingestion (no fomepizole-vs-placebo RCT is ethical; efficacy established by the Brent multicenter prospective trials vs the natural untreated course - all patients recovered when treated before significant toxic metabolism; fomepizole IS the preferred antidote and is itself generic, so there is no superior on-patent frontier agent).",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Brent J, McMartin K, Phillips S, et al; Methylpyrazole for Toxic Alcohols Study Group. Fomepizole for the treatment of ethylene glycol poisoning. N Engl J Med 1999;340(11):832-838 (PMID 10080845); and Brent J, McMartin K, Phillips S, Aaron C, Kulig K, et al. Fomepizole for the treatment of methanol poisoning. N Engl J Med 2001;344(6):424-429 (PMID 11172179). These two US multicenter prospective trials definitively established fomepizole's efficacy and safety for ethylene glycol and methanol poisoning respectively; administered early, fomepizole halts toxic metabolism and prevents EG-related renal failure and methanol-related visual/neurologic injury (anchor confirmed via Megarbane 2010 review, PMC4806829 L25/L27/L73/L74, paperclip line-verified). Fomepizole received FDA approval in 1997 (EG) and 2000 (methanol).",
+        "doi_pmid": "10080845",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJM199903183401102",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Fomepizole-as-preferred-antidote and its efficacy/safety cross-verified across three independent sources: (1) AACT practice guidelines - Barceloux DG et al., AACT practice guidelines on ethylene glycol poisoning, J Toxicol Clin Toxicol 1999;37(5):537-560 (PMID 10497633) and AACT practice guidelines on methanol poisoning, J Toxicol Clin Toxicol 2002;40(4):415-446 (PMID 12216995), which set fomepizole as the preferred ADH inhibitor and the antidote-initiation/hemodialysis criteria; (2) Megarbane 2010 review (PMC4806829 L5/L19/L25/L27, paperclip line-verified: 'fomepizole is considered as the first-line antidote, based on its efficacy and safety' in North America/Western Europe; FDA approved 1997 EG, 2000 methanol); (3) the Brent NEJM 1999/2001 multicenter trials themselves (PMID 10080845, 11172179). All concur. value=1 denotes fomepizole IS the preferred antidote/standard of care and is itself generic - no superior on-patent frontier agent exists (per task and AGENT_BRIEF Axiom 5: frontier == generic).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "fomepizole: well tolerated; headache (~12%), nausea (~11%), dizziness (~7%), mild injection-site irritation; rare rash/eosinophilia/transient transaminase rise; one report of bradycardia/hypotension during hemodialysis; contraindicated only in pyrazole allergy; not recommended in pregnancy (no safety data); side-effects are rarer/milder than ethanol (Megarbane 2010 PMC4806829 L28)",
+        "ethanol (legacy alternative antidote): inebriation/CNS depression, hypoglycemia (esp. children), requires frequent serum-ethanol titration and added nursing/ICU monitoring - the reason fomepizole is preferred",
+        "hemodialysis (added for severe poisoning): invasive line/circuit risks, hemodynamic effects, not universally available (a constraint in epidemic poisonings); fomepizole dosing must be increased during dialysis (e.g. q4h or continuous 1-1.5 mg/kg/h infusion) to compensate for extraction",
+        "sodium bicarbonate: only for pH < 7.3 (risk of volume/sodium overload, hypokalemia if over-given); intermittently in shortage (drug-facts.json shortage=true)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Barceloux DG, Krenzelok EP, Olson K, Watson W; American Academy of Clinical Toxicology Ad Hoc Committee. American Academy of Clinical Toxicology practice guidelines on the treatment of ethylene glycol poisoning. J Toxicol Clin Toxicol 1999;37(5):537-560. AACT/EAPCCT-class practice guideline establishing fomepizole as the preferred ADH inhibitor (antidote) for ethylene glycol poisoning, with criteria for antidote initiation (toxic alcohol concentration / anion-gap acidosis) and for hemodialysis (severe acidosis, renal failure, electrolyte disturbance, deteriorating vitals), plus pyridoxine/thiamine cofactors. Citation/content confirmed via the Megarbane 2010 review reference list (PMC4806829 L68, paperclip line-verified).",
+        "doi_pmid": "10497633",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10497633/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "AACT ethylene-glycol guideline (Barceloux 1999, J Toxicol Clin Toxicol 37(5):537-560, PMID 10497633) and AACT methanol guideline (Barceloux 2002, 40(4):415-446, PMID 12216995) verified as the controlling Tier-1 guidelines via the Megarbane 2010 review reference list (PMC4806829 L68/L69, paperclip line-verified, which cites both as the source of the antidote-initiation and hemodialysis criteria) and via Megarbane L19 ('The criteria of antidote initiation has been determined by the American Academy of Clinical Toxicology'). Concur with the FDA-approved-antidote standard (fomepizole approved 1997 EG / 2000 methanol).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Barceloux DG, Bond GR, Krenzelok EP, Cooper H, Vale JA; American Academy of Clinical Toxicology Ad Hoc Committee on the Treatment Guidelines for Methanol Poisoning. American Academy of Clinical Toxicology practice guidelines on the treatment of methanol poisoning. J Toxicol Clin Toxicol 2002;40(4):415-446. AACT/EAPCCT-class practice guideline establishing fomepizole as the preferred ADH inhibitor for methanol poisoning, antidote-initiation thresholds, folinic acid/folate as cofactor (formate -> CO2), sodium bicarbonate for acidosis, and hemodialysis criteria (severe acidosis, visual symptoms, methanol >= 50 mg/dL, end-organ injury). Citation/content confirmed via the Megarbane 2010 review reference list (PMC4806829 L69, paperclip line-verified).",
+        "doi_pmid": "12216995",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12216995/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Megarbane B. Treatment of patients with ethylene glycol or methanol poisoning: focus on fomepizole. Open Access Emerg Med 2010;2:67-75. Comprehensive review: 'Fomepizole, a potent alcohol dehydrogenase (ADH) inhibitor, is an efficient and safe antidote' and 'in North-American and Western-European countries, fomepizole is considered as the first-line antidote, based on its efficacy and safety' (L5/L19); FDA-approved 1997 (EG) and 2000 (methanol), with the Brent 1999/2001 NEJM multicenter trials definitively assessing efficacy (L25); adjuncts: sodium bicarbonate for pH < 7.3, folinic acid (methanol) and pyridoxine (EG) cofactors (L18); hemodialysis is integral for severe poisoning to clear alcohol and metabolites (L31-L35); fomepizole side-effects are rarer/milder than ethanol (L28); notably 'the costs of ethanol for intravenous use and generic fomepizole tend to be similar' (L40, confirming generic fomepizole). Paperclip line-verified.",
+        "doi_pmid": "27147840",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4806829/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "fomepizole",
+        "brand": "generic fomepizole (4-methylpyrazole) injection - 4 marketed ANDAs (American Regent, Mylan Institutional, Navinta, Gland)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "7553863",
+              "expiry": "2027-06-30"
+            }
+          ],
+          "cliff_date": "2027-06-30",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier (fomepizole / 4-methylpyrazole). Generic-available: 4 marketed ANDAs (data/drug-facts.json nGen=4, generic_available_strict=true; original ANTIZOL NDA discontinued). The residual Orange Book patent 7553863 (2027-06-30) does not block the 4 marketed generics. The preferred frontier antidote is itself fully generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fomepizole%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "first_generic_date": "2007-12-14",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (fomepizole: nGen=4, shortage=false), cross-verified by direct openFDA drugsfda query (4 marketed ANDAs, first approved 2007-12-14, 0 NDAs, no shortage). The preferred first-line antidote is itself entirely generic-available, so generic_best == frontier_soc (same molecule, fomepizole). Fomepizole IS the preferred antidote AND IS generic - there is no superior on-patent frontier to retain efficacy against.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22fomepizole%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "folinic acid",
+        "brand": "leucovorin calcium (folinic acid) injection - cofactor for methanol (24 ANDAs); folic acid also generic (11 ANDAs)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Folinic acid (leucovorin calcium) long off-patent; openFDA drugsfda returns 24 marketed ANDAs (generic_name 'leucovorin calcium'). Folic acid additionally has 11 marketed ANDAs (openFDA). Identical to the frontier cofactor; generic-available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22leucovorin+calcium%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Direct openFDA drugsfda query: leucovorin calcium 24 marketed ANDAs; folic acid 11 marketed ANDAs. Small-molecule cofactors for methanol poisoning, both generic-available. Identical to the frontier regimen.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22folic+acid%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "pyridoxine",
+        "brand": "pyridoxine HCl (B6, 6 ANDAs) + thiamine HCl (B1, 12 ANDAs) - cofactors for ethylene glycol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Pyridoxine (B6, 6 marketed ANDAs) and thiamine (B1, 12 marketed ANDAs) are long off-patent vitamins (openFDA drugsfda). Identical to the frontier cofactors for ethylene glycol poisoning; generic-available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22thiamine+hydrochloride%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Direct openFDA drugsfda query: pyridoxine hydrochloride 6 marketed ANDAs; thiamine hydrochloride 12 marketed ANDAs. Generic-available vitamin cofactors for ethylene glycol poisoning, identical to the frontier regimen.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pyridoxine+hydrochloride%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "sodium bicarbonate",
+        "brand": "sodium bicarbonate injection 8.4% - for pH < 7.3; 22 marketed ANDAs (intermittent shortage)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same as frontier. Sodium bicarbonate is long off-patent with 22 marketed generics (data/drug-facts.json nGen=22). generic_available=true independent of the active shortage (in_shortage surfaced separately per AGENT_BRIEF availability rule).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+bicarbonate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 22,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2017-03-01",
+          "shortage_note": "Unavailable — Next Delivery: October 2026; Estimated Recovery: December 2026; Shortage per Manufacturer: Manufacturing Delay",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (sodium bicarbonate: nGen=22, shortage=true). generic_available=true (22 ANDAs) with in_shortage=true surfaced separately; identical to the frontier component.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+bicarbonate%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier - the preferred frontier antidote (fomepizole) and every adjunct (sodium bicarbonate, folinic acid/folate for methanol, thiamine/pyridoxine for ethylene glycol) plus hemodialysis (a generic procedure) are ALL generic-available, so generic_best == frontier_soc and there is no separate 'best generic' to assemble. The legacy alternative antidote IV ethanol is also effectively generic (USP/compounded pharmaceutical-grade ethanol, no proprietary product) but is harder/riskier to dose and is reserved for when fomepizole is unavailable or contraindicated (Megarbane PMC4806829 L40); it is not needed because the preferred agent itself is generic.",
+    "efficacy": {
+      "endpoint": "prevention of toxic-metabolite formation and end-organ injury (EG renal failure; methanol visual/neurologic injury) and survival when given early",
+      "value": 1,
+      "comparator": "no ADH-blocking antidote / untreated toxic-alcohol ingestion (identical to frontier; same molecule fomepizole, same cofactors, same dialysis). Even the legacy generic alternative IV ethanol retains substantial antidotal efficacy (in the Beatty 2013 SR, mortality with ethanol was 21.8% [methanol] / 18.1% [EG] vs fomepizole 17.1% / 4.1%), but R=1 here because the PREFERRED antidote (fomepizole) is itself generic.",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Brent J, McMartin K, Phillips S, et al; Methylpyrazole for Toxic Alcohols Study Group. Fomepizole for the treatment of ethylene glycol poisoning. N Engl J Med 1999;340(11):832-838 (PMID 10080845); Fomepizole for the treatment of methanol poisoning. N Engl J Med 2001;344(6):424-429 (PMID 11172179). Frontier and generic are the SAME molecule (generic fomepizole), so efficacy retention is 1 by identity. Anchor confirmed via Megarbane 2010 (PMC4806829 L25, paperclip line-verified). Generic fomepizole IS the preferred antidote; there is no superior on-patent frontier.",
+        "doi_pmid": "11172179",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJM200102083440605",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic are the identical regimen (generic fomepizole + generic cofactors + sodium bicarbonate + hemodialysis), so R=1 by identity. Independently corroborated that fomepizole is generic (data/drug-facts.json nGen=4 AND direct openFDA 4 ANDAs, 2007-2023) and is the preferred antidote (AACT guidelines Barceloux 1999/2002; Megarbane PMC4806829 L19). The Beatty 2013 SR (PMC3574646 L7/L33, paperclip line-verified) additionally shows the legacy generic alternative (ethanol) also retains efficacy (mortality ethanol 21.8% Me / 18.1% EG vs fomepizole 17.1% / 4.1%), but this is moot for R because the preferred agent itself is generic. Concur.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (fomepizole: headache/nausea/dizziness, pyrazole-allergy contraindication, not in pregnancy; milder than ethanol)",
+        "fomepizole not in shortage (drug-facts.json shortage=false); 4 marketed generic ANDAs",
+        "sodium bicarbonate intermittently in shortage (drug-facts.json shortage=true) - surfaced via in_shortage; cofactor vitamins and leucovorin generic-available"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Barceloux DG, et al. American Academy of Clinical Toxicology practice guidelines on the treatment of ethylene glycol poisoning. J Toxicol Clin Toxicol 1999;37(5):537-560 (PMID 10497633); and AACT practice guidelines on the treatment of methanol poisoning. J Toxicol Clin Toxicol 2002;40(4):415-446 (PMID 12216995). Both establish fomepizole as the preferred ADH inhibitor (antidote) - the molecule is generic-available (4 ANDAs), so the generic-available antidote IS the frontier standard of care; no superior on-patent agent exists.",
+        "doi_pmid": "10497633",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10497633/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Beatty L, Green R, Magee K, Zed P. A Systematic Review of Ethanol and Fomepizole Use in Toxic Alcohol Ingestions. Emerg Med Int 2013;2013:638057. 897 toxic-alcohol patients (no RCT, no head-to-head): both ethanol and fomepizole are ADH-blocking antidotes; uncontrolled mortality was lower with fomepizole (methanol 17.1% vs ethanol 21.8%; EG 4.1% vs ethanol 18.1%) but the authors caution the data are inconclusive (L7/L33/L51, paperclip line-verified). Establishes that both antidotes are generic-available and effective; fomepizole (generic) is the preferred agent.",
+        "doi_pmid": "23533948",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3574646/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "data/drug-facts.json + direct openFDA - fomepizole has 4 marketed generic ANDAs (generic_available true, not in shortage), confirming the preferred first-line antidote molecule is generic-available; cofactors (leucovorin 24, folic acid 11, thiamine 12, pyridoxine 6 ANDAs) and sodium bicarbonate (22 ANDAs) are all generic-available.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fomepizole%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "ethanol",
+          "brand": "ethanol for intravenous infusion (USP/compounded pharmaceutical-grade) - legacy alternative ADH-blocking antidote",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "Pharmaceutical-grade ethanol for IV antidotal use is not a discretely FDA-approved (NDA/ANDA) drug product - a direct openFDA drugsfda query (openfda.generic_name:'ethanol' and brand_name:'ethanol') returns no marketed application. It is a non-proprietary USP/compounded agent, which is precisely why it is 'harder to dose' (no fixed product, requires serum-ethanol titration). Surfaced here as the legacy alternative antidote, reserved for when fomepizole is unavailable/contraindicated (Megarbane PMC4806829 L40).",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ethanol%22&limit=20",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": null,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "IV ethanol has no discrete FDA-approved drug application (openFDA returns no NDA/ANDA for ethanol as an antidote); it is a non-proprietary USP/compounded agent (effectively generic but not enumerable as ANDAs), so n_anda_marketed=null and generic_available=null. It is a real, long-used ADH-blocking antidote but is harder/riskier to dose than fomepizole (titrate serum ethanol; inebriation, hypoglycemia, added ICU/nursing burden) and is the fomepizole alternative, not the preferred agent.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22ethanol%22&limit=20",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Legacy alternative ADH-blocking antidote: IV (or oral) ethanol competitively saturates alcohol dehydrogenase (higher affinity than methanol/EG), blocking toxic-metabolite formation - the same mechanistic target as fomepizole. Listed here (not in the SoC cells) because, although it is a genuine and effective antidote, current AACT/North-American/Western-European practice prefers fomepizole for ease and safety; ethanol is reserved for when fomepizole is unavailable or contraindicated, typically combined with hemodialysis. It is the 'generic-equivalent antidote' but is harder to dose (serum-ethanol titration, inebriation, hypoglycemia).",
+      "efficacy": {
+        "endpoint": "uncontrolled mortality in toxic-alcohol poisoning (case-series only; no RCT, no head-to-head vs fomepizole)",
+        "value": null,
+        "comparator": "fomepizole (indirect, uncontrolled case-series comparison only): in the Beatty 2013 SR, mortality with ethanol was 21.8% (methanol) and 18.1% (ethylene glycol) vs fomepizole 17.1% (methanol) and 4.1% (ethylene glycol), but the authors conclude the data supporting one antidote over the other are inconclusive.",
+        "trial_ref": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Beatty L, Green R, Magee K, Zed P. A Systematic Review of Ethanol and Fomepizole Use in Toxic Alcohol Ingestions. Emerg Med Int 2013;2013:638057. 897 patients, all case-series/reports, no RCT or head-to-head trial; mortality ethanol 21.8% (Me) / 18.1% (EG) vs fomepizole 17.1% (Me) / 4.1% (EG); 'the data supporting the use of one antidote is inconclusive' (L7/L33/L51, paperclip line-verified). Ethanol is the legacy alternative; fomepizole (the preferred agent) is itself generic.",
+          "doi_pmid": "23533948",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3574646/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "CNS depression/inebriation, hypoglycemia (especially children), nausea, phlebitis with peripheral IV infusion",
+          "requires frequent serum-ethanol concentration monitoring and serum-glucose monitoring with added nursing/ICU burden (the practical reason fomepizole is preferred)",
+          "no fixed FDA-approved product - dosing relies on compounded/USP ethanol, increasing error risk"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Beatty L, et al. A Systematic Review of Ethanol and Fomepizole Use in Toxic Alcohol Ingestions. Emerg Med Int 2013;2013:638057 (PMC3574646). Ethanol is a genuine ADH-blocking antidote with effectiveness comparable to fomepizole in uncontrolled data, but is the alternative agent (harder/riskier to dose); fomepizole is preferred and is itself generic. Listed as the legacy/alternative antidote, not a SoC cell, since it is not a discrete approved product and is non-preferred.",
+          "doi_pmid": "23533948",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3574646/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "prevention of toxic-metabolite formation and end-organ injury / survival - frontier and generic are the SAME regimen. The preferred first-line antidote fomepizole (4-methylpyrazole) is itself generic-available (4 marketed ANDAs, data/drug-facts.json nGen=4 cross-verified by direct openFDA; original ANTIZOL NDA discontinued, not in shortage), and every adjunct (sodium bicarbonate, folinic acid/folate, thiamine/pyridoxine) plus hemodialysis is generic-available. There is no superior on-patent frontier agent. Even the legacy generic alternative IV ethanol retains substantial antidotal efficacy (Beatty 2013), so any gap is negligible regardless.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Barceloux DG, Krenzelok EP, Olson K, Watson W; American Academy of Clinical Toxicology Ad Hoc Committee. American Academy of Clinical Toxicology practice guidelines on the treatment of ethylene glycol poisoning. J Toxicol Clin Toxicol 1999;37(5):537-560. PMID 10497633. The controlling AACT/EAPCCT-class practice guideline for ethylene glycol poisoning: fomepizole is the preferred ADH inhibitor (antidote); defines antidote-initiation criteria (toxic alcohol level / anion-gap metabolic acidosis), pyridoxine + thiamine cofactors, sodium bicarbonate for acidosis, and hemodialysis criteria (severe acidosis, renal failure, electrolyte disturbance, deteriorating vitals). Fomepizole is FDA-approved for this indication and is generic-available.",
+      "doi_pmid": "10497633",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10497633/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Controlling Tier-1 guidelines verified via the Megarbane 2010 review reference list (PMC4806829 L68 = AACT ethylene glycol guideline Barceloux 1999 PMID 10497633; L69 = AACT methanol guideline Barceloux 2002 PMID 12216995, paperclip line-verified) and via Megarbane L19 ('The criteria of antidote initiation has been determined by the American Academy of Clinical Toxicology') and L25 (fomepizole first-line antidote in North America/Western Europe; FDA approved 1997 EG / 2000 methanol). Independently anchored to the Brent NEJM 1999 (PMID 10080845) and 2001 (PMID 11172179) multicenter trials. Concur.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Barceloux DG, Bond GR, Krenzelok EP, Cooper H, Vale JA; American Academy of Clinical Toxicology Ad Hoc Committee on the Treatment Guidelines for Methanol Poisoning. American Academy of Clinical Toxicology practice guidelines on the treatment of methanol poisoning. J Toxicol Clin Toxicol 2002;40(4):415-446. PMID 12216995. The controlling AACT/EAPCCT-class practice guideline for methanol poisoning: fomepizole is the preferred ADH inhibitor (antidote); folinic acid/folate cofactor (formate -> CO2), sodium bicarbonate for severe acidemia, and hemodialysis criteria (severe acidosis, visual symptoms, methanol >= 50 mg/dL, end-organ injury). Confirmed via the Megarbane 2010 reference list (PMC4806829 L69, paperclip line-verified).",
+      "doi_pmid": "12216995",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12216995/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Brent J, McMartin K, Phillips S, et al; Methylpyrazole for Toxic Alcohols Study Group. Fomepizole for the treatment of ethylene glycol poisoning. N Engl J Med 1999;340(11):832-838 (PMID 10080845); and Brent J, et al. Fomepizole for the treatment of methanol poisoning. N Engl J Med 2001;344(6):424-429 (PMID 11172179); see also Brent J. Fomepizole for ethylene glycol and methanol poisoning. N Engl J Med 2009;360(21):2216-2223 (PMID 19458366). The landmark US multicenter prospective trials establishing fomepizole's efficacy and safety as the antidote for ethylene glycol and methanol poisoning (anchor confirmed via Megarbane 2010, PMC4806829 L25/L49/L73/L74, paperclip line-verified).",
+      "doi_pmid": "19458366",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMct0806112",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

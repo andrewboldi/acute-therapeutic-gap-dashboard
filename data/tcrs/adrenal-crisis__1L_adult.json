@@ -1,0 +1,384 @@
+{
+  "disease_id": "adrenal-crisis",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "hydrocortisone sodium succinate",
+        "brand": "Solu-Cortef (hydrocortisone sodium succinate for injection; originator Pfizer/Pharmacia & Upjohn NDA009866) and generics (Zydus ANDA217191, Cipla ANDA214050)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Generic-availability resolved in data/drug-facts.json from FDA Orange Book + openFDA (hydrocortisone sodium succinate: tCliff UNVERIFIABLE i.e. no listed Orange Book exclusivity blockers, so cliff_date null; nGen=2 marketed generics; shortage=false). Hydrocortisone is a decades-old, unpatented small molecule; parenteral hydrocortisone sodium succinate (Solu-Cortef) has no active Orange Book patent blocking the injectable.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydrocortisone+sodium+succinate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (hydrocortisone sodium succinate: nGen=2, shortage=false, generic_available_strict=true), confirmed by live openFDA drugsfda which returns 3 applications under generic_name 'hydrocortisone sodium succinate': originator NDA009866 (Solu-Cortef, Pharmacia & Upjohn) plus 2 marketed generic ANDAs (ANDA217191 Zydus, ANDA214050 Cipla), all prescription injectable. Parenteral hydrocortisone is therefore an unambiguous multi-source generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydrocortisone+sodium+succinate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-generic count cross-verified: drug-facts.json (nGen=2) vs live openFDA drugsfda query returning exactly 2 marketed ANDAs (Zydus ANDA217191, Cipla ANDA214050) alongside the originator NDA009866 (Solu-Cortef). Concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "sodium chloride",
+        "brand": "0.9% Sodium Chloride (normal/isotonic saline) Injection USP (generic; Baxter, B. Braun, Fresenius Kabi, ICU Medical and others)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Sodium chloride 0.9% (isotonic saline) is not listed individually in data/drug-facts.json; resolved directly via openFDA drugsfda. It is an unpatented, ubiquitous IV crystalloid with no Orange Book exclusivity (cliff_date null). openFDA returns 51 marketed generic ANDAs under generic_name 'sodium chloride'.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+chloride%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 51,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 51 marketed generic ANDAs under generic_name 'sodium chloride', confirming 0.9% saline is unambiguously a multi-source generic crystalloid. The openFDA shortages database lists only specific ADD-Vantage 0.9% Sodium Chloride flexible-container presentations with status 'To Be Discontinued' (a presentation-level supply nuance, not a loss of the molecule); per the brief, supply status is kept SEPARATE from availability, so generic_available remains true and in_shortage is set false for bulk IV saline.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+chloride%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic availability (51 marketed ANDAs from openFDA drugsfda) and shortage status (only specific ADD-Vantage presentations flagged 'To Be Discontinued') taken from two independent openFDA endpoints; availability and shortage kept as separate fields per the brief. Concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Immediate glucocorticoid replacement plus volume resuscitation: parenteral hydrocortisone (IV/IM 100 mg bolus, then 200 mg per 24 h by continuous IV infusion or 50 mg IV/IM every 6 h) to reverse the acute cortisol deficiency and restore vascular tone/sodium handling, combined with rapid IV 0.9% isotonic saline rehydration (1 L in the first hour, then continued saline ~4-6 L/24 h) and treatment of the precipitating illness. Both pharmacologic components are generic small molecules.",
+    "efficacy": {
+      "endpoint": "Reversal of adrenal crisis / hemodynamic and biochemical recovery (resolution of hypotension, hyponatraemia and hypovolaemia; survival of the acute episode)",
+      "value": 1,
+      "comparator": "no/delayed glucocorticoid replacement (untreated adrenal crisis is rapidly fatal; no placebo-controlled RCT is ethical — the Endocrine Society guideline standard of care is itself the reference, and prompt clinical/biochemical recovery confirms the diagnosis)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Bornstein SR, Allolio B, Arlt W, Barthel A, Don-Wauchope A, Hammer GD, Husebye ES, Merke DP, Murad MH, Stratakis CA, Torpy DJ. Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2016;101(2):364-389. The guideline directs that suspected adrenal crisis be treated immediately with an intravenous bolus of 100 mg hydrocortisone followed by appropriate continuing parenteral hydrocortisone and rapid rehydration with intravenous isotonic saline plus management of the precipitant; hydrocortisone is the glucocorticoid of choice. (Restated verbatim in Dineen 2019 PMC6566489 L40-L42, which cites this guideline as ref 18, and in Camtosun 2025 PMC11730097 L86 which cites it as ref 3.)",
+        "doi_pmid": "26760044",
+        "url": "https://doi.org/10.1210/jc.2015-1710",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Adrenal-crisis SoC (immediate IV/IM hydrocortisone 100 mg bolus then 200 mg/24 h, plus rapid IV isotonic saline and treatment of the precipitant) cross-verified across two independent Tier-1 sources read from line-numbered full text: Dineen 2019 (PMC6566489 L40: 'immediate administration of parenteral hydrocortisone via a bolus injection of intravenous (IV) hydrocortisone 100 mg ... followed by 200 mg of hydrocortisone per 24 h, either via continuous IV infusion or alternatively in doses of 50 mg ... every 6 h'; L42: 'Prompt rehydration should be initiated with isotonic saline; a rapid IV infusion of 1 litre of isotonic saline within the first hour ... Treatment for the precipitant of the adrenal crisis should be also be instigated') and Camtosun 2025 (PMC11730097 L23/L31: 0.9% saline bolus plus HC bolus 2-4 mg/kg / 50-100 mg/m2). Both explicitly cite Bornstein SR et al., JCEM 2016;101(2):364-389 (PMID 26760044) as the controlling Endocrine Society guideline. Concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hydrocortisone (acute high-dose, short course): transient hyperglycaemia; sodium/fluid retention; rapid correction of hyponatraemia must be avoided (risk of osmotic demyelination) — saline plus hydrocortisone can raise serum sodium quickly, so the rise should be limited and monitored",
+        "0.9% saline: risk of fluid overload in patients with heart failure, renal impairment or the elderly (rehydration rate must be individualised); large volumes can cause hyperchloraemic metabolic acidosis",
+        "the regimen itself is highly effective with low in-hospital mortality when given promptly; the dominant driver of death is DELAY to glucocorticoid administration, not toxicity (Dineen 2019 PMC6566489 L59)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Dineen R, Thompson CJ, Sherlock M. Adrenal crisis: prevention and management in adult patients. Ther Adv Endocrinol Metab 2019;10:2042018819848218. Emergency treatment is immediate parenteral hydrocortisone via an IV bolus of 100 mg (or IM pending IV access), followed by 200 mg hydrocortisone per 24 h (continuous IV infusion or 50 mg IV/IM every 6 h) (L40); prompt rehydration with isotonic saline, 1 litre in the first hour then continued isotonic saline (usually 4-6 litres/24 h), and treatment of the precipitant (L42). Restates the Endocrine Society (Bornstein 2016) guideline (cited as ref 18).",
+        "doi_pmid": "10.1177/2042018819848218",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6566489/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "SOLU-CORTEF (hydrocortisone sodium succinate) for injection, US Prescribing Information (originator NDA009866, Pfizer/Pharmacia & Upjohn). Indicated as replacement therapy in adrenocortical deficiency states; under Endocrine disorders the label states 'Primary or secondary adrenocortical insufficiency (hydrocortisone or cortisone is the drug of choice...)' (L23) and that naturally occurring glucocorticoids with salt-retaining properties are used as replacement therapy in adrenocortical deficiency (L15). Tier-2 confirmation that parenteral hydrocortisone is the labelled drug of choice for the glucocorticoid component of adrenal crisis.",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=009866",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "fda"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "hydrocortisone sodium succinate",
+        "brand": "Hydrocortisone sodium succinate for injection (generic; Zydus ANDA217191, Cipla ANDA214050) / Solu-Cortef",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier (parenteral hydrocortisone). Unpatented; no Orange Book exclusivity blocker (data/drug-facts.json tCliff UNVERIFIABLE -> cliff_date null); 2 marketed generic ANDAs per openFDA drugsfda.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydrocortisone+sodium+succinate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (nGen=2, shortage=false) confirmed by openFDA (2 marketed ANDAs: Zydus ANDA217191, Cipla ANDA214050). The frontier glucocorticoid is itself entirely generic-available, so generic_best == frontier_soc for this component.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydrocortisone+sodium+succinate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "sodium chloride",
+        "brand": "0.9% Sodium Chloride (isotonic saline) Injection USP (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same crystalloid as frontier (0.9% saline). Unpatented; 51 marketed generic ANDAs under generic_name 'sodium chloride' per openFDA drugsfda.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+chloride%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 51,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: 51 marketed sodium chloride ANDAs. The frontier rehydration fluid (0.9% saline) is itself entirely generic-available, so generic_best == frontier_soc. Only specific ADD-Vantage presentations are flagged 'To Be Discontinued' in the shortages database (handled separately by the exclude-shortaged toggle).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+chloride%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier — immediate parenteral hydrocortisone (IV/IM 100 mg bolus then 200 mg/24 h) plus rapid IV 0.9% isotonic saline and treatment of the precipitant. Both pharmacologic agents are generic small molecules, so there is no separate 'best generic' to assemble and no efficacy gap to the frontier.",
+    "efficacy": {
+      "endpoint": "Reversal of adrenal crisis / hemodynamic and biochemical recovery and survival of the acute episode",
+      "value": 1,
+      "comparator": "no/delayed glucocorticoid replacement (identical to frontier; same molecules, same routes)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Generic parenteral hydrocortisone and generic 0.9% saline are the identical molecules and regimen as the frontier standard of care (Endocrine Society / Bornstein 2016; Dineen 2019). Efficacy retention is 1 by identity — there is no on-patent agent superior to high-dose IV hydrocortisone for adrenal crisis.",
+        "doi_pmid": "26760044",
+        "url": "https://doi.org/10.1210/jc.2015-1710",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic are the SAME molecules (parenteral hydrocortisone sodium succinate; 0.9% sodium chloride), so R=1 by identity. Corroborated by the Tier-1 sources read from full text (Dineen 2019 PMC6566489 L40-L42; Camtosun 2025 PMC11730097 L23/L31) which name parenteral hydrocortisone plus saline as the sole emergency therapy with no superior pharmacologic alternative. Concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (hydrocortisone: transient hyperglycaemia, sodium/fluid retention, avoid over-rapid hyponatraemia correction; saline: fluid-overload risk in heart failure/renal impairment/elderly, possible hyperchloraemic acidosis)",
+        "any presentation-level saline supply nuance applies equally and is handled separately by the exclude-shortaged toggle — a supply constraint, not an efficacy gap"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Dineen R, Thompson CJ, Sherlock M. Adrenal crisis: prevention and management in adult patients. Ther Adv Endocrinol Metab 2019;10:2042018819848218 (L40-L42). The emergency regimen — IV hydrocortisone 100 mg bolus then 200 mg/24 h plus rapid isotonic saline and treatment of the precipitant — is composed entirely of generic molecules, so the generic-available regimen IS the frontier; no superior on-patent agent exists.",
+        "doi_pmid": "10.1177/2042018819848218",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6566489/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "openFDA / data/drug-facts.json — hydrocortisone sodium succinate has 2 marketed generic ANDAs and sodium chloride 0.9% has 51 marketed generic ANDAs, confirming both regimen components are generic-available; any saline presentation supply nuance is handled separately.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydrocortisone+sodium+succinate%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "hydrocortisone",
+          "brand": "Modified/dual-release oral hydrocortisone (Plenadren, Efmody [hydrocortisone modified-release]) — maintenance-therapy convenience formulations of the same molecule",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "systematic_review",
+                "authority_tier": 4,
+                "citation": "Nowotny H, Ahmed SF, Bensing S, et al. Therapy options for adrenal insufficiency and recommendations for the management of adrenal crisis. Endocrine 2021;71(3):586-594 (PMC7929907). Reviews modified-release oral hydrocortisone formulations (e.g. Plenadren, Chronocort/Efmody) developed to better mimic the physiological cortisol rhythm for chronic replacement. These are maintenance-therapy convenience variants of the same molecule (hydrocortisone) and are NOT used for the acute crisis, where immediate parenteral hydrocortisone remains standard; listed in emerging only.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7929907/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "systematic_review",
+                "authority_tier": 4,
+                "citation": "Branded modified/dual-release oral hydrocortisone (Plenadren, Efmody) are on-patent chronic-replacement convenience formulations of hydrocortisone; they do not alter acute adrenal-crisis management (which uses immediate parenteral hydrocortisone) and are not superior-efficacy crisis agents. Emerging/context only.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7929907/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Modified/dual-release oral hydrocortisone delivering the same molecule with a more physiological circadian profile for CHRONIC replacement and crisis prevention (not acute crisis treatment). A convenience/maintenance formulation, not a superior-efficacy acute agent.",
+      "efficacy": {
+        "endpoint": "Improved circadian cortisol exposure / quality of life in chronic replacement (not acute crisis reversal; no claim of superiority over IV hydrocortisone for the crisis itself)",
+        "value": null,
+        "comparator": "conventional immediate-release hydrocortisone (chronic maintenance comparison)",
+        "trial_ref": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Nowotny H, et al. Endocrine 2021;71(3):586-594 (PMC7929907) — modified-release hydrocortisone improves the physiological cortisol profile for chronic replacement; acute adrenal crisis is still treated with immediate parenteral hydrocortisone. The benefit is maintenance convenience/physiology, not greater efficacy in the acute crisis.",
+          "doi_pmid": "10.1007/s12020-021-02649-6",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7929907/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "same glucocorticoid class effects as hydrocortisone; oral route is not used for the acute crisis (patients are vomiting/hypotensive and require parenteral therapy)"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Nowotny H, Ahmed SF, Bensing S, et al. Therapy options for adrenal insufficiency and recommendations for the management of adrenal crisis. Endocrine 2021;71(3):586-594 (PMC7929907). Documents modified/dual-release oral hydrocortisone as chronic-replacement convenience formulations of the same molecule; acute crisis management remains immediate parenteral hydrocortisone plus saline. Not a superior-efficacy frontier for the crisis.",
+          "doi_pmid": "10.1007/s12020-021-02649-6",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7929907/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Reversal of adrenal crisis / survival of the acute episode — frontier and generic are the SAME molecules and regimen (immediate IV/IM hydrocortisone 100 mg bolus then 200 mg/24 h plus rapid IV 0.9% saline and treatment of the precipitant). No on-patent agent is superior to high-dose parenteral hydrocortisone for adrenal crisis; modified-release oral hydrocortisone is a chronic-maintenance convenience variant only.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Bornstein SR, Allolio B, Arlt W, Barthel A, Don-Wauchope A, Hammer GD, Husebye ES, Merke DP, Murad MH, Stratakis CA, Torpy DJ. Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2016;101(2):364-389. doi:10.1210/jc.2015-1710. Controlling US guideline: adrenal crisis is a medical emergency treated with an immediate IV bolus of 100 mg hydrocortisone followed by continuing parenteral hydrocortisone (200 mg/24 h) plus rapid intravenous isotonic saline rehydration and treatment of the precipitating cause; hydrocortisone is the glucocorticoid of choice.",
+      "doi_pmid": "26760044",
+      "url": "https://doi.org/10.1210/jc.2015-1710",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Adrenal-crisis SoC (immediate IV/IM hydrocortisone 100 mg bolus then 200 mg/24 h + rapid IV 0.9% saline + treat precipitant) cross-verified against three independent sources read from line-numbered full text: (1) Dineen 2019 (PMC6566489 L40-L42) which restates the regimen verbatim and cites this Endocrine Society guideline as ref 18; (2) Camtosun 2025 (PMC11730097 L23/L31, and L86 which gives the full Bornstein SR et al. JCEM 2016;101(2):364-389, PMID 26760044 citation as its ref 3); and (3) the Solu-Cortef FDA label (NDA009866, L23) confirming hydrocortisone is the labelled drug of choice for adrenocortical insufficiency. The Bornstein 2016 JCEM guideline itself is paywalled (not in the PMC full-text corpus), so it was verified through these line-numbered open-access restatements per the brief's allowance. Concur.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Dineen R, Thompson CJ, Sherlock M. Adrenal crisis: prevention and management in adult patients. Ther Adv Endocrinol Metab 2019;10:2042018819848218. doi:10.1177/2042018819848218. Open-access adult review restating the Endocrine Society management: parenteral hydrocortisone IV bolus 100 mg then 200 mg/24 h (continuous infusion or 50 mg q6h) (L40); rapid isotonic saline 1 L in the first hour then continued isotonic saline 4-6 L/24 h (L42); treat the precipitant; emergency management is standardized with low in-hospital mortality when given promptly, and delay to glucocorticoid administration is the dominant driver of death (L59).",
+      "doi_pmid": "10.1177/2042018819848218",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6566489/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

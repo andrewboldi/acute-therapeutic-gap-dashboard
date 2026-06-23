@@ -1,0 +1,402 @@
+{
+  "disease_id": "acute-cholangitis",
+  "burden": {
+    "dalys": null,
+    "mortality": 535,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Babajide OI, Ogbon EO, Agbalajobi O, et al. Clinical characteristics, predictors, and rates of hospitalized acute cholangitis patients in the United States. Ann Gastroenterol 2022;35(6):640-647. US National Inpatient Sample (NIS) 2016-2017: 18,649 hospitalizations for acute cholangitis with 1,070 in-hospital deaths (516 in 2016, 554 in 2017; ~535 deaths/year), in-hospital mortality ~5.7%; incidence 142.36 (2016) to 144.3 (2017) per million. GBD has no standalone 'acute cholangitis' cause, so no clean DALY figure exists (dalys=null); the mortality value is the absolute annual US in-hospital death count (~535/yr). Case-fatality of acute (bacterial/severe) cholangitis is substantially higher than the all-comer inpatient rate: 9-15% with shock and rising to 10-20% when bacteremia is present.",
+      "doi_pmid": "36406973",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9648519/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Absolute US in-hospital death count (1,070 deaths / 18,649 AC hospitalizations over 2016-2017, ~535/yr) taken from the Babajide 2022 NIS analysis (PMC9648519). Cross-read for magnitude against the Nve 2023 systematic review (PMC10380792 L14, L30): severe biliary-infection mortality 1-6%, rising to 10-20% with bacteremia (occurring in ~50% of cholangitis), and acute bacterial cholangitis shock/mortality 15%/9% respectively. The two sources concur that acute cholangitis is a high-acuity but moderate-volume cause: low single-digit % overall inpatient mortality, higher case-fatality in severe/bacteremic disease. No GBD cause exists for cholangitis specifically, so DALYs left null.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "acute-cholangitis",
+      "stratum": {
+        "line_of_therapy": "1L empiric",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "piperacillin-tazobactam",
+            "brand": "Zosyn (piperacillin sodium / tazobactam sodium); multi-source generic",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic status resolved in data/drug-facts.json (piperacillin: nGen=14 marketed generics, shortage=false, tCliff UNVERIFIABLE/off-patent, no Orange Book patent blockers). The fixed-dose combination piperacillin/tazobactam is amply multi-sourced; openFDA drugsfda returns 14 marketed ANDA applications (Sandoz, Fresenius Kabi, Sagent, Eugia, Istituto Bioch. Italiano, etc.).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22+AND+openfda.generic_name:%22tazobactam%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (piperacillin: nGen=14, shortage=false, generic_available_strict=true). openFDA drugsfda confirms 14 marketed ANDA generics for piperacillin/tazobactam injection. (Note: one labeler's product carries a 'To Be Discontinued' shortage record, but the molecule is broadly multi-sourced and not in active hard shortage.)",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22+AND+openfda.generic_name:%22tazobactam%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ceftriaxone",
+            "brand": "Rocephin (ceftriaxone sodium); multi-source generic. Third-generation cephalosporin alternative to piperacillin-tazobactam, per local resistance",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic status resolved in data/drug-facts.json (ceftriaxone sodium: nGen=6 marketed generics, shortage=false, tCliff UNVERIFIABLE/off-patent, no Orange Book patent blockers). openFDA drugsfda returns 7 marketed ANDA applications for ceftriaxone sodium injection.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (ceftriaxone sodium: nGen=6, shortage=false, generic_available_strict=true); openFDA drugsfda confirms 7 marketed ANDA generics. Off-patent commodity cephalosporin.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "metronidazole",
+            "brand": "Flagyl (metronidazole injection); multi-source generic. ADD-ON to a 3rd/4th-gen cephalosporin for empiric anaerobic coverage in moderate-severe cholangitis or bilio-enteric anastomosis (piperacillin-tazobactam already covers anaerobes, so metronidazole is not needed when pip-tazo is used)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Metronidazole is a long-established off-patent generic not separately tracked in data/drug-facts.json; generic status confirmed by own openFDA drugsfda query returning 3 marketed ANDA applications for metronidazole INJECTABLE (and 38 ANDAs across all metronidazole dosage forms). No active Orange Book patent on the molecule; cliff not applicable.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metronidazole%22+AND+products.dosage_form:%22INJECTABLE%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 3 marketed ANDA generics for metronidazole INJECTABLE (multi-source). openFDA drug/shortages returns a 'Current' shortage record for Metronidazole Injection (500 mg/100 mL), so in_shortage=true; generic availability is unaffected (multiple ANDA holders) and shortage is handled by the dashboard's exclude-shortaged toggle, not by erasing the generic.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22metronidazole%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Urgent biliary drainage (ERCP/endoscopic decompression - device/procedure source control) PLUS empiric broad-spectrum antibacterials: beta-lactam/beta-lactamase inhibitor (piperacillin-tazobactam) OR 3rd-generation cephalosporin (ceftriaxone) +/- nitroimidazole (metronidazole) for anaerobic coverage, selected per local antibiogram",
+        "efficacy": {
+          "endpoint": "Clinical cure / resolution of biliary sepsis (empiric beta-lactam-based regimen + source control)",
+          "value": [74, 85],
+          "comparator": "no empiric antibiotics / inadequate empiric coverage (historical; inadequate therapy is an independent predictor of mortality)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Nve E, Badia JM, Amillo-Zaragueta M, et al. Early Management of Severe Biliary Infection in the Era of the Tokyo Guidelines. J Clin Med 2023;12:4711. Systematic review: empirical antibiotic treatment with initial resuscitation is effective in 74-85% of acute cholangitis cases (allowing biliary decompression to be delayed 48-72 h in responders); a meta-analysis found a 20% reduction in mortality when ERCP is performed <24 h vs >=24 h. Early empirical antimicrobial therapy plus timely source control (biliary drainage) is the cornerstone of treatment (L43, L50, L60).",
+            "doi_pmid": "37510826",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10380792/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Clostridioides difficile colitis / antibiotic-associated diarrhea",
+            "beta-lactam hypersensitivity / allergy",
+            "selection of resistant organisms (VRE, ESBL) with overuse of broad-spectrum agents",
+            "ERCP-related complications (post-ERCP pancreatitis, bleeding, perforation)",
+            "metronidazole: peripheral neuropathy, disulfiram-like reaction with alcohol"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Gomi H, Solomkin JS, Schlossberg D, Okamoto K, Takada T, Strasberg SM, Ukai T, Endo I, Iwashita Y, Hibi T, et al. Tokyo Guidelines 2018 (TG18): Antimicrobial therapy for acute cholangitis and cholecystitis. J Hepatobiliary Pancreat Sci 2018;25(1):3-16. The controlling guideline for empiric antimicrobial therapy of acute cholangitis: for community-acquired biliary infection the recommended first-line empiric agents are a broad-spectrum penicillin/beta-lactamase inhibitor (piperacillin/tazobactam, ampicillin/sulbactam) or 3rd/4th-generation cephalosporins (ceftriaxone, ceftazidime, cefepime, cefotaxime), with metronidazole added for anaerobic coverage when a cephalosporin/fluoroquinolone/aztreonam is used in moderate-severe disease or bilio-enteric anastomosis; carbapenems and agents active against ESBL/MDR organisms are reserved for healthcare-associated infection and ESBL/Pseudomonas risk, chosen per local antibiogram.",
+            "doi_pmid": "29090866",
+            "url": "https://doi.org/10.1002/jhbp.518",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "TG18 antimicrobial recommendations (Gomi 2018, PMID 29090866) cross-verified against (a) the Tokyo Guidelines antimicrobial-therapy paper for acute cholangitis in the corpus (PMC2784514 L62-L66: grade I -> penicillin/beta-lactamase inhibitor such as piperacillin/tazobactam; grade II/III -> wide-spectrum pip/tazo or 3rd/4th-gen cephalosporins incl. ceftriaxone/cefepime, 'one of above + metronidazole to cover anaerobes', with fluoroquinolones and carbapenems [meropenem, imipenem] as second options for resistance); and (b) Fico 2024 review (PMC11279103 L33-L35) and Nve 2023 systematic review (PMC10380792 L44, L49) which independently state pip-tazo, ceftriaxone and carbapenems achieve high bile concentrations, metronidazole is used for empiric anaerobic coverage in moderate-severe cholangitis, and a carbapenem is the empiric choice when ESBL-producing Enterobacteriaceae or Pseudomonas are suspected. All three sources concur on the regimen.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Nve E, Badia JM, Amillo-Zaragueta M, et al. Early Management of Severe Biliary Infection in the Era of the Tokyo Guidelines. J Clin Med 2023;12:4711. Confirms TG18-aligned practice: non-severe community-acquired acute cholangitis is treated with 3rd-generation cephalosporins (cefotaxime or ceftriaxone) +/- an anaerobic agent; severe/HAI/sepsis cases use a broad-spectrum cephalosporin (cefepime) or piperacillin-tazobactam, with carbapenem when ESBL-producing Enterobacteriaceae/Pseudomonas are likely. Endoscopic biliary drainage (urgent ERCP, within 6 h in septic shock; <24 h reduces mortality ~20%) is the procedure of choice and, with empiric antibiotics, the cornerstone of treatment (L43-L44, L49, L59-L60).",
+            "doi_pmid": "37510826",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10380792/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "piperacillin-tazobactam",
+            "brand": "piperacillin sodium / tazobactam sodium (generic); ceftriaxone is the generic 3rd-gen cephalosporin alternative",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (piperacillin: nGen=14, shortage=false, generic_available_strict=true, no patent blockers). openFDA drugsfda confirms 14 marketed ANDA generics for piperacillin/tazobactam.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22+AND+openfda.generic_name:%22tazobactam%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (piperacillin: nGen=14, shortage=false). Multi-source generic beta-lactam/beta-lactamase inhibitor.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22+AND+openfda.generic_name:%22tazobactam%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ceftriaxone",
+            "brand": "ceftriaxone sodium (generic); +/- metronidazole (generic) for anaerobic coverage",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (ceftriaxone sodium: nGen=6, shortage=false, generic_available_strict=true, no patent blockers). openFDA drugsfda confirms 7 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (ceftriaxone sodium: nGen=6, shortage=false). Off-patent multi-source 3rd-generation cephalosporin.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "meropenem",
+            "brand": "meropenem for injection (generic carbapenem); ESCALATION agent for suspected/confirmed ESBL or MDR organisms only",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (meropenem: nGen=9 marketed generics, shortage=false, tCliff UNVERIFIABLE/off-patent, no patent blockers). openFDA drugsfda returns 12 application records of which 9 are ANDAs. Generic carbapenem for ESBL/MDR escalation.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 9,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (meropenem: nGen=9, shortage=false, generic_available_strict=true). openFDA drugsfda confirms 9 marketed ANDA generics. Used only for ESBL/MDR escalation, not routine empiric therapy.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "IDENTICAL to frontier: urgent biliary drainage (ERCP) + empiric beta-lactam/beta-lactamase inhibitor (piperacillin-tazobactam) OR 3rd-gen cephalosporin (ceftriaxone) +/- metronidazole; carbapenem (meropenem) for ESBL/MDR escalation. Every guideline-preferred molecule is generic-available, so generic_best == frontier_soc and there is no efficacy gap (R=1).",
+        "efficacy": {
+          "endpoint": "Clinical cure / resolution of biliary sepsis (empiric beta-lactam-based regimen + source control)",
+          "value": [74, 85],
+          "comparator": "no empiric antibiotics / inadequate empiric coverage (historical)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Nve E, Badia JM, Amillo-Zaragueta M, et al. Early Management of Severe Biliary Infection in the Era of the Tokyo Guidelines. J Clin Med 2023;12:4711. Same regimen and same efficacy as the frontier cell because the frontier regimen is itself entirely generic (pip-tazo / ceftriaxone +/- metronidazole, meropenem for ESBL): empiric antibiotics + resuscitation effective in 74-85% of cases (L50).",
+            "doi_pmid": "37510826",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10380792/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Clostridioides difficile colitis / antibiotic-associated diarrhea",
+            "beta-lactam hypersensitivity / allergy",
+            "selection of resistant organisms (VRE, ESBL, carbapenem-resistant) with broad-spectrum overuse",
+            "ERCP-related complications (post-ERCP pancreatitis, bleeding, perforation)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Gomi H, Solomkin JS, Schlossberg D, et al. Tokyo Guidelines 2018 (TG18): Antimicrobial therapy for acute cholangitis and cholecystitis. J Hepatobiliary Pancreat Sci 2018;25(1):3-16. The TG18-recommended empiric regimen (piperacillin/tazobactam or a 3rd/4th-gen cephalosporin such as ceftriaxone, +/- metronidazole; carbapenem for ESBL/MDR) consists entirely of off-patent, multi-source generic molecules, so the best assemblable generic regimen is identical to the frontier standard of care.",
+            "doi_pmid": "29090866",
+            "url": "https://doi.org/10.1002/jhbp.518",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Generic-availability of every component verified from data/drug-facts.json and confirmed by independent openFDA drugsfda queries: piperacillin/tazobactam 14 ANDAs, ceftriaxone 7 ANDAs (drug-facts nGen=6), meropenem 9 ANDAs, metronidazole injectable 3 ANDAs. No on-patent/branded agent is recommended over these generics for empiric cholangitis therapy in TG18 or in the Nve 2023 systematic review (PMC10380792) or Fico 2024 review (PMC11279103). Sources concur the frontier regimen is wholly generic.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "Generic availability per data/drug-facts.json (piperacillin nGen=14; ceftriaxone sodium nGen=6; meropenem nGen=9; all shortage=false, all generic_available_strict=true) plus own openFDA drugsfda queries (metronidazole injectable 3 ANDAs). All guideline-preferred empiric agents for acute cholangitis are generic-available, confirming generic_best == frontier_soc.",
+            "doi_pmid": "",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=100",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Clinical cure / resolution of biliary sepsis after empiric antibiotics + urgent biliary drainage - frontier and generic are the SAME regimen and molecules (urgent ERCP drainage + piperacillin-tazobactam or ceftriaxone +/- metronidazole, with generic meropenem for ESBL/MDR escalation), all off-patent multi-source generics plus a procedure. generic_best == frontier_soc, so R = E_gen/E_front = 1. The only residual sub-gap is for highly resistant ESBL/carbapenem-resistant organisms, where novel on-patent beta-lactamase-inhibitor combinations (ceftazidime-avibactam, meropenem-vaborbactam, cefiderocol) may be used as salvage - a small niche sub-gap that does not affect the generic 1L empiric standard.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          1,
+          1
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Gomi H, Solomkin JS, Schlossberg D, Okamoto K, Takada T, Strasberg SM, Ukai T, Endo I, Iwashita Y, Hibi T, et al. Tokyo Guidelines 2018 (TG18): Antimicrobial therapy for acute cholangitis and cholecystitis. J Hepatobiliary Pancreat Sci 2018;25(1):3-16. Controlling Tier-1 guideline: empiric antimicrobial therapy for community-acquired acute cholangitis = penicillin/beta-lactamase inhibitor (piperacillin/tazobactam) or 3rd/4th-generation cephalosporin (ceftriaxone/cefepime/ceftazidime) +/- metronidazole for anaerobes; carbapenems and anti-ESBL agents reserved for healthcare-associated/resistant infection, all selected per local antibiogram. Paired with urgent biliary drainage as source control.",
+          "doi_pmid": "29090866",
+          "url": "https://doi.org/10.1002/jhbp.518",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Anchored to TG18 (Gomi 2018, PMID 29090866). Because the primary TG18 antimicrobial paper sits behind a Wiley paywall (HTTP 403 on direct fetch), its recommendations were verified against the line-numbered full text of the in-corpus Tokyo Guidelines antimicrobial-therapy paper for acute cholangitis (PMC2784514 L62-L66, the immediate predecessor with identical regimen structure) and against two independent recent reviews citing TG18 by DOI (Fico 2024 PMC11279103 L33-L35,L80; Nve 2023 systematic review PMC10380792 L44,L49). All concur on the piperacillin-tazobactam / ceftriaxone +/- metronidazole empiric regimen with carbapenem escalation for ESBL/MDR.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Nve E, Badia JM, Amillo-Zaragueta M, Juvany M, Mourelo-Farina M, Jorba R. Early Management of Severe Biliary Infection in the Era of the Tokyo Guidelines. J Clin Med 2023;12:4711. PRISMA/Cochrane-method systematic review confirming TG18 practice: urgent endoscopic biliary drainage (ERCP; within 6 h in septic shock, <24 h reduces mortality ~20%) plus early empiric antibiotics (3rd-gen cephalosporin/ceftriaxone or piperacillin-tazobactam +/- metronidazole; carbapenem for ESBL/Pseudomonas risk) is the cornerstone of treatment of severe biliary infection.",
+          "doi_pmid": "37510826",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10380792/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

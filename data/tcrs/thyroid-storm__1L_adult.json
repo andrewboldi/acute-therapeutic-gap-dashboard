@@ -1,0 +1,593 @@
+{
+  "disease_id": "thyroid-storm",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "propranolol",
+        "brand": "propranolol hydrochloride (Inderal and generics; oral tablet and injection)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8338489",
+              "expiry": "2028-10-16"
+            },
+            {
+              "patent_no": "8987262",
+              "expiry": "2028-10-16"
+            }
+          ],
+          "cliff_date": "2028-10-16",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Generic-availability and patent cliff resolved in data/drug-facts.json from FDA Orange Book + openFDA (propranolol hydrochloride: tCliff 2028-10-16, nGen=13, shortage=true). The two listed Orange Book patents are formulation patents on a branded extended-release product; immediate-release propranolol (the molecule used in thyroid storm) is long off-patent with 13 marketed generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propranolol%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 13,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2023-10-31",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (propranolol hydrochloride: nGen=13 marketed generics, shortage=true since 2023-10-31). openFDA drug shortages lists Propranolol Hydrochloride Injection as Current (in shortage); generic availability of the molecule is independent of the active injectable shortage and is handled by the dashboard's exclude-shortaged toggle.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22propranolol%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "13 marketed generic ANDAs and active injectable shortage both from FDA-resolved drug-facts.json (openFDA drugsfda + FDA shortages database); shortage confirmed via live openFDA shortages query (Propranolol Hydrochloride Injection, status Current). Availability and shortage kept as separate fields per brief.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "propylthiouracil",
+        "brand": "propylthiouracil (PTU; generic tablet)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Propylthiouracil is a decades-old molecule (original NDA006188) with no unexpired Orange Book patents. openFDA drugsfda returns 5 applications: 4 marketed ANDAs (Quagen, Actavis Elizabeth, Macleods, plus the reference NDA) and 1 discontinued ANDA; all marketed products are 50 mg Prescription tablets.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propylthiouracil%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Not present in data/drug-facts.json, so resolved by direct openFDA query: drugsfda returns 4 marketed ANDA/NDA Prescription tablet products for propylthiouracil (1 additional ANDA discontinued); FDA drug shortages database returns zero results (not in shortage). generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propylthiouracil%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-generic existence confirmed by openFDA drugsfda (4 marketed Prescription tablet ANDAs/NDA); not-in-shortage confirmed by openFDA shortages query (0 results). Two independent openFDA endpoints concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "methimazole",
+        "brand": "methimazole (Tapazole and generics; oral tablet)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (methimazole: tCliff UNVERIFIABLE i.e. no blocking Orange Book patent, nGen=8, shortage=false). Confirmed by live openFDA drugsfda: 8 marketed ANDA applications. An off-patent small molecule.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methimazole%22&limit=60",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 8,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (methimazole: nGen=8, shortage=false), corroborated by live openFDA drugsfda query returning 8 marketed methimazole ANDAs. generic_available=true; not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methimazole%22&limit=60",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-generic count (8 ANDAs) concurs between FDA-resolved drug-facts.json and a live openFDA drugsfda query; not-in-shortage per drug-facts.json. Concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "potassium iodide",
+        "brand": "SSKI / Lugol's solution / potassium iodide (saturated solution and tablets; e.g. ThyroSafe, IOSAT, generic KI oral solution)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Potassium iodide is an inorganic salt with no Orange Book patents. openFDA drugsfda returns 3 applications: NDA018664 (IOSAT tablet), ANDA076350 (ThyroSafe tablet) and ANDA206211 (potassium iodide oral SOLUTION, Mission Pharmacal). For thyroid storm the iodine is delivered as SSKI (saturated KI solution) or Lugol's (KI + elemental iodine); the potassium iodide molecule itself is generic-available (marketed ANDA oral solution and tablets).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium+iodide%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Not present in data/drug-facts.json, so resolved by direct openFDA query: drugsfda returns 2 marketed ANDA potassium iodide products (an oral solution and a tablet) plus the reference NDA; FDA drug shortages database returns zero results. generic_available=true. SSKI is conventionally pharmacy-prepared as a saturated solution of the same generic potassium iodide salt; Lugol's adds elemental iodine.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22potassium+iodide%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-generic existence confirmed by openFDA drugsfda (2 marketed ANDAs incl. an oral solution + reference NDA); not-in-shortage confirmed by openFDA shortages query (0 results). Two independent openFDA endpoints concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "hydrocortisone",
+        "brand": "hydrocortisone sodium succinate (Solu-Cortef and generics; IV)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (hydrocortisone sodium succinate: tCliff UNVERIFIABLE i.e. no blocking patent, nGen=2, shortage=false). Confirmed by live openFDA drugsfda: 2 marketed ANDA applications plus reference. An off-patent small molecule corticosteroid.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydrocortisone+sodium+succinate%22&limit=60",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (hydrocortisone sodium succinate: nGen=2, shortage=false), corroborated by live openFDA drugsfda returning 2 marketed hydrocortisone sodium succinate ANDAs. generic_available=true; not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydrocortisone+sodium+succinate%22&limit=60",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-generic count (2 ANDAs) concurs between FDA-resolved drug-facts.json and a live openFDA drugsfda query; not-in-shortage per drug-facts.json. Concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Multimodal pharmacologic blockade of thyroid hormone synthesis, release, peripheral conversion and adrenergic effect: (1) propranolol non-selective beta-blockade controls tachyarrhythmia/adrenergic storm and at high dose inhibits T4-to-T3 conversion; (2) a thionamide (propylthiouracil or methimazole) inhibits thyroid peroxidase / de novo hormone synthesis (PTU additionally blocks peripheral type-1 deiodinase); (3) inorganic iodine (SSKI or Lugol's), given at least 1 hour AFTER the thionamide, inhibits hormone release (Plummer effect) and synthesis (Wolff-Chaikoff); (4) hydrocortisone reduces peripheral T4-to-T3 conversion and covers relative adrenal insufficiency. Given in an ICU with supportive care.",
+    "efficacy": {
+      "endpoint": "in-hospital survival / reversal of thyrotoxic multiorgan decompensation (vs untreated or sub-guideline-directed thyroid storm)",
+      "value": 1,
+      "comparator": "untreated / sub-guideline-directed thyroid storm (no RCT of the bundle vs placebo; guideline- and registry-based standard of care)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Ross DS, Burch HB, Cooper DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26(10):1343-1421. The ATA recommends a multimodality approach to thyroid storm: a thionamide (PTU favored for additional peripheral block), a beta-adrenergic blocker (propranolol), inorganic iodine given after the thionamide, and corticosteroids. Corroborated by the 2016 JTA/JES Guidelines for the management of thyroid storm (Satoh T, Isozaki O, Suzuki A, et al. Endocr J 2016;63(12):1025-1064), whose prospective validation showed guideline-directed care roughly halved mortality (30-day mortality 5.5% vs 10.7% historical).",
+        "doi_pmid": "27521067",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13099200/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Multimodal regimen and ATA-2016 anchor cross-verified across three independent full-text sources read line-by-line: (1) Kopp et al. 2026 'Approach to the patient with thyroid storm' (PMC13099200 L40 names the 2016 ATA + 2016 JTA/JES guidelines as the controlling principles; L43 propranolol 60-80 mg q4h; L45 PTU/MMI dosing; L46 iodine >=1 h after thionamide, SSKI/Lugol's/KI; L47 hydrocortisone 300 mg then 100 mg q8h); (2) Akamizu 2018 (PMC5770119 L48 ATA recommends ATDs + inorganic iodide + corticosteroids + beta-AAs; L82 ref 25 cites Ross 2016 ATA guideline verbatim); (3) Vadini et al. 2024 thyroid storm review (PMC10792856 Table 3 / L46-L58, identical non-pregnant bundle, 'After 1 h SSKI ... or Lugol's'). All three concur on every component and on the ATA 2016 / JTA-JES 2016 anchor. Repo verification was flaky due to a shared concurrent repo, so the brief-sanctioned direct line-numbered citation method was used.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "propranolol: bradycardia/hypotension and circulatory collapse, especially with decompensated heart failure (JTA/JES favor beta-1-selective landiolol/esmolol over propranolol in CHF; a later retrospective cohort found similar in-hospital mortality, 7.4% vs 6.3%); relatively contraindicated in reactive airway disease",
+        "propylthiouracil: BOXED WARNING for severe hepatocellular injury/hepatic failure (FDA 2010); switch to methimazole if bilirubin/LFTs >3x ULN; both thionamides risk agranulocytosis",
+        "iodine (SSKI/Lugol's): MUST be given >=1 h after the thionamide to avoid Jod-Basedow worsening in autonomous nodular goiter; GI/mucosal irritation (dilute in milk/juice); rare duodenal hemorrhage",
+        "hydrocortisone: hyperglycemia, immunosuppression with high-dose steroid",
+        "SUPPLY CONSTRAINT: propranolol injection is in active FDA shortage (drug-facts.json shortage=true) despite 13 marketed generics; oral propranolol and the other four agents are unaffected and the bundle remains fully assemblable from generics"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Ross DS, Burch HB, Cooper DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26(10):1343-1421. Multimodality thyroid-storm therapy: thionamide (PTU 500-1000 mg load then 250 mg q4h, or methimazole 60-80 mg/day), propranolol 60-80 mg q4h, inorganic iodine (SSKI/Lugol's) at least 1 h after the thionamide, and hydrocortisone 300 mg load then 100 mg q8h. Accessed here via Kopp et al. 2026 full-text review (PMC13099200), which line-by-line attributes these principles to the 2016 ATA guideline.",
+        "doi_pmid": "27521067",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13099200/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Satoh T, Isozaki O, Suzuki A, et al. 2016 Guidelines for the management of thyroid storm from the Japan Thyroid Association and Japan Endocrine Society (first edition). Endocr J 2016;63(12):1025-1064. Provides detailed multimodal recommendations (thionamide, inorganic iodide, beta-blocker, corticosteroid, supportive ICU care); a prospective multicenter registry (Furukawa et al., J Clin Endocrinol Metab 2024) found guideline-concordant management markedly reduced mortality (4.7% vs 50% in APACHE II >=12 patients not treated per guideline; 30-day mortality 5.5% overall vs 10.7% historical).",
+        "doi_pmid": "27746415",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11651683/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 5,
+        "citation": "Akamizu T. Thyroid Storm: A Japanese Perspective. Thyroid 2018;28(1):32-40 (PMC5770119 L48): 'a multimodality approach with ATDs, inorganic iodide, corticosteroids, beta-AAs, and antipyretic agents should be used'; PTU is recommended by the ATA, but JTA surveys show MMI is used preferentially with no difference in mortality vs PTU. Confirms the all-generic multimodal bundle as standard of care.",
+        "doi_pmid": "28899229",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5770119/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "propranolol",
+        "brand": "propranolol hydrochloride (generic; oral tablet and injection)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8338489",
+              "expiry": "2028-10-16"
+            },
+            {
+              "patent_no": "8987262",
+              "expiry": "2028-10-16"
+            }
+          ],
+          "cliff_date": "2028-10-16",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier. The two Orange Book patents (2028-10-16) cover a branded extended-release formulation; immediate-release propranolol used in thyroid storm has 13 marketed generics (data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propranolol%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 13,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2023-10-31",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (propranolol: nGen=13, shortage=true). Injectable propranolol is in active shortage (handled by exclude-shortaged toggle); oral propranolol generics are available.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22propranolol%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "propylthiouracil",
+        "brand": "propylthiouracil (PTU; generic tablet) — or methimazole (generic) as the interchangeable thionamide",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Off-patent thionamide; 4 marketed ANDA/NDA tablet products (openFDA drugsfda). Methimazole (8 ANDAs) is the interchangeable alternative thionamide and is equally generic-available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propylthiouracil%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 4 marketed propylthiouracil products; not in shortage (openFDA shortages 0 results). generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propylthiouracil%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "methimazole",
+        "brand": "methimazole (generic; oral tablet)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Off-patent; 8 marketed ANDAs (data/drug-facts.json nGen=8; openFDA drugsfda). The thionamide component can be PTU or methimazole; both are generic-available and equivalent on mortality (Lee 2023, n=1383; Isozaki/Akamizu nationwide survey).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methimazole%22&limit=60",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 8,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (methimazole: nGen=8, shortage=false); openFDA drugsfda confirms 8 marketed ANDAs. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methimazole%22&limit=60",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "potassium iodide",
+        "brand": "SSKI / Lugol's solution / generic potassium iodide (oral solution and tablets)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Inorganic salt, no patents; marketed ANDA oral solution and tablets (openFDA drugsfda). SSKI is a pharmacy-prepared saturated solution of the same generic potassium iodide; Lugol's adds elemental iodine.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium+iodide%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: 2 marketed potassium iodide ANDAs (incl. an oral solution) plus reference NDA; not in shortage (openFDA shortages 0 results). generic_available=true.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22potassium+iodide%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "hydrocortisone",
+        "brand": "hydrocortisone sodium succinate (generic; IV)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Off-patent corticosteroid; 2 marketed ANDAs (data/drug-facts.json nGen=2; openFDA drugsfda).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydrocortisone+sodium+succinate%22&limit=60",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 2,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (hydrocortisone sodium succinate: nGen=2, shortage=false); openFDA drugsfda confirms 2 marketed ANDAs. generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydrocortisone+sodium+succinate%22&limit=60",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier — the entire guideline-recommended multimodal bundle (propranolol + thionamide [PTU or methimazole] + inorganic iodine SSKI/Lugol's given >=1 h after the thionamide + hydrocortisone) is composed exclusively of generic-available small molecules. There is no on-patent agent that is superior, so generic_best == frontier_soc.",
+    "efficacy": {
+      "endpoint": "in-hospital survival / reversal of thyrotoxic multiorgan decompensation (vs untreated / sub-guideline-directed thyroid storm)",
+      "value": 1,
+      "comparator": "untreated / sub-guideline-directed thyroid storm (identical to frontier; same molecules, same bundle)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "The generic-assembled bundle is molecule-for-molecule identical to the 2016 ATA / 2016 JTA-JES guideline-recommended regimen (Ross DS, et al. Thyroid 2016;26(10):1343-1421; Satoh T, et al. Endocr J 2016;63(12):1025-1064). Efficacy retention is 1 by identity — every component is generic-available.",
+        "doi_pmid": "27521067",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13099200/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic regimens are the same molecules (propranolol, PTU/methimazole, SSKI/Lugol's potassium iodide, hydrocortisone), so R=1 by identity. All five components confirmed generic-available via data/drug-facts.json and/or live openFDA drugsfda queries; no superior on-patent thyroid-storm agent exists in the 2016 ATA, 2016 JTA/JES or 2018 ETA guidelines.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (propranolol circulatory collapse in CHF; PTU boxed hepatotoxicity / thionamide agranulocytosis; iodine timing/GI irritation; steroid hyperglycemia)",
+        "injectable propranolol in active FDA shortage applies equally (oral propranolol and the rest of the bundle unaffected) — supply constraint, not an efficacy gap"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Ross DS, Burch HB, Cooper DS, et al. 2016 ATA Guidelines for Diagnosis and Management of Hyperthyroidism. Thyroid 2016;26(10):1343-1421 — the recommended multimodal thyroid-storm bundle (thionamide + propranolol + post-thionamide iodine + hydrocortisone) is entirely generic; the generic-available molecules ARE the frontier.",
+        "doi_pmid": "27521067",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13099200/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "data/drug-facts.json + live openFDA drugsfda — propranolol (13 generics), propylthiouracil (4), methimazole (8), potassium iodide (2 incl. oral solution), hydrocortisone sodium succinate (2) are ALL generic-available, confirming the entire first-line regimen is assemblable from generics (propranolol injection in shortage, handled separately).",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propylthiouracil%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "in-hospital survival / reversal of thyrotoxic multiorgan decompensation — frontier and generic are the SAME molecules and the SAME multimodal bundle (propranolol + thionamide + post-thionamide inorganic iodine + hydrocortisone)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Ross DS, Burch HB, Cooper DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid 2016;26(10):1343-1421. Controlling US guideline for thyroid storm: multimodality therapy with a thionamide (PTU favored), propranolol beta-blockade, inorganic iodine given after the thionamide, and corticosteroids; diagnosis supported by the Burch-Wartofsky Point Scale (1993).",
+      "doi_pmid": "27521067",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13099200/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "ATA 2016 anchor confirmed by two independent full-text sources read line-by-line: Kopp et al. 2026 (PMC13099200 L40 attributes thyroid-storm principles to the 2016 ATA guideline and 2016 JTA/JES guideline; L34-L35 Burch-Wartofsky scoring) and Akamizu 2018 (PMC5770119 L48 + ref 25 L82 cite the Ross 2016 ATA guideline). Concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Satoh T, Isozaki O, Suzuki A, et al. 2016 Guidelines for the management of thyroid storm from the Japan Thyroid Association and Japan Endocrine Society (first edition). Endocr J 2016;63(12):1025-1064. Defines JTA/JES diagnostic criteria (definite TS1 / suspected TS2) and 15 management recommendations; prospectively validated to lower mortality (Furukawa et al., J Clin Endocrinol Metab 2024, PMC11651683).",
+      "doi_pmid": "27746415",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11651683/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 5,
+      "citation": "Akamizu T. Thyroid Storm: A Japanese Perspective. Thyroid 2018;28(1):32-40 — JTA nationwide surveys established diagnostic criteria, incidence (0.20/100,000/yr) and mortality (10.7%); anchors the Burch-Wartofsky vs JTA/JES criteria and the multimodal ATD + iodide + corticosteroid + beta-blocker treatment paradigm.",
+      "doi_pmid": "28899229",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5770119/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

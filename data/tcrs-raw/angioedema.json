@@ -1,0 +1,868 @@
+{
+  "disease_id": "angioedema",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Lacuesta G, Betschel SD, Tsai E, Kim H. Angioedema. Allergy Asthma Clin Immunol (review) 2024 (PMC11629487). Bradykinin-mediated angioedema (hereditary HAE, acquired, or ACE-inhibitor-induced) with laryngeal involvement may lead to fatal asphyxiation if untreated (L9, L25); up to 50% of HAE patients will experience at least one laryngeal episode within their lifetime (L32). No clean GBD 2021 cause exists for angioedema (it is distributed across other allergic/airway/cardiovascular causes), and no reliable absolute annual death count is publishable for this acute-care node — the citable mortality signal is the risk of laryngeal asphyxiation and historical fatal-attack case series, not an integer death total. Per the brief, dalys and mortality are therefore set to null with the airway-death risk retained in this evidence text.",
+      "doi_pmid": "PMC11629487",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11629487/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Angioedema mortality character cross-read across two independent line-numbered full-text sources: Lacuesta 2024 (PMC11629487 L9, L25 'laryngeal involvement may lead to fatal asphyxiation'; L32 'up to 50% of HAE patients will experience at least 1 laryngeal episode within their lifetime') and Moldovan 2018 Romanian HAE registry (PMC6217881) which reviews four fatal laryngeal attacks dying of asphyxiation from misdiagnosed/mismanaged bradykinin-mediated angioedema. Both report HAE/airway-death risk (case-fatality of laryngeal attacks, not an absolute annual death integer or a clean GBD DALY cause), so dalys=null and mortality=null per the brief, with the airway-death risk kept in the citation. Concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "angioedema",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "ACE-inhibitor / histaminergic",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "epinephrine",
+            "brand": "Adrenalin (epinephrine injection) and generics — injectable 1 mg/mL ampoules/vials (19 marketed prescription ANDAs)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "9295657", "expiry": "2035-03-13" },
+                { "patent_no": "11918655", "expiry": "2039-02-06" },
+                { "patent_no": "12539283", "expiry": "2045-01-17" }
+              ],
+              "cliff_date": "2045-01-17",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved in data/drug-facts.json from FDA Orange Book + openFDA (epinephrine: tCliff 2045-01-17 driven by branded auto-injector/proprietary-formulation patents, nGen=27 marketed generics, shortage=true). The late Orange Book cliff reflects proprietary device/formulation patents on branded presentations, NOT on the plain injectable molecule, which is a decades-old multi-source generic. Representative tCliffBlockers carried over.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22+AND+products.dosage_form:%22INJECTABLE%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 27,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true, shortage_since 2012-02-22 'Available — Check wholesalers for inventory'). Per the brief, epinephrine with 27 marketed generics -> generic_available:true while in_shortage:true is kept SEPARATE (handled by the dashboard exclude-shortaged toggle). Live openFDA drugsfda confirms 19 marketed prescription injectable epinephrine ANDAs, so the molecule is unambiguously generic-available.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic availability and shortage kept as separate fields per the brief, cross-verified across two independent sources: data/drug-facts.json (nGen=27, shortage=true) and live openFDA drugsfda returning 19 marketed prescription injectable epinephrine ANDAs (availability) plus openFDA shortages listing epinephrine as on the shortage list since 2012 (supply nuance). Concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "diphenhydramine hydrochloride",
+            "brand": "Benadryl (diphenhydramine HCl injection) and generics — injectable 50 mg/mL (8 marketed prescription injectable ANDAs)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Diphenhydramine is not listed individually in data/drug-facts.json; resolved directly via openFDA drugsfda. It is an unpatented, decades-old H1 antihistamine with no Orange Book exclusivity on the injectable (cliff_date null). openFDA returns 8 marketed prescription injectable ANDAs under generic_name 'diphenhydramine hydrochloride'.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diphenhydramine+hydrochloride%22+AND+products.dosage_form:%22INJECTABLE%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 8,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 8 marketed prescription injectable ANDAs under generic_name 'diphenhydramine hydrochloride'; the openFDA shortages endpoint returns no active diphenhydramine shortage. Unambiguous multi-source generic H1 antihistamine.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22diphenhydramine%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "methylprednisolone sodium succinate",
+            "brand": "Solu-Medrol (methylprednisolone sodium succinate for injection) and generics",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved in data/drug-facts.json (methylprednisolone sodium succinate: tCliff UNVERIFIABLE i.e. no listed Orange Book exclusivity blockers -> cliff_date null; nGen=5 marketed generics; shortage=false). Parenteral methylprednisolone is an unpatented multi-source corticosteroid.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone+sodium+succinate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 5,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (methylprednisolone sodium succinate: nGen=5, shortage=false, generic_available_strict=true). Multi-source generic corticosteroid for the histaminergic-angioedema steroid component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone+sodium+succinate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Mechanism-directed acute angioedema care, all generic. (1) For HISTAMINERGIC (mast-cell/allergic) angioedema: treat as anaphylaxis — intramuscular epinephrine 0.3-0.5 mg (1 mg/mL) into the anterolateral thigh repeated every 5-20 min as needed, plus adjunctive H1 antihistamine (diphenhydramine 25-50 mg IV, with an H2 antagonist) and a corticosteroid (methylprednisolone ~125 mg IV), with IV fluids. (2) For ACE-INHIBITOR / bradykinin-mediated angioedema: the cornerstone is airway assessment and protection and IMMEDIATE PERMANENT DISCONTINUATION of the ACE inhibitor; histamine-directed drugs are ineffective and targeted bradykinin agents (icatibant) are not clearly beneficial in randomized trials, so management is largely supportive with early intubation/surgical airway if progression occurs.",
+        "efficacy": {
+          "endpoint": "Time to symptom relief / safe airway and resolution of the acute attack (histaminergic angioedema responds to epinephrine + antihistamine + corticosteroid; ACE-inhibitor/bradykinin angioedema is managed by airway protection + ACE-I withdrawal, with no proven pharmacologic acute benefit)",
+          "value": 1,
+          "comparator": "no mechanism-directed therapy / continued ACE-inhibitor exposure (for histaminergic angioedema, untreated anaphylactic airway compromise is life-threatening and epinephrine is the established standard; for ACE-I angioedema, randomized trials of icatibant vs placebo showed no benefit, so supportive airway care plus ACE-I cessation IS the standard)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Long B, Koyfman A, Gottlieb M. Evaluation and Management of Angioedema in the Emergency Department. West J Emerg Med 2019;20(4):587-600 (PMC6625683). Histamine-mediated angioedema should be treated with intramuscular epinephrine (0.3-0.5 mL/mg of 1:1000), antihistamines (diphenhydramine 25-50 mg IV plus a 2nd/3rd-generation agent and an H2 antagonist) and steroids (methylprednisolone 125 mg IV) — 'These medications are not effective for the bradykinin-mediated forms' (L43, L44, L63). For ACE-inhibitor/bradykinin angioedema the targeted agents are of unproven acute benefit: 'Sinert et al. evaluated icatibant vs placebo in a phase III, double-blind clinical trial. Time to discharge was four hours in both groups, with similar time of symptom relief. A second prospective, randomized study published by Straka et al. compared icatibant and placebo, finding no difference in symptom severity or duration' (L55); 'The focus should be on airway management rather than medications in bradykinin-mediated angioedema' (L63).",
+            "doi_pmid": "PMC6625683",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6625683/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Mechanism-directed acute angioedema SoC cross-verified across two independent Tier-1 ED-management reviews read from line-numbered full text. Long 2019 (PMC6625683 L43-L44: histaminergic angioedema -> IM epinephrine + antihistamines + steroids; L55: Sinert and Straka randomized icatibant-vs-placebo trials in ACE-I angioedema found no difference in time to discharge/symptom relief/severity/duration; L63: airway management is the most important intervention in bradykinin-mediated forms) and Bernstein 2017 (PMC5389952 L51, L63, L76: histamine-mediated angioedema responds to H1/H2 antagonists, corticosteroids and epinephrine while bradykinin-mediated — hereditary, acquired and ACEi-induced — does not; HAE gets a targeted agent, other bradykinin forms may be treated with FFP and ACE-I must be discontinued). Both concur that (a) histaminergic angioedema is treated with the three generic anaphylaxis drugs and (b) ACE-I/bradykinin angioedema is airway-supportive with ACE-I withdrawal and no proven targeted benefit (icatibant not superior to placebo). Concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "epinephrine: transient tachycardia, hypertension, tremor, anxiety; risk of arrhythmia/myocardial ischaemia especially with IV dosing or in older patients (IM route preferred for anaphylactic/histaminergic angioedema)",
+            "diphenhydramine: sedation, anticholinergic effects (dry mouth, urinary retention, confusion in the elderly); slow onset so adjunctive only",
+            "methylprednisolone (single acute dose): transient hyperglycaemia; delayed 4-6 h onset of effect so it does not secure the airway acutely",
+            "ACE-inhibitor / bradykinin angioedema: the dominant hazard is progressive upper-airway oedema requiring early intubation or surgical airway; histamine-directed drugs do NOT reverse it and reliance on them can delay definitive airway management"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Bernstein JA, Cremonesi P, Hoffmann TK, Hollingsworth J. Angioedema in the emergency department: a practical guide to differential diagnosis and management. Int J Emerg Med 2017;10(1):15 (PMC5389952). Histamine-mediated angioedema responds to H1 and H2 antagonists, corticosteroids and epinephrine (epinephrine 0.2-0.5 mg IM for airway swelling/hypotension), whereas bradykinin-mediated (hereditary, acquired, and ACEi-induced) angioedema does not (L51, L63); 'H1 and H2 antagonists, oral corticosteroids, and epinephrine are unlikely to improve bradykinin-mediated angioedema' (L66). For ACEi-induced angioedema, the ACE inhibitor should be discontinued immediately (L70); randomized ACEi-angioedema trials of ecallantide (Lewis, Bernstein) showed similar discharge eligibility to placebo (L66).",
+            "doi_pmid": "PMC5389952",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5389952/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA / data/drug-facts.json — the three frontier components are all generic small molecules: epinephrine (nGen=27; 19 marketed prescription injectable ANDAs; in shortage, handled separately), diphenhydramine hydrochloride injectable (8 marketed prescription ANDAs), and methylprednisolone sodium succinate (nGen=5). No on-patent agent is part of the histaminergic-angioedema standard, and no targeted agent has proven acute benefit in ACE-inhibitor angioedema.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22+AND+products.dosage_form:%22INJECTABLE%22&limit=100",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "epinephrine",
+            "brand": "Adrenalin (epinephrine injection) and generics (19 marketed prescription injectable ANDAs)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2045-01-17",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as frontier. Generic injectable epinephrine is a decades-old multi-source generic (data/drug-facts.json nGen=27); the late Orange Book cliff reflects branded auto-injector/proprietary-formulation patents, not the plain injectable used here.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22+AND+products.dosage_form:%22INJECTABLE%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 27,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (nGen=27, shortage=true) confirmed by openFDA (19 marketed prescription injectable ANDAs). The frontier histaminergic regimen is itself entirely generic, so generic_best == frontier_soc for this component; shortage is a separate supply field.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "diphenhydramine hydrochloride",
+            "brand": "Diphenhydramine HCl injection (generic) / Benadryl (8 marketed prescription injectable ANDAs)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as frontier. Unpatented injectable H1 antihistamine; 8 marketed prescription injectable ANDAs per openFDA.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diphenhydramine+hydrochloride%22+AND+products.dosage_form:%22INJECTABLE%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 8,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: 8 marketed prescription injectable diphenhydramine ANDAs; no active shortage. Identical to frontier; generic_best == frontier_soc for this component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diphenhydramine+hydrochloride%22+AND+products.dosage_form:%22INJECTABLE%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "methylprednisolone sodium succinate",
+            "brand": "Methylprednisolone sodium succinate for injection (generic) / Solu-Medrol",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as frontier. Unpatented parenteral corticosteroid; nGen=5 marketed generics (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone+sodium+succinate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 5,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (nGen=5, shortage=false). Identical to frontier; generic_best == frontier_soc for this component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone+sodium+succinate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier — histaminergic angioedema treated with IM epinephrine + IV diphenhydramine (with an H2 antagonist) + IV methylprednisolone and fluids; ACE-inhibitor/bradykinin angioedema managed by airway protection plus immediate ACE-I discontinuation. Every pharmacologic component is a generic small molecule and the targeted bradykinin drugs offer no proven acute benefit in ACE-I angioedema, so there is no superior on-patent regimen to retain.",
+        "efficacy": {
+          "endpoint": "Time to symptom relief / safe airway and resolution of the acute attack",
+          "value": 1,
+          "comparator": "no mechanism-directed therapy / continued ACE-inhibitor exposure (same as frontier; same molecules and management)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Long B, Koyfman A, Gottlieb M. West J Emerg Med 2019;20(4):587-600 (PMC6625683, L43-L44, L55, L63). The mechanism-directed regimen — IM epinephrine + antihistamines + steroids for histaminergic angioedema, and airway protection + ACE-I withdrawal for ACE-inhibitor angioedema (where icatibant was no better than placebo in the Sinert and Straka randomized trials) — is composed entirely of generic molecules, so the generic-available regimen IS the frontier; no on-patent agent improves acute outcomes.",
+            "doi_pmid": "PMC6625683",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6625683/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Frontier and generic are the SAME molecules and management (IM epinephrine, IV diphenhydramine, IV methylprednisolone for histaminergic; airway support + ACE-I cessation for ACE-I/bradykinin), so R=1 by identity. Corroborated by Long 2019 (PMC6625683 L43-L44, L55, L63) and Bernstein 2017 (PMC5389952 L51, L66) which name these generic agents and confirm targeted bradykinin drugs (icatibant/ecallantide) are not superior to placebo/standard care in ACE-I angioedema. Concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier (epinephrine: tachyarrhythmia/ischaemia risk, IM preferred; diphenhydramine: sedation/anticholinergic; methylprednisolone: transient hyperglycaemia, delayed onset)",
+            "ACE-inhibitor angioedema: same airway hazard — early intubation/surgical airway if progressive; histamine-directed drugs do not reverse bradykinin-mediated swelling"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Bernstein JA, Cremonesi P, Hoffmann TK, Hollingsworth J. Int J Emerg Med 2017;10(1):15 (PMC5389952, L51, L63, L66, L70). Confirms the generic anaphylaxis triad (H1/H2 antagonists, corticosteroids, epinephrine) for histamine-mediated angioedema and that bradykinin-mediated (incl. ACEi-induced) angioedema does not respond to it; ACE inhibitors must be discontinued immediately. The generic-available regimen is the standard of care.",
+            "doi_pmid": "PMC5389952",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5389952/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA / data/drug-facts.json — epinephrine (nGen=27; 19 marketed prescription injectable ANDAs; shortage handled separately), diphenhydramine hydrochloride injectable (8 marketed prescription ANDAs) and methylprednisolone sodium succinate (nGen=5) are all generic, confirming the entire frontier regimen is generic-available with no efficacy gap.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diphenhydramine+hydrochloride%22+AND+products.dosage_form:%22INJECTABLE%22&limit=100",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "icatibant",
+              "brand": "Firazyr (originator NDA022150) and icatibant acetate generics — investigated for ACE-inhibitor angioedema",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "rct",
+                    "authority_tier": 3,
+                    "citation": "Icatibant (bradykinin B2 antagonist) has been studied off-label for ACE-inhibitor-induced angioedema but the pivotal randomized trials (Sinert phase III; Straka) found NO difference vs placebo in time to discharge, symptom severity or duration (summarized in Long 2019 PMC6625683 L55). It is therefore NOT part of the ACE-I-angioedema standard of care; included here only as an investigated-but-unproven option for this stratum.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6625683/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": 6,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugsfda: icatibant has 6 marketed prescription ANDAs plus originator NDA022150 (Firazyr). Ironically generic for HAE, but for ACE-I angioedema it has no proven acute benefit, so it is emerging/unproven for THIS stratum rather than a frontier agent.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22icatibant%22&limit=100",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Targeted bradykinin B2-receptor antagonism (icatibant) trialed for ACE-inhibitor-induced (bradykinin-mediated) angioedema. Mechanistically rational but NOT supported by randomized evidence — phase III placebo-controlled trials showed no benefit on time to discharge or symptom resolution.",
+          "efficacy": {
+            "endpoint": "Time to discharge / time to symptom relief in ACE-inhibitor angioedema (no significant difference vs placebo)",
+            "value": null,
+            "comparator": "placebo plus standard supportive care",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Long B, Koyfman A, Gottlieb M. West J Emerg Med 2019 (PMC6625683 L55): 'Sinert et al. evaluated icatibant vs placebo in a phase III, double-blind clinical trial. Time to discharge was four hours in both groups, with similar time of symptom relief. A second prospective, randomized study published by Straka et al. compared icatibant and placebo, finding no difference in symptom severity or duration.' Negative randomized evidence — icatibant is not beneficial for ACE-inhibitor angioedema.",
+              "doi_pmid": "PMC6625683",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6625683/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "icatibant: transient injection-site reactions (erythema, wheal, pruritus, burning); generally well tolerated, but the issue here is lack of efficacy in ACE-I angioedema rather than toxicity"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Long B, Koyfman A, Gottlieb M. Evaluation and Management of Angioedema in the Emergency Department. West J Emerg Med 2019;20(4):587-600 (PMC6625683 L55, L63). The 2017 systematic review rated icatibant highest-quality among ACE-I-angioedema treatments, but subsequent phase III randomized trials (Sinert, Straka) found no benefit vs placebo; the review concludes 'The focus should be on airway management rather than medications in bradykinin-mediated angioedema.'",
+              "doi_pmid": "PMC6625683",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6625683/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Time to symptom relief / safe airway in acute angioedema — for the histaminergic subset the frontier IS the three generic anaphylaxis drugs (epinephrine + antihistamine + corticosteroid), and for the ACE-inhibitor/bradykinin subset the frontier is airway protection plus ACE-I withdrawal because targeted bradykinin agents (icatibant) showed NO benefit vs placebo in randomized trials. The generic-available regimen is therefore identical to the frontier; there is no superior on-patent therapy to fall short of.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Long B, Koyfman A, Gottlieb M. Evaluation and Management of Angioedema in the Emergency Department. West J Emerg Med 2019;20(4):587-600. doi:10.5811/westjem.2019.5.42650 (PMC6625683). Histamine-mediated angioedema is treated with intramuscular epinephrine, antihistamines and steroids; these are NOT effective for bradykinin-mediated forms (L43-L44, L63). For ACE-inhibitor/bradykinin angioedema, targeted agents lack proven acute benefit (Sinert and Straka randomized icatibant-vs-placebo trials negative, L55) and airway management is the key intervention (L63); the ACE inhibitor must be discontinued (L61).",
+          "doi_pmid": "PMC6625683",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6625683/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Stratum-A SoC cross-verified across two independent Tier-1 ED-angioedema reviews read from line-numbered full text: Long 2019 (PMC6625683 L43-L44 histaminergic triad; L55 negative Sinert/Straka icatibant RCTs in ACE-I angioedema; L63 airway-first) and Bernstein 2017 (PMC5389952 L51, L66, L70: histamine drugs help histaminergic but not bradykinin-mediated angioedema; ACE-I must be stopped). Both concur the entire standard is generic (or supportive), with no superior on-patent agent and icatibant not beneficial for ACE-I angioedema. Concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Bernstein JA, Cremonesi P, Hoffmann TK, Hollingsworth J. Angioedema in the emergency department: a practical guide to differential diagnosis and management. Int J Emerg Med 2017;10(1):15. doi:10.1186/s12245-017-0141-z (PMC5389952). Based on two international expert panels: histamine-mediated angioedema responds to H1/H2 antagonists, corticosteroids and epinephrine; bradykinin-mediated (hereditary, acquired and ACEi-induced) does not (L51, L63, L66); for ACEi-induced angioedema the ACE inhibitor must be discontinued immediately (L70).",
+          "doi_pmid": "PMC5389952",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5389952/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "angioedema",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "hereditary (HAE) attack",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "icatibant",
+            "brand": "Firazyr (originator, Takeda, NDA022150) and icatibant acetate generics (Alembic, Jiangsu Hansoh, Eugia, Cipla/Sajazir, Teva, Fresenius Kabi)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Icatibant (a 10-amino-acid synthetic peptide, regulated as a small molecule under NDA/ANDA pathway) lost exclusivity and now has multiple marketed ANDAs (first generics from ~2019). No active Orange Book exclusivity blocks the generic (cliff_date null); resolved directly via openFDA drugsfda since icatibant is not separately listed in data/drug-facts.json.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22icatibant%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda returns 7 applications under generic_name 'icatibant': originator NDA022150 (Firazyr, Takeda) plus 6 marketed prescription injectable ANDAs (ANDA208317 Fresenius Kabi, ANDA210118 Teva, ANDA211021 Jiangsu Hansoh, ANDA212446 Cipla/Sajazir, ANDA213521 Eugia, ANDA213773 Alembic) — all marketing_status 'Prescription', confirming icatibant is a multi-source generic. The openFDA shortages endpoint lists only Fresenius Kabi's presentation as 'To Be Discontinued' (a single-manufacturer discontinuation, not a class shortage), so in_shortage is set false with multiple other ANDAs active; supply nuance kept separate from availability per the brief.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22icatibant%22&limit=10",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Icatibant marketed-generic count verified from two independent openFDA endpoints: drugsfda returns 6 ANDAs all in 'Prescription' status (Alembic, Jiangsu Hansoh, Eugia, Cipla, Fresenius Kabi, Teva) alongside originator Firazyr NDA022150 (availability), while the shortages endpoint flags only the single Fresenius Kabi presentation 'To Be Discontinued' (supply nuance), leaving >=5 ANDAs plus the brand active. Availability (true) and shortage (false, single-manufacturer discontinuation only) kept as separate fields. Concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "C1 esterase inhibitor (human)",
+            "brand": "Berinert (CSL Behring), Cinryze (Takeda) — plasma-derived; Ruconest/conestat alfa (Pharming) — recombinant",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "C1 esterase inhibitor (human) — Berinert / Cinryze (plasma-derived) and Ruconest (recombinant, conestat alfa)",
+                "exclusivity_expiry": "UNVERIFIABLE",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "guideline",
+                  "authority_tier": 1,
+                  "citation": "WAO/EAACI 2021 guideline (PMC9023902 L113-L114): two plasma-derived C1-INH concentrates (Berinert, Cinryze) and one recombinant human C1-INH (Ruconest) are available for on-demand HAE treatment. These are biologics (plasma-derived/recombinant proteins) with no marketed biosimilar; included as a co-equal first-line frontier ALTERNATIVE to icatibant, not as the generic-best.",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023902/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "guideline",
+                  "authority_tier": 1,
+                  "citation": "C1-INH products (Berinert, Cinryze, Ruconest) are licensed biologics with no marketed biosimilar (biosimilars_marketed=0). They are on-patent/biologic ALTERNATIVES within the first-line on-demand recommendation (WAO/EAACI Rec 7), not a generic option — which is why the generic-best is icatibant, not C1-INH.",
+                  "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023902/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "pmc"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ecallantide",
+            "brand": "Kalbitor (Takeda, BLA125277) — recombinant plasma kallikrein inhibitor",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Kalbitor (ecallantide)",
+                "exclusivity_expiry": "UNVERIFIABLE",
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: ecallantide is licensed as BLA125277 (Kalbitor, Dyax/Takeda), a 60-amino-acid recombinant protein — a biologic with no marketed biosimilar. A co-equal first-line on-demand option (US-only, age >=12) per WAO/EAACI Rec 7, but a biologic alternative, not the generic-best.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ecallantide%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Ecallantide (Kalbitor, BLA125277) is an on-patent biologic with no marketed biosimilar (biosimilars_marketed=0); it also carries a 3-4% anaphylaxis risk requiring administration by a healthcare professional. A first-line alternative, not a generic option.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ecallantide%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "On-demand treatment of acute HAE-1/2 attacks targeting the bradykinin pathway, with three co-equal first-line options (WAO/EAACI 2021 Recommendation 7, evidence level A): (1) the bradykinin B2-receptor antagonist ICATIBANT (subcutaneous, self-administered, 30 mg); (2) intravenous C1-ESTERASE INHIBITOR replacement (plasma-derived Berinert/Cinryze or recombinant Ruconest), restoring regulation of the contact/complement cascades; or (3) the plasma kallikrein inhibitor ECALLANTIDE (subcutaneous). All attacks affecting or potentially affecting the upper airway must be treated, and early intubation/surgical airway considered for progressive laryngeal attacks. Attacks should be treated as early as possible.",
+        "efficacy": {
+          "endpoint": "Time to onset of symptom relief for an acute HAE attack (and complete symptom resolution)",
+          "value": [2.0, 2.0],
+          "ci": [8.0, 8.0],
+          "comparator": "placebo (FAST-1/FAST-3) or oral tranexamic acid (FAST-2)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "FAST trials of icatibant for acute HAE attacks (summarized in Long 2019 PMC6625683 L54): FAST-3 (phase III, double-blind, placebo-controlled) showed a median time to primary-symptom relief of 2.0 h with icatibant vs 19.8 h with placebo, and complete symptom relief at 8.0 h vs 36 h. FAST-2 showed time to symptom relief 0.9 vs 7.8 h vs oral tranexamic acid. Per the Longhurst FAST review (PMC2941790 L33), median time to onset of symptom relief (TOR30) was 2.0 h (icatibant) vs 12.0 h (tranexamic acid) in FAST-2 and 2.5 vs 4.6 h vs placebo in FAST-1. Value encodes the FAST-3 median time to primary-symptom relief (2.0 h) and ci encodes the FAST-3 median time to complete relief (8.0 h).",
+            "doi_pmid": "PMC6625683",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6625683/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Icatibant acute-HAE efficacy cross-verified across two independent line-numbered full-text sources: Long 2019 (PMC6625683 L54: FAST-3 primary-symptom relief 2.0 vs 19.8 h placebo; complete relief 8.0 vs 36 h) and the Longhurst FAST review (PMC2941790 L33: FAST-2 TOR30 2.0 h icatibant vs 12.0 h tranexamic acid, significant; FAST-1 2.5 vs 4.6 h vs placebo). Both report ~2 h median time to symptom relief with icatibant, far faster than comparator. Concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "icatibant: transient local injection-site reactions (erythema, wheal, pruritus, burning sensation); allergic reactions not reported; ~10% of attacks need a second dose for re-emergent symptoms",
+            "C1-esterase inhibitor (plasma-derived/recombinant): very good safety; negligible allergic-reaction risk; modern pdC1-INH not associated with viral transmission (intravenous administration required)",
+            "ecallantide: serious hypersensitivity reactions including anaphylaxis in 3-4% — must be administered by a healthcare professional able to manage anaphylaxis",
+            "untreated/mismanaged laryngeal HAE attacks can be fatal by asphyxiation — early on-demand treatment plus airway preparedness is essential"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Maurer M, Magerl M, Betschel S, et al. The international WAO/EAACI guideline for the management of hereditary angioedema — the 2021 revision and update. World Allergy Organ J 2022;15(3):100627. doi:10.1016/j.waojou.2022.100627 (PMC9023902). RECOMMENDATION 7 (96% agreement, evidence level A): 'We recommend that attacks are treated with either intravenous C1 inhibitor, ecallantide, or icatibant' (L118). RECOMMENDATION 6 (level B): treat attacks as early as possible (L109). RECOMMENDATION 5 (level C): any attack affecting or potentially affecting the upper airway is treated (L108). RECOMMENDATION 8 (level D): consider intubation/surgical airway early in progressive upper-airway oedema (L119).",
+            "doi_pmid": "PMC9023902",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023902/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA drugsfda — frontier component regulatory status: icatibant has originator NDA022150 (Firazyr) plus 6 marketed prescription ANDAs (generic small molecule); C1-esterase inhibitor products (Berinert, Cinryze, Ruconest) and ecallantide (Kalbitor BLA125277) are licensed biologics with no marketed biosimilar. Thus the first-line set spans one generic small molecule (icatibant) and two on-patent biologic classes (C1-INH, ecallantide).",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22icatibant%22&limit=100",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "icatibant",
+            "brand": "Icatibant acetate injection (generic; Alembic, Jiangsu Hansoh, Eugia, Cipla/Sajazir, Teva, Fresenius Kabi) / Firazyr",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as the frontier icatibant option. Multiple marketed ANDAs (first generics ~2019); no active Orange Book exclusivity (cliff_date null).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22icatibant%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 6 marketed prescription icatibant acetate ANDAs (Alembic, Jiangsu Hansoh, Eugia, Cipla, Fresenius Kabi, Teva) plus originator NDA022150. Icatibant is a guideline-co-equal first-line on-demand HAE agent that is fully generic, so it IS the best generic-available regimen. Only the single Fresenius Kabi presentation is flagged 'To Be Discontinued' (separate supply nuance); other ANDAs remain active so in_shortage=false.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22icatibant%22&limit=10",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Bradykinin B2-receptor antagonism with generic ICATIBANT (subcutaneous 30 mg, self-administered) for on-demand treatment of acute HAE-1/2 attacks. Icatibant is one of the three co-equal first-line options in WAO/EAACI Recommendation 7 (evidence level A) and is fully generic, so the best generic-available regimen retains full guideline-endorsed efficacy. The on-patent biologic alternatives (plasma-derived/recombinant C1-INH, ecallantide) are co-equal first-line ALTERNATIVES, not superior — no agent in Recommendation 7 outranks icatibant.",
+        "efficacy": {
+          "endpoint": "Time to onset of symptom relief for an acute HAE attack (and complete symptom resolution)",
+          "value": [2.0, 2.0],
+          "ci": [8.0, 8.0],
+          "comparator": "placebo (FAST-1/FAST-3) or oral tranexamic acid (FAST-2)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Generic icatibant is the identical molecule to the branded icatibant first-line option, so it carries the same FAST-trial efficacy (FAST-3 primary-symptom relief 2.0 vs 19.8 h placebo, complete relief 8.0 vs 36 h; Long 2019 PMC6625683 L54). Because icatibant is itself a guideline-co-equal first-line agent (WAO/EAACI Rec 7, level A) and is fully generic, efficacy retention vs the frontier set is 1 — the on-patent C1-INH/ecallantide alternatives are not superior to icatibant.",
+            "doi_pmid": "PMC6625683",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6625683/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Generic-best efficacy verified two ways: (1) the generic-best agent (icatibant) is the SAME molecule as one of the frontier options, so R=1 by identity for that agent; (2) WAO/EAACI 2021 Rec 7 (PMC9023902 L118, level A, 96% agreement) lists IV C1-INH, ecallantide and icatibant as CO-EQUAL first-line — none is ranked above icatibant — so substituting the generic (icatibant) for the on-patent biologics (C1-INH/ecallantide) loses no guideline-endorsed efficacy. FAST efficacy corroborated by Longhurst review (PMC2941790 L33). Concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "icatibant: transient local injection-site reactions (erythema, wheal, pruritus, burning); allergic reactions not reported; ~10% of attacks need a second dose",
+            "favourable vs the alternatives — avoids ecallantide's 3-4% anaphylaxis risk and the IV administration/plasma-source considerations of C1-INH; self-administered subcutaneously"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Maurer M, et al. WAO/EAACI 2021 HAE guideline. World Allergy Organ J 2022;15(3):100627 (PMC9023902 L118). Recommendation 7 (level A, 96% agreement) names intravenous C1 inhibitor, ecallantide, OR icatibant as co-equal first-line on-demand treatments. Icatibant is fully generic, so the generic-available regimen retains full first-line efficacy; the on-patent biologic alternatives are not superior.",
+            "doi_pmid": "PMC9023902",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023902/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA drugsfda: icatibant has 6 marketed prescription ANDAs plus originator Firazyr (NDA022150), confirming the first-line agent is generic-available. data/drug-facts.json does not list icatibant separately, so generic status was resolved and cited directly from the live openFDA query per the brief.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22icatibant%22&limit=100",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "sebetralstat",
+              "brand": "Ekterly (sebetralstat) — oral plasma kallikrein inhibitor",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "rct",
+                    "authority_tier": 3,
+                    "citation": "Bernstein JA, Aygoren-Pursun E, Cancian M, et al. Sebetralstat for On-Demand Treatment of Mucosal Hereditary Angioedema Attacks in KONFIDENT-S (PMC12626162). Sebetralstat is a novel ORAL on-demand kallikrein inhibitor that provided rapid symptom relief for laryngeal and abdominal HAE attacks and was well tolerated — the first oral on-demand HAE therapy, potentially displacing injectable on-demand agents. On-patent (newly approved); listed as emerging.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12626162/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "rct",
+                    "authority_tier": 3,
+                    "citation": "Sebetralstat (Ekterly) is a newly approved on-patent oral small molecule with no generic; emerging on-demand option that adds oral administration convenience over injectable icatibant/C1-INH/ecallantide.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12626162/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Oral plasma kallikrein inhibition (sebetralstat) for on-demand treatment of acute HAE attacks — the first oral on-demand HAE therapy, offering convenience over the injectable first-line agents (icatibant/C1-INH/ecallantide) rather than a step-change in efficacy.",
+          "efficacy": {
+            "endpoint": "Time to beginning of symptom relief / rapid relief of mucosal (laryngeal, abdominal) HAE attacks",
+            "value": null,
+            "comparator": "placebo (KONFIDENT) / open-label extension (KONFIDENT-S)",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Bernstein JA, et al. KONFIDENT-S (PMC12626162): sebetralstat provided rapid symptom relief for laryngeal and abdominal HAE attacks with good tolerability. As a newly approved oral agent its place is convenience-driven; not yet a first-line guideline frontier (the 2021 WAO/EAACI guideline predates it).",
+              "doi_pmid": "PMC12626162",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12626162/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "sebetralstat: generally well tolerated in trials; oral route avoids injection but long-term/real-world safety still accumulating"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Bernstein JA, Aygoren-Pursun E, Cancian M, et al. Sebetralstat for On-Demand Treatment of Mucosal Hereditary Angioedema Attacks in KONFIDENT-S. (PMC12626162). First oral on-demand HAE therapy; rapid relief of laryngeal/abdominal attacks; on-patent. Emerging convenience option versus the injectable first-line agents.",
+              "doi_pmid": "PMC12626162",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12626162/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Time to onset of symptom relief for an acute HAE-1/2 attack. The frontier first-line set (WAO/EAACI 2021 Recommendation 7, evidence level A) is three CO-EQUAL on-demand options — intravenous C1 inhibitor, ecallantide, or icatibant. One of them, icatibant, is fully generic (6 marketed ANDAs) and carries the same FAST-trial efficacy (median ~2 h to symptom relief). Because the guideline ranks the three options equally — the on-patent C1-INH/ecallantide biologics are alternatives, NOT superior to icatibant — substituting generic icatibant retains full first-line efficacy. Efficacy retention = 1.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Maurer M, Magerl M, Betschel S, et al. The international WAO/EAACI guideline for the management of hereditary angioedema — the 2021 revision and update. World Allergy Organ J 2022;15(3):100627. doi:10.1016/j.waojou.2022.100627 (PMC9023902). RECOMMENDATION 7 (96% agreement, evidence level A): 'We recommend that attacks are treated with either intravenous C1 inhibitor, ecallantide, or icatibant' (L118) — three co-equal first-line on-demand options. The guideline advises AGAINST antifibrinolytics or androgens for on-demand treatment (L110). Icatibant is fully generic, so the generic-available first-line agent retains full efficacy.",
+          "doi_pmid": "PMC9023902",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023902/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Stratum-B frontier and generic-best cross-verified across two independent Tier-1/3 sources read from line-numbered full text: WAO/EAACI 2021 (PMC9023902 L118: Rec 7 names IV C1-INH, ecallantide, or icatibant as co-equal first-line on-demand, level A, 96% agreement; L110 advises against antifibrinolytics/androgens) and Lacuesta 2024 review (PMC11629487 L42: 'First-line therapies for the treatment of attacks of HAE and AAE include plasma-derived C1-INH replacement therapy, icatibant and ecallantide'). Both list icatibant among the co-equal first-line agents with no agent ranked above it; since icatibant is fully generic (6 openFDA ANDAs), generic-best efficacy retention = 1. Concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Lacuesta G, Betschel SD, Tsai E, Kim H. Angioedema. Allergy Asthma Clin Immunol (review) 2024 (PMC11629487 L42). 'First-line therapies for the treatment of attacks of HAE and AAE include plasma-derived C1-INH replacement therapy (pdC1-INH), icatibant and ecallantide.' Independent corroboration that icatibant is a first-line on-demand HAE agent alongside C1-INH and ecallantide; the goal of acute treatment is early treatment to reduce duration, severity and potential mortality.",
+          "doi_pmid": "PMC11629487",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11629487/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "disease_id": "ttp",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "plasma exchange (therapeutic)",
+        "brand": "TPE / PLEX",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Zheng XL, Vesely SK, Cataland SR, et al. ISTH guidelines for treatment of thrombotic thrombocytopenic purpura. J Thromb Haemost 2020;18(10):2496-2502.",
+              "doi_pmid": "10.1111/jth.15010",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jth.15010",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Zheng XL, et al. ISTH guidelines for treatment of TTP. J Thromb Haemost 2020;18:2496-2502. Therapeutic plasma exchange is a generic apheresis procedure with replacement plasma; not a proprietary drug product.",
+              "doi_pmid": "10.1111/jth.15010",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jth.15010",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "methylprednisolone sodium succinate",
+        "brand": "Solu-Medrol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA Orange Book / openFDA drugsfda — methylprednisolone sodium succinate, multiple ANDA-marketed generics, no unexpired tCliff blockers. Retrieved June 2026.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone%20sodium%20succinate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA drugsfda + shortages, resolved): methylprednisolone sodium succinate nGen=5, generic_available_strict=true, shortage=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone%20sodium%20succinate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "caplacizumab",
+        "brand": "Cablivi",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Cablivi (caplacizumab-yhdp), BLA 761112 (Ablynx N.V.), FDA-approved Feb 2019",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA CDER. Prescribing Information — CABLIVI (caplacizumab-yhdp), BLA 761112, Ablynx N.V. von Willebrand factor-directed antibody fragment for acquired TTP. 2019.",
+              "url": "https://citations.gxl.ai/fda/fda_7def4ced6f4f#L145",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: caplacizumab returns a single application (BLA761112, ABLYNX NV, CABLIVI, Prescription) — no biosimilar/follow-on. FDA Purple Book lists no caplacizumab biosimilar. Verified June 2026.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22caplacizumab%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda query for caplacizumab returned exactly one marketed application (BLA761112 Cablivi, Ablynx); query for 'caplacizumab-yhdp' biosimilar returned NOT_FOUND. Cross-checked FDA Purple Book — no licensed caplacizumab biosimilar exists (on-patent anti-vWF Nanobody).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "rituximab",
+        "brand": "Rituxan",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Rituxan (rituximab), BLA 103705 (Genentech)",
+            "biosimilars": [
+              "Truxima (rituximab-abbs, BLA761088)",
+              "Ruxience (rituximab-pvvr, BLA761103)",
+              "Riabni (rituximab-arrx, BLA761140)"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA. Truxima (rituximab-abbs) 351(k) BLA 761088 review — biosimilar to US-licensed Rituxan, recommended for licensure Nov 2018.",
+              "url": "https://citations.gxl.ai/fda/fda_f15a92e13073",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "first_generic_date": "2018-11-28",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: rituximab reference Rituxan (BLA103705) plus three marketed biosimilars — Truxima (BLA761088), Ruxience (BLA761103), Riabni (BLA761140). Verified June 2026.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda query for rituximab returned Rituxan + 3 distinct biosimilar BLAs (Truxima/Celltrion 2018, Ruxience/Pfizer 2019, Riabni/Amgen 2020), each corroborated by FDA biosimilar BLA reviews (fda_f15a92e13073 Truxima, fda_3ccfa1286810 Riabni). Treated as generic-available under treat_biosimilars_as_generic.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "therapeutic plasma exchange (removes anti-ADAMTS13 autoantibody + ultra-large vWF, replenishes ADAMTS13) + corticosteroid immunosuppression + anti-vWF A1-domain Nanobody (caplacizumab, blocks vWF-platelet adhesion) + anti-CD20 B-cell depletion (rituximab, restores ADAMTS13)",
+    "efficacy": {
+      "endpoint": "composite of TTP-related death, recurrence of TTP, or >=1 major thromboembolic event during treatment (caplacizumab added to TPE + immunosuppression)",
+      "value": 74,
+      "ci": [
+        55,
+        87
+      ],
+      "comparator": "placebo + TPE + immunosuppression (corticosteroids +/- rituximab)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Scully M, Cataland SR, Peyvandi F, et al. Caplacizumab Treatment for Acquired Thrombotic Thrombocytopenic Purpura (HERCULES). N Engl J Med 2019;380(4):335-346.",
+        "doi_pmid": "30625070",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806311",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "HERCULES (NCT02553317, n=72 caplacizumab vs 73 placebo, both arms TPE + immunosuppression): composite endpoint 12.7% caplacizumab vs 49.3% placebo (74% relative reduction); TTP-related death 0 vs 3, recurrence/exacerbation 3 vs 28; time to platelet response HR 1.55 [1.10;2.20] p=0.01. Numbers read verbatim from FDA Cablivi label (fda_7def4ced6f4f L152-L165); 74% composite and 67% exacerbation/relapse reduction confirmed verbatim in Knoebl HERCULES open-label paper (PMC7027866 L30).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "mucocutaneous bleeding (epistaxis, gingival/catheter-site bleeding) — overall bleeding 58% caplacizumab vs 43% placebo",
+        "rare serious hemorrhage incl. intracranial (caplacizumab)",
+        "corticosteroid effects (hyperglycemia, infection)",
+        "rituximab: infusion reactions, hypogammaglobulinemia, infection; TPE: line/catheter complications"
+      ]
+    },
+    "cost": {
+      "source": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Galendi JSC, Rasch H, Caramori CA, et al. Cost-Effectiveness and Value of Information Analyses of Caplacizumab for the Treatment of Thrombotic Thrombocytopenic Purpura. PharmacoEconomics Open 2025. (Caplacizumab found not cost-effective at list price.)",
+        "url": "https://citations.gxl.ai/papers/PMC12170793",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Scully M, Cataland SR, Peyvandi F, et al. Caplacizumab Treatment for Acquired Thrombotic Thrombocytopenic Purpura (HERCULES). N Engl J Med 2019;380(4):335-346.",
+        "doi_pmid": "30625070",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806311",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "FDA CDER. Prescribing Information — CABLIVI (caplacizumab-yhdp), BLA 761112: efficacy established in HERCULES; given with plasma exchange and immunosuppressive therapy; reduced time to platelet count response and incidence of TTP-related death/recurrence/major thromboembolic events vs placebo. 2019.",
+        "url": "https://citations.gxl.ai/fda/fda_7def4ced6f4f#L145,L152,L155,L157",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "fda"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Knoebl P, Cataland S, Peyvandi F, et al. Efficacy and safety of open-label caplacizumab in patients with exacerbations of acquired TTP in the HERCULES study. J Thromb Haemost 2020;18(2):479-484.",
+        "doi_pmid": "31691462",
+        "url": "https://citations.gxl.ai/papers/PMC7027866#L29-L30",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "plasma exchange (therapeutic)",
+        "brand": "TPE / PLEX",
+        "modality": "device_combo",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Zheng XL, et al. ISTH guidelines for treatment of TTP. J Thromb Haemost 2020;18:2496-2502.",
+              "doi_pmid": "10.1111/jth.15010",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jth.15010",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Therapeutic plasma exchange is a generic apheresis procedure (replacement plasma), not a proprietary drug. ISTH 2020 first-line.",
+              "doi_pmid": "10.1111/jth.15010",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jth.15010",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "methylprednisolone sodium succinate",
+        "brand": "Solu-Medrol",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA): methylprednisolone sodium succinate, 5 marketed generics, no unexpired blockers.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone%20sodium%20succinate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA drugsfda + shortages): methylprednisolone sodium succinate nGen=5, generic_available_strict=true, shortage=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone%20sodium%20succinate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "rituximab",
+        "brand": "Truxima (rituximab-abbs, biosimilar)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Rituxan (rituximab), BLA 103705 (Genentech)",
+            "biosimilars": [
+              "Truxima (rituximab-abbs, BLA761088)",
+              "Ruxience (rituximab-pvvr, BLA761103)",
+              "Riabni (rituximab-arrx, BLA761140)"
+            ]
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA. Truxima (rituximab-abbs), BLA 761088 biosimilar to Rituxan, licensed Nov 2018.",
+              "url": "https://citations.gxl.ai/fda/fda_f15a92e13073",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 3,
+          "in_shortage": false,
+          "first_generic_date": "2018-11-28",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: rituximab Rituxan (BLA103705) + 3 marketed biosimilars (Truxima BLA761088, Ruxience BLA761103, Riabni BLA761140). Generic-available under treat_biosimilars_as_generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda returned Rituxan + Truxima + Ruxience + Riabni; biosimilar status corroborated by FDA BLA reviews fda_f15a92e13073 (Truxima) and fda_3ccfa1286810 (Riabni).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "therapeutic plasma exchange + corticosteroid immunosuppression + anti-CD20 B-cell depletion (rituximab biosimilar) — survival/ADAMTS13-recovery backbone WITHOUT the anti-vWF Nanobody value-add",
+    "efficacy": {
+      "endpoint": "3-month survival on TPE + corticosteroids +/- rituximab (acute iTTP); the survival backbone retained without caplacizumab",
+      "value": 94,
+      "ci": [
+        90,
+        96
+      ],
+      "comparator": "placebo + TPE + immunosuppression (same control arm c_0 as HERCULES/Capla 1000+)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Coppo P, Bubenheim M, Benhamou Y, et al. Caplacizumab use in immune-mediated TTP: the Capla 1000+ project. EClinicalMedicine 2025.",
+        "url": "https://citations.gxl.ai/papers/PMC11997362#L86-L87",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Capla 1000+ (N=1015 caplacizumab vs 510 controls on TPE+corticosteroids+/-rituximab): control 3-month survival 94.0% vs 98.5% caplacizumab. Critically, the survival benefit was independent of rituximab (caplacizumab vs control: with rituximab 98.5% vs 95.6%; without 97.8% vs 90.5%) and within the caplacizumab group survival was similar regardless of rituximab — rituximab restores ADAMTS13 only after ~2 weeks and does not reduce early mortality (PMC11997362 L86-L87, read verbatim). So generic-best retains the ~94% survival backbone but forfeits caplacizumab's faster recovery and exacerbation prevention.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "corticosteroid effects (hyperglycemia, infection, psychiatric)",
+        "rituximab infusion reactions, hypogammaglobulinemia, late infection, rare PML",
+        "TPE: catheter/line complications, citrate reactions, plasma-related allergy",
+        "without caplacizumab: higher exacerbation rate and slower platelet recovery (prolonged TPE/hospitalization)"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Coppo P, Bubenheim M, Benhamou Y, et al. Caplacizumab use in immune-mediated TTP: an international multicentre retrospective cohort (Capla 1000+). EClinicalMedicine 2025.",
+        "url": "https://citations.gxl.ai/papers/PMC11997362#L86-L87",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Adeyemi A, et al. Epidemiology, treatment patterns, clinical outcomes, and disease burden among patients with iTTP in the US. Res Pract Thromb Haemost 2022;6(6):e12802 (real-world frontier: 86% corticosteroids, 59% rituximab on the TPE backbone).",
+        "doi_pmid": "10.1002/rth2.12802",
+        "url": "https://citations.gxl.ai/papers/PMC9481884#L23,L50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Zheng XL, Vesely SK, Cataland SR, et al. ISTH guidelines for treatment of thrombotic thrombocytopenic purpura. J Thromb Haemost 2020;18(10):2496-2502 (strong rec corticosteroids + TPE; conditional rec rituximab).",
+        "doi_pmid": "10.1111/jth.15010",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jth.15010",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "recombinant ADAMTS13 (apadamtase alfa)",
+          "brand": "Adzynma",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "Adzynma (ADAMTS13, recombinant-krhn), BLA 761151 (Takeda) — approved for congenital TTP; investigational in immune TTP",
+              "biosimilars": []
+            },
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Trisolini SM, Lagana A, Capria S. Immune Thrombotic Thrombocytopenic Purpura: Pathophysiology, Diagnosis, Therapy and Open Issues. (review noting recombinant ADAMTS13 as an emerging iTTP therapy). 2024.",
+                "url": "https://citations.gxl.ai/papers/PMC11232686",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Trisolini SM, et al. Immune TTP: Pathophysiology, Diagnosis, Therapy and Open Issues. 2024 (recombinant ADAMTS13 investigational in iTTP, on-patent biologic).",
+                "url": "https://citations.gxl.ai/papers/PMC11232686",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "recombinant ADAMTS13 enzyme replacement (cleaves ultra-large vWF multimers); approved for congenital TTP, under investigation as adjunct in immune TTP",
+      "efficacy": {
+        "endpoint": "ADAMTS13 activity restoration / microthrombi resolution (investigational in iTTP)",
+        "value": [
+          0,
+          0
+        ],
+        "comparator": "standard care",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Trisolini SM, et al. Immune Thrombotic Thrombocytopenic Purpura: Pathophysiology, Diagnosis, Therapy and Open Issues. 2024.",
+          "url": "https://citations.gxl.ai/papers/PMC11232686",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "under investigation in iTTP; well tolerated in congenital TTP"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Trisolini SM, Lagana A, Capria S. Immune Thrombotic Thrombocytopenic Purpura: Pathophysiology, Diagnosis, Therapy and Open Issues. 2024.",
+          "url": "https://citations.gxl.ai/papers/PMC11232686",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "acute iTTP outcome — survival plus the caplacizumab-specific composite (TTP-related death/recurrence/refractoriness, time to platelet normalization)",
+    "efficacy_retention": 0.8,
+    "evidence_quality": "network_meta",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Zheng XL, Vesely SK, Cataland SR, et al. ISTH guidelines for treatment of thrombotic thrombocytopenic purpura. J Thromb Haemost 2020;18(10):2496-2502.",
+      "doi_pmid": "10.1111/jth.15010",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/jth.15010",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "2020 ISTH guideline: for first acute episode of iTTP, STRONG recommendation to add corticosteroids to TPE, and CONDITIONAL recommendations to add rituximab AND caplacizumab (11 recommendations, very-low-to-moderate certainty). Confirmed via Wiley listing and recapped in the 2025 ISTH focused update (jth S1538-7836(25)00360-5); the ISTH caplacizumab recommendation is also cited verbatim in PMC9481884 L24.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA CDER. Prescribing Information — CABLIVI (caplacizumab-yhdp), BLA 761112: indicated for adult acquired TTP in combination with plasma exchange and immunosuppressive therapy. 2019.",
+      "url": "https://citations.gxl.ai/fda/fda_7def4ced6f4f#L145",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "fda"
+    }
+  ],
+  "confidence": 0.9,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

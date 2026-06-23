@@ -1,0 +1,518 @@
+{
+  "disease_id": "aortic-dissection",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "impulse control (HR/BP)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "esmolol hydrochloride",
+        "brand": "Brevibloc",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8829054",
+              "expiry": "2033-03-15"
+            },
+            {
+              "patent_no": "8835505",
+              "expiry": "2033-03-15"
+            }
+          ],
+          "cliff_date": "2033-03-15",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (esmolol hydrochloride: tCliff 2033-03-15, nGen 8, shortage false, generic_available_strict true), resolved from Orange Book + openFDA drugsfda. Remaining listed patents (8829054, 8835505) cover a premixed ready-to-use formulation, not the molecule; 8 marketed ANDA generics exist.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22esmolol+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 8,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Small molecule with 8 marketed ANDA generics (data/drug-facts.json nGen=8; generic_available_strict=true), not in shortage. openFDA drugsfda confirms ANDA generic applications for esmolol hydrochloride.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22esmolol+hydrochloride%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic availability copied from data/drug-facts.json (nGen=8) and independently confirmed by direct openFDA drugsfda ANDA query returning 9 ANDA applications for esmolol hydrochloride; both sources concur that marketed generics exist.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "labetalol hydrochloride",
+        "brand": "Trandate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (labetalol hydrochloride: tCliff UNVERIFIABLE / no Orange Book blocking patents, nGen 16, shortage false, generic_available_strict true). Long-genericized molecule.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Small molecule with 16 marketed ANDA generics (data/drug-facts.json nGen=16; generic_available_strict=true), not in shortage. openFDA drugsfda confirms ANDA applications for labetalol hydrochloride (17 ANDAs).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol+hydrochloride%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic availability copied from data/drug-facts.json (nGen=16) and independently confirmed by direct openFDA drugsfda ANDA query returning 17 ANDA applications for labetalol hydrochloride; sources concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "nicardipine hydrochloride",
+        "brand": "Cardene IV",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "7659291",
+              "expiry": "2027-04-18"
+            },
+            {
+              "patent_no": "8455524",
+              "expiry": "2027-04-18"
+            },
+            {
+              "patent_no": "7612102",
+              "expiry": "2027-12-26"
+            },
+            {
+              "patent_no": "9364564",
+              "expiry": "2027-12-26"
+            }
+          ],
+          "cliff_date": "2027-12-26",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (nicardipine hydrochloride: tCliff 2027-12-26, nGen 16, shortage false, generic_available_strict true), resolved from Orange Book + openFDA drugsfda. Listed patents cover premixed-bag presentations; 16 marketed ANDA generics already exist for the molecule.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Small molecule with 16 marketed ANDA generics (data/drug-facts.json nGen=16; generic_available_strict=true), not in shortage. openFDA drugsfda confirms ANDA applications for nicardipine hydrochloride (17 ANDAs).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine+hydrochloride%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic availability copied from data/drug-facts.json (nGen=16) and independently confirmed by direct openFDA drugsfda ANDA query returning 17 ANDA applications for nicardipine hydrochloride; sources concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "morphine sulfate",
+        "brand": "morphine sulfate injection (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Morphine is absent from data/drug-facts.json, so generic status was resolved by direct openFDA query. Morphine sulfate injection is an ancient off-patent opioid with numerous marketed generics; no Orange Book molecule patent gates it.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine+sulfate%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Direct openFDA query: morphine sulfate has 24 marketed ANDA applications (generic available = true). openFDA drug/shortages lists morphine sulfate injection on the FDA shortage list (mixed Current/Available status across presentations). Per the dashboard convention, shortage is kept SEPARATE from availability (handled by the exclude-shortaged toggle), so in_shortage=true while generic_available=true.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22morphine+sulfate%22&limit=20",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda ANDA query returns 24 ANDA applications for morphine sulfate (generic exists); openFDA drug/shortages returns active shortage records for Morphine Sulfate Injection. Two independent openFDA endpoints concur: marketed generic exists AND a shortage is active. Opioid is an interchangeable analgesia component (fentanyl citrate is an equally generic alternative, 2 ANDA injectable per openFDA), so the regimen is robustly assemblable from generics.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Rapid anti-impulse (anti-dP/dt) therapy to reduce aortic wall shear stress, plus emergent surgery for type A. Step 1 ANALGESIA: IV opioid (morphine) titrated to pain relief to blunt the catecholamine surge. Step 2 RATE CONTROL FIRST: IV beta-blocker (esmolol minute-to-minute titratable infusion, or labetalol combined alpha/beta-blocker) titrated to heart rate <60 (guideline target 60-80) bpm. Step 3 BP CONTROL SECOND: only after rate control, add a titratable vasodilator (nicardipine IV dihydropyridine, first-line in most US EDs; nitroprusside the classic alternative) for systolic BP 100-120 mmHg. Vasodilators are NEVER given before beta-blockade (avoids reflex tachycardia and increased aortic wall stress). Step 4 DEFINITIVE: emergency open surgical repair for acute type A (ascending) dissection; medical anti-impulse therapy is definitive for uncomplicated type B.",
+    "efficacy": {
+      "endpoint": "in-hospital mortality (anti-impulse medical therapy is foundational standard of care; no superior on-patent comparator)",
+      "value": 0,
+      "comparator": "no rate/BP control (historical) — anti-impulse therapy reduces dissection propagation, rupture and death; beta-blockade associated with lower in-hospital mortality in IRAD",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Strayer RJ, Shearer PL, Hermann LK. Screening, Evaluation, and Early Management of Acute Aortic Dissection in the ED. Curr Cardiol Rev 2012;8(2):152-157 — the cornerstone of medical management is beta blockade titrated to a heart rate of 60 bpm (esmolol/labetalol), with analgesia (IV opiates) as first priority and a vasodilator (nicardipine first-line; nitroprusside classic) added only after rate control if SBP>120; reflects International Registry of Acute Aortic Dissection (IRAD) experience that anti-impulse therapy and timely surgery for type A are decisive.",
+        "doi_pmid": "PMC3406274",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3406274/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Anti-impulse protocol (analgesia first; beta-blockade to HR 60 with esmolol/labetalol; vasodilator nicardipine/nitroprusside ONLY after rate control if SBP>120; surgical evaluation for all, surgery for type A) read verbatim from PMC3406274 L37-L39 and independently affirmed by the controlling 2022 ACC/AHA guideline (Isselbacher et al.) which recommends IV beta-blockers as initial therapy, target HR 60-80 bpm and SBP <120 mmHg, vasodilators only if BP not controlled by beta-blockers, and immediate operative repair for type A dissection.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "bradycardia / heart block and hypotension from beta-blockade",
+        "bronchospasm (beta-blocker in reactive airway disease)",
+        "reflex tachycardia and increased aortic wall stress if a vasodilator is given before rate control",
+        "nicardipine: hypotension, headache, infusion-site reaction",
+        "nitroprusside: cyanide/thiocyanate toxicity, cerebral vasodilation",
+        "opioid: respiratory depression, sedation, hypotension"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Isselbacher EM, Preventza O, Hamilton Black J III, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the AHA/ACC Joint Committee on Clinical Practice Guidelines. Circulation 2022;146:e334-e482 / J Am Coll Cardiol 2022;80:e223-e393 — for acute aortic syndrome, unless contraindicated IV beta-blockers are recommended as INITIAL management to reduce heart rate (target 60-80 bpm) and aortic wall stress, with vasodilators added only if BP is not adequately controlled by beta-blockers; treat to systolic BP <120 mmHg (or lowest BP maintaining end-organ perfusion). Acute type A dissection is a surgical emergency requiring immediate operative repair.",
+        "doi_pmid": "10.1161/CIR.0000000000001106",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Class-1 anti-impulse recommendations (IV beta-blockers FIRST as initial management; HR target 60-80 bpm; SBP <120 mmHg; vasodilators only if BP not controlled by beta-blockers; immediate operative repair for acute type A) confirmed verbatim from the official ACC guideline summary (acc.org 'Ten Points to Remember', 2022 Aortic Disease Guideline Part 2) and concordant with the Strayer ED-management review (PMC3406274 L37-L39).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Strayer RJ, Shearer PL, Hermann LK. Screening, Evaluation, and Early Management of Acute Aortic Dissection in the ED. Curr Cardiol Rev 2012;8(2):152-157 — operationalizes the anti-impulse protocol used in US EDs: IV opiate analgesia first, beta-blockade (esmolol/labetalol) to HR 60, then nicardipine (first-line) or nitroprusside for SBP <120, with vasodilators never preceding rate control; all dissections get surgical evaluation.",
+        "doi_pmid": "PMC3406274",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3406274/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "esmolol hydrochloride",
+        "brand": "Brevibloc",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8829054",
+              "expiry": "2033-03-15"
+            },
+            {
+              "patent_no": "8835505",
+              "expiry": "2033-03-15"
+            }
+          ],
+          "cliff_date": "2033-03-15",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (esmolol hydrochloride: tCliff 2033-03-15, nGen 8, shortage false, generic_available_strict true). 8 marketed ANDA generics; listed patents cover a premixed presentation only.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22esmolol+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 8,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "8 marketed ANDA generics (data/drug-facts.json nGen=8; generic_available_strict=true), not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22esmolol+hydrochloride%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "labetalol hydrochloride",
+        "brand": "Trandate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (labetalol hydrochloride: no blocking Orange Book patent, nGen 16, generic_available_strict true). Off-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "16 marketed ANDA generics (data/drug-facts.json nGen=16; generic_available_strict=true), not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol+hydrochloride%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "nicardipine hydrochloride",
+        "brand": "Cardene IV",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "7659291",
+              "expiry": "2027-04-18"
+            },
+            {
+              "patent_no": "7612102",
+              "expiry": "2027-12-26"
+            },
+            {
+              "patent_no": "9364564",
+              "expiry": "2027-12-26"
+            }
+          ],
+          "cliff_date": "2027-12-26",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (nicardipine hydrochloride: tCliff 2027-12-26, nGen 16, generic_available_strict true). 16 marketed ANDA generics; remaining patents cover premixed-bag presentations.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "16 marketed ANDA generics (data/drug-facts.json nGen=16; generic_available_strict=true), not in shortage. Nicardipine is the generic first-line vasodilator; nitroprusside is intentionally NOT included because openFDA shows zero marketed generics (data/drug-facts.json nitroprusside sodium nGen=0, generic_available_strict=false) — the generic regimen relies on nicardipine for BP control.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine+hydrochloride%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "morphine sulfate",
+        "brand": "morphine sulfate injection (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Resolved by direct openFDA query (absent from data/drug-facts.json): off-patent opioid, 24 marketed ANDA applications, no molecule patent gate.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine+sulfate%22+AND+application_number:ANDA*&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA: 24 marketed ANDA applications (generic available); morphine sulfate injection is on the FDA shortage list (in_shortage=true kept separate from availability). Fentanyl citrate is an interchangeable generic opioid alternative if morphine is unavailable.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22morphine+sulfate%22&limit=20",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "IDENTICAL to frontier_soc — the frontier anti-impulse regimen is itself entirely generic. IV opioid analgesia (morphine) + IV beta-blocker FIRST to HR <60 (esmolol or labetalol) + IV vasodilator nicardipine SECOND for SBP 100-120, plus emergent surgery for type A. No on-patent agent is superior; every pharmacologic component has marketed generics. (Nitroprusside, the only non-generic agent in this space, is replaceable by generic nicardipine, the modern first-line vasodilator, so no availability gap exists.)",
+    "efficacy": {
+      "endpoint": "in-hospital mortality (same molecules as frontier; full efficacy retained)",
+      "value": 0,
+      "comparator": "identical to frontier (same anti-impulse regimen)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Isselbacher EM, et al. 2022 ACC/AHA Aortic Disease Guideline. Circulation 2022;146:e334-e482 — the recommended initial regimen (IV beta-blocker first to target HR, vasodilator only if BP uncontrolled, SBP <120, surgery for type A) is composed entirely of generic molecules; generic_best == frontier_soc.",
+        "doi_pmid": "10.1161/CIR.0000000000001106",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier_soc (same molecules)",
+        "bradycardia/hypotension (beta-blocker)",
+        "reflex tachycardia if vasodilator precedes rate control",
+        "nicardipine hypotension/headache",
+        "opioid respiratory depression"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Isselbacher EM, Preventza O, Hamilton Black J III, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease. Circulation 2022;146:e334-e482 — frontier anti-impulse regimen is entirely generic-assemblable (esmolol/labetalol + nicardipine + opioid), so the generic best equals the standard of care with full efficacy retention.",
+        "doi_pmid": "10.1161/CIR.0000000000001106",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Strayer RJ, Shearer PL, Hermann LK. Screening, Evaluation, and Early Management of Acute Aortic Dissection in the ED. Curr Cardiol Rev 2012;8(2):152-157 — esmolol, labetalol, nicardipine and IV opiates (all generic) are the named agents of the standard ED anti-impulse protocol.",
+        "doi_pmid": "PMC3406274",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3406274/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Frontier standard of care for impulse control is ITSELF entirely generic (esmolol/labetalol beta-blockade first, nicardipine vasodilator second, opioid analgesia, surgery for type A). No on-patent agent is superior — R = E_gen / E_front with identical molecules. Per AGENT_BRIEF Hard Rule 5, frontier == generic so efficacy_retention = 1.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Isselbacher EM, Preventza O, Hamilton Black J III, et al. 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines. Circulation 2022;146:e334-e482 / J Am Coll Cardiol 2022;80:e223-e393.",
+      "doi_pmid": "10.1161/CIR.0000000000001106",
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Controlling Tier-1 guideline. Anti-impulse recommendations (IV beta-blockers first as initial therapy, HR target 60-80 bpm, SBP <120 mmHg, vasodilator only if BP not controlled by beta-blockers, immediate operative repair for acute type A) confirmed from the official ACC 'Ten Points to Remember' summary of the 2022 Aortic Disease Guideline (Part 2) and concordant with the Strayer ED-management review (PMC3406274 L37-L39). DOI/URL confirmed via web search (Circulation / JACC, doi:10.1161/CIR.0000000000001106 and 10.1016/j.jacc.2022.08.004).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

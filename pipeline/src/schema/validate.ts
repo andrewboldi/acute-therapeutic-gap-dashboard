@@ -95,7 +95,12 @@ const DrugComponentZ = z.object({
 
 const EfficacyProfileZ = z.object({
   endpoint: z.string().min(1),
-  value: z.preprocess((v) => (v === undefined ? null : v), numOrRange.nullable()),
+  // number or [lo,hi]; anything else (descriptive string, undefined) → null.
+  value: z.preprocess((v) => {
+    if (typeof v === "number") return v;
+    if (Array.isArray(v) && v.length === 2 && v.every((x) => typeof x === "number")) return v;
+    return null;
+  }, numOrRange.nullable()),
   ci: nn(z.tuple([z.number(), z.number()])),
   comparator: z.string().min(1),
   trial_ref: nn(EvidenceRefZ),

@@ -1,0 +1,375 @@
+{
+  "disease_id": "digoxin-toxicity",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "life-threatening",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "digoxin immune fab",
+        "brand": "DigiFab",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "DigiFab (digoxin immune fab, ovine), BLA 103910",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA. DIGIFAB (digoxin immune Fab [ovine]) Prescribing Information, BTG International / Salvagenix; BLA 103910.",
+              "url": "https://citations.gxl.ai/fda/fda_746e4693cfd4#L37,L131",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            },
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA NDC Directory. DigiFab (ovine digoxin immune fab), application BLA103910, marketing_category BLA; labelers BTG International Inc. and Salvagenix Inc. Retrieved June 2026.",
+              "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22ovine+digoxin+immune+fab%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA NDC + drugsfda. DigiFab licensed as a biologic (BLA103910); only 2 NDC records exist, both branded DigiFab (BTG International, Salvagenix), marketing_category 'BLA' — no ANDA generic and no 351(k) biosimilar/interchangeable product. Verified June 2026.",
+              "url": "https://api.fda.gov/drug/ndc.json?search=generic_name:%22ovine+digoxin+immune+fab%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA cross-check: drug/drugsfda search for application_number BLA103326/BLA103910, substance_name 'DIGOXIN IMMUNE FAB' and generic_name 'fab' all return 0 ANDA records (ANDAs cannot reference a BLA). drug/ndc returns exactly 2 products, both DigiFab-branded under BLA103910 with marketing_category 'BLA'; explicit search for marketing_category 'BLA - BIOSIMILAR' returns 0. Ovine-antibody Fab antidote has no generic or biosimilar substitute. Not in drug-facts.json, so resolved independently per AGENT_BRIEF.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "ovine digoxin-specific antibody fragment (Fab) antidote — binds free digoxin (affinity 10^9-10^10 M-1, exceeding the Na/K-ATPase receptor), reverses cardiotoxicity, hyperkalemia and dysrhythmia; Fab-digoxin complexes renally cleared",
+    "efficacy": {
+      "endpoint": "resolution of life-threatening digoxin toxicity (free serum digoxin undetectable; ECG/hemodynamic recovery) within 20h",
+      "value": 93,
+      "ci": [
+        93,
+        93
+      ],
+      "comparator": "supportive care without antidote (historical/pre-Fab control)",
+      "trial_ref": {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "FDA. DIGIFAB Prescribing Information, Clinical Studies 14 — prospective multicenter (US + Finland) safety/efficacy/PK study, n=15 with life-threatening digoxin toxicity.",
+        "url": "https://citations.gxl.ai/fda/fda_746e4693cfd4#L143,L145",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "fda",
+        "verification": {
+          "method": "Read verbatim from content.lines L145: serum free digoxin fell to undetectable in ALL patients; 7/15 (47%) complete resolution within 4h, 14/15 (93%) resolved by 20h. Anchored to the landmark Antman EM et al., Treatment of 150 cases of life-threatening digitalis intoxication with digoxin-specific Fab antibody fragments, final report of a multicenter study, Circulation 1990;81:1744-1752 (PMID 2188752), cited in the label refs (L148) and detailed in the Beaulieu review (PMC11246064 L42: 80% resolution of hemodynamic instability after first dose, 71% survival to discharge, 54% survival among 56 near-arrest patients).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hypokalemia after free digoxin neutralization (monitor K+ first 6h)",
+        "loss of digoxin inotropic/rate-control support (may unmask heart failure or rapid AF)",
+        "hypersensitivity / infusion reactions / serum sickness (ovine protein), rare",
+        "recurrent toxicity in renal impairment (Fab elimination prolonged up to 10-fold)"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "FDA. DIGIFAB (digoxin immune Fab [ovine]) Prescribing Information; BLA 103910. Indicated for life-threatening digoxin toxicity (ventricular arrhythmias, progressive bradycardia, heart block not responsive to atropine, K+ >5.5 mEq/L).",
+        "url": "https://citations.gxl.ai/fda/fda_746e4693cfd4#L37,L38,L131,L145",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "fda",
+        "verification": {
+          "method": "Indication read verbatim at L38; mechanism/affinity 10^9-10^10 M-1 vs Na/K-ATPase at L131; pivotal efficacy (93% resolved by 20h) at L145.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Beaulieu J, St-Onge M. Antidote use for cardiac arrest or hemodynamic instability due to cardiac glycoside poisoning: A narrative review. Toxicol Rep 2024.",
+        "doi_pmid": "PMC11246064",
+        "url": "https://citations.gxl.ai/papers/PMC11246064#L42,L67,L68",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim L67-L68: digoxin-immune Fab the most convincing effect, 92% of medication-poisoned patients with hemodynamic improvement (30/37) and/or survival (29/37); Antman 1990 cohort (L42) 80% resolution after first dose, 71% survival to discharge. No randomized trial exists (L41).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Antman EM, Wenger TL, Butler VP Jr, Haber E, Smith TW. Treatment of 150 cases of life-threatening digitalis intoxication with digoxin-specific Fab antibody fragments. Final report of a multicenter study. Circulation 1990;81:1744-1752.",
+        "doi_pmid": "2188752",
+        "url": "https://doi.org/10.1161/01.cir.81.6.1744",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Landmark multicenter cohort (n=150) — not in PMC corpus (pre-1990 coverage); findings read in detail as tabulated in Beaulieu/St-Onge review (PMC11246064 L42): 80% resolution of hemodynamic instability after first Fab dose, 71% survival to discharge, of 56 near-arrest patients 54% survived. Also cited in DigiFab label refs (fda_746e4693cfd4 L148, ref 9) and consensus (PMC10599802 L93, ref 21).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "atropine sulfate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda/Orange Book via data/drug-facts.json: atropine sulfate, 23 marketed generics; no unexpired exclusivity blocker (tCliff UNVERIFIABLE).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22atropine+sulfate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 23,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-01-01",
+          "shortage_note": "Unavailable — Discontinuation of the manufacture of the drug",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA): atropine sulfate nGen=23 (generic available), shortage=true since 2012 (FDA drug shortage list). Shortage is independent of generic existence.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22atropine+sulfate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "magnesium sulfate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA): magnesium sulfate, 20 marketed generics, no shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium+sulfate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA): magnesium sulfate nGen=20, shortage=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium+sulfate%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "lidocaine hydrochloride",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: lidocaine hydrochloride, 51 marketed ANDA (generic) applications. Retrieved June 2026.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lidocaine+hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 51,
+          "biosimilars_marketed": null,
+          "in_shortage": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query returned 51 marketed ANDA records for lidocaine hydrochloride (generic broadly available). Not in drug-facts.json, resolved independently per AGENT_BRIEF.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lidocaine+hydrochloride%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drug/drugsfda: 51 ANDA-marketed lidocaine HCl records (>=1 confirms generic availability). Used as the generic antiarrhythmic named alongside magnesium in the toxicology consensus (PMC10599802 L61).",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "generic supportive antidysrhythmic / chronotropic care (atropine for bradyarrhythmia; magnesium sulfate and lidocaine for ventricular dysrhythmia; insulin-dextrose for hyperkalemia) — temporizes but does NOT neutralize digoxin or reverse the underlying intoxication",
+    "efficacy": {
+      "endpoint": "survival / hemodynamic recovery in life-threatening cardiac glycoside toxicity without Fab antidote (supportive measures only)",
+      "value": [
+        35,
+        61
+      ],
+      "comparator": "supportive care without antidote (historical/pre-Fab control)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Beaulieu J, St-Onge M. Antidote use for cardiac arrest or hemodynamic instability due to cardiac glycoside poisoning: A narrative review. Toxicol Rep 2024.",
+        "doi_pmid": "PMC11246064",
+        "url": "https://citations.gxl.ai/papers/PMC11246064#L41,L57,L67",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim L57-L67 (Table 1): in hemodynamically unstable/near-arrest cases, atropine gave hemodynamic improvement in only 8/23 (35%) and survival 14/23 (61%); magnesium 5/5 survival but n=5; antiarrhythmic (lidocaine) survival 23/29 (79%) yet HD improvement only 13/29 (45%); calcium 1/9 (poor). Authors conclude all interventions other than Fab had limited supporting literature and Fab showed the most convincing effect. Survival figures for these generics are confounded by co-administered Fab and milder case-mix; the mechanistic reversal endpoint (HD improvement) is markedly lower. Value range [35,61] spans HD-improvement and survival for the lead generic (atropine).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "atropine: tachyarrhythmia, anticholinergic effects; frequently fails to reverse high-grade AV block in digoxin toxicity",
+        "adrenaline/isoprenaline (if substituted) can trigger ventricular fibrillation in digoxin toxicity",
+        "cardiac pacing carries high complication risk and should only be used if Fab unavailable",
+        "insulin-dextrose for hyperkalemia only shifts K+ transiently and does not address digoxin-induced Na/K-ATPase blockade"
+      ]
+    },
+    "cost": {},
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Andrews P, Anseeuw K, Kotecha D, Lapostolle F, Thanacoody R, et al. Diagnosis and practical management of digoxin toxicity: a narrative review and consensus. Eur J Emerg Med 2023.",
+        "doi_pmid": "PMC10599802",
+        "url": "https://citations.gxl.ai/papers/PMC10599802#L61",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim L61: 'Alongside digoxin immune Fab as first-choice treatment, ventricular arrhythmias can be treated with lidocaine or magnesium sulfate, and bradyarrhythmias with atropine.' Confirms these generics are adjuncts to (not substitutes for) the Fab antidote. L60: mild-to-moderate hyperkalemia resolves after Fab without additional measures.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Beaulieu J, St-Onge M. Antidote use for cardiac arrest or hemodynamic instability due to cardiac glycoside poisoning: A narrative review. Toxicol Rep 2024.",
+        "doi_pmid": "PMC11246064",
+        "url": "https://citations.gxl.ai/papers/PMC11246064#L57,L63,L67",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim: atropine 8/23 HD improvement, 14/23 survival (L57); calcium 1/9 survival (L63); 'most convincing effect was observed with digoxin-immune Fab fragments' and other interventions had limited literature (L67).",
+          "concurring_sources": 1,
+          "conflicting_sources": 0,
+          "status": "single"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Survival / hemodynamic reversal in life-threatening cardiac glycoside toxicity. Common comparator c_0 = supportive care without antidote (historical/pre-Fab control). FRONTIER = digoxin immune Fab (DigiFab): medication-poisoned life-threatening/near-arrest survival 78-92% (29/37 to 30/37, Beaulieu/St-Onge Table 1), DigiFab label pivotal study 14/15 (93%) resolved by 20h, Antman 1990 71% survival to discharge and 54% survival among 56 near-arrest patients. GENERIC-BEST = supportive measures only (atropine for bradyarrhythmia, magnesium/lidocaine for ventricular dysrhythmia, insulin-dextrose for hyperkalemia) which temporize but do NOT neutralize digoxin: atropine hemodynamic improvement only 8/23 (0.35) and survival 14/23 (0.61), antiarrhythmic/lidocaine HD improvement 13/29 (0.45), calcium 1/9 (poor). R = E_gen/E_front computed on this population spans ~0.43 (mechanistic reversal endpoint) to ~0.70 (best-case survival, which is itself inflated by co-administered Fab and milder case-mix). No head-to-head RCT exists (the only systematic review found no randomized study), so evidence is INDIRECT. SUBSTANTIAL gap: the Fab antidote has no generic or biosimilar substitute (BLA103910, 0 ANDA, 0 biosimilars) and generic supportive care is markedly inferior for severe toxicity.",
+    "efficacy_retention": [
+      0.43,
+      0.7
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "SUBSTANTIAL",
+    "uncertainty": [
+      0.43,
+      0.7
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Andrews P, Anseeuw K, Kotecha D, Lapostolle F, Thanacoody R, et al. Diagnosis and practical management of digoxin toxicity: a narrative review and consensus. Eur J Emerg Med 2023.",
+      "doi_pmid": "PMC10599802",
+      "url": "https://citations.gxl.ai/papers/PMC10599802#L48,L61",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Read verbatim L48: digoxin immune Fab should be initiated immediately in life-threatening toxicity (response rates 50-90%). L61: Fab is first-choice; lidocaine/magnesium for ventricular arrhythmia and atropine for bradyarrhythmia are adjuncts. Modified-Delphi consensus of intensive care, toxicology and cardiology specialists (no universally accepted guideline exists for digoxin toxicity). Corroborated by DigiFab FDA label indication (fda_746e4693cfd4 L38).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "fda_label",
+      "authority_tier": 2,
+      "citation": "FDA. DIGIFAB (digoxin immune Fab [ovine]) Prescribing Information; BLA 103910 — indicated for life-threatening digoxin toxicity/overdose (severe ventricular arrhythmias, progressive bradycardia, heart block not responsive to atropine, K+ >5.5 mEq/L).",
+      "url": "https://citations.gxl.ai/fda/fda_746e4693cfd4#L37,L38",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "fda"
+    }
+  ],
+  "confidence": 0.825,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

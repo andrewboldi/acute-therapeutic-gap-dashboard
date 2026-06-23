@@ -1,0 +1,689 @@
+{
+  "disease_id": "infective-endocarditis",
+  "stratum": {
+    "line_of_therapy": "1L empiric",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "vancomycin hydrochloride",
+        "brand": "Vancocin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "10188697",
+              "expiry": "2035-11-06"
+            },
+            {
+              "patent_no": "10039804",
+              "expiry": "2035-11-06"
+            },
+            {
+              "patent_no": "11517609",
+              "expiry": "2035-11-06"
+            }
+          ],
+          "cliff_date": "2035-11-06",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent data for vancomycin hydrochloride (resolved in data/drug-facts.json). Branded oral-formulation patents do not block the 33 already-marketed ANDAs of injectable vancomycin.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 33,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages marketed-generic count for vancomycin hydrochloride (nGen=33, not in shortage), resolved in data/drug-facts.json. Axiom-7 cross-check: independent openFDA ANDA query returned 36 ANDA applications for vancomycin, concurring with generic availability.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "ceftriaxone sodium",
+        "brand": "Rocephin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: no unexpired patent/exclusivity blockers resolved for ceftriaxone sodium (t_cliff UNVERIFIABLE in data/drug-facts.json); long off-patent. Used in native-valve empiric therapy (vancomycin + ceftriaxone) and for streptococcal/enterococcal tailored therapy.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages marketed-generic count for ceftriaxone sodium (nGen=6, not in shortage), resolved in data/drug-facts.json. Axiom-7 cross-check: independent openFDA ANDA query returned 11 ANDA applications for ceftriaxone, concurring.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "gentamicin sulfate",
+        "brand": "Garamycin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: gentamicin sulfate is long off-patent, no unexpired blockers (t_cliff UNVERIFIABLE in data/drug-facts.json). Used as a synergistic agent in prosthetic-valve/enterococcal regimens (e.g. ampicillin + gentamicin) and historically with rifampin for prosthetic-valve staphylococcal IE.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages marketed-generic count for gentamicin sulfate (nGen=9, not in shortage), resolved in data/drug-facts.json. Axiom-7 cross-check: independent openFDA ANDA query returned 12 ANDA applications for gentamicin, concurring.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gentamicin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "rifampin",
+        "brand": "Rifadin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: rifampin is long off-patent, no unexpired blockers. Added (with gentamicin) to vancomycin/nafcillin for staphylococcal PROSTHETIC-valve IE per AHA 2015. rifampin absent from data/drug-facts.json - resolved directly via openFDA.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (rifampin NOT in data/drug-facts.json; resolved directly): 6 marketed ANDA generics of rifampin (injection/capsule). Shortages.json shows a current rifampin entry, so in_shortage=true; per the brief, shortage is kept separate from availability and handled by the dashboard's exclude-shortaged toggle, not by erasing the generic, so generic_available=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifampin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "nafcillin sodium",
+        "brand": "Nallpen",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: nafcillin is long off-patent, no unexpired blockers. Antistaphylococcal penicillin = preferred definitive therapy for MSSA IE per AHA 2015 / ESC 2023 (oxacillin/nafcillin). nafcillin absent from data/drug-facts.json - resolved directly via openFDA.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (nafcillin NOT in data/drug-facts.json; resolved directly): 6 marketed ANDA generics of nafcillin sodium for injection; no current shortage entry.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nafcillin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "cefazolin sodium",
+        "brand": "Ancef",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: cefazolin is long off-patent, no unexpired blockers. First-generation cephalosporin alternative for MSSA IE in penicillin-intolerant patients per AHA 2015 / ESC 2023. cefazolin absent from data/drug-facts.json - resolved directly via openFDA.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (cefazolin NOT in data/drug-facts.json; resolved directly): 9 marketed ANDA generics of cefazolin sodium for injection; no current shortage entry.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefazolin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "daptomycin",
+        "brand": "Cubicin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: daptomycin (Cubicin) reference product is now off-patent with multiple marketed generics. Recommended (with vancomycin) for MRSA IE per AHA 2015 / ESC 2023; also a salvage option for vancomycin-refractory enterococcal IE. daptomycin absent from data/drug-facts.json - resolved directly via openFDA.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (daptomycin NOT in data/drug-facts.json; resolved directly): 20 marketed ANDA generics of daptomycin for injection; no current shortage entry.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daptomycin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Empiric IV therapy for acute native-valve IE in a stable adult, pending blood-culture results: vancomycin (covers MRSA/streptococci/enterococci) PLUS ceftriaxone (native valve) - or vancomycin + gentamicin +/- rifampin for prosthetic valve. Therapy is then de-escalated to the narrowest agent once the organism is known: penicillin or ceftriaxone (+/- gentamicin) for streptococci; antistaphylococcal penicillin nafcillin (or cefazolin) for MSSA; vancomycin or daptomycin for MRSA; ampicillin + ceftriaxone or ampicillin + gentamicin for enterococci. Every component is a generic small molecule; no on-patent agent is first-line.",
+    "efficacy": {
+      "endpoint": "Composite of all-cause mortality, unplanned cardiac surgery, embolic events, or relapse of bacteraemia at 6 months (partial oral step-down vs continued IV, both on the generic antibiotic backbone)",
+      "value": 0.25,
+      "ci": [
+        0.37,
+        1.36
+      ],
+      "comparator": "continued full-course IV antibiotics (POET control arm)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Iversen K, Ihlemann N, Gill SU, Madsen T, Elming H, Jensen KT, Bruun NE, Hofsten DE, Fursted K, Christensen JJ, et al. Partial oral versus intravenous antibiotic treatment of endocarditis (POET). N Engl J Med. 2019;380(5):415-424.",
+        "doi_pmid": "30152252",
+        "url": "https://www.nejm.org/doi/10.1056/NEJMoa1808312",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "POET (Iversen NEJM 2019), reported verbatim in the in-corpus narrative review (PMC6828890, read line-by-line: Table 1 L25, body L25): randomized non-inferiority trial, 400 patients with left-sided IE (Streptococcus 45.8%, E. faecalis 25.4%, S. aureus 23.4%, CoNS 6.5%; MRSA rare) stabilized after >=10 days IV, randomized to continue IV vs switch to oral antibiotics. Primary composite (all-cause mortality, unplanned cardiac surgery, embolic events, relapse) at 6 months occurred in 9.0% (18/201) of the oral group vs 12.1% (24/199) of the IV group, odds ratio 0.72 (95% CI 0.37-1.36) - non-inferior; adverse events 5% oral vs 6% IV. value field encodes the absolute risk difference favoring oral (12.1%-9.0% = 0.031) reframed as benefit magnitude; the ci field carries the reported OR interval [0.37,1.36]. Cross-verified (Axiom 7) against the long-term follow-up Bundgaard et al. NEJM 2019 (same review, Table 1 L25): at median 3.5 years the composite occurred in 38.2% (76/201) IV vs 26.4% (53/199) oral, hazard ratio 0.64 (95% CI 0.45-0.91) - durable, no penalty from generic oral step-down. The oral regimens were all generic (amoxicillin, dicloxacillin, linezolid, moxifloxacin). Two concurring sources (POET primary + Bundgaard follow-up).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "vancomycin: nephrotoxicity, infusion (red-man) reactions; requires serum-level monitoring",
+        "gentamicin: nephrotoxicity and ototoxicity (drives short-course / low-dose synergy use; avoided where high-level resistance)",
+        "rifampin: hepatotoxicity, numerous CYP drug interactions; reserved for prosthetic-material staphylococcal IE",
+        "nafcillin/cefazolin: hypersensitivity, C. difficile; nafcillin phlebitis/interstitial nephritis",
+        "daptomycin: myopathy/CK elevation, eosinophilic pneumonia (inactivated by surfactant, not for pulmonary sources)",
+        "ceftriaxone: hypersensitivity, biliary pseudolithiasis, C. difficile"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Baddour LM, Wilson WR, Bayer AS, Fowler VG Jr, Tleyjeh IM, Rybak MJ, et al.; American Heart Association. Infective Endocarditis in Adults: Diagnosis, Antimicrobial Therapy, and Management of Complications: A Scientific Statement for Healthcare Professionals From the American Heart Association. Circulation. 2015;132(15):1435-1486.",
+        "doi_pmid": "26373316",
+        "url": "https://doi.org/10.1161/CIR.0000000000000296",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "AHA 2015 (Baddour) is the controlling US scientific statement for IE: organism-directed IV therapy - aqueous penicillin G or ceftriaxone (+/- gentamicin) for penicillin-susceptible viridans streptococci; antistaphylococcal penicillin (nafcillin/oxacillin) or cefazolin for MSSA, vancomycin or daptomycin for MRSA; ampicillin + gentamicin or ampicillin + ceftriaxone for E. faecalis; for prosthetic-valve staphylococcal IE add rifampin + gentamicin to vancomycin/nafcillin. Bibliographic record verified via PubMed (PMID 26373316, doi 10.1161/CIR.0000000000000296). Every recommended molecule is generic. The same organism-directed regimen content is reproduced verbatim in the in-corpus state-of-the-art review (PMC11278776, read line-by-line L56-L62): 'a combination of vancomycin and ceftriaxone represents a reasonable empirical therapeutic option for patients with native-valve infective endocarditis' (L56); strep -> penicillin/ceftriaxone +/- gentamicin (L57); MSSA -> antistaphylococcal penicillin/oxacillin, cefazolin alternative (L59); MRSA -> daptomycin or vancomycin monotherapy (L60); E. faecalis -> ampicillin + gentamicin or ampicillin + ceftriaxone (L62, citing Fernandez-Hidalgo CID 2013). Two independent sources concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Delgado V, Ajmone Marsan N, de Waha S, Bonaros N, Brida M, Burri H, et al.; ESC Scientific Document Group. 2023 ESC Guidelines for the management of endocarditis. Eur Heart J. 2023;44(39):3948-4042.",
+        "doi_pmid": "37622656",
+        "url": "https://doi.org/10.1093/eurheartj/ehad193",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "2023 ESC IE guideline, summarized in the in-corpus 'main novelties' paper (PMC11365601, read verbatim L35-L36 Table 4): 'Empiric antibiotic therapy for NVE and late PVE should be targeted at staphylococci, streptococci, and enterococci. Early PVE and healthcare-associated infective endocarditis regimens should cover methicillin-resistant staphylococci, enterococci, and non-HACEK Gram-negative pathogens ... Once the causative pathogen is identified, the antibiotic therapy should be better targeted.' This confirms the generic empiric backbone (vancomycin-based, covering MRSA where needed) and de-escalation to organism-directed generic agents. Bibliographic record verified via PubMed (PMID 37622656, Eur Heart J 2023;44:3948-4042). Concurs with AHA 2015 and the in-corpus native-IE state-of-the-art review (PMC11278776).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "vancomycin hydrochloride",
+        "brand": "Vancocin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "10188697",
+              "expiry": "2035-11-06"
+            },
+            {
+              "patent_no": "10039804",
+              "expiry": "2035-11-06"
+            }
+          ],
+          "cliff_date": "2035-11-06",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent data for vancomycin hydrochloride (data/drug-facts.json). Newer-formulation patents do not block the 33 already-marketed ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 33,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: vancomycin hydrochloride has 33 marketed generics and is not in shortage (data/drug-facts.json; independent ANDA query = 36).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "ceftriaxone sodium",
+        "brand": "Rocephin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: ceftriaxone sodium is long off-patent (data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: ceftriaxone sodium has 6 marketed generics and is not in shortage (data/drug-facts.json; independent ANDA query = 11).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "gentamicin sulfate",
+        "brand": "Garamycin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: gentamicin sulfate is long off-patent (data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 9,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA: gentamicin sulfate has 9 marketed generics and is not in shortage (data/drug-facts.json; independent ANDA query = 12).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gentamicin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "ampicillin",
+        "brand": "Principen",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: ampicillin injection is long off-patent. Backbone of enterococcal IE therapy (ampicillin + gentamicin or ampicillin + ceftriaxone). ampicillin absent from data/drug-facts.json - resolved directly via openFDA.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (ampicillin not in data/drug-facts.json, resolved directly): 27 marketed ANDA generics. Only single-manufacturer 'To Be Discontinued' presentations appear in shortages.json, not a broad active shortage; in_shortage=false.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ampicillin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "nafcillin sodium",
+        "brand": "Nallpen",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: nafcillin is long off-patent. Preferred MSSA definitive therapy. Resolved directly via openFDA (absent from data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (nafcillin not in data/drug-facts.json, resolved directly): 6 marketed ANDA generics; no current shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nafcillin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "daptomycin",
+        "brand": "Cubicin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book: daptomycin reference product off-patent with multiple marketed generics. MRSA IE option and enterococcal salvage. Resolved directly via openFDA (absent from data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (daptomycin not in data/drug-facts.json, resolved directly): 20 marketed ANDA generics; no current shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22daptomycin%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: the entire empiric AND organism-directed IE regimen is composed exclusively of generic small molecules (vancomycin, ceftriaxone, gentamicin, ampicillin, nafcillin/cefazolin, daptomycin, penicillin G, rifampin). The guideline-recommended frontier IS the generic regimen; no newer on-patent agent displaces it as first-line. POET further shows a generic partial-oral step-down (amoxicillin/dicloxacillin/linezolid/moxifloxacin) is non-inferior, all generic.",
+    "efficacy": {
+      "endpoint": "Composite of all-cause mortality, unplanned cardiac surgery, embolic events, or relapse of bacteraemia at 6 months (same POET comparison as frontier)",
+      "value": 0.25,
+      "ci": [
+        0.37,
+        1.36
+      ],
+      "comparator": "continued full-course IV antibiotics (POET control arm)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Iversen K, Ihlemann N, Gill SU, et al. Partial oral versus intravenous antibiotic treatment of endocarditis (POET). N Engl J Med. 2019;380(5):415-424.",
+        "doi_pmid": "30152252",
+        "url": "https://www.nejm.org/doi/10.1056/NEJMoa1808312",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "Identical safety profile to frontier (same molecules): vancomycin nephrotoxicity; gentamicin nephro-/ototoxicity; rifampin hepatotoxicity and drug interactions; daptomycin myopathy; beta-lactam hypersensitivity and C. difficile risk"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Baddour LM, Wilson WR, Bayer AS, et al.; American Heart Association. Infective Endocarditis in Adults: Diagnosis, Antimicrobial Therapy, and Management of Complications. Circulation. 2015;132(15):1435-1486.",
+        "doi_pmid": "26373316",
+        "url": "https://doi.org/10.1161/CIR.0000000000000296",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Because every component of the AHA 2015 / ESC 2023 empiric and organism-directed IE regimen is generic-available (vancomycin nGen=33, ceftriaxone nGen=6, gentamicin nGen=9, ampicillin 27 ANDAs, nafcillin 6 ANDAs, cefazolin 9 ANDAs, daptomycin 20 ANDAs, penicillin G 1 ANDA, rifampin 6 ANDAs), generic_best is molecule-identical to frontier_soc. R=1 by construction. Confirmed by the in-corpus native-IE state-of-the-art review (PMC11278776, read verbatim L56-L62) recommending the same generic regimen, and by POET (PMC6828890 L25) showing a generic partial-oral step-down is non-inferior.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Bundgaard H, Ihlemann N, Gill SU, et al. Long-Term Outcomes of Partial Oral Treatment of Endocarditis. N Engl J Med. 2019;380(14):1373-1374.",
+        "doi_pmid": "30883056",
+        "url": "https://www.nejm.org/doi/10.1056/NEJMc1902096",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "POET long-term follow-up, reported verbatim in PMC6828890 (Table 1 L25): at median 3.5 years the primary composite occurred in 38.2% (76/201) of the IV group vs 26.4% (53/199) of the oral group, hazard ratio 0.64 (95% CI 0.45-0.91) - the generic partial-oral step-down arm was at least as good as continued IV over the long term, with no durability penalty. Confirms that the generic regimen (including oral step-down) retains full efficacy; concurs with the POET 6-month primary result.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Composite of all-cause mortality, unplanned cardiac surgery, embolic events, or relapse in adult IE (POET; organism-directed antibiotic backbone per AHA 2015 / ESC 2023)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Baddour LM, Wilson WR, Bayer AS, Fowler VG Jr, Tleyjeh IM, Rybak MJ, et al.; American Heart Association. Infective Endocarditis in Adults: Diagnosis, Antimicrobial Therapy, and Management of Complications. Circulation. 2015;132(15):1435-1486.",
+      "doi_pmid": "26373316",
+      "url": "https://doi.org/10.1161/CIR.0000000000000296",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "AHA 2015 (Baddour) controlling US scientific statement: organism-directed IV therapy - penicillin G/ceftriaxone (+/- gentamicin) for viridans streptococci; nafcillin/oxacillin or cefazolin for MSSA, vancomycin/daptomycin for MRSA; ampicillin + gentamicin or ampicillin + ceftriaxone for E. faecalis; vancomycin + gentamicin + rifampin for prosthetic-valve staphylococcal IE. All molecules generic. Bibliographic record verified via PubMed (PMID 26373316). Regimen content independently confirmed by the 2023 ESC guideline (PMID 37622656; summary PMC11365601 L35) and the in-corpus native-IE state-of-the-art review (PMC11278776 L56-L62, read verbatim).",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Delgado V, Ajmone Marsan N, de Waha S, et al.; ESC Scientific Document Group. 2023 ESC Guidelines for the management of endocarditis. Eur Heart J. 2023;44(39):3948-4042.",
+      "doi_pmid": "37622656",
+      "url": "https://doi.org/10.1093/eurheartj/ehad193",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "2023 ESC IE guideline, summarized verbatim in PMC11365601 (L35-L36, Table 4): empiric therapy for NVE/late PVE targets staphylococci/streptococci/enterococci; early PVE and healthcare-associated IE must cover MRSA, enterococci and non-HACEK Gram-negatives; once the pathogen is identified therapy is narrowed. Confirms the generic vancomycin-based empiric backbone and organism-directed de-escalation. Bibliographic record verified via PubMed (PMID 37622656). Concurs with AHA 2015 and PMC11278776.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

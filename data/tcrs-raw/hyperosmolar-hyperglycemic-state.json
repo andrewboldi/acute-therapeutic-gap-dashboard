@@ -1,0 +1,439 @@
+{
+  "disease_id": "hyperosmolar-hyperglycemic-state",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Umpierrez GE, Davis GM, ElSayed NA, Fadini GP, Galindo RJ, Hirsch IB, et al. Hyperglycaemic crises in adults with diabetes: a consensus report. Diabetologia. 2024;67(8):1455-1479.",
+      "doi_pmid": "38907161",
+      "url": "https://citations.gxl.ai/papers/PMC11343900#L37",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "HHS burden reported as CASE-FATALITY PERCENTAGES, not absolute annual deaths, so per the brief mortality is set null and the figures are documented here. ADA/EASD/JBDS/AACE/DTS 2024 consensus (Diabetologia, PMC11343900, read directly via paperclip, Morbidity and mortality section L37-L38): US inpatient mortality among people with type 2 diabetes hospitalised for HHS DECLINED from 1.44% (2008) to 0.77% (2018); a separate US cohort reported inpatient mortality of 5% for HHS vs 3% for DKA and 8% for mixed DKA/HHS (HHS adjusted OR 2.7 vs DKA for death in mixed form); Japan 13.2% for HHS; Jamaica 20.3% for HHS; an Italian study reported 30-day post-HHS mortality of 16% (L38). HHS mortality is consistently HIGHER than DKA (~3% DKA vs 5-20% HHS depending on cohort/region), consistent with the ~5-20% range. No clean GBD cause exists for HHS as a discrete entity (it sits within diabetes mellitus), so dalys=null. Cross-verified by Aldhaeefi 2022 (PMC10012093), which likewise notes HHS carries substantially higher mortality than DKA. Absolute US/global annual HHS death counts are not separately published (HHS is far rarer than DKA, <1% of diabetic admissions), so mortality=null rather than a fabricated integer.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "hyperosmolar-hyperglycemic-state",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "sodium chloride",
+            "brand": "0.9% Sodium Chloride Injection (isotonic saline); 0.45% if osmolality not declining",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 0.9% sodium chloride injection is a decades-old, off-patent IV crystalloid with no innovator patent blocker; massively multi-source (queried openFDA drugsfda for generic_name SODIUM CHLORIDE injectable: 72 marketed injection products). Not in data/drug-facts.json; resolved by direct openFDA query 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22SODIUM+CHLORIDE%22+AND+products.dosage_form:%22INJECTABLE%22&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 72,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 0.9% sodium chloride injection has 72 marketed injectable products (generic widely available, multi-source). openFDA shortages lists only specific flexible-container presentations marked 'To Be Discontinued' (presentation-level supply change), not loss of the generic molecule; the bulk IV crystalloid is available, so in_shortage set false. Queried 2026-06-22. Per ADA 2024 consensus, isotonic 0.9% saline is the recommended initial HHS resuscitation fluid; 0.45% saline is indicated only if osmolality is not declining despite adequate positive fluid balance and insulin.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+chloride%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "insulin human",
+            "brand": "Humulin R / Novolin R / Myxredlin (regular insulin)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "regular human insulin (Humulin R BLA018780; Myxredlin ready-to-use BLA208157)",
+                "exclusivity_expiry": null,
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Regular human insulin is a long-off-patent biologic (transitioned to BLA/biologic regulation under the BPCIA on 23 March 2020). openFDA drugsfda shows the regular-insulin products on file are reference BLAs (Humulin R, Myxredlin ready-to-use IV infusion, Novolin R); exclusivityExpiry UNVERIFIABLE in data/drug-facts.json. No remaining innovator patent gates the molecule (cliff not applicable).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=20",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": null,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "HONEST NUANCE (biologic rule): data/drug-facts.json lists insulin human as a biologic with biosimilarsMarketed UNVERIFIABLE, so per the brief generic_available is set null (cell becomes UNVERIFIABLE, which is correct). Verified directly via FDA Purple Book / openFDA: the FDA-approved INTERCHANGEABLE insulin biosimilars (Semglee, Rezvoglar) are for insulin GLARGINE (long-acting), NOT for the short-acting REGULAR insulin used as the IV HHS/DKA infusion; as of 2026-06-22 there is no licensed biosimilar/interchangeable to regular human insulin (biosimilars_marketed=0). HOWEVER regular insulin is decades-old, off-patent, UBIQUITOUS and MULTI-SOURCE (Lilly Humulin R, Novo Novolin R, Baxter Myxredlin ready-to-use) and low-cost (e.g. OTC Walmart/ReliOn Novolin R ~USD 25/vial), so the molecule is widely available and cheap even though formal biosimilar interchangeability does not apply. openFDA lists no active shortage for insulin human (in_shortage=false). The fluids+potassium backbone of this regimen is fully generic; insulin is the only non-strictly-generic component and there is NO superior on-patent IV insulin.",
+                  "url": "https://purplebooksearch.fda.gov/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "potassium chloride",
+            "brand": "Potassium Chloride Injection",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "12539314", "expiry": "2039-03-07" }
+              ],
+              "cliff_date": "2039-03-07",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for potassium chloride (resolved in data/drug-facts.json). The single listed innovator patent (12539314, a specific formulation) does not block the 58 already-marketed generics of the IV electrolyte used for HHS potassium repletion.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 58,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: potassium chloride has 58 marketed generics (generic widely available) and the IV form is not in shortage (data/drug-facts.json; openFDA shortage records are only for extended-release oral tablet presentations 'To Be Discontinued', not the IV electrolyte). Per ADA 2024 consensus, potassium replacement starts once serum K <5.0 mmol/L (20-30 mmol per litre of IV fluid), target 4-5 mmol/L, and insulin is delayed until K >3.5 mmol/L.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium+chloride%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Acute hyperglycaemic emergency resuscitation per the 2024 ADA/EASD/JBDS/AACE/DTS consensus -- HHS is treated with the SAME generic backbone as DKA, with HHS-specific sequencing: (1) AGGRESSIVE IV volume repletion FIRST with isotonic 0.9% saline (or balanced crystalloid) at 500-1,000 mL/h over the first 2-4 h to correct the profound dehydration that defines HHS, switching to 0.45% saline only if osmolality is not declining despite positive fluid balance; fluids alone substantially lower glucose/osmolality in HHS; (2) POTASSIUM correction -- hold insulin until K >3.5 mmol/L, add 20-30 mmol K per litre of fluid once K <5.0 mmol/L, target 4-5 mmol/L; (3) continuous IV short-acting (regular) insulin infusion started AFTER fluid/K correction at a LOWER fixed rate of 0.05 units/kg/h (0.1 units/kg/h only if mixed DKA/HHS with significant ketonaemia), with the glucose fall deliberately limited to 90-120 mg/dL/h and sodium fall <10 mmol/L/24h to prevent cerebral oedema; add 5-10% dextrose once glucose <250-300 mg/dL. Unlike DKA, HHS lacks significant acidosis, so there is NO bicarbonate role. Every molecule is a long-available generic/low-cost product (the fluids+potassium backbone is fully generic; regular insulin is off-patent and multi-source).",
+        "efficacy": {
+          "endpoint": "Resolution of HHS (normalisation of osmolality and volume status, plasma glucose maintained ~250-300 mg/dL, recovery of mental status; glucose decline ~90-120 mg/dL/h and serum sodium decline <10 mmol/L/24h to avoid cerebral oedema)",
+          "value": 1,
+          "comparator": "no superior on-patent comparator exists; the generic aggressive-IV-fluids + regular-insulin + potassium regimen IS the guideline standard of care for HHS (frontier == generic)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycaemic crises in adults with diabetes: a consensus report. Diabetologia. 2024;67(8):1455-1479. (Co-published: Diabetes Care. 2024;47(8):1257-1275.)",
+            "doi_pmid": "38907161",
+            "url": "https://citations.gxl.ai/papers/PMC11343900#L77-L92",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "2024 ADA/EASD/JBDS/AACE/DTS consensus (Diabetologia, PMC11343900; co-published Diabetes Care 47(8):1257-1275, PMC11272983), read directly in paperclip full text. HHS protocol extracted verbatim: Fluid therapy (L76-L77) -- isotonic 0.9% saline is the recommended initial resuscitation fluid for DKA/HHS at 500-1,000 mL/h over first 2-4 h; (L79) 0.45% sodium chloride indicated only if osmolality not declining; glucose decline should not exceed 90-120 mg/dL/h and sodium fall <10 mmol/L/24h to prevent cerebral oedema; some recommend insulin be WITHHELD until glucose has stopped dropping with initial fluids alone. Insulin (L82,L86) -- short-acting (regular) insulin given IV by continuous infusion; for HHS without significant ketonaemia/acidosis, fixed-rate IV insulin infusion started at 0.05 units/kg/h (0.1 units/kg/h if mixed DKA/HHS); rapid-acting subcutaneous insulin analogues are NOT recommended for HHS (L85). Potassium (L92) -- replacement once K <5.0 mmol/L, 20-30 mmol/L, target 4-5; insulin delayed until K >3.5. Bicarbonate has no role in HHS (no significant acidosis). Cross-verified by Aldhaeefi 2022 review (PMC10012093, read directly L32-L47): aggressive isotonic saline fluid repletion + IV regular insulin infusion + potassium replacement are the fundamental backbone for BOTH DKA and HHS. The two sources concur on the regimen.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "insulin (regular) IV: iatrogenic hypoglycaemia (a predictor of long-term mortality after a hyperosmolar crisis) and treatment-emergent hypokalaemia (insulin drives K intracellularly) -- mandates hourly glucose and frequent electrolyte monitoring; in HHS insulin is started at the LOWER 0.05 units/kg/h and only after fluid/K correction",
+            "cerebral oedema / osmotic demyelination: the feared catastrophic complication of HHS -- avoid overly rapid correction; glucose fall capped at 90-120 mg/dL/h and serum sodium fall <10 mmol/L/24h, osmolality fall <3-8 mOsm/kg/h",
+            "0.9% saline: hyperchloraemic normal anion gap metabolic acidosis and longer ICU/hospital stay from the high chloride load (rationale for balanced crystalloids); volume overload risk given the very large fluid deficits in HHS, especially in older adults / heart failure / ESKD (use smaller 250 mL boluses)",
+            "potassium chloride: hyperkalaemia / cardiac arrhythmia if over-repleted or given in renal failure; severe hypokalaemia <=2.5 mmol/L during DKA/HHS treatment is associated with a threefold increase in mortality; phlebitis with peripheral high-concentration infusion"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycaemic crises in adults with diabetes: a consensus report. Diabetologia. 2024;67(8):1455-1479. (Co-published: Diabetes Care. 2024;47(8):1257-1275.)",
+            "doi_pmid": "38907161",
+            "url": "https://citations.gxl.ai/papers/PMC11343900#L86",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Controlling Tier-1 guideline (ADA/EASD/JBDS/AACE/DTS 2024, Diabetologia PMC11343900 / Diabetes Care PMC11272983), read directly in paperclip. Mainstays of HHS treatment = aggressive fluid replacement, insulin therapy, electrolyte repletion, treat precipitants. HHS-specific doses extracted verbatim (0.9% saline 500-1,000 mL/h, 0.45% if osmolality not declining; regular insulin IV 0.05 units/kg/h started after fluid/K correction, 0.1 if mixed DKA/HHS; K hold <3.5, add <5.0, target 4-5; glucose fall capped 90-120 mg/dL/h; no bicarbonate role). Every recommended agent is generic/long-available. Cross-verified by Aldhaeefi 2022 (PMC10012093).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Aldhaeefi M, Aldardeer NF, Alkhani N, Alqarni SM, Alhammad AM, et al. Updates in the Management of Hyperglycemic Crisis. Front Clin Diabetes Healthc. 2022;2:820728.",
+            "doi_pmid": "10.3389/fcdhc.2021.820728",
+            "url": "https://citations.gxl.ai/papers/PMC10012093#L32",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Comprehensive DKA/HHS management review, read directly (line-numbered full text). L32: fluid therapy is the cornerstone for DKA AND HHS; aggressive repletion with isotonic saline expands extracellular volume and reduces glucose. L40: insulin is a fundamental element of DKA and HHS management; IV regular insulin continuous infusion. Potassium replacement (20-30 mEq/L, maintain 4-5 mEq/L) confirmed. Concurs with the ADA 2024 consensus that the generic fluids + regular-insulin + potassium regimen is the HHS standard of care.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "sodium chloride",
+            "brand": "0.9% Sodium Chloride Injection (isotonic saline); 0.45% if osmolality not declining",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 0.9% sodium chloride injection is off-patent and massively multi-source (72 marketed injectable products). Identical to the frontier component. Balanced crystalloids (Ringer's lactate, Plasma-Lyte-148) are equally-generic alternatives.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22SODIUM+CHLORIDE%22+AND+products.dosage_form:%22INJECTABLE%22&limit=1",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 72,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 72 marketed injectable sodium chloride products; only specific flexible-container presentations are 'To Be Discontinued' (presentation-level), not the molecule. Not in active bulk shortage. Identical to the frontier fluid.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+chloride%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "insulin human",
+            "brand": "Humulin R / Novolin R / Myxredlin (regular insulin)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "regular human insulin (Humulin R BLA018780; Myxredlin ready-to-use BLA208157)",
+                "exclusivity_expiry": null,
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Regular human insulin: long-off-patent biologic (BPCIA transition 2020); only reference BLAs on file (Humulin R, Myxredlin ready-to-use IV); no remaining innovator patent gates the molecule. Identical to the frontier component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=20",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": null,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "generic_available=null per the brief's biologic rule (drug-facts.json biosimilarsMarketed UNVERIFIABLE). Verified: FDA interchangeable insulins (Semglee, Rezvoglar) are GLARGINE only; no biosimilar/interchangeable to short-acting REGULAR insulin exists as of 2026-06-22 (biosimilars_marketed=0). But regular insulin is decades-old, off-patent, ubiquitous/multi-sourced and low-cost (e.g. OTC Novolin R ~USD 25/vial), i.e. the long-available molecule that defines this generic/frontier regimen -- there is NO superior on-patent IV insulin for HHS. The fluids+potassium backbone is fully generic.",
+                  "url": "https://purplebooksearch.fda.gov/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "potassium chloride",
+            "brand": "Potassium Chloride Injection",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "12539314", "expiry": "2039-03-07" }
+              ],
+              "cliff_date": "2039-03-07",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book (data/drug-facts.json): the lone listed formulation patent does not block the 58 marketed generics of the IV electrolyte. Identical to the frontier component.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 58,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: potassium chloride has 58 marketed generics and the IV form is not in shortage (data/drug-facts.json). Identical to the frontier component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium+chloride%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the core HHS resuscitation triad -- aggressive isotonic 0.9% saline (or equally-generic balanced crystalloid; 0.45% if osmolality not declining) + continuous IV regular insulin infusion at 0.05 units/kg/h started after fluid/K correction + potassium repletion -- is itself entirely a generic/long-available regimen. The frontier here is NOT a newer expensive drug; the generics ARE the guideline standard of care. There is no bicarbonate or other adjunct in HHS (no significant acidosis). Insulin carries the caveat that no biosimilar exists for the regular form, but the molecule is off-patent, ubiquitous/multi-sourced and inexpensive, and the fluids+potassium backbone is fully generic.",
+        "efficacy": {
+          "endpoint": "Resolution of HHS (normalisation of osmolality and volume status, recovery of mental status; controlled glucose/sodium decline to avoid cerebral oedema)",
+          "value": 1,
+          "comparator": "molecule-identical to frontier_soc; no superior on-patent regimen exists for HHS",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycaemic crises in adults with diabetes: a consensus report. Diabetologia. 2024;67(8):1455-1479.",
+            "doi_pmid": "38907161",
+            "url": "https://citations.gxl.ai/papers/PMC11343900#L86",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because every component of the ADA 2024 frontier HHS regimen (0.9% saline/balanced crystalloid, regular insulin, potassium chloride) is generic-available/long-available, generic_best is molecule-identical to frontier_soc. The guideline names no on-patent agent that outperforms this regimen for HHS; there is no newer drug to substitute. R=1. Read directly in paperclip. Cross-verified by Aldhaeefi 2022 (PMC10012093).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical safety profile to frontier (same molecules): insulin-induced hypoglycaemia and hypokalaemia (mandating hourly glucose / frequent K monitoring); risk of cerebral oedema from overly rapid osmolality/glucose/sodium correction; 0.9%-saline hyperchloraemic acidosis and volume overload (mitigated by balanced crystalloids and cautious dosing in older adults / heart failure / ESKD); potassium over-repletion arrhythmia in renal impairment"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycaemic crises in adults with diabetes: a consensus report. Diabetologia. 2024;67(8):1455-1479. (Co-published: Diabetes Care. 2024;47(8):1257-1275.)",
+            "doi_pmid": "38907161",
+            "url": "https://citations.gxl.ai/papers/PMC11343900#L77-L92",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "The ADA 2024 consensus HHS regimen (aggressive saline/balanced crystalloid + IV regular insulin 0.05 units/kg/h after fluid/K correction + potassium 20-30 mmol/L) is built entirely from generic/long-available molecules, so generic_best == frontier_soc. Read directly in paperclip (L77-L92). R=1, NEGLIGIBLE gap. Cross-verified by Aldhaeefi 2022 (PMC10012093, direct read L32-L47).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Aldhaeefi M, Aldardeer NF, Alkhani N, et al. Updates in the Management of Hyperglycemic Crisis. Front Clin Diabetes Healthc. 2022;2:820728.",
+            "doi_pmid": "10.3389/fcdhc.2021.820728",
+            "url": "https://citations.gxl.ai/papers/PMC10012093#L32",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Confirms the generic regimen IS the HHS standard of care: aggressive isotonic 0.9% saline fluid repletion (L32, cornerstone for DKA and HHS), IV regular insulin infusion (L40, a fundamental element of HHS management), potassium 20-30 mEq/L maintaining 4-5 mEq/L. All generic. Read directly (line-numbered). R=1.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Resolution of HHS (normalisation of osmolality/volume and mental status, controlled glucose/sodium decline) per the 2024 ADA/EASD/JBDS consensus; frontier and generic are the molecule-identical aggressive-IV-fluids + regular-insulin + potassium regimen, identical to the DKA backbone",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycaemic crises in adults with diabetes: a consensus report. Diabetologia. 2024;67(8):1455-1479. (Co-published: Diabetes Care. 2024;47(8):1257-1275.)",
+          "doi_pmid": "38907161",
+          "url": "https://citations.gxl.ai/papers/PMC11343900#L86",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Controlling US/international guideline for adult HHS (ADA/EASD/JBDS/AACE/DTS 2024, Diabetologia PMC11343900 / Diabetes Care PMC11272983), read directly in paperclip full text. Treatment mainstays = aggressive fluid replacement, insulin, electrolyte repletion, treat precipitants. Verbatim HHS protocol: isotonic 0.9% saline 500-1,000 mL/h first 2-4 h, 0.45% if osmolality not declining (L77,L79); short-acting (regular) insulin IV 0.05 units/kg/h started after fluid/K correction, 0.1 if mixed DKA/HHS, subcutaneous rapid-acting analogues NOT recommended for HHS (L82,L85,L86); potassium hold <3.5, add <5.0, target 4-5 (L92); glucose fall capped 90-120 mg/dL/h and sodium fall <10 mmol/L/24h to avoid cerebral oedema (L79); no bicarbonate role (HHS lacks significant acidosis). Every agent generic/long-available. Cross-verified by Aldhaeefi 2022 review (PMC10012093, direct read L32-L47) which gives the same fluids+regular-insulin+potassium backbone for both DKA and HHS.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Aldhaeefi M, Aldardeer NF, Alkhani N, et al. Updates in the Management of Hyperglycemic Crisis. Front Clin Diabetes Healthc. 2022;2:820728.",
+          "doi_pmid": "10.3389/fcdhc.2021.820728",
+          "url": "https://citations.gxl.ai/papers/PMC10012093#L32",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Secondary anchor: comprehensive DKA/HHS management review presenting management pathways based on ADA + JBDS-IP guidelines. Read directly: fluids cornerstone with aggressive isotonic 0.9% saline for both DKA and HHS (L32); IV regular insulin continuous infusion a fundamental element of HHS management (L40); potassium repletion 20-30 mEq/L maintaining 4-5 mEq/L (L46-L47). Confirms the generic regimen as HHS SoC and that HHS carries higher mortality than DKA.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

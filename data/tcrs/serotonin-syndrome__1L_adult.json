@@ -1,0 +1,341 @@
+{
+  "disease_id": "serotonin-syndrome",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "lorazepam",
+        "brand": "Ativan",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8999393",
+              "expiry": "2034-01-08"
+            }
+          ],
+          "cliff_date": "2034-01-08",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent data for lorazepam (resolved in data/drug-facts.json). Innovator patent 8999393 (2034) covers a specific formulation and does not block the 14 already-marketed parenteral/oral ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2018-05-03",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages for lorazepam: 14 marketed generics (generic exists) and currently in shortage (status Current as of 2026-06), resolved in data/drug-facts.json. Shortage is independent of marketed-generic existence.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "cyproheptadine hydrochloride",
+        "brand": "Cyproheptadine Hydrochloride",
+        "unii": "NJ82J0F8QC",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / drugsfda: cyproheptadine hydrochloride is an old off-patent molecule supplied as ANDA generics only; no unexpired patent/exclusivity blockers (queried openFDA directly, not in data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: cyproheptadine hydrochloride has 14 marketed ANDA generics (13 with an active prescription product) and openFDA shortages returns NOT_FOUND (not in shortage). Queried directly (drug absent from data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyproheptadine+hydrochloride%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Cause-directed supportive care + serotonin antagonism: (1) immediate discontinuation of ALL serotonergic agents; (2) supportive care — IV fluids, continuous temperature/cardiac monitoring, oxygenation; (3) benzodiazepine sedation (lorazepam, or diazepam/midazolam) for agitation, neuromuscular hyperexcitability and clonus, also blunting the hyperadrenergic component; (4) aggressive active cooling (fans, ice packs, cooled crystalloids, cooling blankets; antipyretics ineffective as hyperthermia is muscular, not hypothalamic) with paralysis/intubation if temperature >41.1°C; (5) the 5-HT2A serotonin antagonist cyproheptadine (favored over chlorpromazine) as the antidote for moderate-to-severe cases — loading 12 mg PO/NG then 2 mg q2h (max 32 mg/24h), or 8 mg q6h once controlled. There is NO on-patent, branded agent that outperforms this regimen; cyproheptadine itself IS the antidote and is generic.",
+    "efficacy": {
+      "endpoint": "Symptom resolution / clinical response (clonus, hyperthermia, autonomic and neuromuscular signs) — most cases resolve within 24-72 h after discontinuation + supportive care ± cyproheptadine",
+      "value": null,
+      "comparator": "no placebo-controlled comparator exists (untreated severe SS progresses to hyperthermia, rhabdomyolysis, DIC, ARDS and death); benchmark is the standard supportive-care + cyproheptadine regimen itself",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Prakash S, Patel H, Kumar S, Shah CS. Cyproheptadine in serotonin syndrome: A retrospective study. Ann Indian Acad Neurol. 2024;27(2):157-163.",
+        "doi_pmid": "PMC11142004",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11142004/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Retrospective series of 23 adult Hunter-criteria SS patients all treated with discontinuation + supportive care + benzodiazepine sedation + cyproheptadine (loading 12 mg, 2 mg q2h, then 8 mg q6h per Boyer regimen in ICU; 4 mg tid on the ward): every patient showed at least partial response within 24 h, with the most notable response in clonus (clonus present in 21/23 at admission; gone in 11 and markedly reduced in 10 after 24 h). Read verbatim (PMC11142004 L11, L26, L37). No randomised SoC trial exists for SS; cyproheptadine evidence is case-series/retrospective only (Nguyen, Graudins, Frye). Concurs with Scotton 2019 review (PMC6734608 L77: most cases resolve within 24-72 h, prognosis favourable with early recognition).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "cyproheptadine: sedation, transient hypotension/decreased vascular tone (fluid-responsive), anticholinergic and antihistaminergic effects; oral-only (crush via NG/OG tube)",
+        "benzodiazepines (lorazepam/diazepam/midazolam): sedation, respiratory depression; titrate to effect",
+        "supportive-care pitfalls: avoid physical restraints (isometric contraction worsens hyperthermia/lactic acidosis), avoid antipyretics (ineffective), avoid serotonergic agents incl. fentanyl; succinylcholine may worsen rhabdomyolysis-related hyperkalemia (use non-depolarizing paralytics)",
+        "untreated severe SS: hyperthermia, rhabdomyolysis, DIC, ARDS, multiorgan failure, death"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Scotton WJ, Hill LJ, Williams AC, Barnes NM. Serotonin Syndrome: Pathophysiology, Clinical Features, Management, and Potential Future Directions. Int J Tryptophan Res. 2019;12:1178646919873925.",
+        "doi_pmid": "PMC6734608",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6734608/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Authoritative consensus review reproducing the Boyer & Shannon NEJM 2005 management algorithm verbatim (cites it as ref 7, L87): the two main components are good supportive care and severity-based risk stratification; first step is identifying and stopping the offending serotonergic medication(s) with supportive care to stabilise vitals (oxygen, IV fluids, continuous temperature/cardiac monitoring), sedation with benzodiazepines (diazepam or midazolam), active cooling for hyperthermia (fans, water sprays, ice packs, cooled crystalloids, cooling blankets), and serotonin antagonists in more severe cases — cyproheptadine favoured first line over chlorpromazine; loading 12 mg then 2 mg q2h, or 8 mg q6h once controlled (read verbatim, L64-L74). Diagnosis by Hunter Serotonin Toxicity Criteria (Dunkley 2003, L52-L53, L121). Independently corroborated by Boyer & Shannon NEJM 2005 (the anchor) and Prakash 2024.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Miller D, Shah D, Huribal J, Felice S, Trandafirescu T. Serotonin Syndrome in Critical Care. J Pharm Pract. 2023;36(6):1523-1527.",
+        "doi_pmid": "PMC10492459",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10492459/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Critical-care case report/review: diagnosis uses the Hunter Toxicity Criteria Decision Rules (Dunkley 2003); treatment 'usually consists mainly of supportive measures such as fluids and removing the causative agent', and 'when this is insufficient, cyproheptadine should be initiated which works as a serotonin antagonist' (chlorpromazine as IV alternative). Index ICU case became afebrile and non-tachycardic the day after cyproheptadine was started, relapsed when stopped, and resolved on resumption. Read verbatim (PMC10492459 L14, L20). Concurs with Scotton 2019 and Prakash 2024.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "lorazepam",
+        "brand": "Ativan",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8999393",
+              "expiry": "2034-01-08"
+            }
+          ],
+          "cliff_date": "2034-01-08",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent data for lorazepam (resolved in data/drug-facts.json). Innovator formulation patent does not block the 14 already-marketed ANDAs.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2018-05-03",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages: lorazepam has 14 marketed generics (generic exists) but is currently in shortage; diazepam confirmed as a non-shortaged generic benzodiazepine alternative with 24 ANDA generics (openFDA drugsfda). Resolved in data/drug-facts.json + direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "cyproheptadine hydrochloride",
+        "brand": "Cyproheptadine Hydrochloride",
+        "unii": "NJ82J0F8QC",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / drugsfda: cyproheptadine hydrochloride is an old off-patent molecule (ANDA generics only); no unexpired blockers. Queried openFDA directly (absent from data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda: cyproheptadine hydrochloride has 14 marketed ANDA generics; openFDA shortages returns NOT_FOUND (not in shortage). The antidote of serotonin syndrome is itself fully generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cyproheptadine+hydrochloride%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier_soc: the entire standard regimen — discontinuation of serotonergic agents, supportive care/IV fluids, active cooling, benzodiazepine sedation (lorazepam/diazepam/midazolam), and the 5-HT2A antagonist antidote cyproheptadine — is composed exclusively of generic molecules. There is no newer, on-patent, or more-effective branded agent; cyproheptadine, the antidote itself, is generic. generic_best == frontier_soc, R = 1.",
+    "efficacy": {
+      "endpoint": "Symptom resolution / clinical response (clonus, hyperthermia, autonomic and neuromuscular signs) — same regimen as frontier",
+      "value": null,
+      "comparator": "same standard supportive-care + cyproheptadine regimen (molecule-identical to frontier)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Prakash S, Patel H, Kumar S, Shah CS. Cyproheptadine in serotonin syndrome: A retrospective study. Ann Indian Acad Neurol. 2024;27(2):157-163.",
+        "doi_pmid": "PMC11142004",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11142004/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "Identical safety profile to frontier (same molecules): cyproheptadine sedation/transient hypotension/anticholinergic; benzodiazepine sedation/respiratory depression",
+        "avoid physical restraints, antipyretics, and serotonergic agents (incl. fentanyl); use non-depolarizing paralytics if intubation needed"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Scotton WJ, Hill LJ, Williams AC, Barnes NM. Serotonin Syndrome: Pathophysiology, Clinical Features, Management, and Potential Future Directions. Int J Tryptophan Res. 2019;12:1178646919873925.",
+        "doi_pmid": "PMC6734608",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6734608/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Because every component of the guideline-standard regimen (discontinuation, supportive care, cooling, benzodiazepine sedation, cyproheptadine antidote) is generic-available, generic_best is molecule-identical to frontier_soc and R=1. The review's management section (L64-L74, read verbatim) names exactly these generic agents and no branded/on-patent alternative. Cross-verified against Boyer & Shannon NEJM 2005 (the anchor, cited as ref 7) and Prakash 2024 (PMC11142004). cyproheptadine NOT in shortage (openFDA), lorazepam generic exists despite shortage; diazepam is a non-shortaged generic benzodiazepine alternative.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Prakash S, Patel H, Kumar S, Shah CS. Cyproheptadine in serotonin syndrome: A retrospective study. Ann Indian Acad Neurol. 2024;27(2):157-163.",
+        "doi_pmid": "PMC11142004",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11142004/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "23 adult Hunter-criteria SS patients managed with the all-generic regimen (withhold serotonergic meds + supportive care + benzodiazepine sedation + cyproheptadine antidote); every patient responded within 24 h, clonus most responsive. Confirms the generic regimen IS the standard of care, not a degraded substitute. Read verbatim (L18, L26, L37). Quotes the Boyer NEJM 2005 cyproheptadine regimen (loading 12 mg, 2 mg q2h, 8 mg q6h); notes 30 mg blocks 85-95% of brain 5-HT2A receptors.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Symptom resolution / clinical response in serotonin syndrome (supportive care + benzodiazepines + cyproheptadine antidote)",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med. 2005;352(11):1112-1120.",
+      "doi_pmid": "15784664",
+      "url": "https://www.nejm.org/doi/10.1056/NEJMra041867",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Boyer & Shannon NEJM 2005 is the canonical clinical-toxicology consensus review for serotonin syndrome and the management anchor. Its algorithm — discontinue serotonergic agents, supportive care (IV fluids, temperature/cardiac monitoring), benzodiazepines for agitation/neuromuscular hyperexcitability, active cooling for hyperthermia, and cyproheptadine (5-HT2A antagonist) for moderate-severe cases, loading 12 mg then 2 mg q2h — is reproduced verbatim and cited as ref 7 in Scotton 2019 (PMC6734608 L64-L74, L87, read directly) and as ref 1 in Prakash 2024 (PMC11142004 L20). Diagnosis by Hunter Serotonin Toxicity Criteria (Dunkley QJM 2003). Two independent corpus reviews concur; full citation/PMID 15784664 confirmed.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Dunkley EJ, Isbister GK, Sibbritt D, Dawson AH, Whyte IM. The Hunter Serotonin Toxicity Criteria: simple and accurate diagnostic decision rules for serotonin toxicity. QJM. 2003;96(9):635-642.",
+      "doi_pmid": "12925718",
+      "url": "https://doi.org/10.1093/qjmed/hcg109",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "The Hunter Serotonin Toxicity Criteria are the most-used diagnostic decision rules for serotonin syndrome, requiring a serotonergic agent plus neuromuscular features (spontaneous/inducible/ocular clonus, agitation, diaphoresis, tremor, hyperreflexia). Cited as the diagnostic standard in Scotton 2019 (PMC6734608 L52-L53, L121, read directly), Miller 2023 (PMC10492459 L14, L25, read directly), and Prakash 2024 (PMC11142004 L9, L53). Three independent corpus sources concur.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-22",
+  "state": "provisional"
+}

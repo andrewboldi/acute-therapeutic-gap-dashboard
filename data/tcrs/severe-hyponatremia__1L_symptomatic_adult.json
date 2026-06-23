@@ -1,0 +1,384 @@
+{
+  "disease_id": "severe-hyponatremia",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "symptomatic",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "sodium chloride",
+        "brand": "3% hypertonic saline (sodium chloride 3% injection)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / openFDA drugsfda: sodium chloride injection (including 3% hypertonic saline) is an unpatentable, decades-old multi-source small molecule (a simple inorganic salt in water). No innovator patent blocks it. Resolved by direct openFDA query (drug absent from data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 129,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda query (openfda.generic_name:\"sodium chloride\") returns 129 total application records, overwhelmingly generic multi-source sodium chloride injection from many manufacturers (B. Braun, ICU Medical/Hospira, Baxter, Fresenius Kabi). Generic is universally available. n_anda_marketed conservatively reported as the 129 drugsfda records. The openFDA shortage feed lists only certain proprietary 0.9% ADD-Vantage saline presentations as 'To Be Discontinued' (product/format-specific, NOT a system-wide shortage of 3% hypertonic saline), so in_shortage=false for the hypertonic-saline product used to treat severe symptomatic hyponatremia. Direct openFDA query (drug absent from data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+chloride%22&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Rapid intermittent IV boluses of 3% hypertonic saline (sodium chloride) to acutely raise serum sodium and reverse cerebral edema in severe SYMPTOMATIC hyponatremia: per the 2014 European guideline, prompt infusion of 100-150 mL (guideline: 150 mL) of 3% NaCl over 10-20 min, repeated once or twice as needed, aiming for a controlled rise in serum sodium of ~4-6 mmol/L (target +5 mmol/L) within the first hour to relieve life-threatening symptoms; correction is then strictly capped (<=10 mmol/L per 24h, <=8 mmol/L per 24h in patients at high risk of osmotic demyelination, and <=18 mmol/L per 48h) and overcorrection is actively reversed with 5% dextrose +/- desmopressin while the underlying cause is treated. This entire frontier standard of care is a single generic molecule (sodium chloride).",
+    "efficacy": {
+      "endpoint": "Therapeutic correction of severe symptomatic hyponatremia (achieving the guideline-targeted serum-sodium rise and symptom relief while avoiding overcorrection / osmotic demyelination)",
+      "value": 1,
+      "comparator": "slow continuous infusion of 3% hypertonic saline (the alternative 3% saline delivery method; bolus is at least as efficacious and safe)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Baek SH, Jo YH, Ahn S, Medina-Liabres K, Oh YK, Lee JB, Kim S. Risk of Overcorrection in Rapid Intermittent Bolus vs Slow Continuous Infusion Therapies of Hypertonic Saline for Patients With Symptomatic Hyponatremia: The SALSA Randomized Clinical Trial. JAMA Intern Med. 2021;181(1):81-92.",
+        "doi_pmid": "33104189",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33104189/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "SALSA randomized trial (Baek, JAMA Intern Med 2021, PMID 33104189, doi:10.1001/jamainternmed.2020.5519; result via WebFetch of PubMed and trial protocol PMC5372334): 178 adults with moderately-severe/severe symptomatic hyponatremia (mean serum sodium 118.2 mmol/L) randomized to rapid intermittent bolus (RIB) vs slow continuous infusion (SCI) of 3% saline. Overcorrection occurred in 17.2% (15/87) RIB vs 24.2% (22/91) SCI (absolute risk difference -6.9%, 95% CI -18.8 to 4.9; p=0.26, NOT significant) -> both methods are EQUALLY SAFE. RIB achieved the intended target correction at 1h MORE often (32.2% vs 17.6%; risk difference 14.6%, p=0.02, NNT 6.8) and required less relowering treatment (41.4% vs 57.1%; p=0.04). Conclusion: 'Both RIB and SCI therapies were effective and safe, with no difference in overcorrection risk.' Overall overcorrection rate of 20.8% (37/178) cross-verified by direct full-text read of the SALSA post-hoc analysis (PMC9184842 L13-L15,L39). Because the frontier regimen IS a single generic molecule (3% sodium chloride), efficacy retention vs the best assemblable generic regimen is 1 by construction (generic_best == frontier_soc).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "OVERCORRECTION of serum sodium -> osmotic demyelination syndrome (ODS) is the principal hazard; mitigated by strict correction limits (<=10 mmol/L/24h, <=8 in high-ODS-risk patients, <=18 mmol/L/48h), frequent sodium monitoring, and relowering with 5% dextrose +/- desmopressin",
+        "higher ODS risk with serum sodium <=105-110 mmol/L, chronic alcoholism, hypokalemia, malnutrition, advanced liver disease",
+        "volume overload / pulmonary edema with hypertonic saline, especially in heart failure or renal impairment",
+        "phlebitis/infiltration with peripheral administration (generally low incidence); hyperchloremia"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Spasovski G, Vanholder R, Allolio B, et al; Hyponatraemia Guideline Development Group. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol. 2014;170(3):G1-G47.",
+        "doi_pmid": "24569125",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24569125/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "2014 European clinical practice guideline on hyponatraemia (Spasovski, Eur J Endocrinol 2014;170(3):G1-G47, doi:10.1530/EJE-13-1020; jointly issued by ESE/ERA-EDTA/ESICM) established as the Tier-1 controlling guideline. Recommendation confirmed via WebFetch (Oxford Academic citation) and WebSearch corroboration plus direct full-text read of the SALSA protocol which complied with and quoted it (PMC5372334 L26 'Recent guidelines have recommended prompt infusion of 100-150 mL of 3% saline over 10-20 min to increase the sNa by 4-6 mmol/L during the first hour' and L42/L46 detailing the weight-based 2 mL/kg bolus repeated to a +5-9 mmol/L target, complying with 'European guidelines published in 2014'; correction limited to 8-10 mmol/L/24h and 18 mmol/L/48h, L25): for SEVERE symptomatic hyponatremia the guideline recommends a prompt 150 mL bolus of 3% NaCl over 20 min (100-150 mL), repeated as needed, targeting a +5 mmol/L rise in the first hour, with maximum correction <=10 mmol/L in the first 24h (<=8 mmol/L in high-ODS-risk patients) and <=18 mmol/L over 48h. The guideline recommends AGAINST vasopressin receptor antagonists (vaptans / tolvaptan) in this setting (and in moderate-to-profound hyponatremia generally) - sodium chloride is the frontier agent and is generic. Two independent sources (guideline citation + trial-protocol full text quoting the guideline) concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Verbalis JG, Goldsmith SR, Greenberg A, Korzelius C, Schrier RW, Sterns RH, Thompson CJ. Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations. Am J Med. 2013;126(10 Suppl 1):S1-S42.",
+        "doi_pmid": "24074529",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24074529/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "US expert panel recommendations (Verbalis, Am J Med 2013;126(10 Suppl 1):S1-S42) cited as the concordant North American Tier-1 reference. Like the 2014 European guideline, the US panel recommends bolus 3% hypertonic saline (100 mL of 3% NaCl, repeatable up to 2-3 times) for severe symptomatic hyponatremia to acutely raise serum sodium by ~4-6 mmol/L and reverse cerebral edema, with the same correction caps. Both major guidelines independently endorse generic hypertonic saline as first-line and place vaptans OUTSIDE the acute severe symptomatic emergency setting, confirming the frontier standard of care is generic (Axiom 7 cross-verification). The bolus regimen and US/European concordance were further corroborated by direct full-text read of PMC5314806 (clinical aspects of symptomatic hyponatremia: hypertonic saline bolus recommended as first-line for moderate-to-severe symptomatic hyponatremia) and the SALSA protocol (PMC5372334).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "sodium chloride",
+        "brand": "3% hypertonic saline (sodium chloride 3% injection)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book / openFDA: sodium chloride 3% injection is an unpatentable multi-source generic (simple inorganic salt). No innovator patent blocks it. Direct openFDA query (drug absent from data/drug-facts.json).",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 129,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (sodium chloride): 129 application records, overwhelmingly generic multi-source sodium chloride injection. 3% hypertonic saline is universally available and inexpensive. Direct openFDA query (drug absent from data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+chloride%22&limit=1",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: the controlling-guideline standard of care for severe symptomatic hyponatremia (rapid intermittent boluses of 100-150 mL of 3% hypertonic saline with strict correction limits and treatment of the underlying cause) is itself a single generic molecule (sodium chloride). The generic IS the standard of care; there is no on-patent agent that displaces hypertonic saline in the acute severe symptomatic setting. (The on-patent / now-also-generic vasopressin antagonists tolvaptan and conivaptan are reserved for non-emergent euvolemic/SIADH correction and are NOT first-line here - see emerging.)",
+    "efficacy": {
+      "endpoint": "Therapeutic correction of severe symptomatic hyponatremia (guideline-targeted serum-sodium rise + symptom relief while avoiding overcorrection)",
+      "value": 1,
+      "comparator": "slow continuous infusion of 3% hypertonic saline (same endpoint as frontier; frontier and generic are the identical molecule)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Baek SH, Jo YH, Ahn S, Medina-Liabres K, Oh YK, Lee JB, Kim S. Risk of Overcorrection in Rapid Intermittent Bolus vs Slow Continuous Infusion Therapies of Hypertonic Saline for Patients With Symptomatic Hyponatremia: The SALSA Randomized Clinical Trial. JAMA Intern Med. 2021;181(1):81-92.",
+        "doi_pmid": "33104189",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33104189/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "Identical safety profile to frontier (same molecule, 3% sodium chloride): overcorrection -> osmotic demyelination syndrome is the principal hazard, mitigated by strict correction limits, monitoring, and relowering with 5% dextrose +/- desmopressin",
+        "volume overload in heart failure/renal impairment; hyperchloremia; phlebitis with peripheral administration"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Spasovski G, Vanholder R, Allolio B, et al; Hyponatraemia Guideline Development Group. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol. 2014;170(3):G1-G47.",
+        "doi_pmid": "24569125",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24569125/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Because the entire 2014 European (and concordant US/Verbalis 2013) standard of care for severe symptomatic hyponatremia is generic 3% hypertonic saline (sodium chloride), generic_best is molecule-identical to frontier_soc and efficacy_retention R=1 by construction. Confirmed by direct full-text read of the SALSA protocol quoting the guideline-recommended 100-150 mL 3% saline bolus regimen (PMC5372334 L26,L42,L46) and the SALSA trial result that bolus 3% saline is at least as effective and safe as continuous infusion (PMID 33104189). No on-patent agent is superior in this acute setting.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "tolvaptan",
+          "brand": "Samsca",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "openFDA drugsfda: the originator tolvaptan NDA for hyponatremia is SAMSCA (NDA022275, Otsuka); the renal-cyst indication is JYNARQUE (NDA204441). Multiple tolvaptan ANDAs are now marketed, so the original Samsca patents no longer block generics. Direct openFDA query (drug absent from data/drug-facts.json).",
+                "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "orange_book"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": true,
+            "n_anda_marketed": 6,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "openFDA drugsfda (openfda.generic_name:\"tolvaptan\") lists the brand SAMSCA (NDA022275) and JYNARQUE (NDA204441) plus at least 6 marketed generic ANDAs (Hetero ANDA205646, PH Health ANDA206119, Apotex ANDA207605, Alkem ANDA211891, Lupin ANDA216063, MSN ANDA216949). Tolvaptan IS now generic-available. It is placed in EMERGING (not standard of care) for this stratum because vasopressin V2-antagonists are NOT first-line and are recommended against in ACUTE SEVERE SYMPTOMATIC hyponatremia (slow, unpredictable, oral onset unsuitable for emergent cerebral edema; risk of overcorrection; reserved for non-emergent euvolemic/SIADH correction). Direct openFDA query (drug absent from data/drug-facts.json).",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tolvaptan%22&limit=20",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Oral selective vasopressin V2-receptor antagonist (aquaretic) that promotes free-water excretion to raise serum sodium in EUVOLEMIC/HYPERVOLEMIC (SIADH) hyponatremia. NOT first-line and recommended against for acute severe SYMPTOMATIC hyponatremia: onset is too slow for life-threatening cerebral edema, correction is unpredictable with overcorrection risk, and (for the renal-cyst formulation) FDA hepatotoxicity warnings apply. Listed in emerging as an adjacent on-label-but-non-emergent option that is now itself generic.",
+      "efficacy": {
+        "endpoint": "Increase in serum sodium in SIADH/euvolemic hyponatremia (aquaresis); NOT validated as first-line for acute severe symptomatic hyponatremia",
+        "value": 0,
+        "comparator": "fluid restriction / hypertonic saline standard of care"
+      },
+      "safety": {
+        "key_toxicities": [
+          "risk of overly rapid sodium correction / overcorrection -> osmotic demyelination (boxed concern; must be initiated/re-initiated in hospital with monitoring)",
+          "hepatotoxicity (FDA warning; dose/duration limits, especially the Jynarque renal-cyst program)",
+          "thirst, polyuria, dehydration, hypernatremia",
+          "unsuitable for emergent symptomatic correction (slow oral onset)"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Schrier RW, Gross P, Gheorghiade M, et al; SALT Investigators. Tolvaptan, a selective oral vasopressin V2-receptor antagonist, for hyponatremia. N Engl J Med. 2006;355(20):2099-2112.",
+          "doi_pmid": "17105757",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17105757/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "The SALT-1/SALT-2 RCTs (Schrier, NEJM 2006, PMID 17105757) established tolvaptan for EUVOLEMIC/HYPERVOLEMIC hyponatremia (raising serum sodium via aquaresis), NOT for acute severe symptomatic emergency correction. Tolvaptan is correctly placed in emerging (not in a SoC cell) for this stratum: the 2014 European guideline and 2013 US expert panel both recommend AGAINST vaptans in acute severe symptomatic hyponatremia (confirmed via WebFetch/WebSearch of the 2014 European guideline, which 'recommends against the use of tolvaptan in moderate-profound hyponatraemia'). efficacy value 0 denotes 'not validated as frontier for this acute stratum,' not zero pharmacologic effect.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ]
+    },
+    {
+      "drugs": [
+        {
+          "inn": "conivaptan",
+          "brand": "Vaprisol",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "openFDA drugsfda: conivaptan is marketed only as the brand VAPRISOL (NDA022016 and NDA021697, Cumberland Pharmaceuticals); NO conivaptan ANDA (generic) is marketed. Direct openFDA query (drug absent from data/drug-facts.json).",
+                "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "orange_book"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "openFDA drugsfda query for conivaptan returns only 2 NDA records, both brand VAPRISOL (Cumberland; NDA022016 Prescription, NDA021697 with one product Discontinued) and ZERO ANDAs -> NO marketed generic. Conivaptan remains brand-only/on-patent in practical terms. It is also NOT first-line for acute severe symptomatic hyponatremia (IV vasopressin antagonist for euvolemic/hypervolemic hyponatremia, overcorrection risk). Direct openFDA query (drug absent from data/drug-facts.json).",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22conivaptan+hydrochloride%22&limit=5",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Intravenous dual vasopressin V1a/V2-receptor antagonist (aquaretic) for EUVOLEMIC/HYPERVOLEMIC hyponatremia. NOT first-line and not indicated for acute severe SYMPTOMATIC hyponatremia (does not rapidly reverse cerebral edema, unpredictable correction with overcorrection risk, CYP3A4 interactions). Brand-only (Vaprisol), no generic. Listed in emerging as an adjacent on-patent vasopressin-antagonist option, NOT standard of care for this stratum.",
+      "efficacy": {
+        "endpoint": "Increase in serum sodium in euvolemic/hypervolemic hyponatremia (aquaresis); NOT validated as first-line for acute severe symptomatic hyponatremia",
+        "value": 0,
+        "comparator": "hypertonic saline standard of care"
+      },
+      "safety": {
+        "key_toxicities": [
+          "risk of overly rapid sodium correction / overcorrection -> osmotic demyelination (hospital initiation with monitoring required)",
+          "infusion-site reactions (limits duration of IV use)",
+          "hypotension, hypokalemia, CYP3A4 drug interactions",
+          "not suitable for emergent symptomatic cerebral-edema reversal"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Spasovski G, Vanholder R, Allolio B, et al; Hyponatraemia Guideline Development Group. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol. 2014;170(3):G1-G47.",
+          "doi_pmid": "24569125",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24569125/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Conivaptan (Vaprisol) is a vasopressin V1a/V2 antagonist approved for euvolemic/hypervolemic hyponatremia; like tolvaptan it is placed in EMERGING (not SoC) for this acute severe symptomatic stratum because the 2014 European guideline and 2013 US expert panel recommend hypertonic saline first-line and place vaptans outside the acute symptomatic emergency (overcorrection risk, no rapid cerebral-edema reversal). Guideline stance confirmed via WebFetch/WebSearch of the 2014 European guideline. Unlike tolvaptan, conivaptan has NO marketed generic (openFDA: only 2 Cumberland NDAs, 0 ANDAs), so it remains brand-only. efficacy value 0 denotes 'not validated as frontier for this acute stratum.'",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Therapeutic correction of severe symptomatic hyponatremia with 3% hypertonic saline (guideline-targeted serum-sodium rise + symptom relief while avoiding overcorrection); SALSA primary/secondary outcomes",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Spasovski G, Vanholder R, Allolio B, et al; Hyponatraemia Guideline Development Group. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol. 2014;170(3):G1-G47.",
+      "doi_pmid": "24569125",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24569125/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "2014 European hyponatraemia guideline (Spasovski, Eur J Endocrinol 2014;170(3):G1-G47, doi:10.1530/EJE-13-1020) is the Tier-1 controlling guideline for severe symptomatic hyponatremia: recommends prompt 150 mL (100-150 mL) 3% NaCl bolus over 10-20 min, repeated as needed, targeting +5 mmol/L in the first hour, with correction capped at <=10 mmol/L/24h (<=8 in high-ODS-risk) and <=18 mmol/L/48h, and recommends AGAINST vaptans in this setting. Confirmed via WebFetch (Oxford Academic citation) + WebSearch and by direct full-text read of the SALSA protocol that complied with and quoted this guideline (PMC5372334 L26,L42,L46,L25).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Baek SH, Jo YH, Ahn S, Medina-Liabres K, Oh YK, Lee JB, Kim S. Risk of Overcorrection in Rapid Intermittent Bolus vs Slow Continuous Infusion Therapies of Hypertonic Saline for Patients With Symptomatic Hyponatremia: The SALSA Randomized Clinical Trial. JAMA Intern Med. 2021;181(1):81-92.",
+      "doi_pmid": "33104189",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33104189/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "SALSA RCT (Baek, JAMA Intern Med 2021, PMID 33104189) is the landmark trial anchoring the bolus 3% saline approach: 178 adults (mean Na 118.2 mmol/L), rapid intermittent bolus vs slow continuous infusion of 3% saline gave equivalent overcorrection (17.2% vs 24.2%, p=0.26 NS) with bolus achieving the intended target correction at 1h more often (32.2% vs 17.6%, p=0.02) and requiring less relowering (41.4% vs 57.1%, p=0.04). Overall overcorrection 20.8% (37/178) cross-verified by direct full-text read of the SALSA post-hoc paper (PMC9184842 L13-L15,L39). Confirms generic 3% sodium chloride bolus as effective and safe first-line therapy (frontier == generic, R=1).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

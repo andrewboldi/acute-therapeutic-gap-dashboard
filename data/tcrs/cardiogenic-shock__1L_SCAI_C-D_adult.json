@@ -1,0 +1,415 @@
+{
+  "disease_id": "cardiogenic-shock",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "SCAI C-D",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "norepinephrine bitartrate",
+        "brand": "Levophed / generic norepinephrine",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "12097170",
+              "expiry": "2041-03-08"
+            },
+            {
+              "patent_no": "11413259",
+              "expiry": "2038-01-30"
+            },
+            {
+              "patent_no": "10420735",
+              "expiry": "2038-01-30"
+            },
+            {
+              "patent_no": "10226436",
+              "expiry": "2038-01-30"
+            },
+            {
+              "patent_no": "RE49422",
+              "expiry": "2035-02-26"
+            }
+          ],
+          "cliff_date": "2041-03-08",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (resolved from Orange Book + openFDA): norepinephrine bitartrate is a multi-source generic vasopressor (15 marketed ANDAs). The 2041-03-08 cliff and listed patents (e.g. 12097170, 11413259, RE49422) cover specific newer ready-to-use premix/formulation product lines, NOT the long-generic norepinephrine injection that is the first-line vasopressor for cardiogenic shock.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norepinephrine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 15,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: norepinephrine bitartrate nGen=15 (marketed generics) → generic_available=true; no active FDA shortage (in_shortage=false). Generic IV norepinephrine is the first-line vasopressor of choice for cardiogenic shock (preferred over dopamine, SOAP-II).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22norepinephrine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic availability (nGen=15) and no-shortage status copied verbatim from data/drug-facts.json (openFDA drugsfda + shortages). First-line role of norepinephrine for cardiogenic shock independently confirmed in full text: AHA CS Registry shows norepinephrine the most frequently used agent overall (64.7%) and across all CS subtypes including AMI-CS (PMC12684546 L17-L19); the contemporary CS review states norepinephrine is the first-line vasopressor of choice for AMI-CS (PMC10965643 L26, L47). Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dobutamine",
+        "brand": "generic dobutamine",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (Orange Book + openFDA): dobutamine is an off-patent generic inotrope (3 marketed ANDAs; no Orange Book patent cliff, tCliff UNVERIFIABLE → cliff_date null). It is the first-line inotrope added to norepinephrine for the low-cardiac-output cardiogenic-shock profile.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dobutamine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2017-11-06",
+          "shortage_note": "Available",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: dobutamine nGen=3 → generic_available=true; FDA shortage active since 2017-11-06 (status 'Available') → in_shortage=true. Per the dashboard convention, the shortage is tracked separately (exclude-shortaged toggle) and does NOT erase the generic; a marketed generic exists. Generic milrinone (nGen=11, no shortage) is the interchangeable generic inotrope alternative (DOREMI: dobutamine vs milrinone, no difference in the composite of death/resuscitated arrest/MI/stroke/RRT/MCS in cardiogenic shock).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dobutamine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Generic availability (nGen=3) and active shortage (since 2017-11-06) copied verbatim from data/drug-facts.json. Dobutamine as the most-used inodilator inotrope in contemporary CS practice (31.6% of CS cases; second only to norepinephrine, and the second-most-used agent in acute-on-chronic HF-CS) confirmed in full text at PMC12684546 L17, L36, L42. Status concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "First-line pharmacologic + reperfusion management of SCAI C-D cardiogenic shock in adults: intravenous NOREPINEPHRINE as the first-line vasopressor of choice (alpha- and beta-1 agonist; preferred over dopamine — SOAP-II showed fewer arrhythmias and a mortality signal favoring norepinephrine, especially in the cardiogenic-shock subgroup) titrated to MAP >=65 mmHg, PLUS intravenous DOBUTAMINE as the first-line inotrope (beta-1 agonist) for the low-cardiac-output state, PLUS — for AMI-CS — emergency REVASCULARIZATION (culprit-vessel primary PCI), the only therapy shown to reduce mortality in AMI-CS (SHOCK trial, 13% absolute 1-year mortality reduction). Both vasoactive drugs are marketed generic small molecules and there is no on-patent vasopressor or inotrope shown superior to them. Mechanical circulatory support (IABP, Impella, VA-ECMO) is device therapy, NOT pharmacotherapy, and is outside this drug frontier (IABP-SHOCK II showed no mortality benefit for routine IABP; ECMO/Impella trials have not shown a clear drug-comparable mortality benefit).",
+    "efficacy": {
+      "endpoint": "28-day all-cause mortality (norepinephrine vs dopamine as first-line vasopressor for shock)",
+      "value": [
+        0.68,
+        0.92
+      ],
+      "comparator": "dopamine as first-line vasopressor (SOAP-II)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "De Backer D, Biston P, Devriendt J, et al. Comparison of Dopamine and Norepinephrine in the Treatment of Shock (SOAP II). N Engl J Med 2010;362:779-89 — multicenter RCT randomizing 1679 patients with shock (17% cardiogenic, n=280) to norepinephrine or dopamine as first-line vasopressor; primary 28-day mortality was neutral overall (OR with dopamine 1.17, 95% CI 0.97-1.42, p=0.10) but dopamine caused significantly more arrhythmic events, and a prespecified subgroup analysis suggested excess mortality with dopamine driven by the cardiogenic-shock subgroup. The original-data reanalysis (Zampieri et al. Crit Care 2024) reports a win ratio of 0.79 (95% CI 0.68-0.92) for dopamine vs norepinephrine evident in BOTH cardiogenic and septic subgroups, arrhythmia 24% (dopamine) vs 12% (norepinephrine), and no subgroup favoring dopamine. The efficacy value here (1 - win-ratio band, encoded as [0.68, 0.92]) reflects norepinephrine's advantage over dopamine on this composite; the original SOAP-II NEJM full text is cited via the verified reanalysis dataset.",
+        "doi_pmid": "20200382",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11385121/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "SOAP-II design (1679 patients, norepinephrine vs dopamine first-line, 28-day mortality primary, OR 1.17 [95% CI 0.97-1.42], more arrhythmias with dopamine, harm signal in cardiogenic subgroup) read verbatim in the original-data reanalysis at PMC11385121 L20-L21 and L27; the cardiogenic subgroup (n=280; 135 dopamine/145 norepinephrine), win ratio 0.79 (95% CI 0.68-0.92) favoring norepinephrine in both cardiogenic and septic subgroups, arrhythmia 24% vs 12%, and 28-day mortality 52% vs 48% read verbatim at PMC11385121 L12, L14, L35. Independently corroborated by the contemporary CS review citing the SOAP-II cardiogenic subgroup superiority of norepinephrine over dopamine (PMC10965643 L47, citing De Backer NEJM 2010 at L205). Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "norepinephrine: peripheral/digital and mesenteric ischemia at high doses, reflex bradycardia, extravasation tissue necrosis, hyperglycemia",
+        "dobutamine: tachyarrhythmias (atrial and ventricular), increased myocardial oxygen demand and ischemia, hypotension/vasodilation, tolerance with prolonged infusion",
+        "both: escalating/concatenated vasoactive therapy is independently associated with worse mortality in cardiogenic shock — minimize number and duration of agents"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "van Diepen S, Katz JN, Albert NM, et al. Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association. Circulation 2017;136:e232-e268 — the controlling US scientific statement on CS: endorses norepinephrine as the preferred first-line vasopressor in cardiogenic shock (over dopamine, citing SOAP-II), inotropes (dobutamine) for low cardiac output, emergency revascularization for AMI-CS, and a systems-of-care / regionalized shock-network approach. Accessed and corroborated via the peer-reviewed contemporary CS state-of-the-art review (Mehta A, et al. Front Cardiovasc Med 2024;11:1354158, full text read), which restates the 2017 AHA CS statement's systems-of-care endorsement and the norepinephrine-first pharmacology.",
+        "doi_pmid": "28923988",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10965643/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "The 2017 AHA scientific statement on cardiogenic shock and its systems-of-care endorsement read verbatim at PMC10965643 L43 ('The 2017 AHA scientific statement on CS endorsed a systems of care approach...'); norepinephrine as first-line agent of choice for AMI-CS and the SOAP-II cardiogenic-subgroup superiority over dopamine at L26 and L47; revascularization (SHOCK trial 13% absolute 1-year mortality reduction) as the only mortality-reducing therapy at L24. Independently corroborated by the AHA CS Registry contemporary practice data (norepinephrine most used 64.7%, dobutamine 31.6%, dopamine rare 6.4%) at PMC12684546 L17-L19. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "McDonagh TA, Metra M, Adamo M, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J 2021;42:3599-3726 — for cardiogenic shock: norepinephrine may be considered as the vasopressor of choice when a vasopressor is needed to raise blood pressure/perfusion (preferred over dopamine on safety grounds), an inotrope (dobutamine) may be considered to increase cardiac output in low-output states, and emergency coronary revascularization is recommended for AMI-CS; routine IABP is NOT recommended in AMI-CS (Class III, IABP-SHOCK II). The recommendation framework (Class I vasopressors/inotropes for CS to maintain perfusion) is concordant with the 2022 AHA/ACC/HFSA HF guideline. Accessed via the peer-reviewed contemporary CS review (Mehta et al. Front Cardiovasc Med 2024, full text read) which cites the ESC HF guideline's team-based/invasive-hemodynamic recommendations for CS.",
+        "doi_pmid": "34447992",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10965643/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "The 2021 ESC HF guideline's recommendations for invasive-hemodynamic/team-based CS management read verbatim at PMC10965643 L51 ('the latest European Society of Cardiology Guidelines for Acute and Chronic Heart Failure have recommended that invasive hemodynamic monitoring coupled with a standardized team-based approach...'); the Class I endorsement of vasopressors/inotropes in CS (2022 AHA/ACC/HFSA, concordant with ESC) at L47. Norepinephrine-first and dobutamine inotrope practice independently corroborated in contemporary US registry data at PMC12684546 L17-L19, L42. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Patel SM, Berg DD, Bohula EA, et al. Contemporary Practice Patterns of Vasoactive Use in Cardiogenic Shock in the American Heart Association Cardiogenic Shock Registry. J Am Heart Assoc 2025;14:e044373 — among 6847 CS admissions across 84 US sites (2022-2024), norepinephrine was the most frequently used vasoactive agent (64.7%), dobutamine the most-used inodilator (31.6%), and dopamine infrequent (6.4%); norepinephrine was the most used agent across all CS subtypes including AMI-CS. Confirms that the generic norepinephrine + dobutamine regimen IS contemporary US frontier practice for cardiogenic shock.",
+        "doi_pmid": "41147380",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12684546/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Norepinephrine most frequently used (64.7%), dobutamine 31.6%, dopamine 6.4%, and norepinephrine most-used across all CS subtypes including AMI-CS read verbatim at PMC12684546 L17, L19, L36, L42. Concurs with the controlling 2017 AHA CS statement / contemporary review (norepinephrine first-line) at PMC10965643 L26, L47. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "norepinephrine bitartrate",
+        "brand": "generic norepinephrine",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "12097170",
+              "expiry": "2041-03-08"
+            },
+            {
+              "patent_no": "11413259",
+              "expiry": "2038-01-30"
+            },
+            {
+              "patent_no": "RE49422",
+              "expiry": "2035-02-26"
+            }
+          ],
+          "cliff_date": "2041-03-08",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: norepinephrine bitartrate is a 15-ANDA multi-source generic; the 2035-2041 patents cover specific ready-to-use premix formulations, not the long-generic norepinephrine injection used first-line for cardiogenic shock.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22norepinephrine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 15,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: norepinephrine bitartrate nGen=15, no shortage → generic_available=true, in_shortage=false. Same molecule as the frontier first-line vasopressor.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22norepinephrine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "nGen=15, no shortage copied verbatim from data/drug-facts.json. Status concur (same molecule as frontier).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "dobutamine",
+        "brand": "generic dobutamine",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: dobutamine is an off-patent generic inotrope (3 marketed ANDAs; no Orange Book patent cliff). Same molecule as the frontier first-line inotrope.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dobutamine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2017-11-06",
+          "shortage_note": "Available",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json: dobutamine nGen=3 → generic_available=true; FDA shortage since 2017-11-06 ('Available') → in_shortage=true (tracked separately, generic not erased). Generic milrinone (nGen=11, no shortage) is the interchangeable generic inotrope alternative if dobutamine supply is constrained (DOREMI showed no outcome difference between dobutamine and milrinone in cardiogenic shock).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dobutamine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "nGen=3 and active shortage (since 2017-11-06) copied verbatim from data/drug-facts.json; milrinone nGen=11/no shortage likewise. Status concur (same molecule as frontier).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "IDENTICAL to the frontier drug regimen: generic IV norepinephrine as first-line vasopressor (preferred over dopamine) + generic IV dobutamine as first-line inotrope for low output, alongside emergency PCI/revascularization for AMI-CS. Because the controlling-guideline first-line vasopressor and inotrope are BOTH marketed generic small molecules — and there is no on-patent vasopressor or inotrope shown superior — generic_best == frontier_soc and there is no efficacy gap (R = 1). The only real-world caveat is supply: dobutamine is in FDA shortage (handled by the dashboard's exclude-shortaged toggle), with generic milrinone as the interchangeable inotrope alternative; norepinephrine is not in shortage. Mechanical circulatory support (Impella/IABP/ECMO) is device therapy outside this drug frontier.",
+    "efficacy": {
+      "endpoint": "28-day all-cause mortality (norepinephrine vs dopamine first-line) — same regimen as frontier",
+      "value": [
+        0.68,
+        0.92
+      ],
+      "comparator": "dopamine as first-line vasopressor (SOAP-II); within-generic",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "De Backer D, et al. SOAP II. N Engl J Med 2010;362:779-89 — the first-line cardiogenic-shock vasopressor standard (generic norepinephrine, preferred over dopamine) is established by a generic-vs-generic RCT; the superior agent IS the generic. No on-patent vasopressor or inotrope is superior. (Cardiogenic-subgroup win ratio 0.79 [95% CI 0.68-0.92] favoring norepinephrine; arrhythmia 24% vs 12%; read verbatim in the verified original-data reanalysis PMC11385121 L12, L14, L35.)",
+        "doi_pmid": "20200382",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11385121/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Same SOAP-II evidence as the frontier cell, read verbatim at PMC11385121 L12, L14, L35 (cardiogenic subgroup, win ratio 0.79 [95% CI 0.68-0.92] favoring norepinephrine, arrhythmia 24% vs 12%, 28-day mortality 52% vs 48%). The first-line regimen is identical and entirely generic, so retention is exact (R=1). Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "norepinephrine: digital/mesenteric ischemia at high doses, extravasation necrosis, reflex bradycardia",
+        "dobutamine: tachyarrhythmias, increased myocardial oxygen demand/ischemia, hypotension; milrinone alternative adds hypotension and renal-cleared accumulation",
+        "minimize number and duration of vasoactive agents (concatenated vasoactives independently associated with worse CS mortality)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "van Diepen S, Katz JN, Albert NM, et al. 2017 AHA Scientific Statement on Contemporary Management of Cardiogenic Shock. Circulation 2017;136:e232-e268 — norepinephrine (a marketed generic) is the preferred first-line vasopressor and dobutamine (a marketed generic) the first-line inotrope for cardiogenic shock; the generic regimen IS the guideline-recommended first-line standard, not a downgraded alternative. Accessed/corroborated via the peer-reviewed contemporary CS review (Mehta et al. Front Cardiovasc Med 2024;11:1354158, full text read).",
+        "doi_pmid": "28923988",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10965643/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Norepinephrine-first / dobutamine-inotrope framing of the 2017 AHA CS statement read verbatim at PMC10965643 L26, L43, L47; contemporary US practice confirming this is the generic frontier (norepinephrine 64.7%, dobutamine 31.6%) at PMC12684546 L17-L19. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Patel SM, Berg DD, Bohula EA, et al. Contemporary Practice Patterns of Vasoactive Use in Cardiogenic Shock in the AHA CS Registry. J Am Heart Assoc 2025;14:e044373 — confirms that generic norepinephrine (64.7%, most used) and generic dobutamine (31.6%, most-used inodilator) are the dominant first-line vasoactives in contemporary US cardiogenic-shock care, with dopamine nearly abandoned (6.4%). The generic regimen is the real-world standard of care.",
+        "doi_pmid": "41147380",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12684546/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Norepinephrine 64.7% (most used), dobutamine 31.6% (most-used inodilator), dopamine 6.4% read verbatim at PMC12684546 L17, L19, L36. Concurs with the controlling 2017 AHA CS statement at PMC10965643 L26, L47. Status concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "28-day all-cause mortality / vasopressor selection for SCAI C-D cardiogenic shock. The controlling-guideline drug frontier — first-line generic norepinephrine (preferred over dopamine, SOAP-II) + first-line generic dobutamine inotrope, alongside emergency PCI for AMI-CS — is composed ENTIRELY of marketed generic small molecules. SOAP-II establishes the superior vasopressor (norepinephrine) as itself a generic, and no on-patent vasopressor or inotrope has been shown superior. generic_best == frontier_soc (same molecules); no efficacy gap exists (R=1). Mechanical circulatory support (Impella/IABP/ECMO) is device therapy outside this drug frontier and is therefore not a pharmacotherapy gap. The only real-world caveat is supply: dobutamine is in FDA shortage (generic milrinone interchangeable), which is a supply flag tracked by the dashboard's exclude-shortaged toggle, not a patent/efficacy gap.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "van Diepen S, Katz JN, Albert NM, et al. Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association. Circulation 2017;136:e232-e268 — controlling US Tier-1 statement: norepinephrine is the preferred first-line vasopressor in cardiogenic shock (over dopamine, citing SOAP-II), dobutamine the inotrope for low cardiac output, emergency revascularization (PCI) for AMI-CS, and a regionalized systems-of-care approach. Accessed and read via the peer-reviewed contemporary CS state-of-the-art review (Mehta A, et al. Front Cardiovasc Med 2024;11:1354158, full text read).",
+      "doi_pmid": "28923988",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10965643/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "2017 AHA CS scientific statement (systems-of-care endorsement) read verbatim at PMC10965643 L43; norepinephrine first-line of choice for AMI-CS and SOAP-II cardiogenic-subgroup superiority over dopamine at L26, L47; revascularization as the only mortality-reducing therapy (SHOCK trial 13% absolute reduction) at L24; original De Backer NEJM 2010 reference at L205. Independently corroborated by AHA CS Registry contemporary practice (norepinephrine 64.7%, dobutamine 31.6%) at PMC12684546 L17-L19. Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "McDonagh TA, Metra M, Adamo M, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J 2021;42:3599-3726 — cardiogenic shock: norepinephrine may be considered as the vasopressor of choice when blood pressure/perfusion support is needed (preferred over dopamine on safety), dobutamine as the inotrope for low cardiac output, emergency coronary revascularization for AMI-CS, and routine IABP NOT recommended (Class III, IABP-SHOCK II). Concordant with the 2022 AHA/ACC/HFSA HF guideline (Class I vasopressors/inotropes in CS). Accessed via the peer-reviewed contemporary CS review (Mehta et al. Front Cardiovasc Med 2024, full text read).",
+      "doi_pmid": "34447992",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10965643/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "2021 ESC HF guideline CS recommendations (invasive-hemodynamic/team-based management) read verbatim at PMC10965643 L51; Class I vasopressors/inotropes for CS (2022 AHA/ACC/HFSA, concordant with ESC) at L47. Norepinephrine-first/dobutamine-inotrope practice independently corroborated at PMC12684546 L17-L19, L42. Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

@@ -1,0 +1,351 @@
+{
+  "disease_id": "malignant-cord-compression",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Vavourakis M, Sakellariou E, Galanis A, et al. Comprehensive Insights into Metastasis-Associated Spinal Cord Compression: Pathophysiology, Diagnosis, Treatment, and Prognosis: A State-of-the-Art Systematic Review. Medicina (Kaunas) 2024;60(6):1014 — spinal cord metastatic lesions affect 5-10% of US oncology patients; incidence 0.5-2.5 cases per 100,000 population; ~15% of cancer patients develop MSCC; median survival ~10 months. No absolute annual death count exists (MSCC is a complication of advanced cancer, not a coded mortality cause), so mortality is null and the per-capita incidence is reported here.",
+      "doi_pmid": "PMC11205147",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11205147/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Incidence/prevalence cross-confirmed against Singer 2025 ED review (Ann Med 2025, PMC12490351 L24: prevalence among cancer patients 0.2-7.9%; ~15.7% overt spinal metastases in solid cancers, 10% of those develop MSCC) and Akanda 2023 narrative review (PMC10632584 L56: 'estimated to occur in approximately 15% of cancer patients')",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "malignant-cord-compression",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "dexamethasone",
+            "brand": "Decadron (dexamethasone sodium phosphate injection)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8563027", "expiry": "2030-02-12" },
+                { "patent_no": "10028965", "expiry": "2034-05-23" },
+                { "patent_no": "10022502", "expiry": "2034-06-22" },
+                { "patent_no": "11097061", "expiry": "2039-06-23" },
+                { "patent_no": "12144889", "expiry": "2041-04-26" }
+              ],
+              "cliff_date": "2041-04-26",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability and patent cliff resolved in data/drug-facts.json from openFDA drugsfda + Orange Book (dexamethasone: tCliff 2041-04-26, nGen=49, shortage=true). The latest-expiring Orange Book patents listed here gate the cliff date; the marketed-ANDA generics are conventional dexamethasone sodium phosphate injection, unaffected by these newer formulation/combination patents.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 49,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (dexamethasone: nGen=49, small molecule => generic_available true; shortage=true, shortage_since 2019-02-08). openFDA drugsfda returns 51 dexamethasone ANDA applications. Generic availability is independent of the active FDA shortage (handled by the dashboard's exclude-shortaged toggle).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Live openFDA drug/shortages query (06/2026) returns Dexamethasone Sodium Phosphate Injection status 'Current' (active shortage), reason 'Demand increase for the drug', initial_posting 02/08/2019 — independently confirms drug-facts.json shortage=true and shortage_since. openFDA drugsfda confirms 51 ANDA applications (>>1) => generic_available true.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                },
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Drug Shortages database — Dexamethasone Sodium Phosphate Injection, status Current (active), reason 'Demand increase for the drug', initial posting 02/08/2019. Retrieved 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "glucocorticoid (high-potency corticosteroid) — reduces vasogenic peritumoral / spinal cord edema, relieving mechanical pressure and pain while definitive therapy is arranged. Pharmacologic adjunct to definitive treatment (urgent surgical decompression then radiotherapy, or radiotherapy alone); it is not itself definitive.",
+        "efficacy": {
+          "endpoint": "ambulation preserved or regained (gait), dexamethasone+radiotherapy vs radiotherapy alone",
+          "value": 81,
+          "comparator": "radiotherapy alone (no dexamethasone)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Sorensen S, Helweg-Larsen S, Mouridsen H, Hansen HH. Effect of high-dose dexamethasone in carcinomatous metastatic spinal cord compression treated with radiotherapy: a randomised trial. Eur J Cancer 1994;30A(1):22-27 — dexamethasone (96 mg IV load, then 24 mg PO QID x3d, taper over 10d) + RT vs RT alone: gait preserved/restored within 3 months in 81% vs 63%.",
+            "doi_pmid": "8142159",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10632584/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "81% vs 63% ambulation figure read verbatim from two independent full texts: Akanda & McKay narrative review (PMC10632584 L46: '81% were ambulatory after radiotherapy, compared to 63% in the radiotherapy alone arm') and Skeoch corticosteroid review (PMC5476356 L35: 'Preservation of gait ... 81% ... compared to 63% of the patients who received no dexamethasone treatment')",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "hyperglycemia / decreased carbohydrate tolerance",
+            "peptic ulcer / GI bleeding (PPI cover advised, especially with NSAIDs)",
+            "steroid psychosis / hypomania, insomnia",
+            "proximal myopathy and immunosuppression / infection with prolonged use",
+            "high-dose regimens (e.g. 96 mg/day) markedly increase serious adverse events without improving ambulation vs 16 mg/day (Graham TROG 01.05 Superdex; Heimdal 1992)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "Dexamethasone Sodium Phosphate Injection USP, US Prescribing Information (Fresenius Kabi, ANDA084916, rev. May 2014) — Cerebral Edema: initially 10 mg IV then 4 mg every 6 hours until symptoms subside; label notes 'use in cerebral edema is not a substitute for definitive management such as neurosurgery or other specific therapy.' Confirms dexamethasone is a generic (ANDA) edema-reducing adjunct.",
+            "doi_pmid": "ANDA084916",
+            "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=084916",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Akanda ZZ, McKay MJ. Narrative review—diagnosing and managing malignant epidural spinal cord compression: an evidence-based approach. Ann Transl Med 2023;11(11):394 — dexamethasone should be given in high doses (4 mg t.d.s.-q.i.d. with PPI cover); 16 mg/day is the most common maximal dose 'as the therapeutic ratio diminishes beyond this'; higher doses not more efficacious.",
+            "doi_pmid": "PMC10632584",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10632584/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Singer E, Elsayem A, Nassif T, et al. Initial management and disposition of metastatic spinal cord compression in the emergency department: a review of the literature. Ann Med 2025;57(1):2479240 — consensus: loading dose 10-20 mg IV dexamethasone then 16 mg/day (4 mg q6h) with taper; glucocorticoids should be started as early as possible to prevent functional decline, cord edema, and irreversible injury.",
+            "doi_pmid": "PMC12490351",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12490351/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "dexamethasone",
+            "brand": "dexamethasone sodium phosphate injection (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8563027", "expiry": "2030-02-12" },
+                { "patent_no": "10028965", "expiry": "2034-05-23" },
+                { "patent_no": "12144889", "expiry": "2041-04-26" }
+              ],
+              "cliff_date": "2041-04-26",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as frontier_soc — dexamethasone is itself generic. Patent cliff (2041-04-26) gated by newer formulation/combination patents per data/drug-facts.json; conventional dexamethasone sodium phosphate injection is already off-patent with 49 marketed ANDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 49,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (dexamethasone: nGen=49, generic_available, shortage=true). The pharmacologic frontier agent for MSCC IS a generic; the only pharmacologic gap source would be the FDA shortage, not a branded alternative.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "glucocorticoid — identical to frontier (dexamethasone is generic). Paired with the same procedural definitive therapy (surgical decompression + radiotherapy, or radiotherapy alone), which are procedures, not drugs, and carry no generic/branded distinction.",
+        "efficacy": {
+          "endpoint": "ambulation preserved or regained (gait), dexamethasone+radiotherapy vs radiotherapy alone",
+          "value": 81,
+          "comparator": "radiotherapy alone (no dexamethasone)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Sorensen S, et al. Eur J Cancer 1994;30A:22-27 — same trial as frontier; the generic-best pharmacologic agent IS dexamethasone, so efficacy is identical (81% vs 63%).",
+            "doi_pmid": "8142159",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10632584/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier (same molecule): hyperglycemia, peptic ulcer/GI bleed, steroid psychosis, myopathy/infection with prolonged use"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Akanda ZZ, McKay MJ. Ann Transl Med 2023;11(11):394 — corticosteroids (dexamethasone) plus radiotherapy alone, or surgery followed by adjuvant radiotherapy, are the cornerstone of MSCC treatment; the pharmacologic component (dexamethasone) is generic.",
+            "doi_pmid": "PMC10632584",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10632584/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "dexamethasone",
+              "brand": "(SBRT / stereotactic ablative radiotherapy as definitive modality — procedure)",
+              "modality": "device_combo",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Not a drug innovation; SBRT/SABR is an emerging radiotherapy modality for selected MSCC (radioresistant tumors, good performance status). Listed for emerging context only.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10632584/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": null,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "SBRT/SABR is procedural; no pharmacologic generic/branded distinction. Phase 2 data (Ryu et al.) show 94% retained ambulation and 63% neurological improvement with single-fraction SABR in radioresistant MSCC, but randomized definitive data vs conventional RT for cord compression remain limited.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10632584/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "stereotactic ablative radiotherapy (SBRT/SABR) — high-dose conformal radiation as definitive local therapy; emerging for radioresistant tumors / oligometastatic spine. Procedural, not pharmacologic; pharmacologic adjunct remains generic dexamethasone.",
+          "efficacy": {
+            "endpoint": "ambulatory status retained (single-fraction SABR, radioresistant MSCC, phase 2)",
+            "value": 94,
+            "comparator": "conventional external-beam radiotherapy (no randomized head-to-head for cord compression)",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Ryu et al. phase 2 (n=62), single-fraction SABR 12-20 Gy for MSCC: 94% retained ambulatory status, 63% of patients with deficits regained intact neurology, 80% tumor response (cited in Akanda 2023, PMC10632584 L55). Emerging only.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10632584/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["vertebral compression fracture", "rare radiation myelopathy", "limited applicability when spinal cord dose constraints cannot be met"]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Emerging only — SBRT/SABR for selected MSCC (Akanda 2023, PMC10632584). Does not change the generic status of the pharmacologic frontier (dexamethasone).",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10632584/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "ambulation (gait preservation/restoration) — pharmacologic frontier agent (dexamethasone) is itself generic, so frontier and generic-best are the same molecule",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Loblaw DA, Mitera G, Ford M, Laperriere NJ. A 2011 updated systematic review and clinical practice guideline for the management of malignant extradural spinal cord compression. Int J Radiat Oncol Biol Phys 2012;84(2):312-317 — corticosteroids (dexamethasone) recommended for symptomatic MSCC; surgical decompression + radiotherapy for selected patients with good performance status / single-level compression, radiotherapy for the remainder.",
+          "doi_pmid": "22420969",
+          "url": "https://www.redjournal.org/article/S0360-3016(12)00060-2/fulltext",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Loblaw CCO guideline lineage cross-referenced in Akanda 2023 (PMC10632584 refs 5 and 22: Loblaw 2012 IJROBP and Loblaw 2005 JCO Cancer Care Ontario Neuro-Oncology DSG guideline); steroid + RT / surgery+RT framework concordant across Loblaw, Patchell 2005 RCT, and Singer 2025 ED review",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Patchell RA, Tibbs PA, Regine WF, et al. Direct decompressive surgical resection in the treatment of spinal cord compression caused by metastatic cancer: a randomised trial. Lancet 2005;366(9486):643-648 — circumferential decompressive surgery + radiotherapy (30 Gy/10 fx) vs radiotherapy alone; surgery+RT retained the ability to walk longer and regained walking more frequently, with improved overall survival; trial stopped early at interim analysis.",
+          "doi_pmid": "16112300",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11205147/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Patchell 2005 result (surgery+RT superior to RT alone for ambulation and survival, early termination) confirmed across three independent full texts: Vavourakis 2024 (PMC11205147 L14), Singer 2025 ED review (PMC12490351 L51), and Akanda 2023 (PMC10632584 L47, n=101, benefit limited to <65 yrs)",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "Dexamethasone Sodium Phosphate Injection USP, US Prescribing Information (ANDA084916, Fresenius Kabi, rev. May 2014) — Cerebral Edema indication, 10 mg IV then 4 mg q6h; generic (ANDA) status confirms the pharmacologic frontier agent is generic.",
+          "doi_pmid": "ANDA084916",
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=084916",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}
