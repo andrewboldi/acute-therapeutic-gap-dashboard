@@ -64,9 +64,13 @@ export interface ExcipientRecord {
   product_ndc: string | null;
   brand_name: string | null;
   manufacturer: string | null;
-  /** raw inactive_ingredient text exactly as openFDA returned it (audit trail). */
+  /** raw inactive_ingredient text exactly as the source returned it (audit trail). */
   raw: string;
   excipients: Excipient[];
+  /** Exact source URL this single record was read from. Set for DailyMed SPL
+   *  records (the per-product spls/{setid} URL); omitted for openFDA records,
+   *  whose shared query URL lives on the entry's excipients_provenance. */
+  source_url?: string;
 }
 
 export type Modality = "small_molecule" | "biologic" | "cell_gene" | "device_combo" | string;

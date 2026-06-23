@@ -38,6 +38,7 @@ import {
   pubchemPropertyUrl,
   pubchemTitleUrl,
 } from "./drugIndex";
+import { dailyMedExcipients, splListUrl } from "./connectors/dailyMed";
 
 const ROOT = process.cwd();
 const TCR_DIR = join(ROOT, "data", "tcrs");
@@ -256,7 +257,7 @@ async function sourceDrug(info: InnInfo): Promise<DrugIndexEntry> {
 
   await delay(DELAY_MS);
 
-  // --- openFDA excipients --------------------------------------------------
+  // --- openFDA excipients (PRIMARY) ----------------------------------------
   const exUrl = labelUrl(info.inn, 5);
   const lab = await cachedFetch<Record<string, unknown>>(info.inn, "label", exUrl);
   if (!lab) {
@@ -272,6 +273,30 @@ async function sourceDrug(info: InnInfo): Promise<DrugIndexEntry> {
     entry.excipients_provenance = prov;
     if (recs.length === 0)
       notes.push("excipients: no inactive_ingredient field found in openFDA labels for this generic_name");
+  }
+
+  // --- DailyMed SPL excipients (FALLBACK) ----------------------------------
+  // openFDA's inactive_ingredient field is missing for most products. When the
+  // primary path produced ZERO excipient records, pull STRUCTURED inactive
+  // ingredients from DailyMed SPL XML (classCode=IACT). Each returned record
+  // already carries DailyMed provenance; mirror it onto the entry.
+  if (entry.excipient_records.length === 0) {
+    await delay(DELAY_MS);
+    let dm: Awaited<ReturnType<typeof dailyMedExcipients>> = [];
+    try {
+      dm = await dailyMedExcipients(info.inn);
+    } catch (e) {
+      notes.push(`excipients: DailyMed fallback failed (${e instanceof Error ? e.message : String(e)})`);
+    }
+    if (dm.length > 0) {
+      entry.excipient_records = dm;
+      entry.excipients_provenance = {
+        source: "DailyMed SPL (inactive ingredients, classCode=IACT)",
+        url: dm[0]!.source_url ?? splListUrl(info.inn),
+        retrieved: RETRIEVED_DATE,
+      };
+      notes.push(`excipients: sourced from DailyMed SPL fallback (${dm.length} product(s)) — openFDA had none`);
+    }
   }
 
   return entry;
