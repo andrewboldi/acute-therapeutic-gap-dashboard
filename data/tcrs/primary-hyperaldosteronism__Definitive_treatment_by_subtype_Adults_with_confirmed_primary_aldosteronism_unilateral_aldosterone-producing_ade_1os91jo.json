@@ -1,0 +1,355 @@
+{
+  "disease_id": "primary-hyperaldosteronism",
+  "stratum": {
+    "line_of_therapy": "Definitive treatment by subtype",
+    "population": "Adults with confirmed primary aldosteronism — unilateral aldosterone-producing adenoma (surgical) or bilateral adrenal hyperplasia (medical)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "spironolactone",
+        "brand": "Aldactone / generic spironolactone",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — spironolactone; reference plus many marketed ANDA generics. Base patents long expired.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — spironolactone: 14 marketed ANDA generics. (A single NDC flagged 'To Be Discontinued' in the shortage feed; generic remains broadly available.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "eplerenone",
+        "brand": "Inspra / generic eplerenone",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — eplerenone; multiple marketed ANDA generics. Selective MRA without antiandrogen effects.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eplerenone%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — eplerenone: 5 marketed ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eplerenone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Unilateral laparoscopic adrenalectomy for aldosterone-producing adenoma; mineralocorticoid-receptor antagonism (spironolactone or eplerenone) for bilateral hyperplasia or non-surgical candidates",
+    "efficacy": {
+      "endpoint": "Hypertension cure / cardiovascular risk reduction (adrenalectomy for APA; MRA for bilateral disease)",
+      "value": 0.5,
+      "comparator": "untreated primary aldosteronism (adrenalectomy cures HTN in ~35-80%, mean ~50%, for unilateral APA; MRA controls BP and normalizes potassium for bilateral disease)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Vilela LAP, Almeida MQ. Diagnosis and management of primary aldosteronism. After unilateral adrenalectomy, HTN is cured in ~50% (range 35-80%) of APA patients; cardiovascular morbidity from aldosterone excess is decreased by EITHER unilateral adrenalectomy OR mineralocorticoid antagonist, with similar left-ventricular-mass reduction at 6.4-year follow-up.",
+        "doi_pmid": "PMC10118808",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10118808/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "gynecomastia, loss of libido, menstrual irregularity (spironolactone — antiandrogen)",
+        "hyperkalemia, worsening renal function in CKD (both MRAs)",
+        "surgical/anesthetic risk, post-op hypoaldosteronism (adrenalectomy)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Vilela LAP, Almeida MQ. Diagnosis and management of primary aldosteronism. Unilateral laparoscopic adrenalectomy is preferred for aldosterone-producing adenoma; bilateral hyperplasia is treated with mineralocorticoid antagonist (spironolactone first-line; eplerenone if antiandrogen effects limit spironolactone).",
+        "doi_pmid": "PMC10118808",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10118808/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Vilela review and the 2016 Endocrine Society Clinical Practice Guideline (Romero & Yanes Cardozo summary) concur: adrenalectomy for unilateral disease, spironolactone/eplerenone for bilateral disease.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Romero DG, Yanes Cardozo LL. Clinical Practice Guideline for Management of Primary Aldosteronism: What is New in the 2016 Update? (Endocrine Society 2016 guideline summary).",
+        "doi_pmid": "PMC5175479",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5175479/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "spironolactone",
+        "brand": "Spironolactone (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — spironolactone generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — 14 marketed ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22spironolactone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "eplerenone",
+        "brand": "Eplerenone (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — eplerenone generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eplerenone%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — 5 marketed ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22eplerenone%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Mineralocorticoid-receptor antagonism (generic spironolactone / eplerenone); adrenalectomy is a procedure, not a drug — generics fully cover the pharmacologic arm",
+    "efficacy": {
+      "endpoint": "Hypertension control / cardiovascular risk reduction",
+      "value": 1,
+      "comparator": "frontier (identical molecules; adrenalectomy unchanged)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Vilela LAP, Almeida MQ. Diagnosis and management of primary aldosteronism. The pharmacologic standard (spironolactone or eplerenone) is fully generic; left-ventricular-mass reduction is similar between MRA and adrenalectomy.",
+        "doi_pmid": "PMC10118808",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10118808/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier — same molecules"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Vilela LAP, Almeida MQ. Diagnosis and management of primary aldosteronism. Both mineralocorticoid antagonists (spironolactone, eplerenone) used for primary aldosteronism are generic; adrenalectomy (the definitive option for unilateral disease) is a surgical procedure unaffected by drug patents.",
+        "doi_pmid": "PMC10118808",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10118808/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "openFDA confirms spironolactone (14 ANDA) and eplerenone (5 ANDA) generic availability; Vilela review confirms these are the only guideline pharmacotherapies.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "baxdrostat",
+          "brand": "(investigational aldosterone synthase inhibitor)",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "systematic_review",
+                "authority_tier": 4,
+                "citation": "Vilela LAP, Almeida MQ. Diagnosis and management of primary aldosteronism (notes that selective aldosterone synthase inhibitors are anticipated). Investigational class (e.g., baxdrostat), not yet approved for primary aldosteronism.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10118808/",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "systematic_review",
+                "authority_tier": 4,
+                "citation": "Investigational aldosterone synthase inhibitor; not FDA-approved.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10118808/",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "Selective aldosterone synthase (CYP11B2) inhibition",
+      "efficacy": {
+        "endpoint": "Blood pressure / aldosterone reduction",
+        "value": null,
+        "comparator": "placebo",
+        "trial_ref": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Vilela LAP, Almeida MQ. Diagnosis and management of primary aldosteronism (anticipated aldosterone synthase inhibitors).",
+          "doi_pmid": "PMC10118808",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10118808/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "hyperkalemia",
+          "cortisol-axis effects (off-target CYP11B1)"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Vilela LAP, Almeida MQ. Diagnosis and management of primary aldosteronism.",
+          "doi_pmid": "PMC10118808",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10118808/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Romero DG, Yanes Cardozo LL. Clinical Practice Guideline for Management of Primary Aldosteronism: What is New in the 2016 Update? (Endocrine Society 2016).",
+      "doi_pmid": "PMC5175479",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5175479/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Vilela LAP, Almeida MQ. Diagnosis and management of primary aldosteronism. Arch Endocrinol Metab 2022.",
+      "doi_pmid": "PMC10118808",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10118808/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

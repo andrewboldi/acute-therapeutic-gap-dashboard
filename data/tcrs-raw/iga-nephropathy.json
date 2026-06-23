@@ -1,0 +1,233 @@
+{
+  "disease_id": "iga-nephropathy",
+  "node": {
+    "name": "IgA Nephropathy (Berger disease)",
+    "system": "Nephrology / Urology",
+    "type": "disease",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Jakubowska Z, Wantoch-Rekowski F, Malyszko JS, Malyszko J. IgA Nephropathy: Epidemiology, Outcomes, and Insights for Primary Glomerulonephritides. J Clin Med 2026;15:2046. GBD 2019: chronic kidney disease due to glomerulonephritis 17.3M prevalent cases and 183,700 deaths globally; IgAN global incidence ~2.5 per 100,000/yr and is the most common primary glomerulonephritis worldwide (39.5% of biopsies in Asia, 22.1% in Europe).",
+      "doi_pmid": "PMC12986173",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12986173/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "iga-nephropathy",
+      "stratum": {
+        "line_of_therapy": "Supportive care + disease-modifying therapy",
+        "population": "Adults with primary IgA nephropathy and persistent proteinuria (UPCR >=0.8-1 g/g) despite maximally-tolerated RAS blockade, at risk of progression"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "dapagliflozin",
+            "brand": "Farxiga",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — dapagliflozin now has marketed ANDA generics (first generics 2025).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 21,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — dapagliflozin: 21 marketed ANDA applications (Lupin, Zydus, Sandoz, Aurobindo, Biocon — Prescription).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "budesonide",
+            "brand": "Tarpeyo (Nefecon; targeted-release)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "FDA — Tarpeyo (targeted-release budesonide) full approval for primary IgAN at risk of progression; novel ileal-release formulation is on-patent (NDA), distinct from generic immediate-release budesonide.", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11687989/", "retrieved": "2026-06-23", "corpus_tag": "fda" }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "No ANDA for the Tarpeyo/Nefecon targeted-release formulation; the IgAN indication depends on the proprietary ileal-targeted delivery, not assemblable from generic budesonide.", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11687989/", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "ramipril",
+            "brand": "Altace (generic RAS blockade backbone)",
+            "modality": "small_molecule",
+            "patent_status": { "orange_book_patents": [], "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — ramipril generic (ACE inhibitor backbone).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ramipril%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" } ], "retrieved": "2026-06-23" },
+            "generic_status": { "generic_available": true, "n_anda_marketed": 6, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — ramipril 6 marketed ANDA generics.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ramipril%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }
+          }
+        ],
+        "mechanism_class": "Maximal RAS blockade (ACEi/ARB) + SGLT2 inhibition + gut-targeted budesonide (Gd-IgA1 suppression); sparsentan (dual ETA/ARB) in high-risk patients",
+        "efficacy": {
+          "endpoint": "Time-weighted average eGFR benefit over 2 years (targeted-release budesonide vs placebo, on background RAS blockade)",
+          "value": 5.1,
+          "ci": [2.0, 19.8],
+          "comparator": "placebo + optimized RAS blockade",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Zhang H, Lafayette R, et al. Efficacy and Safety of Nefecon in Patients with IgA Nephropathy: 2-Year NefIgArd Trial Results (China cohort + global; NCT03643965). Global: 5.1 mL/min/1.73m2 eGFR benefit over 2 yr (P<0.001), 41% reduction in time-averaged UPCR 12-24 mo; HR 0.21 for 30% eGFR decline/kidney failure.",
+            "doi_pmid": "PMC11687989",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11687989/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["volume depletion, genital mycotic infection (SGLT2i)", "hypertension, acne, weight gain, glucocorticoid effects (targeted-release budesonide)", "hyperkalemia, cough, hypotension (RAS blockade)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Heerspink HJL, Radhakrishnan J, Alpers CE, et al. Sparsentan in patients with IgA nephropathy: prespecified interim analysis (PROTECT). Lancet 2023;401:1584-1594. Sparsentan reduced proteinuria by a relative 41% vs irbesartan; FDA accelerated then full approval.",
+            "doi_pmid": "37015244",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": { "method": "El Karoui review (Tier-4) and PROTECT primary publication (Tier-3) concur on 41% proteinuria reduction; NefIgArd eGFR benefit independently confirmed.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "El Karoui K, Fervenza FC, De Vriese AS. Treatment of IgA Nephropathy: A Rapidly Evolving Field. SGLT2 inhibitors and sparsentan should be integral to contemporary supportive care; in the DAPA-CKD IgAN subgroup dapagliflozin reduced the major adverse kidney event composite by 71%.",
+            "doi_pmid": "PMC10786616",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "ramipril",
+            "brand": "Ramipril (generic ACE inhibitor)",
+            "modality": "small_molecule",
+            "patent_status": { "orange_book_patents": [], "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — ramipril generic.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ramipril%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" } ], "retrieved": "2026-06-23" },
+            "generic_status": { "generic_available": true, "n_anda_marketed": 6, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — 6 marketed ANDA generics.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ramipril%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }
+          },
+          {
+            "inn": "losartan",
+            "brand": "Cozaar (generic ARB; alternative/add-on to ACEi)",
+            "modality": "small_molecule",
+            "patent_status": { "orange_book_patents": [], "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — losartan generic ARB.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22losartan%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" } ], "retrieved": "2026-06-23" },
+            "generic_status": { "generic_available": true, "n_anda_marketed": 24, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — 24 marketed ANDA generics.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22losartan%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }
+          },
+          {
+            "inn": "dapagliflozin",
+            "brand": "Dapagliflozin (generic SGLT2 inhibitor)",
+            "modality": "small_molecule",
+            "patent_status": { "orange_book_patents": [], "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — dapagliflozin generic (first generics 2025).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" } ], "retrieved": "2026-06-23" },
+            "generic_status": { "generic_available": true, "n_anda_marketed": 21, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — 21 marketed ANDA applications.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dapagliflozin%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }
+          },
+          {
+            "inn": "prednisone",
+            "brand": "Prednisone (generic systemic corticosteroid — reduced-dose TESTING regimen for high-risk active disease)",
+            "modality": "small_molecule",
+            "patent_status": { "orange_book_patents": [], "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — prednisone generic; reduced-dose oral glucocorticoid is a generic alternative to gut-targeted budesonide for immunologically active high-risk IgAN.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" } ], "retrieved": "2026-06-23" },
+            "generic_status": { "generic_available": true, "n_anda_marketed": 22, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — 22 marketed ANDA generics (data/drug-facts.json).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }
+          }
+        ],
+        "mechanism_class": "Maximal RAS blockade (generic ACEi/ARB) + generic SGLT2 inhibition + reduced-dose systemic corticosteroid for high-risk active disease (in place of gut-targeted budesonide)",
+        "efficacy": {
+          "endpoint": "Major adverse kidney event composite (>=50% eGFR decline, ESKD, or kidney/CV death) — dapagliflozin vs placebo on RAS blockade, IgAN subgroup",
+          "value": 0.71,
+          "comparator": "placebo + RAS blockade (DAPA-CKD IgAN subgroup)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Wheeler DC, Toto RD, Stefansson BV, et al. Prespecified analysis of DAPA-CKD: dapagliflozin in IgA nephropathy. Kidney Int 2021;100:215-224. Dapagliflozin reduced the primary kidney composite by 71% in the IgAN cohort.",
+            "doi_pmid": "33878338",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["hyperkalemia, cough, hypotension (RAS blockade)", "genital mycotic infection, volume depletion (SGLT2i)", "infection, hyperglycemia, Cushingoid effects (systemic corticosteroid — greater than gut-targeted budesonide)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "El Karoui K, Fervenza FC, De Vriese AS. Treatment of IgA Nephropathy: A Rapidly Evolving Field. Optimized RAS blockade plus SGLT2 inhibition is the generic-assemblable backbone of supportive care; a reduced-dose oral glucocorticoid course (TESTING moderate-dose regimen) is the generic immunosuppressive option for high-risk active disease, but with greater systemic toxicity than gut-targeted budesonide and proteinuria benefits that are less durable than the on-patent agents.",
+            "doi_pmid": "PMC10786616",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": { "method": "DAPA-CKD IgAN subgroup (Tier-3) confirms generic dapagliflozin kidney benefit; TESTING glucocorticoid RCT confirms generic steroid efficacy (28.8% vs 43.1% composite events).", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [ { "inn": "sparsentan", "brand": "Filspari", "modality": "small_molecule", "patent_status": { "orange_book_patents": [], "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "FDA — sparsentan approved for IgAN proteinuria reduction; on-patent (NDA only).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sparsentan%22", "retrieved": "2026-06-23", "corpus_tag": "fda" } ], "retrieved": "2026-06-23" }, "generic_status": { "generic_available": false, "n_anda_marketed": 0, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — sparsentan NDA only, no ANDA; ~$9,900/month.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sparsentan%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" } } ],
+          "mechanism_class": "Dual endothelin-A / angiotensin-II receptor antagonist (non-immunosuppressive anti-proteinuric)",
+          "efficacy": { "endpoint": "Relative proteinuria reduction vs irbesartan (PROTECT interim)", "value": 0.41, "comparator": "irbesartan", "trial_ref": { "source_type": "rct", "authority_tier": 3, "citation": "Heerspink HJL et al. Sparsentan in IgA nephropathy (PROTECT). Lancet 2023;401:1584-1594.", "doi_pmid": "37015244", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/", "retrieved": "2026-06-23", "corpus_tag": "pmc" } },
+          "safety": { "key_toxicities": ["hypotension", "hyperkalemia", "hepatotoxicity (boxed)", "embryo-fetal toxicity (boxed)"] },
+          "status": "approved",
+          "evidence": [ { "source_type": "rct", "authority_tier": 3, "citation": "Heerspink HJL et al. PROTECT interim analysis. Lancet 2023;401:1584-1594.", "doi_pmid": "37015244", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/", "retrieved": "2026-06-23", "corpus_tag": "pmc" } ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": [0.7, 0.85],
+        "gap_class": "MODERATE",
+        "evidence_quality": "indirect_cross_trial",
+        "rationale": "The generic backbone (maximal RAS blockade + generic dapagliflozin) captures most of the nephroprotective benefit available today — the DAPA-CKD IgAN subgroup showed a 71% reduction in major kidney events, and SGLT2i + RAS blockade are guideline-integral supportive care. The residual gap reflects the on-patent disease-modifying layer: gut-targeted budesonide (NefIgArd: +5.1 mL/min eGFR over 2 yr, 41% durable UPCR reduction) and sparsentan (41% proteinuria reduction vs irbesartan) act on Gd-IgA1 and proteinuria via mechanisms not reproducible with generics. A reduced-dose generic systemic corticosteroid recovers part of the immunosuppressive benefit (TESTING: composite events 28.8% vs 43.1% placebo) but at greater systemic toxicity and with less durable proteinuria control, so generic_best retains an estimated 70-85% of frontier efficacy.",
+        "verification": { "method": "Cross-trial: DAPA-CKD IgAN (generic SGLT2i), NefIgArd (on-patent budesonide), PROTECT (on-patent sparsentan), TESTING (generic steroid) — no single head-to-head spans the full comparison, hence indirect cross-trial range.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "El Karoui K, Fervenza FC, De Vriese AS. Treatment of IgA Nephropathy: A Rapidly Evolving Field (reviews KDIGO 2021 Glomerular Diseases guidance: optimized supportive care + SGLT2i for >=3 months, glucocorticoids if proteinuria >1 g/d persists).",
+          "doi_pmid": "PMC10786616",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Zhang H, Lafayette R, et al. NefIgArd 2-Year Trial Results. (targeted-release budesonide eGFR preservation; NCT03643965).",
+          "doi_pmid": "PMC11687989",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11687989/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

@@ -52,7 +52,13 @@ function regimen(evidence: EvidenceRef[], available: boolean | null) {
   };
 }
 
-function makeTCR(opts: { frontierTier: number; conflict?: boolean; genericAvailable: boolean | null }): TCR {
+function makeTCR(opts: {
+  frontierTier: number;
+  conflict?: boolean;
+  genericAvailable: boolean | null;
+  anchorTier?: number | null; // tier of the guideline_anchor; null = no anchor. default 1.
+}): TCR {
+  const anchorTier = opts.anchorTier === undefined ? 1 : opts.anchorTier;
   return {
     disease_id: "anaphylaxis",
     stratum: { line_of_therapy: "1L", population: "adult" },
@@ -65,7 +71,7 @@ function makeTCR(opts: { frontierTier: number; conflict?: boolean; genericAvaila
       evidence_quality: "head_to_head",
       gap_class: "NEGLIGIBLE",
     },
-    guideline_anchor: [ev(1)],
+    guideline_anchor: anchorTier == null ? [] : [ev(anchorTier)],
     confidence: 0.9,
     last_verified: "2026-06-22",
     state: "verified",
@@ -80,8 +86,24 @@ test("generic component unverifiable → unverifiable", () => {
   expect(deriveState(makeTCR({ frontierTier: 1, genericAvailable: null }))).toBe("unverifiable");
 });
 
-test("frontier only tier-3 → provisional", () => {
-  expect(deriveState(makeTCR({ frontierTier: 3, genericAvailable: true }))).toBe("provisional");
+test("frontier tier-3 with no guideline anchor → provisional", () => {
+  expect(deriveState(makeTCR({ frontierTier: 3, genericAvailable: true, anchorTier: null }))).toBe(
+    "provisional",
+  );
+});
+
+test("frontier tier-3 lifted to verified by a tier-1 guideline anchor", () => {
+  // Real-data case: agents cite the practice guideline in guideline_anchor and a
+  // weaker RCT inline. A Tier-1 anchor means the SoC does not "lack Tier-1/2".
+  expect(deriveState(makeTCR({ frontierTier: 3, genericAvailable: true, anchorTier: 1 }))).toBe(
+    "verified",
+  );
+});
+
+test("frontier tier-3 with only a tier-3 anchor stays provisional", () => {
+  expect(deriveState(makeTCR({ frontierTier: 3, genericAvailable: true, anchorTier: 3 }))).toBe(
+    "provisional",
+  );
 });
 
 test("clean tier-1 SoC + available generic → verified", () => {
@@ -92,7 +114,7 @@ test("writeTCR persists file, overrides state from data, appends evidence log", 
   const dir = mkdtempSync(join(tmpdir(), "tcr-"));
   const logFile = join(dir, "evidence-log.ndjson");
   const log = new EvidenceLog(logFile);
-  const tcr = writeTCR(makeTCR({ frontierTier: 3, genericAvailable: true }), {
+  const tcr = writeTCR(makeTCR({ frontierTier: 3, genericAvailable: true, anchorTier: 3 }), {
     tcrDir: join(dir, "tcrs"),
     log,
   });

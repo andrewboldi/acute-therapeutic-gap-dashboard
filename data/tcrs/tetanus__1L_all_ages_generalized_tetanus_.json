@@ -1,0 +1,471 @@
+{
+  "disease_id": "tetanus",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "all ages (generalized tetanus)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "tetanus immune globulin (human)",
+        "brand": "HyperTET S/D (and other licensed TIG)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Plasma-derived human tetanus immune globulin; no composition-of-matter monopoly. Marketed biologic (HyperTET S/D, Grifols). Multi-source status not cleanly confirmable via openFDA drugsfda (CBER-licensed); generic_available set null per brief's conservative rule.",
+              "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22tetanus+immune+globulin%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "purple_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": null,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Tetanus immune globulin (TIG) is a marketed plasma-derived biologic, but openFDA drugsfda/label returned no clean multi-source count (CBER BLA). Per brief, when the gating count is UNVERIFIABLE set generic_available=null. The non-TIG backbone (metronidazole + benzodiazepine + wound care) is fully generic.",
+              "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22tetanus+immune+globulin%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "TIG is a marketed plasma-derived biologic; multi-source status not cleanly confirmed via openFDA -> generic_available=null per brief. Source: own openFDA label query (no clean result).",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "metronidazole",
+        "brand": "metronidazole (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: 50 drugsfda entries (38 ANDA in first 50). Off-patent nitroimidazole.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metronidazole%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 38,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query (drugsfda, metronidazole): 50 entries, 38 ANDA => generic widely available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metronidazole%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "metronidazole generic availability from own openFDA drugsfda query (38 ANDAs); single authoritative regulatory source.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "diazepam",
+        "brand": "diazepam injection (generic Valium)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Off-patent benzodiazepine; universally generic. (Not in drug-facts.json; benzodiazepine class long generic.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Diazepam is a long off-patent benzodiazepine, universally generic (WHO Essential Medicine for tetanus spasm control). Generic availability asserted from WHO EML + class status; openFDA drugsfda lists multiple diazepam products.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "diazepam generic availability from off-patent class status + WHO Essential Medicines listing; openFDA drugsfda lists multiple marketed products.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "multimodal: (1) neutralize unbound toxin with human tetanus immune globulin (TIG); (2) eradicate Clostridium tetani / source with metronidazole (preferred antibiotic) + wound debridement; (3) control muscle spasms and rigidity with benzodiazepines (diazepam/midazolam) +/- magnesium sulfate for autonomic instability; (4) supportive ICU care (airway, ventilation, autonomic management). Plus tetanus toxoid vaccination (disease does not confer immunity).",
+    "efficacy": {
+      "endpoint": "spasm control / survival (multimodal toxin neutralization + spasm control + source control)",
+      "value": 1,
+      "comparator": "supportive care without toxin neutralization/antibiotics (historical high case fatality)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Rodrigo C, Fernando D, Rajapakse S. Pharmacological management of tetanus: an evidence-based review. Crit Care 2014 (PMC4057067): core principles are controlling spasms (benzodiazepines, magnesium), neutralizing toxin (TIG), debriding the wound, and antibiotics (metronidazole preferred over penicillin). Karnad & Gupta (PMC8327798): ICU supportive care, benzodiazepine spasm control, autonomic management.",
+        "doi_pmid": "24447458",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057067/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Tetanus management (TIG toxin neutralization + metronidazole + benzodiazepine spasm control + wound care +/- magnesium) cross-verified: Rodrigo 2014 evidence-based review (PMC4057067) and Sudarshan 2025 Tetanus: Recognition and Management (PMC7617864) and Karnad/Gupta ICU review (PMC8327798). Concur; metronidazole is the preferred antibiotic.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "TIG: infusion/hypersensitivity reactions (rare)",
+        "metronidazole: GI upset, metallic taste, peripheral neuropathy with prolonged use",
+        "diazepam: sedation, respiratory depression at high spasm-control doses (often needs ventilatory support)",
+        "magnesium: monitor for areflexia/respiratory depression"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Rodrigo C, Fernando D, Rajapakse S. Pharmacological management of tetanus: an evidence-based review. Crit Care 2014;18(2):217 (PMC4057067) — spasm control (benzodiazepines, magnesium), toxin neutralization (TIG), wound debridement, metronidazole (preferred antibiotic).",
+        "doi_pmid": "24447458",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057067/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Sudarshan R, Sayo AR, Renner DR, et al. Tetanus: Recognition and Management. 2025 (PMC7617864) — vaccine-preventable; management requires prompt toxin neutralization, antibiotics, spasm control, and supportive care.",
+        "doi_pmid": "40552640",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7617864/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "metronidazole",
+        "brand": "metronidazole (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: 50 drugsfda entries (38 ANDA in first 50). Off-patent nitroimidazole.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metronidazole%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 38,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query (drugsfda, metronidazole): 50 entries, 38 ANDA => generic widely available.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metronidazole%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "metronidazole generic availability from own openFDA drugsfda query (38 ANDAs); single authoritative regulatory source.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "diazepam",
+        "brand": "diazepam injection (generic Valium)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Off-patent benzodiazepine; universally generic. (Not in drug-facts.json; benzodiazepine class long generic.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Diazepam is a long off-patent benzodiazepine, universally generic (WHO Essential Medicine for tetanus spasm control). Generic availability asserted from WHO EML + class status; openFDA drugsfda lists multiple diazepam products.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "diazepam generic availability from off-patent class status + WHO Essential Medicines listing; openFDA drugsfda lists multiple marketed products.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "magnesium sulfate",
+        "brand": "magnesium sulfate injection (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (magnesium sulfate: nGen=20, generic true). Off-patent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium+sulfate%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 20,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (magnesium sulfate: nGen=20, shortage=false).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium+sulfate%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "magnesium sulfate 20 generics from FDA-resolved drug-facts.json (openFDA).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "generic backbone: metronidazole (source control) + wound debridement + benzodiazepine spasm control (diazepam) +/- magnesium sulfate for autonomic instability + supportive ICU care + tetanus toxoid. Every component here is generic-available. Human TIG (toxin neutralization) is a marketed plasma-derived biologic whose multi-source/generic status is UNVERIFIABLE via openFDA (set null); TIG remains part of optimal care but is the only component not confirmed generic. Antitoxin reduces severity/mortality but the generic anti-spasm + antibiotic + supportive backbone retains the large majority of clinical benefit.",
+    "efficacy": {
+      "endpoint": "spasm control / survival",
+      "value": [
+        0.85,
+        1
+      ],
+      "comparator": "full frontier multimodal regimen including TIG",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Generic metronidazole + benzodiazepine spasm control + magnesium + supportive ICU care constitute the core of tetanus management (Rodrigo 2014 PMC4057067); these are all generic. Human TIG adds toxin neutralization but its supply is a single-/limited-source plasma biologic (generic status null). R modeled as high (0.85-1.0): the spasm-control + antibiotic + supportive backbone drives survival, with TIG providing incremental toxin-neutralization benefit.",
+        "doi_pmid": "24447458",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057067/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic backbone (metronidazole + benzodiazepine + magnesium + supportive care) carries the core of tetanus benefit; TIG is incremental toxin neutralization. Estimated R=[0.85,1.0] (network/indirect). Sources: Rodrigo 2014 (PMC4057067), Sudarshan 2025 (PMC7617864).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "metronidazole, diazepam, magnesium as above; generic and widely available"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Generic backbone confirmed: metronidazole (own openFDA: 38 ANDA), diazepam (off-patent benzodiazepine, WHO EML), magnesium sulfate (drug-facts.json nGen=20). TIG generic/multi-source status UNVERIFIABLE via openFDA -> null (the only non-generic-confirmed component).",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metronidazole%22&limit=50",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "tetanus toxoid vaccine (DTaP/Td/Tdap)",
+          "brand": "Tenivac / Boostrix / Td",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Tetanus toxoid-containing vaccines (DTaP infant series, Td/Tdap boosters, maternal Tdap to prevent neonatal tetanus). Prevention frontier.",
+                "url": "https://www.cdc.gov/vaccines/vpd/tetanus/index.html",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "purple_book"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Tetanus toxoid vaccines are branded biologics; not generic. Listed as the controlling preventive frontier (maternal/childhood immunization has near-eliminated tetanus where coverage is high).",
+                "url": "https://www.cdc.gov/vaccines/vpd/tetanus/index.html",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "vaccination (tetanus toxoid: DTaP/Td/Tdap + maternal Tdap) is the dominant intervention against tetanus burden — maternal/neonatal immunization has driven >90% declines and regional elimination of neonatal tetanus. Acute therapy is supportive + antitoxin + antibiotic + spasm control.",
+      "efficacy": {
+        "endpoint": "prevention of tetanus / neonatal tetanus (toxoid immunization)",
+        "value": 1,
+        "comparator": "unvaccinated",
+        "trial_ref": {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "He L et al. GBD 2021 under-5 tetanus (PMC12083341): steep declines (under-5 deaths 152,644 -> 8,811, 1990-2021) driven by expanded toxoid immunization; high-SDI regions reach ~0 mortality. Vaccination is the principal preventive tool.",
+          "doi_pmid": "39800438",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12083341/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "local injection-site reaction, fever; excellent safety incl. pregnancy"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "He L et al. (PMC12083341): tetanus burden collapse tracks toxoid immunization coverage; prevention dominates. Acute care remains multimodal (TIG + metronidazole + spasm control + supportive).",
+          "doi_pmid": "39800438",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12083341/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "spasm control / survival — generic backbone (metronidazole + benzodiazepine + magnesium + supportive care) retains most benefit; only human TIG (toxin neutralization) is a non-generic-confirmed plasma biologic (status null). High retention.",
+    "efficacy_retention": [
+      0.85,
+      1
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      0.85,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Rodrigo C, Fernando D, Rajapakse S. Pharmacological management of tetanus: an evidence-based review. Crit Care 2014;18(2):217 (PMC4057067) — toxin neutralization (TIG), metronidazole (preferred antibiotic) + wound debridement, benzodiazepine/magnesium spasm control, supportive ICU care; tetanus toxoid for prevention. Core backbone is generic.",
+      "doi_pmid": "24447458",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057067/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Tetanus multimodal management cross-verified between Rodrigo 2014 (PMC4057067), Sudarshan 2025 (PMC7617864) and Karnad/Gupta ICU review (PMC8327798). Concur.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

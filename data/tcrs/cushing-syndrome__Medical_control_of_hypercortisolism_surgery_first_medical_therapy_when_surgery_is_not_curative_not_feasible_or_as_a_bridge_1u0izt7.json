@@ -1,0 +1,467 @@
+{
+  "disease_id": "cushing-syndrome",
+  "stratum": {
+    "line_of_therapy": "Medical control of hypercortisolism (surgery first; medical therapy when surgery is not curative, not feasible, or as a bridge)",
+    "population": "Adults with endogenous Cushing syndrome (ACTH-dependent Cushing disease or adrenal/ectopic) requiring pharmacologic cortisol control"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "ketoconazole",
+        "brand": "Ketoconazole (oral; off-label US / approved EU for Cushing)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — oral ketoconazole 200 mg tablet has 4 marketed ANDA generics (Prescription); used as a steroidogenesis inhibitor in Cushing syndrome.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ketoconazole%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — ketoconazole oral TABLET: 4 marketed ANDA applications (ANDA075912, 075319, 210457, 219129), all Prescription. (Topical ANDAs excluded.)",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ketoconazole%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "osilodrostat",
+        "brand": "Isturisa",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA — osilodrostat (Isturisa), 11beta-hydroxylase inhibitor, on-patent (NDA only).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22osilodrostat%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "fda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — osilodrostat: NDA only (1 application), no ANDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22osilodrostat%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "metyrapone",
+        "brand": "Metopirone",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — metyrapone marketed only as branded Metopirone (NDA012911, Esteve); single-source in the US.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metyrapone%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — metyrapone: only NDA012911 (Metopirone, capsule Prescription); no ANDA generic marketed in the US despite being an old molecule.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metyrapone%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Adrenal steroidogenesis inhibition (ketoconazole, metyrapone, osilodrostat) +/- pituitary-directed agents (pasireotide, cabergoline) +/- glucocorticoid-receptor antagonism (mifepristone) — after transsphenoidal/adrenal surgery",
+    "efficacy": {
+      "endpoint": "Urinary free cortisol normalization (osilodrostat, LINC-3 phase 3)",
+      "value": 0.8,
+      "comparator": "baseline hypercortisolism / placebo (randomized withdrawal)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Pivonello R, Fleseriu M, Newell-Price J, et al. Efficacy and safety of osilodrostat in Cushing disease (LINC-3): phase 3 with double-blind randomized withdrawal. Lancet Diabetes Endocrinol 2020;8:748-761. UFC normalization up to ~80-81% at 12 weeks with sustained control.",
+        "doi_pmid": "32730798",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12484323/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hepatotoxicity, QT prolongation, adrenal insufficiency (ketoconazole)",
+        "adrenal insufficiency, hypokalemia, hypertension, hirsutism (osilodrostat/metyrapone — precursor accumulation)",
+        "hyperglycemia (pasireotide)",
+        "endometrial thickening, hypokalemia (mifepristone)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Dillon BR, Agrawal N, Schwarz Y, et al. Update on Medical Treatment of Cushing's Syndrome. Surgery is first-line; medical therapy for Cushing disease usually starts with steroidogenesis inhibitors (ketoconazole, metyrapone, osilodrostat) because pituitary-targeting drugs have mild-moderate efficacy; osilodrostat achieves UFC normalization up to ~80%.",
+        "doi_pmid": "PMC12484323",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12484323/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Araujo-Castro Endocrine Reviews practical recommendations and Dillon review concur that steroidogenesis inhibitors (including generic ketoconazole) are the medical-therapy backbone; osilodrostat LINC-3 RCT confirms ~80% UFC normalization.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "ketoconazole",
+        "brand": "Ketoconazole (generic oral, steroidogenesis inhibitor)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — oral ketoconazole generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ketoconazole%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — 4 oral-tablet ANDA generics (Prescription).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ketoconazole%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "cabergoline",
+        "brand": "Cabergoline (generic; pituitary-directed adjunct for Cushing disease)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — cabergoline generic; D2 agonist lowers ACTH in a subset of corticotroph tumors (off-label).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — 5 marketed ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic adrenal steroidogenesis inhibition (ketoconazole) +/- generic pituitary-directed dopamine agonism (cabergoline) — cortisol control after surgery",
+    "efficacy": {
+      "endpoint": "Urinary free cortisol normalization (ketoconazole-class steroidogenesis inhibition)",
+      "value": [
+        0.6,
+        0.7
+      ],
+      "comparator": "baseline hypercortisolism",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Guignat L, Bertherat J. Medical Treatment of Cushing's Syndrome. Ketoconazole controls cortisol in a majority of patients; the closely related levoketoconazole achieved UFC normalization in 67% at the end of titration (SONICS phase 3). Stepwise generic combination (cabergoline + ketoconazole) is effective in Cushing disease.",
+        "doi_pmid": "PMC11898324",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11898324/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hepatotoxicity (monitor LFTs; <20% with monitoring), QT prolongation, adrenal insufficiency (ketoconazole)",
+        "nausea, postural hypotension (cabergoline)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Guignat L, Bertherat J. Medical Treatment of Cushing's Syndrome. Generic ketoconazole is a mainstay steroidogenesis inhibitor (EU-approved for Cushing); combined cabergoline + ketoconazole stepwise therapy controls hypercortisolism in many Cushing disease patients. Levoketoconazole (the enantiomer, on-patent) normalized UFC in 67% (SONICS) — bracketing generic ketoconazole efficacy.",
+        "doi_pmid": "PMC11898324",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11898324/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Guignat review and Dillon review concur that generic ketoconazole (and cabergoline combinations) achieve cortisol control in the majority; levoketoconazole SONICS data (67% UFC normalization) brackets the generic enantiomer.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "pasireotide",
+          "brand": "Signifor",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "FDA — pasireotide (Signifor), SSTR5-preferring somatostatin analog, on-patent.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pasireotide%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "fda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA — pasireotide NDA only, no ANDA.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pasireotide%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "Pituitary-directed somatostatin analog (ACTH suppression; tumor shrinkage)",
+      "efficacy": {
+        "endpoint": "UFC normalization (Cushing disease)",
+        "value": null,
+        "comparator": "baseline",
+        "trial_ref": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Dillon BR et al. Update on Medical Treatment of Cushing's Syndrome. Pasireotide can induce tumor shrinkage but is limited by hyperglycemia.",
+          "doi_pmid": "PMC12484323",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12484323/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "hyperglycemia/diabetes",
+          "cholelithiasis",
+          "QT prolongation"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Dillon BR et al. Update on Medical Treatment of Cushing's Syndrome.",
+          "doi_pmid": "PMC12484323",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12484323/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    },
+    {
+      "drugs": [
+        {
+          "inn": "mifepristone",
+          "brand": "Korlym",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "FDA — Korlym (mifepristone 300 mg, NDA202107) is the on-patent glucocorticoid-receptor antagonist approved for hyperglycemia in Cushing syndrome; the 200 mg ANDA generics are for a different (pregnancy-termination) product.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mifepristone%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "fda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA — the Cushing product (Korlym 300 mg) is NDA only; existing mifepristone ANDAs are the 200 mg termination strength, not substitutable for the Cushing indication.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22mifepristone%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "Glucocorticoid-receptor antagonism (controls hyperglycemia/clinical signs without lowering cortisol)",
+      "efficacy": {
+        "endpoint": "Clinical/metabolic response (hyperglycemia)",
+        "value": null,
+        "comparator": "baseline",
+        "trial_ref": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Dillon BR et al. Update on Medical Treatment of Cushing's Syndrome (mifepristone for hyperglycemia in Cushing).",
+          "doi_pmid": "PMC12484323",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12484323/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "adrenal insufficiency (no cortisol biomarker to titrate)",
+          "endometrial thickening/vaginal bleeding",
+          "hypokalemia"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Dillon BR et al. Update on Medical Treatment of Cushing's Syndrome.",
+          "doi_pmid": "PMC12484323",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12484323/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": [
+      0.75,
+      0.9
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "MODERATE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Araujo-Castro M, Lamas C, Nowak E, Newell-Price J, Reincke M, et al. Update and Practical Recommendations for the Use of Medical Treatment of Cushing Syndrome. Endocr Rev 2026.",
+      "doi_pmid": "PMC13167195",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13167195/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Dillon BR, Agrawal N, Schwarz Y, et al. Update on Medical Treatment of Cushing's Syndrome.",
+      "doi_pmid": "PMC12484323",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12484323/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

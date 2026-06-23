@@ -1,0 +1,434 @@
+{
+  "disease_id": "kawasaki-disease",
+  "node": {
+    "name": "Kawasaki disease",
+    "system": "Immune / Allergic",
+    "type": "disease",
+    "chronicity": "acute",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Galeotti C, Bayry J, Kone-Paut I, Kaveri SV. Kawasaki disease: aetiopathogenesis and therapeutic utility of intravenous immunoglobulin. Autoimmun Rev 2010 (PMC7185630 L8,L12): Kawasaki disease is an acute childhood vasculitis and the most common cause of acquired heart disease in children in developed countries; coronary artery aneurysms develop in 25-30% of UNTREATED patients. No clean standalone GBD mortality cause; mortality is low with treatment, so absolute deaths not separately citable (null).",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7185630/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "doi_pmid": "20018252",
+      "verification": {
+        "method": "Kawasaki disease has no clean standalone GBD mortality/DALY cause; key burden metric is coronary-aneurysm risk (25-30% untreated). Mortality/DALYs set null per brief. Source: Galeotti 2010 (PMC7185630).",
+        "concurring_sources": 1,
+        "conflicting_sources": 0,
+        "status": "single"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "kawasaki-disease",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "children (acute Kawasaki disease)"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "human immunoglobulin (IVIG)",
+            "brand": "intravenous immune globulin (Gammagard, Privigen, Octagam, Gamunex-C)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Plasma-derived polyclonal Ig; no composition-of-matter monopoly. >=5 independently licensed BLA products.",
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22immune+globulin%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "purple_book"
+                }
+              ],
+              "retrieved": "2026-06-23",
+              "purple_book": {
+                "ref_product": "immune globulin intravenous (human)",
+                "biosimilars": [
+                  "multi-source plasma product: Gammagard, Privigen, Octagam, Gamunex-C, Flebogamma"
+                ]
+              }
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 5,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA label query (immune globulin): >=5 marketed labels from independent manufacturers (Takeda, CSL, Octapharma, Grifols). Multi-source biologic; brief designates Kawasaki IVIG as multi-source. Treated as generic-available.",
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22immune+globulin%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "IVIG multi-source status from own openFDA label query (>=5 independent manufacturers); generic-available multi-source biologic per brief.",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "acetylsalicylic acid",
+            "brand": "aspirin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA query: 15 drugsfda entries. >100-yr off-patent molecule, universal generic/OTC.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aspirin%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA query (drugsfda, aspirin): 15 entries; universal generic/OTC.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aspirin%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "aspirin generic availability from own openFDA drugsfda query (15) + universal OTC status.",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "high-dose intravenous immunoglobulin (IVIG 2 g/kg single infusion) given within the first 10 days of fever onset, PLUS aspirin (initially moderate-to-high dose anti-inflammatory, then low-dose antiplatelet), to suppress systemic vasculitis and prevent coronary artery aneurysms. This AHA/AAP standard reduces coronary aneurysm incidence from ~25% to ~4%.",
+        "efficacy": {
+          "endpoint": "incidence of coronary artery aneurysms (IVIG within 10 days vs untreated/aspirin-only)",
+          "value": 1,
+          "comparator": "untreated / aspirin-only (historical ~25-30% aneurysm rate)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Galeotti C et al. Autoimmun Rev 2010 (PMC7185630 L8,L12): IVIG is an effective treatment that prevents coronary artery abnormalities in Kawasaki disease; untreated, 25-30% develop coronary aneurysms. The landmark Newburger NEJM 1991 RCT established single-dose IVIG 2 g/kg + aspirin as standard, cutting aneurysms to ~3-5%.",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7185630/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "doi_pmid": "20018252",
+            "verification": {
+              "method": "IVIG 2 g/kg + aspirin first-line and aneurysm reduction cross-verified: Galeotti 2010 review (PMC7185630 L8,L12: IVIG prevents coronary abnormalities; 25-30% aneurysm risk untreated) and Noguera/Torrelo KD review (PMC7120416 L8: IVIG + aspirin are the main therapeutic measures; heart disease in up to 25%). Concur with the AHA 2017 KD guideline standard.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "IVIG: infusion reactions, rare aseptic meningitis, hemolysis, fluid overload; ~10-20% are IVIG-resistant (persistent/recrudescent fever)",
+            "aspirin: GI irritation; theoretical Reye syndrome risk (monitor during varicella/influenza)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Galeotti C, Bayry J, Kone-Paut I, Kaveri SV. Kawasaki disease: aetiopathogenesis and therapeutic utility of IVIG. Autoimmun Rev 2010 (PMC7185630) \u2014 IVIG + aspirin prevent coronary artery abnormalities; diagnostic criteria per AHA/AAP.",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7185630/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "doi_pmid": "20018252"
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Noguera L, Torrelo A. Kawasaki Disease (PMC7120416 L8): IVIG and aspirin are the main therapeutic measures; many incomplete cases should still be treated; up to 25% develop heart disease without treatment.",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7120416/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "doi_pmid": "25404889"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "human immunoglobulin (IVIG)",
+            "brand": "intravenous immune globulin (Gammagard, Privigen, Octagam, Gamunex-C)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Plasma-derived polyclonal Ig; no composition-of-matter monopoly. >=5 independently licensed BLA products.",
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22immune+globulin%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "purple_book"
+                }
+              ],
+              "retrieved": "2026-06-23",
+              "purple_book": {
+                "ref_product": "immune globulin intravenous (human)",
+                "biosimilars": [
+                  "multi-source plasma product: Gammagard, Privigen, Octagam, Gamunex-C, Flebogamma"
+                ]
+              }
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 5,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA label query (immune globulin): >=5 marketed labels from independent manufacturers (Takeda, CSL, Octapharma, Grifols). Multi-source biologic; brief designates Kawasaki IVIG as multi-source. Treated as generic-available.",
+                  "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22immune+globulin%22&limit=5",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "IVIG multi-source status from own openFDA label query (>=5 independent manufacturers); generic-available multi-source biologic per brief.",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "acetylsalicylic acid",
+            "brand": "aspirin (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA query: 15 drugsfda entries. >100-yr off-patent molecule, universal generic/OTC.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aspirin%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Own openFDA query (drugsfda, aspirin): 15 entries; universal generic/OTC.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22aspirin%22&limit=50",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "aspirin generic availability from own openFDA drugsfda query (15) + universal OTC status.",
+                    "concurring_sources": 1,
+                    "conflicting_sources": 0,
+                    "status": "single"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "identical to frontier \u2014 multi-source IVIG (>=5 licensed manufacturers) + generic aspirin. Both components are generic-available/multi-source, so generic_best == frontier_soc and R=1 by identity. (IVIG-refractory second-line infliximab is also biosimilar-available; see emerging.)",
+        "efficacy": {
+          "endpoint": "coronary artery aneurysm prevention",
+          "value": 1,
+          "comparator": "identical to frontier (multi-source IVIG + generic aspirin)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Same regimen as frontier (multi-source IVIG 2 g/kg + generic aspirin; Galeotti 2010 PMC7185630). Efficacy retention = 1 by identity.",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7185630/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "doi_pmid": "20018252",
+            "verification": {
+              "method": "Frontier and generic identical (multi-source IVIG + generic aspirin); R=1 by identity.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "Own openFDA: IVIG is multi-source (>=5 licensed manufacturers via label query); aspirin nGen=15. Both generic-available, so the Kawasaki standard of care is fully generic/multi-source -> generic regimen IS the frontier.",
+            "url": "https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22immune+globulin%22&limit=5",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "infliximab",
+              "brand": "Remicade / biosimilars (Inflectra, Renflexis, Avsola)",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Reference Remicade (Centocor/Janssen) off reference-exclusivity; multiple FDA-licensed biosimilars marketed.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=20",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "purple_book"
+                  }
+                ],
+                "retrieved": "2026-06-23",
+                "purple_book": {
+                  "ref_product": "Remicade (infliximab)",
+                  "biosimilars": [
+                    "infliximab-dyyb (Inflectra)",
+                    "infliximab-abda (Renflexis)",
+                    "infliximab-axxq (Avsola)"
+                  ]
+                }
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 3,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Own openFDA query: infliximab drugsfda returns 5 sponsors incl. Celltrion, Samsung Bioepis, Amgen (biosimilars) alongside Centocor reference => biosimilars marketed (>=3). Used for IVIG-refractory Kawasaki.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22infliximab%22&limit=20",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda",
+                    "verification": {
+                      "method": "infliximab biosimilar availability from own openFDA drugsfda query (sponsors: Celltrion, Samsung Bioepis, Amgen + Centocor reference); biosimilars marketed.",
+                      "concurring_sources": 1,
+                      "conflicting_sources": 0,
+                      "status": "single"
+                    }
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
+          "mechanism_class": "for IVIG-resistant Kawasaki disease (~10-20%): second IVIG dose, corticosteroids (generic), or TNF-alpha inhibitor infliximab (biosimilar-available); IL-6 blockade (tocilizumab) explored in refractory cases. These are escalation options, not first-line.",
+          "efficacy": {
+            "endpoint": "resolution of fever / prevention of coronary progression in IVIG-resistant KD",
+            "value": 1,
+            "comparator": "second IVIG dose / corticosteroids",
+            "trial_ref": {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Ling J et al. Case series of tocilizumab in IVIG-resistant Kawasaki disease (PMC11646367): IL-6 blockade reduced inflammation and improved coronary outcomes in refractory cases. Infliximab (biosimilar-available) is an established second-line option for IVIG resistance per AHA 2017.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11646367/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc",
+              "doi_pmid": "39669404"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "infliximab/tocilizumab: infection risk, infusion reactions; reserved for refractory disease"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Ling J et al. (PMC11646367): tocilizumab effective in IVIG-resistant KD; infliximab biosimilars provide a generic-available second-line TNF inhibitor.",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11646367/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc",
+              "doi_pmid": "39669404"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "coronary aneurysm prevention \u2014 frontier and generic are the SAME regimen (multi-source IVIG 2 g/kg + generic aspirin).",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [
+          1,
+          1
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Galeotti C et al. Kawasaki disease: therapeutic utility of IVIG. Autoimmun Rev 2010 (PMC7185630) \u2014 IVIG 2 g/kg + aspirin within 10 days is the standard, preventing coronary aneurysms (25-30% untreated -> ~4%), consistent with the AHA 2017 Kawasaki guideline. Both agents generic/multi-source.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7185630/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc",
+          "doi_pmid": "20018252",
+          "verification": {
+            "method": "Kawasaki first-line (IVIG + aspirin) cross-verified between Galeotti 2010 (PMC7185630) and Noguera/Torrelo review (PMC7120416). Concur with AHA 2017 standard.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

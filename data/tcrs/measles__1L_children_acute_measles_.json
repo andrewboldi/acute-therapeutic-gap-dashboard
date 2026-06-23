@@ -1,0 +1,309 @@
+{
+  "disease_id": "measles",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "children (acute measles)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "retinol (vitamin A)",
+        "brand": "vitamin A (retinyl palmitate) capsules/injection (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: 4 drugsfda entries for vitamin A. Off-patent essential nutrient; WHO Essential Medicine.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vitamin+a%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query (drugsfda, vitamin a): 4 entries; vitamin A is an off-patent WHO Essential Medicine, universally generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vitamin+a%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "vitamin A generic availability confirmed by own openFDA drugsfda query (4 entries) and WHO Essential Medicines listing.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "supportive care (hydration, antipyretics, nutrition, treatment of secondary bacterial infections) PLUS two doses of vitamin A (retinyl palmitate) to replete retinol stores and reduce measles mortality and morbidity; there is no licensed effective antiviral for measles, so the controlling WHO standard is supportive care + vitamin A. Prevention is by MMR vaccine.",
+    "efficacy": {
+      "endpoint": "measles-specific mortality (vitamin A, >=2 doses, treated vs untreated)",
+      "value": 0.62,
+      "ci": [
+        0.19,
+        0.82
+      ],
+      "comparator": "supportive care without vitamin A (no vitamin A treatment)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Sudfeld CR, Navar AM, Halsey NA. Effectiveness of measles vaccination and vitamin A treatment. Int J Epidemiol 2010;39 Suppl 1:i48-i55. Meta-analysis of 3 RCTs: at least two doses of vitamin A (200,000 IU children, 100,000 IU infants) reduced measles mortality by 62% (RR 0.38; 95% CI 0.18-0.81). WHO recommends two-dose vitamin A for all children with measles.",
+        "doi_pmid": "20348126",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2845860/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Vitamin A measles-mortality benefit cross-verified: Sudfeld 2010 meta-analysis (PMC2845860 L7,L24,L30: 2-dose RR 0.38, 62% reduction) vs the WHO/UNICEF standing recommendation it cites (two-dose vitamin A for all measles cases). Concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "vitamin A: transient bulging fontanelle/headache/vomiting at high single doses (self-limited); risk of hypervitaminosis A only with sustained overdosing",
+        "supportive care is benign; no effective licensed antiviral exists for measles"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "WHO recommends, for every child diagnosed with measles, two doses of vitamin A 24 hours apart (50,000 IU <6mo; 100,000 IU 6-11mo; 200,000 IU >=12mo) plus supportive care; no specific antiviral is recommended. Summarized and meta-analyzed in Sudfeld CR et al., Int J Epidemiol 2010;39(Suppl1):i48-i55 (PMC2845860 L13, L30).",
+        "doi_pmid": "20348126",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2845860/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Strebel PM, Grabowsky M, Hoekstra E, Gay A, Cochi S. Evolution and Contribution of a Global Partnership against Measles and Rubella, 2001-2023. Vaccines (Basel) 2024. Estimated global measles deaths fell from 773,000 in 2000 to 136,000 in 2022 (an 82% reduction); 89,780 deaths at the 2016 record low; vaccination prevented ~57 million deaths cumulatively.",
+        "doi_pmid": "38932363",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11209578/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Global measles mortality cross-read: Strebel 2024 (PMC11209578 L30: 136,000 deaths in 2022) vs Sudfeld 2010 (PMC2845860 L26: 197,000 in 2007, 750,000 in 2000) vs Sim 2024 (PMC12480071 L32: WHO reports measles deaths rose 94% during 2021-2022). Order-of-magnitude concordant; 136,000 (2022, most recent published) used.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "retinol (vitamin A)",
+        "brand": "vitamin A (retinyl palmitate) capsules/injection (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: 4 drugsfda entries for vitamin A. Off-patent essential nutrient; WHO Essential Medicine.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vitamin+a%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 4,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query (drugsfda, vitamin a): 4 entries; vitamin A is an off-patent WHO Essential Medicine, universally generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vitamin+a%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "vitamin A generic availability confirmed by own openFDA drugsfda query (4 entries) and WHO Essential Medicines listing.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "identical to frontier — supportive care + two-dose vitamin A. Every component (vitamin A, antipyretics, fluids, antibiotics for secondary infection) is a generic-available molecule, so generic_best == frontier_soc and R=1 by identity.",
+    "efficacy": {
+      "endpoint": "measles-specific mortality (vitamin A >=2 doses)",
+      "value": 0.62,
+      "ci": [
+        0.19,
+        0.82
+      ],
+      "comparator": "no vitamin A (identical regimen to frontier)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Same regimen as frontier: two-dose generic vitamin A + supportive care (Sudfeld 2010, PMC2845860). Efficacy retention = 1 by identity.",
+        "doi_pmid": "20348126",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2845860/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic regimens are identical (generic vitamin A + supportive care); R=1 by identity.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (generic vitamin A)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "Own openFDA query: vitamin A has 4 marketed drugsfda entries (generic_available true); the entire measles standard of care is generic-available, so the generic regimen IS the frontier.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vitamin+a%22&limit=50",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "measles, mumps, rubella vaccine (MMR)",
+          "brand": "M-M-R II / Priorix",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Live attenuated MMR vaccine (M-M-R II/Merck, Priorix/GSK). Prevention, not treatment. Not a treatment-arm comparator; listed as the controlling preventive frontier.",
+                "url": "https://www.cdc.gov/vaccines/vpd/measles/index.html",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "purple_book"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "MMR vaccine is a branded biologic (Merck M-M-R II; GSK Priorix). Not generic; prevention frontier note.",
+                "url": "https://www.cdc.gov/vaccines/vpd/measles/index.html",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "live attenuated vaccine — measles is overwhelmingly a vaccine-PREVENTABLE disease; two MMR doses are ~97-98% effective at preventing measles. The true frontier against measles burden is prevention, not acute drug therapy.",
+      "efficacy": {
+        "endpoint": "prevention of measles disease (vaccine effectiveness)",
+        "value": 0.85,
+        "ci": [
+          0.83,
+          0.87
+        ],
+        "comparator": "unvaccinated",
+        "trial_ref": {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Sudfeld CR, Navar AM, Halsey NA. Int J Epidemiol 2010;39(Suppl1):i48-i55. Meta-analysis: one dose of measles vaccine 85% (95% CI 83-87) effective at preventing measles disease; ~95% at >=1yr, ~98% for two doses (serology).",
+          "doi_pmid": "20348126",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2845860/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "fever, transient rash, rare febrile seizure; contraindicated in pregnancy and severe immunocompromise (live vaccine)"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Sudfeld 2010 (PMC2845860 L7): measles vaccine 85% effective preventing measles disease. Prevention is the dominant intervention; acute therapy is supportive + vitamin A.",
+          "doi_pmid": "20348126",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2845860/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "measles-specific mortality / acute management — frontier and generic are the SAME regimen (supportive care + two-dose generic vitamin A); no licensed antiviral exists.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Sudfeld CR, Navar AM, Halsey NA. Effectiveness of measles vaccination and vitamin A treatment. Int J Epidemiol 2010;39(Suppl1):i48-i55 — codifies the WHO standard: supportive care + two-dose vitamin A for acute measles (RR 0.38 for >=2 doses); MMR vaccine for prevention.",
+      "doi_pmid": "20348126",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2845860/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Measles acute SoC (supportive + vitamin A) and prevention (MMR) cross-verified between Sudfeld 2010 meta-analysis (PMC2845860) and WHO measles clinical-management recommendation it summarizes. Concur; no effective licensed antiviral.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

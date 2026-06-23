@@ -1,0 +1,250 @@
+{
+  "disease_id": "nephrotic-syndrome",
+  "node": {
+    "name": "Nephrotic Syndrome (primary; minimal change disease / FSGS)",
+    "system": "Nephrology / Urology",
+    "type": "syndrome",
+    "chronicity": "chronic",
+    "lifestyle_modifiable": false
+  },
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Jakubowska Z, Wantoch-Rekowski F, Malyszko JS, Malyszko J. IgA Nephropathy: Epidemiology, Outcomes, and Insights for Primary Glomerulonephritides. J Clin Med 2026;15:2046. (cites GBD 2019: glomerulonephritis-attributable CKD 17.3M prevalent cases, 183,700 deaths globally). Minimal change disease accounts for ~10% of adult nephrotic syndrome; FSGS incidence ~0.8/100,000/yr; MCD incidence ~0.6/100,000/yr.",
+      "doi_pmid": "PMC12986173",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12986173/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "nephrotic-syndrome",
+      "stratum": {
+        "line_of_therapy": "First-line induction + relapse management",
+        "population": "Adults with primary nephrotic syndrome (minimal change disease / FSGS), steroid-sensitive through steroid-dependent / frequently-relapsing"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "prednisone",
+            "brand": "Prednisone",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8168218", "expiry": "2028-01-07" },
+                { "patent_no": "9504699", "expiry": "2027-08-03" }
+              ],
+              "cliff_date": "2028-01-07",
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "FDA Orange Book / openFDA drugsfda — prednisone (immediate-release base molecule generic for decades; listed patents apply to a delayed-release formulation only).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — prednisone, 22 marketed ANDA generics (data/drug-facts.json).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "tacrolimus",
+            "brand": "Prograf",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — tacrolimus, multiple marketed ANDA generics; base patents long expired.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 18,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda query — tacrolimus returns 18 marketed ANDA applications (Prescription).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "rituximab",
+            "brand": "Rituxan / Truxima / Ruxience / Riabni",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": { "ref_product": "Rituxan (BLA103705, Genentech)", "biosimilars": ["Truxima (BLA761088, Celltrion)", "Ruxience (BLA761103, Pfizer)", "Riabni (BLA761140, Amgen)"] },
+              "cliff_date": null,
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — rituximab: reference Rituxan plus three marketed biosimilars (Truxima, Ruxience, Riabni).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 3,
+              "in_shortage": false,
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — three FDA-licensed rituximab biosimilars marketed (Truxima 2018, Ruxience 2019, Riabni 2020).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          }
+        ],
+        "mechanism_class": "Glucocorticoid (induction) + calcineurin inhibitor (steroid-sparing) + anti-CD20 B-cell depletion (steroid-dependent/frequently-relapsing)",
+        "efficacy": {
+          "endpoint": "Complete remission of proteinuria (adults, MCD)",
+          "value": 0.9,
+          "comparator": "untreated / supportive care (~50-70% spontaneous remission over 1-3 yr)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Koirala A, Jefferson JA. Steroid Minimization in Adults with Minimal Change Disease. Glomerular Dis (review). With prolonged (up to 24 wk) corticosteroid treatment ~90% of adults with MCD achieve complete remission; tacrolimus RCT (Li et al.) remission 98.3% vs prednisone 96.2%.",
+            "doi_pmid": "PMC9677715",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9677715/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["Cushingoid effects, hyperglycemia, infection, osteoporosis (corticosteroids)", "nephrotoxicity, tremor, hypertension, diabetes (calcineurin inhibitors)", "infusion reactions, hypogammaglobulinemia, infection (rituximab)"]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Koirala A, Jefferson JA. Steroid Minimization in Adults with Minimal Change Disease. Corticosteroids are the backbone of MCD therapy; calcineurin inhibitors (tacrolimus/cyclosporine) with reduced-dose steroids are effective steroid-sparing first-line alternatives; rituximab is standard of care for steroid-dependent/frequently-relapsing disease.",
+            "doi_pmid": "PMC9677715",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9677715/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": { "method": "Tacrolimus-vs-prednisone RCT (Li et al., 96.2% vs 98.3% remission) and rituximab RCTs (Ravani, Iijima) cross-confirmed within the same review; KDIGO 2021 GN guideline concordant.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "prednisolone",
+            "brand": "Prednisolone (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — prednisolone, 17 marketed ANDA generics.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisolone%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 17,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — prednisolone returns 17 marketed ANDA applications.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisolone%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+              ],
+              "retrieved": "2026-06-23"
+            }
+          },
+          {
+            "inn": "tacrolimus",
+            "brand": "Tacrolimus (generic)",
+            "modality": "small_molecule",
+            "patent_status": { "orange_book_patents": [], "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — tacrolimus generic.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" } ], "retrieved": "2026-06-23" },
+            "generic_status": { "generic_available": true, "n_anda_marketed": 18, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — 18 marketed ANDA generics.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }
+          },
+          {
+            "inn": "rituximab",
+            "brand": "Truxima / Ruxience / Riabni (biosimilars)",
+            "modality": "biologic",
+            "patent_status": { "orange_book_patents": [], "purple_book": { "ref_product": "Rituxan", "biosimilars": ["Truxima", "Ruxience", "Riabni"] }, "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — 3 marketed rituximab biosimilars.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" },
+            "generic_status": { "generic_available": true, "n_anda_marketed": null, "biosimilars_marketed": 3, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — Truxima/Ruxience/Riabni marketed biosimilars.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }
+          }
+        ],
+        "mechanism_class": "Glucocorticoid + calcineurin inhibitor + anti-CD20 biosimilar — identical molecular toolkit to frontier",
+        "efficacy": {
+          "endpoint": "Complete remission of proteinuria (adults, MCD)",
+          "value": 0.9,
+          "comparator": "untreated / supportive care",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Koirala A, Jefferson JA. Same molecules as frontier (prednisolone, tacrolimus, rituximab biosimilar); equivalent efficacy. Tacrolimus RCT remission 98.3% vs prednisone 96.2%.",
+            "doi_pmid": "PMC9677715",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9677715/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": { "key_toxicities": ["identical to frontier — same molecules"] },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Koirala A, Jefferson JA. Steroid Minimization in Adults with Minimal Change Disease. The complete frontier regimen for nephrotic syndrome (corticosteroids, calcineurin inhibitors, rituximab) is assemblable entirely from generic / biosimilar molecules.",
+            "doi_pmid": "PMC9677715",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9677715/",
+            "retrieved": "2026-06-23",
+            "corpus_tag": "pmc",
+            "verification": { "method": "openFDA generic counts (prednisolone 17 ANDA, tacrolimus 18 ANDA, rituximab 3 biosimilars) confirm full generic availability of frontier molecules.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [ { "inn": "sparsentan", "brand": "Filspari", "modality": "small_molecule", "patent_status": { "orange_book_patents": [], "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "FDA approval — sparsentan (Filspari), on-patent dual ETA/ARB; approved for FSGS proteinuria pathway under evaluation.", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/", "retrieved": "2026-06-23", "corpus_tag": "fda" } ], "retrieved": "2026-06-23" }, "generic_status": { "generic_available": false, "n_anda_marketed": 0, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — sparsentan NDA only, no ANDA.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sparsentan%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" } } ],
+          "mechanism_class": "Dual endothelin-A / angiotensin-II receptor antagonist (anti-proteinuric; FSGS)",
+          "efficacy": { "endpoint": "Proteinuria reduction (FSGS / DUET, interim)", "value": null, "comparator": "irbesartan", "trial_ref": { "source_type": "rct", "authority_tier": 3, "citation": "Komers R et al. Sparsentan vs irbesartan in primary FSGS (DUET). Kidney Int Rep 2017;2:654-664.", "doi_pmid": "29142983", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/", "retrieved": "2026-06-23", "corpus_tag": "pmc" } },
+          "safety": { "key_toxicities": ["hypotension", "hyperkalemia", "hepatotoxicity (boxed)", "embryo-fetal toxicity (boxed)"] },
+          "status": "investigational",
+          "evidence": [ { "source_type": "rct", "authority_tier": 3, "citation": "Komers R et al. Efficacy and safety of sparsentan compared with irbesartan in primary FSGS (DUET). Kidney Int Rep 2017;2:654-664.", "doi_pmid": "29142983", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/", "retrieved": "2026-06-23", "corpus_tag": "pmc" } ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "rationale": "The entire frontier standard of care for primary nephrotic syndrome — corticosteroids (induction), calcineurin inhibitors (steroid-sparing), and rituximab (steroid-dependent/frequently-relapsing) — is built from molecules that are all generic- or biosimilar-available. generic_best uses the identical molecules, so R = 1.",
+        "verification": { "method": "Tacrolimus-vs-prednisone head-to-head RCT (98.3% vs 96.2% remission) plus openFDA generic counts establish frontier = generic.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Koirala A, Jefferson JA. Steroid Minimization in Adults with Minimal Change Disease (reviews KDIGO 2021 Glomerular Diseases guideline-concordant practice).",
+          "doi_pmid": "PMC9677715",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9677715/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Ren H et al. Rituximab treatment in adults with refractory minimal change disease or FSGS. (remission, fewer relapses, reduced costs).",
+          "doi_pmid": "PMC5706808",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5706808/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-23",
+      "state": "verified"
+    }
+  ]
+}

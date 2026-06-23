@@ -2,6 +2,7 @@
 
 - acetaminophen-overdose
 - acne-vulgaris
+- acromegaly
 - acute-agitation
 - acute-cholangitis
 - acute-decompensated-heart-failure
@@ -33,6 +34,7 @@
 - bipolar-disorder
 - bladder-cancer
 - breast-cancer
+- bronchiolitis-rsv
 - c-difficile-colitis
 - cancer-cachexia
 - cardiac-arrest
@@ -61,6 +63,8 @@
 - copd-chronic
 - copd-exacerbation
 - crohn-disease
+- croup
+- cushing-syndrome
 - cystic-fibrosis
 - dengue
 - diabetic-ketoacidosis
@@ -76,6 +80,7 @@
 - essential-tremor
 - febrile-neutropenia
 - follicular-lymphoma
+- food-allergy
 - gastric-cancer
 - gaucher-disease
 - generalized-anxiety-disorder
@@ -93,20 +98,24 @@
 - hypercalcemia-of-malignancy
 - hyperkalemia
 - hyperosmolar-hyperglycemic-state
+- hyperprolactinemia
 - hypertensive-emergency
 - hypothyroidism
 - idiopathic-pulmonary-fibrosis
+- iga-nephropathy
 - immune-thrombocytopenia
 - infective-endocarditis
 - intracerebral-hemorrhage
 - iron-deficiency-anemia
 - irritable-bowel-syndrome
+- kawasaki-disease
 - leishmaniasis
 - leprosy
 - lymphatic-filariasis
 - major-depressive-disorder
 - malaria
 - malignant-cord-compression
+- measles
 - melanoma
 - menopausal-symptoms
 - multiple-myeloma
@@ -114,6 +123,7 @@
 - myasthenic-crisis
 - necrotizing-fasciitis
 - neovascular-amd
+- nephrotic-syndrome
 - neuroleptic-malignant-syndrome
 - nsclc
 - nstemi-unstable-angina
@@ -128,12 +138,14 @@
 - pancreatic-cancer
 - panic-disorder
 - parkinson-disease
+- pertussis
 - phenylketonuria
 - plaque-psoriasis
 - polycystic-ovary-syndrome
 - post-traumatic-stress-disorder
 - postpartum-hemorrhage
 - preeclampsia-eclampsia
+- primary-hyperaldosteronism
 - prostate-cancer
 - psoriatic-arthritis
 - pyelonephritis-urosepsis
@@ -164,6 +176,7 @@
 - symptomatic-bradycardia
 - syphilis
 - systemic-lupus-erythematosus
+- tetanus
 - thyroid-storm
 - toxic-alcohol-poisoning
 - trigeminal-neuralgia

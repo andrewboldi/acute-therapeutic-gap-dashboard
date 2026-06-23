@@ -1,0 +1,331 @@
+{
+  "disease_id": "croup",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "children (mild-to-severe croup)"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "dexamethasone",
+        "brand": "dexamethasone (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "12144889",
+              "expiry": "2041-04-26"
+            }
+          ],
+          "cliff_date": "2041-04-26",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: tCliff 2041-04-26 = branded formulation patents, nGen=49). Molecule off-patent; 49 marketed generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 49,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2019-02-08",
+          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: nGen=49, shortage=true). Availability independent of injectable shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "dexamethasone 49 generics + shortage from FDA-resolved drug-facts.json; availability and shortage separate per brief.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "epinephrine",
+        "brand": "nebulized racemic epinephrine / epinephrine (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: tCliff 2045-01-17 = branded device patents, nGen=27). Molecule unpatented; nebulized/injectable epinephrine generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-02-22",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). Generic nebulized/injectable epinephrine widely marketed; shortage handled separately.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "epinephrine 27 generics + shortage from FDA-resolved drug-facts.json; availability independent of shortage.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "single-dose corticosteroid (dexamethasone 0.6 mg/kg PO/IM/IV, max ~16 mg) reduces airway mucosal edema and the rate of return visits/admission for ALL severities; for moderate-to-severe croup with stridor at rest, add nebulized epinephrine (racemic or L-epinephrine) for rapid (but transient) reduction of upper-airway obstruction. Humidified air is NOT effective.",
+    "efficacy": {
+      "endpoint": "reduction in croup severity score / return visits / hospitalization (corticosteroid vs placebo)",
+      "value": 1,
+      "comparator": "placebo / supportive care alone",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Bjornson CL, Johnson DW. Croup. Lancet 2008 (PMC7138055): corticosteroids (dexamethasone) and nebulized epinephrine are the effective treatments; corticosteroids reduce symptoms, return visits and length of stay across severities; humidified air is ineffective (L32). (Cochrane: dexamethasone reduces re-presentation and admission.)",
+        "doi_pmid": "18295000",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7138055/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Croup SoC (single-dose dexamethasone for all severities + nebulized epinephrine for moderate-severe; humidified air ineffective) cross-verified between Bjornson & Johnson Lancet 2008 review (PMC7138055 L32,L35) and Elliott & Williamson 2017 systematic review (PMC5738747 L9: dexamethasone the reference corticosteroid). Concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "single-dose dexamethasone: negligible toxicity",
+        "nebulized epinephrine: transient tachycardia/pallor; rebound obstruction possible -> observe >=2-4h after administration"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Bjornson CL, Johnson DW. Croup. Lancet 2008;371:329-339 (PMC7138055) — dexamethasone + nebulized epinephrine are the evidence-based treatments; humidified air and heliox not recommended (L32-L36).",
+        "doi_pmid": "18295000",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7138055/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Elliott AC, Williamson GR. Systematic review of prednisolone for mild-to-moderate croup. Open Nurs J 2017 (PMC5738747 L9): dexamethasone is the established single-dose corticosteroid reference; prednisolone is as effective initially but less effective at preventing re-presentation.",
+        "doi_pmid": "29290882",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5738747/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "dexamethasone",
+        "brand": "dexamethasone (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "12144889",
+              "expiry": "2041-04-26"
+            }
+          ],
+          "cliff_date": "2041-04-26",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: tCliff 2041-04-26 = branded formulation patents, nGen=49). Molecule off-patent; 49 marketed generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 49,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2019-02-08",
+          "shortage_note": "Unavailable — New NDC 76045-0210-10 (RFID)",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (dexamethasone: nGen=49, shortage=true). Availability independent of injectable shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dexamethasone%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "dexamethasone 49 generics + shortage from FDA-resolved drug-facts.json; availability and shortage separate per brief.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "epinephrine",
+        "brand": "nebulized racemic epinephrine / epinephrine (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: tCliff 2045-01-17 = branded device patents, nGen=27). Molecule unpatented; nebulized/injectable epinephrine generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-02-22",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). Generic nebulized/injectable epinephrine widely marketed; shortage handled separately.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "epinephrine 27 generics + shortage from FDA-resolved drug-facts.json; availability independent of shortage.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "identical to frontier — generic dexamethasone (49 generics) + generic nebulized epinephrine (27 generics). Entire croup standard of care is generic, so generic_best == frontier_soc, R=1 by identity. (Generic prednisolone/budesonide are alternative generic steroids if dexamethasone is short.)",
+    "efficacy": {
+      "endpoint": "croup severity / return visits / hospitalization",
+      "value": 1,
+      "comparator": "identical to frontier (generic dexamethasone +/- nebulized epinephrine)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Same molecules as frontier (generic dexamethasone + generic nebulized epinephrine; Bjornson & Johnson 2008 PMC7138055). Efficacy retention = 1 by identity.",
+        "doi_pmid": "18295000",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7138055/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic identical (generic dexamethasone + generic nebulized epinephrine); R=1 by identity.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier; dexamethasone in injectable shortage but oral/multiple generic steroids available"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "data/drug-facts.json: dexamethasone nGen=49, epinephrine nGen=27 (both generic_available true). Croup standard of care is fully generic; generic regimen IS the frontier.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dexamethasone%22&limit=50",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "croup severity / return visits — frontier and generic are the SAME molecules (generic dexamethasone + nebulized epinephrine).",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Bjornson CL, Johnson DW. Croup. Lancet 2008;371:329-339 (PMC7138055) — single-dose dexamethasone (all severities) plus nebulized epinephrine (moderate-severe) are the standard; both are generic.",
+      "doi_pmid": "18295000",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7138055/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Croup SoC cross-verified between Bjornson & Johnson Lancet 2008 (PMC7138055) and Elliott & Williamson 2017 steroid systematic review (PMC5738747). Concur; entirely generic.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

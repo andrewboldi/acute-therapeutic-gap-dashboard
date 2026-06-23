@@ -1,0 +1,498 @@
+{
+  "disease_id": "acromegaly",
+  "stratum": {
+    "line_of_therapy": "First-line medical therapy (after / when not cured by transsphenoidal surgery)",
+    "population": "Adults with persistent acromegaly and elevated IGF-1 after surgery, or surgery not feasible"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "octreotide",
+        "brand": "Sandostatin LAR / generic octreotide",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "12350475",
+              "expiry": "2041-12-29"
+            }
+          ],
+          "cliff_date": "2041-12-29",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA Orange Book / openFDA — octreotide acetate; immediate-release/depot generics marketed (listed patents apply to a newer long-acting formulation only).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22octreotide%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — octreotide acetate: 14 marketed ANDA generics (data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22octreotide%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "lanreotide",
+        "brand": "Somatuline Depot / generic lanreotide acetate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — lanreotide acetate now has a marketed ANDA generic (InvaGen, ANDA217193) in addition to reference Somatuline Depot.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lanreotide%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 1,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — lanreotide: 1 marketed ANDA generic (lanreotide acetate, InvaGen Prescription) plus a 505(b)(2) NDA.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lanreotide%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "pegvisomant",
+        "brand": "Somavert",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Somavert (BLA, Pfizer)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA Purple Book / openFDA — pegvisomant (Somavert), GH-receptor antagonist; BLA only, no marketed biosimilar.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pegvisomant%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda — pegvisomant: BLA only (1 application), no biosimilar marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pegvisomant%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "First-generation somatostatin receptor ligands (octreotide/lanreotide) +/- GH-receptor antagonist (pegvisomant) or second-generation SRL (pasireotide) for resistant disease — after transsphenoidal surgery",
+    "efficacy": {
+      "endpoint": "Biochemical disease control (IGF-1 normalization), first-generation SRL monotherapy",
+      "value": 0.4,
+      "comparator": "untreated persistent acromegaly",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Brunetti A, Antonini S, et al. Clinical Management of Acromegaly: Therapeutic Frontiers and New Perspectives for Somatostatin Receptor Ligands. Medicina 2022;58:794. First-generation SRLs (octreotide, lanreotide) achieve ~40% clinical/biochemical disease control and tumor shrinkage in ~60%; pegvisomant normalizes IGF-1 in 53.7% at 1 year (ACROSTUDY).",
+        "doi_pmid": "PMC9228014",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228014/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "gastrointestinal upset, cholelithiasis, injection-site reactions, bradycardia (somatostatin analogs)",
+        "hepatotoxicity, lipohypertrophy (pegvisomant)",
+        "hyperglycemia (pasireotide)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Brunetti A, Antonini S, et al. Clinical Management of Acromegaly. First-generation SRLs are first-line medical therapy; pasireotide (second-generation) and pegvisomant are reserved for SRL-resistant disease.",
+        "doi_pmid": "PMC9228014",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228014/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Brunetti SRL review and the multidisciplinary acromegaly consensus (Giustina et al. 2020, cited therein) concur that first-generation SRLs (octreotide/lanreotide) are first-line medical therapy with ~40% control; pegvisomant ACROSTUDY 53.7% IGF-1 normalization independently reported.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "octreotide",
+        "brand": "Octreotide (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — octreotide acetate generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22octreotide%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 14,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — 14 marketed ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22octreotide%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "lanreotide",
+        "brand": "Lanreotide acetate (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — lanreotide acetate ANDA generic (InvaGen).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lanreotide%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 1,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — 1 marketed ANDA generic (lanreotide acetate, InvaGen Prescription).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lanreotide%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "cabergoline",
+        "brand": "Cabergoline (generic; adjunct for mild IGF-1 elevation)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — cabergoline generic; dopamine agonist adjunct in acromegaly with minor hormonal hypersecretion.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 5,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — 5 marketed ANDA generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cabergoline%22+AND+application_number:ANDA*",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "Generic first-generation somatostatin receptor ligands (octreotide / lanreotide) — identical first-line medical class as frontier; generic cabergoline adjunct for minor hypersecretion",
+    "efficacy": {
+      "endpoint": "Biochemical disease control (IGF-1 normalization), first-generation SRL monotherapy",
+      "value": 0.4,
+      "comparator": "untreated persistent acromegaly",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Brunetti A, Antonini S, et al. Clinical Management of Acromegaly. Generic octreotide and lanreotide are the identical first-line molecules; ~40% biochemical control. Same agents as frontier.",
+        "doi_pmid": "PMC9228014",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228014/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier first-line — same SRL molecules"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Brunetti A, Antonini S, et al. Clinical Management of Acromegaly. The first-line medical standard (first-generation somatostatin analogs octreotide and lanreotide) is fully generic-available; only the resistant-disease escalation agents (pegvisomant, pasireotide, oral octreotide) remain on-patent.",
+        "doi_pmid": "PMC9228014",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228014/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "openFDA confirms octreotide (14 ANDA) and lanreotide (1 ANDA) generic availability; Brunetti review confirms these are the first-line molecules.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "pasireotide",
+          "brand": "Signifor LAR",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "FDA — pasireotide LAR, second-generation SRL, on-patent.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pasireotide%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "fda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA — pasireotide NDA only.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pasireotide%22",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "Second-generation multi-receptor somatostatin ligand (SSTR5-preferring) for SRL-resistant disease",
+      "efficacy": {
+        "endpoint": "Likelihood of disease control vs octreotide LAR (head-to-head, treatment-naive)",
+        "value": null,
+        "comparator": "octreotide LAR",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Colao A et al. Pasireotide vs octreotide LAR in acromegaly (head-to-head phase 3). Patients on pasireotide LAR were 63% more likely to achieve disease control; PAOLA: control in up to 20% (37% extension) of FG-SRL-uncontrolled patients (cited in Brunetti review).",
+          "doi_pmid": "PMC9228014",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228014/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "hyperglycemia/diabetes",
+          "cholelithiasis",
+          "QT prolongation"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Brunetti A et al. Clinical Management of Acromegaly (PAOLA, head-to-head pasireotide vs octreotide).",
+          "doi_pmid": "PMC9228014",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228014/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    },
+    {
+      "drugs": [
+        {
+          "inn": "octreotide",
+          "brand": "Mycapssa (oral octreotide)",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "FDA — Mycapssa (oral octreotide capsules), on-patent delivery formulation approved 2020.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228014/",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "fda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Oral octreotide (Mycapssa) proprietary oral formulation; no ANDA — distinct from generic injectable octreotide.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228014/",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "Oral somatostatin analog (maintenance of biochemical response without injections)",
+      "efficacy": {
+        "endpoint": "Maintenance of biochemical response vs injectable SRL (MPOWERED, non-inferiority)",
+        "value": null,
+        "comparator": "injectable SRL",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "MPOWERED phase 3 (cited in Brunetti review): 91% of oral-octreotide patients vs 100% of injectable maintained biochemical response — non-inferiority met (margin 20%).",
+          "doi_pmid": "PMC9228014",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228014/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "gastrointestinal upset",
+          "cholelithiasis"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Brunetti A et al. Clinical Management of Acromegaly (MPOWERED, oral octreotide non-inferiority).",
+          "doi_pmid": "PMC9228014",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228014/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "comparative outcome",
+    "efficacy_retention": [
+      0.85,
+      1
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Brunetti A, Antonini S, et al. Clinical Management of Acromegaly: Therapeutic Frontiers and New Perspectives for Somatostatin Receptor Ligands. Medicina 2022;58:794 (reflects Giustina et al. multidisciplinary acromegaly consensus, Rev Endocr Metab Disord 2020).",
+      "doi_pmid": "PMC9228014",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9228014/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 0.6,
+  "last_verified": "2026-06-23",
+  "state": "provisional"
+}

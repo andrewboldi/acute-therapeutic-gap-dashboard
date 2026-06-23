@@ -1,0 +1,291 @@
+{
+  "disease_id": "pertussis",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "children/infants"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "azithromycin",
+        "brand": "azithromycin (generic Zithromax)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (azithromycin: nGen=34, generic_available_strict=true, no unexpired blocking patents recorded). Long off-patent macrolide.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 34,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (azithromycin: nGen=34 marketed generics, shortage=false).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "azithromycin 34 marketed generics from FDA-resolved drug-facts.json (openFDA drugsfda).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "macrolide antibiotic (azithromycin) to eradicate Bordetella pertussis from the nasopharynx and limit transmission, PLUS supportive care (oxygen, careful feeding/suctioning, monitoring for apnea in infants). Azithromycin 10 mg/kg/day x5 days is the first-line global standard; antibiotics shorten infectivity and, given early, mitigate symptoms.",
+    "efficacy": {
+      "endpoint": "reduction of cough duration / apnea when macrolide given early (and nasopharyngeal eradication of B. pertussis)",
+      "value": 1,
+      "comparator": "no/late antibiotic (supportive care alone); no placebo-controlled mortality RCT",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Tozzi AE, Croci I, Gesualdo F, et al. Effect of Early Administration of Clarithromycin or Azithromycin on Symptoms of Pertussis in Infants. 2025 (PMC11939657): early macrolide (azithromycin/clarithromycin) significantly reduced cough duration and the likelihood of apnea in infants with pertussis.",
+        "doi_pmid": "40051321",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11939657/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Azithromycin first-line + early benefit cross-verified: Expert consensus for pertussis in children (PMC11634942 L83: azithromycin 10 mg/kg/d x5d, macrolide primary therapy historically) and Tozzi 2025 infant trial (PMC11939657: early macrolide reduces cough duration and apnea). Concur. Caveat: erythromycin-resistant B. pertussis (ERBP) prevalent in China shifts first-line to TMP-SMX there (PMC11634942 L84).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "azithromycin: GI upset, QT prolongation (rare); infantile hypertrophic pyloric stenosis association with macrolides in neonates <1 month (use with caution)",
+        "macrolide-resistant B. pertussis (ERBP) reported, prevalent in China -> susceptibility-guided therapy / TMP-SMX alternative"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Mi YM, Deng JK, Zhang T, et al. Expert consensus for pertussis in children: new concepts in diagnosis and treatment. World J Pediatr 2024 (PMC11634942 L83): erythromycin, azithromycin and other macrolides have historically been the primary antibiotics for pertussis; azithromycin 10 mg/kg/dose daily for 5 days, oral preferred. Supportive treatment (oxygen, careful feeding) for severe paroxysmal cough/apnea (L79).",
+        "doi_pmid": "39638967",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11634942/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Tozzi AE et al. 2025 (PMC11939657): early clarithromycin/azithromycin reduced cough duration and apnea risk in infants with pertussis.",
+        "doi_pmid": "40051321",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11939657/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "azithromycin",
+        "brand": "azithromycin (generic Zithromax)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (azithromycin: nGen=34, generic_available_strict=true, no unexpired blocking patents recorded). Long off-patent macrolide.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 34,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (azithromycin: nGen=34 marketed generics, shortage=false).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "azithromycin 34 marketed generics from FDA-resolved drug-facts.json (openFDA drugsfda).",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "identical to frontier — azithromycin (34 marketed generics) + supportive care. The entire pertussis standard of care is generic-available, so generic_best == frontier_soc and R=1 by identity.",
+    "efficacy": {
+      "endpoint": "reduction of cough duration/apnea + nasopharyngeal eradication",
+      "value": 1,
+      "comparator": "identical to frontier (generic azithromycin)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Same molecule and regimen as frontier (generic azithromycin; Mi 2024 PMC11634942). Efficacy retention = 1 by identity.",
+        "doi_pmid": "39638967",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11634942/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic identical (generic azithromycin); R=1 by identity.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "data/drug-facts.json (azithromycin: nGen=34 marketed generics, generic_available true). First-line macrolide is generic; TMP-SMX (alternative for ERBP) is also generic. Generic regimen IS the frontier.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "acellular pertussis vaccine (DTaP/Tdap, incl. maternal Tdap)",
+          "brand": "Boostrix / Adacel / Infanrix",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Acellular pertussis-containing vaccines (DTaP infant series, Tdap adolescent/adult, maternal Tdap in pregnancy). Prevention frontier; branded biologics.",
+                "url": "https://www.cdc.gov/vaccines/vpd/pertussis/index.html",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "purple_book"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "DTaP/Tdap are branded vaccine biologics; not generic. Listed as the controlling preventive frontier (maternal Tdap protects young infants).",
+                "url": "https://www.cdc.gov/vaccines/vpd/pertussis/index.html",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "vaccination (infant DTaP series + maternal Tdap in pregnancy) is the dominant intervention against pertussis burden — most deaths occur in infants too young to be fully vaccinated, so maternal immunization is key. Acellular-vaccine waning immunity drives the ongoing resurgence; next-generation pertussis vaccines are in development.",
+      "efficacy": {
+        "endpoint": "prevention of infant pertussis (maternal Tdap / infant series)",
+        "value": 1,
+        "comparator": "unvaccinated",
+        "trial_ref": {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Cherry JD. Pertussis in Young Infants Throughout the World (PMC5106622): prevention relies on vaccination and antibiotic prophylaxis; household members are the primary source for vulnerable infants. Maternal Tdap and infant DTaP are the principal preventive tools.",
+          "doi_pmid": "27838669",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5106622/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "local injection-site reaction, fever; well-established safety in pregnancy (maternal Tdap)"
+        ]
+      },
+      "status": "approved",
+      "evidence": [
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Cherry JD (PMC5106622): vaccination-based prevention is central; antibiotics shorten infectivity but acute pertussis therapy is supportive + macrolide.",
+          "doi_pmid": "27838669",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5106622/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "pertussis symptom mitigation / B. pertussis eradication — frontier and generic are the SAME regimen (generic azithromycin + supportive care).",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Mi YM et al. Expert consensus for pertussis in children. World J Pediatr 2024 (PMC11634942) — macrolides (azithromycin 10 mg/kg/d x5d) plus supportive care are the standard; TMP-SMX where ERBP prevalent. All first-line agents are generic.",
+      "doi_pmid": "39638967",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11634942/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Pertussis first-line (azithromycin + supportive care) cross-verified between the 2024 expert consensus (PMC11634942) and the Tozzi 2025 infant macrolide trial (PMC11939657). Concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}

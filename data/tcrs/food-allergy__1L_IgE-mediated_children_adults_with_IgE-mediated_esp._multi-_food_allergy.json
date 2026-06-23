@@ -1,0 +1,395 @@
+{
+  "disease_id": "food-allergy",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "IgE-mediated",
+    "population": "children/adults with IgE-mediated (esp. multi-)food allergy"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "omalizumab",
+        "brand": "Xolair",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Xolair (omalizumab)",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Xolair (omalizumab, Genentech/Novartis), anti-IgE monoclonal antibody. FDA-approved for IgE-mediated food allergy Feb 2024 (>=1 yr). Single sponsor; on-patent (no biosimilar marketed).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omalizumab%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "purple_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": 0,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Own openFDA query: omalizumab returns 1 sponsor (GENENTECH, single BLA) => no biosimilar marketed; on-patent. This is the on-patent food-allergy frontier biologic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22omalizumab%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "omalizumab on-patent (single sponsor GENENTECH) confirmed by own openFDA drugsfda query (total=1); no biosimilar marketed.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      },
+      {
+        "inn": "epinephrine",
+        "brand": "epinephrine autoinjector / injection (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8367734",
+              "expiry": "2026-01-26"
+            },
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: tCliff 2045-01-17 = branded device patents, nGen=27). Molecule unpatented; generic autoinjectors/injection marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-02-22",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). Generic epinephrine autoinjectors/injection marketed; shortage handled separately.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "epinephrine 27 generics + shortage from FDA-resolved drug-facts.json; availability independent of shortage.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "disease-modifying frontier (since Feb 2024): omalizumab (anti-IgE mAb) to RAISE the allergen reaction threshold in selected patients with multi-food / high-risk IgE-mediated allergy (alone or as adjunct to oral immunotherapy), LAYERED ON the universal foundation of strict allergen avoidance + epinephrine autoinjector for accidental reactions. Oral immunotherapy (OIT; e.g. Palforzia for peanut) is an additional desensitization modality. The frontier ADDS threshold-raising immunomodulation on top of avoidance+epinephrine.",
+    "efficacy": {
+      "endpoint": "proportion tolerating >=600 mg peanut protein (single dose) without dose-limiting symptoms at DBPCFC (omalizumab monotherapy vs placebo, OUtMATCH Stage 1)",
+      "value": 0.67,
+      "ci": [
+        0.59,
+        0.74
+      ],
+      "comparator": "placebo (avoidance + epinephrine only, no threshold-raising therapy)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Wood RA, Chinthrajah RS, et al. OUtMATCH (Omalizumab as Monotherapy and as Adjunct Therapy to Multiallergen OIT). NEJM 2024; reviewed in Mustafa & Sokol, J Food Allergy 2025 (PMC12322909 L22): in OUtMATCH Stage 1, 177 children with peanut + >=2 other food allergies; 67% of omalizumab vs 7% of placebo tolerated >=600 mg peanut protein without dose-limiting symptoms; similar benefit for egg, milk, walnut, hazelnut, wheat; 47% tolerated all three of their foods. FDA approved omalizumab for food allergy Feb 2024.",
+        "doi_pmid": "40539736",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12322909/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Omalizumab food-allergy efficacy cross-verified: OUtMATCH Stage 1 (Wood NEJM 2024) as reported in Mustafa & Sokol review (PMC12322909 L22: 67% vs 7% tolerating >=600mg peanut) and GA2LEN ANACARE consensus (PMC11540805 L89: omalizumab raises reaction thresholds 2-3x, OUtMATCH superior to placebo) and Buono 2025 meta-analysis (PMC11946088: omalizumab+OIT raises desensitization). FDA approval Feb 2024 (PMC11540805 L79). Concur.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "omalizumab: injection-site reactions; anaphylaxis ~0.1-0.2% (black-box; mostly first doses); small malignancy signal not confirmed in EXCELS registry; given in medical setting initially",
+        "epinephrine still required - omalizumab does NOT eliminate reaction risk, it raises the threshold",
+        "OIT: frequent systemic/GI reactions, ~10% systemic reactions during escalation"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Zuberbier T, Muraro A, Nurmatov U, et al. GA2LEN ANACARE consensus statement: Potential of omalizumab in food allergy management. Clin Transl Allergy 2024 (PMC11540805 L79,L89,L102-103): omalizumab is the only available drug to mechanistically reduce IgE-mediated food-allergy reactions; FDA-approved Feb 2024; recommended for SELECTED patients (multi-food, low threshold, OIT failures, high anaphylaxis risk); avoidance + epinephrine remains the baseline (L75).",
+        "doi_pmid": "39506263",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11540805/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "OUtMATCH (Wood RA et al., NEJM 2024), via Mustafa & Sokol (PMC12322909 L22): omalizumab monotherapy 67% vs placebo 7% tolerating >=600 mg peanut protein; basis for FDA approval.",
+        "doi_pmid": "40539736",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12322909/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Buono EV, Gianni G, Scavone S, Esposito S, Caffarelli C. Omalizumab and OIT in IgE-Mediated Food Allergy in Children: Systematic Review and Meta-Analysis (PMC11946088): omalizumab + OIT significantly increased desensitization and reduced adverse reactions vs OIT alone.",
+        "doi_pmid": "40136784",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11946088/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "epinephrine",
+        "brand": "epinephrine autoinjector / injection (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8367734",
+              "expiry": "2026-01-26"
+            },
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: tCliff 2045-01-17 = branded device patents, nGen=27). Molecule unpatented; generic autoinjectors/injection marketed.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-23"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-02-22",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). Generic epinephrine autoinjectors/injection marketed; shortage handled separately.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "epinephrine 27 generics + shortage from FDA-resolved drug-facts.json; availability independent of shortage.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-23"
+        }
+      }
+    ],
+    "mechanism_class": "GENERIC-BEST = strict allergen avoidance (dietary, non-pharmacologic) + generic epinephrine autoinjector to TREAT accidental reactions/anaphylaxis. This is the historical mainstay and remains universally first-line, but it does NOT raise the reaction threshold or modify disease — it manages reactions when they occur. No generic agent reproduces omalizumab's threshold-raising effect (omalizumab is on-patent; no biosimilar). OIT desensitization (Palforzia, on-patent; or unbranded food OIT) is a separate non-generic modality.",
+    "efficacy": {
+      "endpoint": "clinical protection from food-allergic reactions / threshold elevation (avoidance + epinephrine vs omalizumab-augmented care)",
+      "value": [
+        0.65,
+        0.85
+      ],
+      "comparator": "placebo / no threshold-raising therapy (same c_0 as OUtMATCH)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Avoidance + generic epinephrine (the universal mainstay, and the foundation omalizumab is ADDED to) prevents and effectively treats the great majority of food-allergic reactions and remains highly effective at preventing fatal anaphylaxis - but it does NOT raise the allergen reaction threshold. On the OUtMATCH threshold endpoint the placebo (avoidance + epinephrine) arm achieved only 7% tolerating >=600 mg peanut vs 67% with omalizumab (Mustafa & Sokol PMC12322909 L22; GA2LEN PMC11540805 L75,L89). Because the generic regimen retains the core clinical protection (reaction treatment + avoidance) while lacking only the incremental threshold-raising/desensitization benefit, R is modeled MODERATE [0.65-0.85]; omalizumab/OIT raise thresholds, generics treat reactions.",
+        "doi_pmid": "39506263",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11540805/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Generic-best (avoidance + epinephrine) vs frontier (omalizumab/OIT) gap cross-verified: GA2LEN ANACARE 2024 (PMC11540805 L75: avoidance+adrenaline was the prior mainstay; L89: omalizumab raises thresholds 2-3x) and OUtMATCH placebo-arm 7% vs 67% (PMC12322909 L22). Avoidance+epinephrine remains essential and prevents most clinical reactions, but does not raise threshold -> MODERATE gap. Concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "epinephrine autoinjector: transient tachycardia/tremor; epinephrine in active FDA shortage (drug-facts.json shortage=true) - supply constraint handled separately",
+        "burden of strict avoidance: nutritional/psychosocial impact, accidental exposures still occur"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "GA2LEN ANACARE consensus 2024 (PMC11540805 L75): 'the mainstay of management was to avoid the trigger food allergens and prescribe adrenaline (epinephrine) autoinjectors for use in the event of an allergic reaction' - the generic baseline that omalizumab is now layered upon for selected patients.",
+        "doi_pmid": "39506263",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11540805/",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "data/drug-facts.json (epinephrine: nGen=27, generic_available true). Generic epinephrine autoinjectors are the assemblable generic regimen for treating reactions; no generic reproduces omalizumab's threshold-raising effect.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+        "retrieved": "2026-06-23",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "dupilumab",
+          "brand": "Dupixent",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "purple_book": {
+              "ref_product": "Dupixent (dupilumab)",
+              "biosimilars": []
+            },
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Dupixent (dupilumab, Regeneron/Sanofi), anti-IL-4Ralpha mAb. Investigational in food allergy (not approved for this indication). On-patent.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11724241/",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "purple_book"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": 0,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Dupilumab is on-patent and NOT approved for food allergy; investigational adjunct. Listed in emerging.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11724241/",
+                "retrieved": "2026-06-23",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-23"
+          }
+        }
+      ],
+      "mechanism_class": "investigational biologics/modalities for food allergy: dupilumab (anti-IL-4Ralpha) as monotherapy did NOT improve peanut desensitization (phase 2) but may add to OIT; epicutaneous immunotherapy (Viaskin peanut patch) in development. These are emerging/on-patent, not established frontier.",
+      "efficacy": {
+        "endpoint": "peanut desensitization (dupilumab monotherapy vs placebo, phase 2)",
+        "value": 0,
+        "comparator": "placebo",
+        "trial_ref": {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Sindher SB, Nadeau KC, Chinthrajah RS, et al. Efficacy and Safety of Dupilumab in Children With Peanut Allergy: phase II (PMC11724241): dupilumab monotherapy did NOT improve desensitization to peanut after 24 weeks. Negative monotherapy result; explored as OIT adjunct.",
+          "doi_pmid": "39673170",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11724241/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "dupilumab: injection-site reactions, conjunctivitis; not approved for food allergy"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Sindher SB et al. (PMC11724241): dupilumab monotherapy ineffective for peanut desensitization; investigational only.",
+          "doi_pmid": "39673170",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11724241/",
+          "retrieved": "2026-06-23",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "clinical protection from food-allergic reactions + allergen reaction-threshold elevation (OUtMATCH endpoint: tolerating >=600 mg peanut protein, 67% omalizumab vs 7% placebo). Frontier = omalizumab (on-patent) +/- OIT, layered on avoidance+epinephrine; generic-best = avoidance + generic epinephrine, which treats/prevents most reactions and fatal anaphylaxis but does NOT raise the threshold. Omalizumab/OIT raise thresholds; generics treat reactions.",
+    "efficacy_retention": [
+      0.65,
+      0.85
+    ],
+    "evidence_quality": "indirect_cross_trial",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.65,
+      0.85
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "GA2LEN ANACARE consensus statement: Potential of omalizumab in food allergy management. Clin Transl Allergy 2024 (PMC11540805) — omalizumab (FDA-approved Feb 2024) is the only drug to mechanistically reduce IgE-mediated food-allergy reactions, for SELECTED patients, layered on the avoidance + epinephrine baseline.",
+      "doi_pmid": "39506263",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11540805/",
+      "retrieved": "2026-06-23",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Food-allergy frontier (omalizumab +/- OIT) vs generic baseline (avoidance + epinephrine) cross-verified between GA2LEN ANACARE consensus 2024 (PMC11540805) and OUtMATCH as reported by Mustafa & Sokol (PMC12322909) and Buono 2025 meta-analysis (PMC11946088). Concur: omalizumab is on-patent (openFDA single sponsor); generic epinephrine treats reactions but does not raise threshold -> MODERATE-to-SUBSTANTIAL gap.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-23",
+  "state": "verified"
+}
