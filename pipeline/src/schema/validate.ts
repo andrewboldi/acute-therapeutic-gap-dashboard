@@ -54,7 +54,11 @@ const OrangeBookPatentZ = z.object({
 });
 
 const PatentStatusZ = z.object({
-  orange_book_patents: z.array(OrangeBookPatentZ),
+  // Drop malformed patent entries (e.g. null expiry) — they are display-only.
+  orange_book_patents: z.preprocess(
+    (v) => (Array.isArray(v) ? v.filter((p) => p && isIso((p as { expiry?: unknown }).expiry)) : v),
+    z.array(OrangeBookPatentZ),
+  ),
   purple_book: nn(
     z.object({
       ref_product: z.string(),

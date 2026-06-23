@@ -1,0 +1,430 @@
+{
+  "disease_id": "atrial-fibrillation-rvr",
+  "burden": {
+    "dalys": 8360000,
+    "mortality": 340000,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Tan SCW, Tang ML, Chu H, Zhao YT, Weng C. Trends in Global Burden and Socioeconomic Profiles of Atrial Fibrillation and Atrial Flutter: Insights from the Global Burden of Disease Study 2021. CJC Open 2024 — in 2021 AF/atrial flutter was the most common arrhythmia globally with a prevalence of 52.55 million, 8.36 million disability-adjusted life years (DALYs), and 0.34 million (340,000) deaths. dalys encoded as 8,360,000 (GBD 2021 AF/AFL DALYs, GLOBAL); mortality encoded as 340,000 (GBD 2021 AF/AFL-attributable deaths, GLOBAL). NOTE on burden weighting: AF/AFL is rarely the direct/underlying cause of death — most AF mortality is mediated through embolic stroke and progressive heart failure rather than the arrhythmia itself; the 0.34 million figure is the GBD AF/AFL cause-of-death estimate and should be read as AF-attributable rather than AF-as-sole-cause. The acute AF-RVR episode itself almost never directly causes death once rate is controlled.",
+      "doi_pmid": "10.1016/j.cjco.2024.11.014",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11963203/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "GBD 2021 figures (prevalence 52.55M, 8.36M DALYs, 0.34M deaths) read verbatim at PMC11963203 L12. Cross-confirmed against an independent GBD analysis (Ma et al., GBD 2019, PMC10825430 L12): 59.70M prevalent cases, 8.39M DALYs, 0.32M deaths in 2019 — DALYs (~8.4M) and deaths (~0.32-0.34M) concur closely across the two GBD cycles. Status concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "atrial-fibrillation-rvr",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "rate control, hemodynamically stable",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "diltiazem hydrochloride",
+            "brand": "Cardizem",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (Orange Book / openFDA, retrieved 2026-06-23): diltiazem hydrochloride tCliff UNVERIFIABLE, no listed Orange Book blockers (tCliffBlockers empty), nGen=30 marketed generics, not in shortage. IV diltiazem is long off-patent and multi-source.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diltiazem+hydrochloride%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 30,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: diltiazem hydrochloride nGen=30 (generic_available_strict=true), shortage=false. Small molecule with nGen>=1 => generic_available=true. FDA-labeled for IV rate control: Diltiazem Hydrochloride Injection ANDA 074941 (Abbott) prescribing information is the official guidance for IV administration of diltiazem to control heart rate in atrial fibrillation, atrial flutter, or paroxysmal supraventricular tachycardia — an ANDA (generic) label, confirming the rate-control indication is held by a marketed generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diltiazem+hydrochloride%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "n_anda=30 and shortage=false copied from data/drug-facts.json (openFDA drugsfda + shortages). Independently confirmed FDA-labeled for AF/atrial-flutter/PSVT rate control via Diltiazem Hydrochloride Injection ANDA074941 label (paperclip /fda/us, doc fda_18985b8ee669). Status concur — marketed generic exists and carries the rate-control indication.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "metoprolol tartrate",
+            "brand": "Lopressor",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (retrieved 2026-06-23): metoprolol tartrate tCliff UNVERIFIABLE, no Orange Book blockers, nGen=12, not in shortage. Off-patent multi-source IV beta-blocker.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol+tartrate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 12,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: metoprolol tartrate nGen=12 (generic_available_strict=true), shortage=false. Small molecule with nGen>=1 => generic_available=true. Co-first-line IV beta-blocker for AF-RVR rate control.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol+tartrate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "AV-nodal rate control for hemodynamically stable AF with rapid ventricular response. First-line is an IV non-dihydropyridine calcium-channel blocker (diltiazem 0.25 mg/kg IV bolus, repeatable, then 5-15 mg/h infusion) OR an IV beta-blocker (metoprolol 2.5-5 mg IV bolus, up to 3 doses), targeting ventricular rate <110/min (lenient control, RACE II). Non-DHP CCBs are avoided in LV systolic dysfunction/decompensated HFrEF; in that setting or with hypotension the guideline favors IV amiodarone or digoxin (both generic). Hemodynamically UNSTABLE AF-RVR is treated with immediate synchronized electrical cardioversion (a procedure, outside the drug frontier). Every pharmacologic component of this frontier is a marketed generic small molecule — there is no on-patent rate-control agent that is superior.",
+        "efficacy": {
+          "endpoint": "achievement of ventricular rate control target (<110/min) within 6 h",
+          "value": 1.92,
+          "ci": [1.26, 2.90],
+          "comparator": "IV metoprolol (generic beta-blocker)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Sharda SC, Bhatia MS. Comparison of diltiazem and metoprolol for atrial fibrillation with rapid ventricular rate: Systematic review and meta-analysis. Indian Heart J 2022 (14 studies incl. 3 RCTs, n=1732) — IV diltiazem achieved the rate-control target (ventricular rate <110/min) more often than IV metoprolol, OR 1.92 (95% CI 1.26-2.90, p=0.002; I2=61%); no significant difference in new hypotension (OR 0.96, 95% CI 0.61-1.52) or bradycardia (OR 2.44, 95% CI 0.82-7.31). RCT-only sensitivity analysis OR 8.38 (95% CI 2.46-28.52). Landmark ED RCT anchoring the comparison: Fromm C, Suau SJ, Cohen V, et al. Diltiazem vs. Metoprolol in the management of atrial fibrillation or flutter with rapid ventricular rate in the emergency department. J Emerg Med 2015;49(2):175-182 (PMID 25913166; USA, n=54, RCT, OCEBM Level 2). value/ci encoded as the diltiazem-vs-metoprolol rate-control OR; this is a head-to-head comparison of two GENERIC agents, both first-line — neither is on-patent.",
+            "doi_pmid": "10.1016/j.ihj.2022.11.005",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9773285/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "OR 1.92 (1.26-2.90) for rate control, hypotension OR 0.96, bradycardia OR 2.44, and inclusion of Fromm 2015 (RCT, USA, n=54, ED, OCEBM L2) read verbatim at PMC9773285 L12, L32-L33, L36, L65. Concurs with an independent umbrella review (Jaya et al. 2024, PMC11448758 L45): IV diltiazem RR 1.30 (95% CI 1.09-1.56) for rate-control success and greater ventricular-rate reduction (MD -14.55) vs metoprolol — same direction (diltiazem modestly favored), both confirmed first-line. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "hypotension (both diltiazem and metoprolol; no significant between-agent difference)",
+            "bradycardia / AV block",
+            "precipitation or worsening of decompensated heart failure (non-DHP CCBs contraindicated in HFrEF/LV systolic dysfunction)",
+            "bronchospasm (metoprolol in reactive airways disease)",
+            "avoid AV-nodal blockers in AF with pre-excitation/WPW (can accelerate ventricular response)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Joglar JA, Chung MK, Armbruster AL, et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation 2024;149:e1-e156 — for hemodynamically stable AF with rapid ventricular response, first-line acute rate control is an IV non-dihydropyridine calcium-channel blocker (diltiazem or verapamil) or an IV beta-blocker, targeting a lenient rate <110/min (RACE II); non-DHP CCBs are avoided in LV systolic dysfunction/decompensated HF, where IV amiodarone or digoxin are preferred; immediate synchronized electrical cardioversion is recommended for hemodynamic instability. All recommended pharmacologic agents are available as generics.",
+            "doi_pmid": "10.1161/CIR.0000000000001193",
+            "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "The 2023 ACC/AHA/ACCP/HRS rate-control framework (AV-nodal blockers = beta-blockers or non-DHP CCBs first-line; CCBs avoided in LV dysfunction; digoxin adjunct esp. in HF; amiodarone option; immediate synchronized cardioversion for hemodynamic instability; lenient rate <110/min per RACE II) confirmed verbatim via the Journal of Clinical Medicine review of the guideline by Pham HN et al. 2024 (PMC11678337 L33-L34), and the recommendation to start rate control with non-DHP CCB or IV beta-blocker is independently restated for AHA/ACC/HRS (and ESC) in the umbrella review by Jaya F et al. 2024 (PMC11448758 L17). Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "Diltiazem Hydrochloride Injection prescribing information, ANDA 074941 (Abbott) — official FDA labeling for IV administration of diltiazem to control ventricular rate in atrial fibrillation, atrial flutter, and paroxysmal supraventricular tachycardia; mechanism is slowing of AV-nodal conduction. Confirms the frontier rate-control indication is held by a marketed generic (ANDA) product.",
+            "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=074941",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Jaya F, Afzal M, Anusha F, et al. Efficacy and Safety of Intravenous Diltiazem Versus Metoprolol in the Management of Atrial Fibrillation with Rapid Ventricular Response in the Emergency Department: A Comprehensive Umbrella Review. J Innov Card Rhythm Manag 2024 — confirms ESC/AHA/ACC/HRS recommend starting rate control with non-DHP CCBs or IV beta-blockers for AF-RVR; IV diltiazem achieved significantly better rate-control success (RR 1.30, 95% CI 1.09-1.56) and greater ventricular-rate reduction than metoprolol, with a higher hypotension risk (RR 1.43, 95% CI 1.14-1.79). Both agents are generic.",
+            "doi_pmid": "10.19102/icrm.2024.15093",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11448758/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "diltiazem hydrochloride",
+            "brand": "Cardizem",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: diltiazem hydrochloride tCliff UNVERIFIABLE, no Orange Book blockers, nGen=30, shortage=false. Off-patent multi-source.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diltiazem+hydrochloride%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 30,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: diltiazem hydrochloride nGen=30, shortage=false => generic_available=true. FDA-labeled for IV AF rate control via ANDA 074941.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diltiazem+hydrochloride%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "nGen=30, shortage=false from data/drug-facts.json; rate-control indication confirmed on a marketed ANDA label (fda_18985b8ee669). Status concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "metoprolol tartrate",
+            "brand": "Lopressor",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: metoprolol tartrate tCliff UNVERIFIABLE, no Orange Book blockers, nGen=12, shortage=false.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol+tartrate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 12,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: metoprolol tartrate nGen=12, shortage=false => generic_available=true.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metoprolol+tartrate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "amiodarone hydrochloride",
+            "brand": "Nexterone",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "9493582", "expiry": "2033-02-27" },
+                { "patent_no": "9200088", "expiry": "2029-03-13" },
+                { "patent_no": "8410077", "expiry": "2029-03-13" }
+              ],
+              "cliff_date": "2033-02-27",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: amiodarone hydrochloride tCliff=2033-02-27 (Orange Book patents on a premixed/Nexterone formulation, latest 9493582 exp 2033-02-27), nGen=13, shortage=false. The formulation patents do not prevent multi-source generics — 13 ANDAs are already marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amiodarone+hydrochloride%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 13,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: amiodarone hydrochloride nGen=13 (generic_available_strict=true), shortage=false => generic_available=true. IV amiodarone is the guideline-preferred rate-control option when CCBs/beta-blockers are contraindicated (HFrEF, hypotension); fully generic despite remaining patents on a branded premixed formulation.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amiodarone+hydrochloride%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "digoxin",
+            "brand": "Lanoxin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: digoxin tCliff UNVERIFIABLE, no Orange Book blockers, nGen=8, shortage=false. Long off-patent.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22digoxin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 8,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: digoxin nGen=8 (generic_available_strict=true), shortage=false => generic_available=true. Guideline adjunct/alternative for rate control, particularly in HF or hypotension where AV-nodal blockers are limited.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22digoxin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to the frontier — the entire guideline rate-control menu for hemodynamically stable AF-RVR is generic. First-line IV diltiazem (non-DHP CCB) or IV metoprolol (beta-blocker), with IV amiodarone or digoxin reserved for HFrEF/hypotension. generic_best == frontier_soc: there is no on-patent rate-control agent to retain efficacy against, so R = 1.",
+        "efficacy": {
+          "endpoint": "achievement of ventricular rate control target (<110/min) within 6 h",
+          "value": 1.92,
+          "ci": [1.26, 2.90],
+          "comparator": "IV metoprolol (generic beta-blocker) — head-to-head between two generic first-line agents",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Sharda SC, Bhatia MS. Comparison of diltiazem and metoprolol for atrial fibrillation with rapid ventricular rate: Systematic review and meta-analysis. Indian Heart J 2022 (n=1732, 14 studies) — IV diltiazem vs IV metoprolol rate-control OR 1.92 (95% CI 1.26-2.90). Both arms are generic; identical to frontier evidence. Demonstrates the generic regimen IS the frontier regimen.",
+            "doi_pmid": "10.1016/j.ihj.2022.11.005",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9773285/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Same source as frontier (PMC9773285 L12); both compared agents are generic small molecules per data/drug-facts.json. Cross-confirmed by umbrella review PMC11448758 L45 (RR 1.30, 1.09-1.56). Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "hypotension (diltiazem and metoprolol comparable)",
+            "bradycardia / AV block",
+            "non-DHP CCBs contraindicated in HFrEF/LV systolic dysfunction (use amiodarone or digoxin instead)",
+            "digoxin toxicity (narrow therapeutic index; caution in renal impairment)",
+            "amiodarone: hypotension/bradycardia acutely; thyroid, pulmonary, hepatic toxicity with chronic use"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Joglar JA, Chung MK, Armbruster AL, et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation. Circulation 2024;149:e1-e156 — first-line acute rate control for stable AF-RVR is IV non-DHP CCB (diltiazem/verapamil) or IV beta-blocker; IV amiodarone or digoxin preferred when CCBs/beta-blockers are contraindicated (HFrEF, hypotension). Every recommended agent (diltiazem, metoprolol, amiodarone, digoxin) is a marketed generic — the generic regimen reproduces the controlling guideline in full.",
+            "doi_pmid": "10.1161/CIR.0000000000001193",
+            "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Rate-control menu (non-DHP CCB or beta-blocker first-line; amiodarone/digoxin for HF or hypotension; CCBs avoided in LV dysfunction) confirmed verbatim in the JCM guideline review (PMC11678337 L33-L34) and the AHA/ACC/HRS first-line recommendation restated in the umbrella review (PMC11448758 L17). All four agents are generic per data/drug-facts.json. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "achievement of ventricular rate control (<110/min) for hemodynamically stable AF-RVR. The frontier standard of care is itself composed entirely of generic small molecules (IV diltiazem or metoprolol first-line; IV amiodarone or digoxin for HFrEF/hypotension) — there is no on-patent rate-control agent that is superior. generic_best == frontier_soc, so efficacy retention is exactly 1.0 by construction. The diltiazem-vs-metoprolol head-to-head (OR 1.92, 95% CI 1.26-2.90; umbrella review RR 1.30, 1.09-1.56) is a comparison WITHIN the generic menu, not a frontier-vs-generic gap.",
+        "efficacy_retention": 1.0,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1.0, 1.0]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Joglar JA, Chung MK, Armbruster AL, Calkins H, Cigarroa JE, Cleveland JC Jr, et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation 2024;149:e1-e156 (acute rate control for AF with rapid ventricular response).",
+          "doi_pmid": "10.1161/CIR.0000000000001193",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Controlling Tier-1 guideline. Acute rate-control recommendations (IV non-DHP CCB or IV beta-blocker first-line for stable AF-RVR; non-DHP CCBs avoided in LV systolic dysfunction; IV amiodarone or digoxin when CCBs/beta-blockers contraindicated or with HF/hypotension; immediate synchronized cardioversion for hemodynamic instability; lenient rate target <110/min per RACE II/AFFIRM context) confirmed verbatim through two independent secondary sources read in full: Pham HN et al., Journal of Clinical Medicine 2024 review of the 2023 guideline (PMC11678337 L33-L34) and Jaya F et al. umbrella review (PMC11448758 L17). Status concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Pham HN, Ibrahim R, Truong HH, Sainbayar E, Tran VN, Abdelnabi M, et al. Advances in Atrial Fibrillation Management: A Guide for General Internists. J Clin Med 2024;13:7846 — secondary synthesis of the 2023 ACC/AHA/ACCP/HRS AF guideline: rate control uses AV-nodal blockers (beta-blockers or non-DHP CCBs), CCBs avoided in LV dysfunction, digoxin as adjunct especially in HF; immediate synchronized electrical cardioversion for hemodynamic instability; lenient rate <110/min (RACE II).",
+          "doi_pmid": "10.3390/jcm13247846",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11678337/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

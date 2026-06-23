@@ -1,0 +1,368 @@
+{
+  "disease_id": "sickle-cell-crisis",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "vaso-occlusive pain crisis",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "morphine sulfate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA query, generic_name:\"morphine sulfate\": 24 distinct ANDA applications (plus 6 NDAs). Long-off-patent multisource generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine+sulfate%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA: 24 distinct ANDAs for morphine sulfate. openFDA Drug Shortages: morphine sulfate Injection currently in shortage (24 presentation records, status Current). Shortage is tracked separately from availability; generic remains marketed.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22morphine+sulfate%22+AND+status:%22Current%22&limit=30",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "hydromorphone hydrochloride",
+        "brand": "Dilaudid",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA query, generic_name:\"hydromorphone hydrochloride\": 11 distinct ANDA applications (plus 5 NDAs). Long-off-patent multisource generic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydromorphone+hydrochloride%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA: 11 distinct ANDAs for hydromorphone HCl. openFDA Drug Shortages: hydromorphone HCl Injection currently in shortage (26 presentation records, status Current). Shortage tracked separately from availability; generic remains marketed.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydromorphone+hydrochloride%22+AND+status:%22Current%22&limit=30",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Parenteral opioid analgesia + IV hydration + individualized/patient-controlled analgesia (multimodal supportive care)",
+    "efficacy": {
+      "endpoint": "Acute pain control during vaso-occlusive episode",
+      "value": 1,
+      "comparator": "supportive care / individualized analgesia (no superior acute disease-modifying frontier exists for the crisis itself)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Brandow AM, Carroll CP, Creary S, et al. American Society of Hematology 2020 guidelines for sickle cell disease: management of acute and chronic pain. Blood Adv. 2020;4(12):2656-2701.",
+        "doi_pmid": "10.1182/bloodadvances.2020001851 / PMID 32559294",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32559294/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "respiratory depression",
+        "sedation",
+        "constipation",
+        "opioid tolerance/dependence",
+        "pruritus",
+        "nausea"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Brandow AM, Carroll CP, Creary S, et al. American Society of Hematology 2020 guidelines for sickle cell disease: management of acute and chronic pain. Blood Adv. 2020;4(12):2656-2701. Recommends rapid initiation of parenteral opioids with individualized dosing for acute VOC pain.",
+        "doi_pmid": "10.1182/bloodadvances.2020001851 / PMID 32559294",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32559294/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Yawn BP, Buchanan GR, Afenyi-Annan AN, et al. Management of sickle cell disease: summary of the 2014 evidence-based report by expert panel members (NHLBI). JAMA. 2014;312(10):1033-1048.",
+        "doi_pmid": "10.1001/jama.2014.10517 / PMID 25203083",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25203083/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Duroseau Y, Beenhouwer D, Broder MS, et al. Developing an emergency department order set to treat acute pain in sickle cell disease. J Am Coll Emerg Physicians Open. 2021;2(4):e12487. Consensus ED order set (anchored to ASH 2020): first IV opioid dose morphine 0.1 mg/kg or hydromorphone 0.02 mg/kg, individualized dosing, adjunctive NSAIDs/acetaminophen, hydration; meperidine avoided.",
+        "doi_pmid": "10.1002/emp2.12487",
+        "url": "https://citations.gxl.ai/papers/PMC8349222#L131-L142",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read line-numbered full text (PMC8349222 L131-L142) confirming morphine 0.1 mg/kg / hydromorphone 0.02 mg/kg first dose, individualized analgesia, hydration, adjuncts; repo claim verified [OK]. Concurs with ASH 2020 (Brandow) and NHLBI 2014 guideline recommendations.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "morphine sulfate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA: 24 distinct ANDAs for morphine sulfate.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine+sulfate%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA (24 ANDAs) + openFDA Shortages (morphine Injection Current). Generic marketed; shortage tracked separately.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22morphine+sulfate%22+AND+status:%22Current%22&limit=30",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "hydromorphone hydrochloride",
+        "brand": "Dilaudid",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA: 11 distinct ANDAs for hydromorphone HCl.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydromorphone+hydrochloride%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 11,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA Drugs@FDA (11 ANDAs) + openFDA Shortages (hydromorphone Injection Current). Generic marketed; shortage tracked separately.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydromorphone+hydrochloride%22+AND+status:%22Current%22&limit=30",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Parenteral opioid analgesia + IV hydration + individualized/patient-controlled analgesia (identical to frontier; entirely generic)",
+    "efficacy": {
+      "endpoint": "Acute pain control during vaso-occlusive episode",
+      "value": 1,
+      "comparator": "supportive care / individualized analgesia",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Brandow AM, et al. ASH 2020 guidelines for SCD: management of acute and chronic pain. Blood Adv. 2020;4(12):2656-2701.",
+        "doi_pmid": "10.1182/bloodadvances.2020001851 / PMID 32559294",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32559294/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "respiratory depression",
+        "sedation",
+        "constipation",
+        "opioid tolerance/dependence",
+        "pruritus",
+        "nausea"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Duroseau Y, et al. Developing an emergency department order set to treat acute pain in sickle cell disease. J Am Coll Emerg Physicians Open. 2021;2(4):e12487. First IV opioid dose morphine 0.1 mg/kg or hydromorphone 0.02 mg/kg; all components generic.",
+        "doi_pmid": "10.1002/emp2.12487",
+        "url": "https://citations.gxl.ai/papers/PMC8349222#L131-L142",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier regimen is itself entirely generic (parenteral opioids morphine/hydromorphone). generic_best == frontier_soc; no gap. Verified via openFDA generic counts and ASH 2020 / NHLBI 2014 guideline anchors.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "crizanlizumab",
+          "brand": "Adakveo",
+          "modality": "biologic",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "P-selectin inhibitor approved for CHRONIC prevention of vaso-occlusive crises, not acute crisis treatment. Confirmatory phase-3 STAND trial (NCT03814746) failed to show benefit over placebo (reported 2023), leading to EU marketing-authorisation withdrawal.",
+                "url": "https://clinicaltrials.gov/study/NCT03814746",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": 0,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "Branded biologic; no biosimilars. Listed as emerging/chronic-prevention only; confirmatory STAND trial failed.",
+                "url": "https://clinicaltrials.gov/study/NCT03814746",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "clinicaltrials"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "P-selectin inhibitor (CHRONIC vaso-occlusive crisis PREVENTION, not acute crisis treatment); voxelotor (HbS-polymerization inhibitor) and L-glutamine are likewise chronic disease-modifying agents",
+      "efficacy": {
+        "endpoint": "Annual vaso-occlusive crisis rate (chronic prevention, not acute crisis control)",
+        "value": 0,
+        "comparator": "placebo",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "STAND phase-3 confirmatory trial (NCT03814746) did not demonstrate a significant reduction in VOCs vs placebo (2023); crizanlizumab is chronic prevention, irrelevant to acute crisis SoC.",
+          "url": "https://clinicaltrials.gov/study/NCT03814746",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "clinicaltrials"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "infusion-related reactions"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Crizanlizumab/voxelotor/L-glutamine are chronic disease-modifying agents for VOC prevention, NOT acute crisis treatment; crizanlizumab confirmatory STAND trial failed. Included only as emerging/chronic context.",
+          "url": "https://clinicaltrials.gov/study/NCT03814746",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "clinicaltrials"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Acute pain control during vaso-occlusive episode",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Brandow AM, Carroll CP, Creary S, et al. American Society of Hematology 2020 guidelines for sickle cell disease: management of acute and chronic pain. Blood Adv. 2020;4(12):2656-2701.",
+      "doi_pmid": "10.1182/bloodadvances.2020001851 / PMID 32559294",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32559294/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Yawn BP, Buchanan GR, Afenyi-Annan AN, et al. Management of sickle cell disease: summary of the 2014 evidence-based report by expert panel members (NHLBI). JAMA. 2014;312(10):1033-1048.",
+      "doi_pmid": "10.1001/jama.2014.10517 / PMID 25203083",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25203083/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

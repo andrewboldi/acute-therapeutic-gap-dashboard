@@ -1,0 +1,355 @@
+{
+  "disease_id": "acetaminophen-overdose",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "acetylcysteine",
+        "brand": "ACETADOTE (acetylcysteine) injection 20% IV, NDA021539; generic acetylcysteine IV and oral solution (N-acetylcysteine, NAC)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8747894",
+              "expiry": "2032-05-08"
+            },
+            {
+              "patent_no": "9327028",
+              "expiry": "2031-07-21"
+            },
+            {
+              "patent_no": "9561204",
+              "expiry": "2032-05-08"
+            },
+            {
+              "patent_no": "8722738",
+              "expiry": "2032-04-06"
+            }
+          ],
+          "cliff_date": "2032-05-08",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Generic-availability resolved in data/drug-facts.json from FDA Orange Book + openFDA (acetylcysteine: tCliff 2032-05-08 reflects branded ACETADOTE/Cetylev formulation patents, nGen=15 marketed generics, shortage=false, generic_available_strict=true). The acetylcysteine molecule is long off-patent (in clinical use as a paracetamol antidote since the 1970s); the residual Orange Book patents cover specific branded IV/effervescent formulations and do not block the 15 marketed generic acetylcysteine products.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetylcysteine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 15,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (acetylcysteine: nGen=15 marketed generics, shortage=false, generic_available_strict=true), resolved from openFDA drugsfda marketed-ANDA count and the FDA drug shortages database. Acetylcysteine is a small molecule with 15 marketed generics, so generic_available=true; not in shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22acetylcysteine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-generic count (15 ANDAs) and not-in-shortage status both taken from FDA-resolved drug-facts.json (openFDA drugsfda + FDA shortages database). Small molecule with nGen>=1, so generic_available=true.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "N-acetylcysteine (NAC) is a glutathione precursor / sulfhydryl donor that replenishes hepatic glutathione, scavenging the toxic acetaminophen metabolite NAPQI and preventing/limiting hepatocellular necrosis. It is the antidote for acetaminophen poisoning, given IV (e.g. 21-h '3-bag': 150 mg/kg over 1 h, then 50 mg/kg over 4 h, then 100 mg/kg over 16 h) or orally (140 mg/kg load then 70 mg/kg q4h x17 doses over 72 h), dosed by body weight; the Dart 2023 consensus recommends at least 300 mg/kg over the first 20-24 h. Treatment decision is guided by the serum acetaminophen concentration plotted on the Rumack-Matthew nomogram (4-24 h after acute ingestion); activated charcoal is given if the patient presents early. Most effective when started within 8-10 h of ingestion.",
+    "efficacy": {
+      "endpoint": "prevention of hepatotoxicity (ALT/AST >1000 IU/L) and APAP-induced acute liver failure / transplant-free survival",
+      "value": 1,
+      "comparator": "no antidote / untreated acetaminophen overdose (no NAC-vs-placebo RCT is ethical in nomogram-positive patients; efficacy established by the Prescott and Smilkstein national multicenter cohorts vs historical untreated controls, FDA label and consensus guideline). NAC IS the antidote; there is no superior on-patent agent.",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Licata A, Minissale MG, Stankeviciute S, et al. N-Acetylcysteine for Preventing Acetaminophen-Induced Liver Injury: A Comprehensive Review. Front Pharmacol 2022;13:828565. Systematic review of 34 studies / 19,580 patients: NAC prevents mortality and liver injury; only 2,376/19,580 developed hepatotoxicity, confirming high efficacy. In Smilkstein's national multicenter cohorts, when NAC was started early (<10 h) the 48-h IV, 21-h IV and 72-h oral regimens were equally effective (hepatotoxicity 10%, 1.6%, 6.1%), rising to 27.1%, 52.6%, 26.4% when started late (>10-24 h) (L54); efficacy is time-dependent and started within 8 h and no later than 24 h prevents/minimizes hepatotoxicity (L80, L89).",
+        "doi_pmid": "36034846",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9399785/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "NAC-as-antidote and its efficacy cross-verified across the Dart 2023 consensus (Tier 1: JAMA Netw Open 2023;6(8):e2327739, PMID 37552484, recommends acetylcysteine >=300 mg/kg over first 20-24 h, Rumack-Matthew nomogram), an FDA-cleared comprehensive review (Licata 2022, PMC9399785 L10/L54/L80, paperclip line-verified: NAC prevents mortality and hepatotoxicity; Smilkstein early-treatment hepatotoxicity 1.6-10%), and a 45-year perspective (Bateman & Dear 2019, PMC6610312 L18/L20, paperclip line-verified: NAC is the antidote, 300 mg/kg Prescott regimen). Concur. value=1 denotes NAC IS the antidote/standard of care with no superior on-patent frontier agent (per task and Axiom 5: frontier == generic).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "anaphylactoid (non-immune, histamine/basophil-mediated) reactions with IV NAC - flushing, urticaria, rarely bronchospasm and hypotension; risk is inversely related to acetaminophen concentration (more common when treating low/late levels) and managed by pausing/slowing the infusion and antihistamines (Bateman & Dear 2019 PMC6610312 L41-L45)",
+        "nausea/vomiting (more prominent with the 72-h oral regimen)",
+        "rare deaths from IV dosing/calculation errors with the multi-ampoule formulation (Bateman & Dear 2019 PMC6610312 L41)",
+        "moderate spurious INR elevation (~1.2-1.7) from NAC itself, not indicating coagulopathy (Bateman & Dear 2019 PMC6610312 L35)",
+        "NAC does not reverse established APAP-induced acute liver failure in all patients - massive overdoses may develop hepatotoxicity despite prompt NAC, prompting adjuncts (fomepizole, extended/higher-dose NAC, hemodialysis, transplant)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Dart RC, Mullins ME, Matoushek T, et al; Rumack BH. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open 2023;6(8):e2327739. Expert consensus (>80,000 acetaminophen cases reported to US poison centers in 2021): acetylcysteine is the antidote, given as at least 300 mg/kg orally or IV during the first 20 or 24 h of treatment, with the initial dose as soon as the need is evident; treatment decisions for acute ingestion use the serum acetaminophen concentration on the Rumack-Matthew nomogram (4-24 h).",
+        "doi_pmid": "37552484",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2023.27739",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Dart 2023 consensus is not in the paperclip PMC corpus; citation, journal, year, volume/issue, eLocation and DOI confirmed verbatim via NCBI E-utilities eSummary for PMID 37552484 (JAMA Netw Open 2023;6(8):e2327739, doi:10.1001/jamanetworkopen.2023.27739), and the recommendation content (>=300 mg/kg over 20-24 h, Rumack-Matthew nomogram, >80,000 US poison-center APAP cases in 2021) cross-confirmed via Medscape/Healio 2023 coverage and StatPearls. Concur with the FDA-label/guideline standard that NAC is the antidote.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Green JL, Heard KJ, Reynolds KM, Albert D. Oral and Intravenous Acetylcysteine for Treatment of Acetaminophen Toxicity: A Systematic Review and Meta-analysis. West J Emerg Med 2013;14(3):218-226. Meta-analysis of 16 studies / 5,164 patients: overall hepatotoxicity 12.9%; oral and IV acetylcysteine gave similar hepatotoxicity (oral 12.6% vs IV 13.2%); regression found no significant route effect (p=0.74) but a significant timing effect (early <10 h 5.7% vs late 26%). Acetaminophen poisoning accounts for >30,000 US hospital admissions/year (L13).",
+        "doi_pmid": "23687539",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3656701/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Bateman DN, Dear JW. Acetylcysteine in paracetamol poisoning: a perspective of 45 years of use. Toxicol Res (Camb) 2019;8(4):489-498. NAC (acetylcysteine) is the antidote for paracetamol/acetaminophen poisoning, most effective when given early; the empirical weight-based regimen is 300 mg/kg total (150 mg/kg, then 50 mg/kg over 4 h, then 100 mg/kg over 16 h, the Prescott regimen) (L18, L20); the Rumack-Matthew nomogram (US 150 mg/L at 4 h line) guides acetylcysteine treatment decisions (L11, L31).",
+        "doi_pmid": "31367332",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6610312/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "acetylcysteine",
+        "brand": "generic acetylcysteine (N-acetylcysteine, NAC) IV 20% solution and oral solution (15 marketed ANDAs)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8747894",
+              "expiry": "2032-05-08"
+            },
+            {
+              "patent_no": "9327028",
+              "expiry": "2031-07-21"
+            },
+            {
+              "patent_no": "9561204",
+              "expiry": "2032-05-08"
+            },
+            {
+              "patent_no": "8722738",
+              "expiry": "2032-04-06"
+            }
+          ],
+          "cliff_date": "2032-05-08",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier (acetylcysteine / NAC). The molecule is long off-patent and 15 generic acetylcysteine products (IV and oral) are marketed (data/drug-facts.json nGen=15, generic_available_strict=true); residual Orange Book patents (tCliff 2032-05-08) cover specific branded formulations only and do not block the marketed generics.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetylcysteine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 15,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (acetylcysteine: nGen=15, shortage=false). The first-line frontier regimen is itself entirely generic-available, so generic_best == frontier_soc (same molecule, N-acetylcysteine). NAC IS the antidote and IS generic - there is no superior on-patent frontier to retain efficacy against.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22acetylcysteine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Glutathione precursor / sulfhydryl donor (identical to frontier) - N-acetylcysteine IV or oral, dosed by weight per the Rumack-Matthew nomogram, with activated charcoal if presenting early. The first-line antidote is itself a generic small molecule, so there is no separate 'best generic' to assemble. Oral and IV routes are equally efficacious (Green/Heard 2013).",
+    "efficacy": {
+      "endpoint": "prevention of hepatotoxicity and APAP-induced acute liver failure / transplant-free survival",
+      "value": 1,
+      "comparator": "no antidote / untreated overdose (identical to frontier; same molecule, both IV and oral routes generic-available and shown equivalent)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Green JL, Heard KJ, Reynolds KM, Albert D. Oral and Intravenous Acetylcysteine for Treatment of Acetaminophen Toxicity: A Systematic Review and Meta-analysis. West J Emerg Med 2013;14(3):218-226. Oral and IV acetylcysteine showed similar hepatotoxicity rates (oral 12.6% vs IV 13.2%; no significant route effect, p=0.74) - both routes are generic-available, so the generic regimen is identical in efficacy to the frontier antidote. Generic N-acetylcysteine IS the standard antidote; efficacy retention is 1 by identity.",
+        "doi_pmid": "23687539",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3656701/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic are the same molecule (N-acetylcysteine), so R=1 by identity. Corroborated by Green/Heard 2013 (PMC3656701 L9/L41, paperclip line-verified: oral 12.6% vs IV 13.2% hepatotoxicity, no route effect p=0.74 - both routes generic), Licata 2022 (PMC9399785 L54/L89, paperclip line-verified: oral and IV regimens equally efficacious), and drug-facts.json (15 marketed generics, not in shortage). No superior on-patent frontier exists.",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (anaphylactoid reactions with IV NAC - flushing/urticaria, rarely bronchospasm/hypotension; nausea/vomiting more prominent with oral; spurious mild INR elevation; rare IV dosing-error deaths)",
+        "not in shortage (drug-facts.json shortage=false); 15 marketed generic ANDAs (IV and oral)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Dart RC, Mullins ME, Matoushek T, et al; Rumack BH. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open 2023;6(8):e2327739. Acetylcysteine is the antidote (at least 300 mg/kg orally or IV over the first 20-24 h); the molecule is generic-available, so the generic-available antidote IS the frontier standard of care - no superior on-patent agent exists.",
+        "doi_pmid": "37552484",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2023.27739",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "data/drug-facts.json - acetylcysteine has 15 marketed generic ANDAs (IV and oral, generic_available true), confirming the first-line antidote molecule is generic-available; not in shortage.",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22acetylcysteine%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "fomepizole",
+          "brand": "ANTIZOL / generic fomepizole (4-methylpyrazole), CYP2E1 inhibitor used off-label as an adjunct in massive acetaminophen overdose",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "Fomepizole (4-methylpyrazole) is FDA-approved for methanol/ethylene glycol poisoning and is generic; its use in acetaminophen overdose is off-label/adjunctive (inhibits CYP2E1, reducing NAPQI formation). Surfaced as emerging because adjunctive fomepizole use in severe APAP poisoning rose markedly 2019-2024 but is not a replacement for NAC and lacks RCT support. Not resolved in data/drug-facts.json; patent_status left empty (off-label use).",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12511483/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": true,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "observational",
+                "authority_tier": 5,
+                "citation": "Fomepizole is a generic small molecule (approved as ANTIZOL for toxic alcohols). Used adjunctively/off-label with NAC in massive APAP overdose. Surfaced as emerging adjunct, not a frontier replacement for NAC. n_anda_marketed not separately resolved (not in drug-facts.json).",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12511483/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Adjunctive CYP2E1 inhibitor (fomepizole / 4-methylpyrazole) added to NAC in massive/refractory acetaminophen overdose to reduce formation of the toxic NAPQI metabolite; typically combined with NAC and, in extreme cases, hemodialysis. An off-label adjunct, NOT a replacement for NAC and without controlled-trial efficacy support.",
+      "efficacy": {
+        "endpoint": "prevention of hepatotoxicity in massive/refractory acetaminophen overdose (adjunct to NAC); surrogate/observational only",
+        "value": null,
+        "comparator": "NAC alone (no RCT; supported by mechanistic data, case reports/series and a small crossover study, plus rising real-world use 2019-2024 in severe poisonings)",
+        "trial_ref": {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "D'Aloia M, Smith D, Boley R, et al. Trends in Fomepizole Use for Acetaminophen Poisoning in the United States; 2013-2024. (PMC12511483, 2025). Fomepizole use for acetaminophen poisoning in the US increased significantly from 2019-2024, primarily in patients with severe poisoning; an adjunct used alongside NAC, with use associated with (not causing) higher-severity/mortality cases. No RCT establishes added efficacy over NAC alone.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12511483/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "generally well tolerated; headache, nausea, dizziness, mild infusion-site reactions",
+          "adjunct only - does not replace NAC; evidence base is observational/case-based, no controlled efficacy trial in APAP overdose"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "D'Aloia M, et al. Trends in Fomepizole Use for Acetaminophen Poisoning in the United States; 2013-2024. PMC12511483 (2025) - significant rise in adjunctive fomepizole use for severe APAP poisoning 2019-2024; off-label adjunct to NAC, not a frontier replacement and without RCT efficacy support.",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12511483/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "prevention of hepatotoxicity / APAP-induced acute liver failure - frontier and generic are the SAME molecule and regimen (N-acetylcysteine, IV or oral, dosed per the Rumack-Matthew nomogram). NAC IS the antidote and IS generic-available; oral and IV routes are equally efficacious (Green/Heard 2013). There is no superior on-patent frontier agent.",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Dart RC, Mullins ME, Matoushek T, et al; Rumack BH. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open 2023;6(8):e2327739. doi:10.1001/jamanetworkopen.2023.27739. Multidisciplinary US/Canada expert consensus: acetylcysteine is the antidote (>=300 mg/kg orally or IV over the first 20-24 h, initial dose as soon as the need is evident); acute-ingestion treatment decisions use the serum acetaminophen concentration plotted on the Rumack-Matthew nomogram (4-24 h). The labeled/consensus standard antidote for acetaminophen overdose.",
+      "doi_pmid": "37552484",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2023.27739",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "NAC-as-antidote cross-verified across a Tier-1 consensus guideline and independent literature: Dart 2023 (JAMA Netw Open 2023;6(8):e2327739, PMID 37552484, citation/DOI confirmed via NCBI E-utilities eSummary; >=300 mg/kg over 20-24 h, Rumack-Matthew nomogram), Bateman & Dear 2019 (PMC6610312 L18/L20, paperclip line-verified: NAC is the antidote, 300 mg/kg Prescott regimen, Rumack-Matthew nomogram), Licata 2022 (PMC9399785 L80, paperclip line-verified: gold standard is starting NAC for an APAP level above the Rumack-Matthew nomogram line 4-24 h post ingestion), and StatPearls/NBK441917 ('Acetylcysteine... is the critical antidote for acetaminophen poisoning'). Concur.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Green JL, Heard KJ, Reynolds KM, Albert D. Oral and Intravenous Acetylcysteine for Treatment of Acetaminophen Toxicity: A Systematic Review and Meta-analysis. West J Emerg Med 2013;14(3):218-226. 16 studies / 5,164 patients - oral (12.6%) and IV (13.2%) acetylcysteine have similar hepatotoxicity rates (no significant route effect, p=0.74; significant timing effect, early 5.7% vs late 26%), establishing that the generic-available routes of the NAC antidote are equivalent in efficacy.",
+      "doi_pmid": "23687539",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3656701/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

@@ -1,0 +1,631 @@
+{
+  "disease_id": "alcohol-withdrawal",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Laswi H, Attar B, Kwei R, et al. Trends of Alcohol Withdrawal Delirium in the Last Decade: Analysis of the Nationwide Inpatient Sample. Gastroenterology Res. 2022;15(3):116-124.",
+      "doi_pmid": "10.14740/gr1550",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9451584/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Burden of alcohol withdrawal delirium (AWD) read directly from NIS analysis (PMC9451584 L11,L32): 944,162 US hospitalizations complicated by AWD over 2010-2019; incidence rose from 2,671.8 to 3,405.6 per million hospitalizations (APC 3.1%, p<0.001) with rising inpatient mortality. Case-fatality cross-verified against StatPearls/EM oral-boards review (PMC11801492 L10): delirium tremens occurs in 3-5% of alcohol-withdrawal patients and UNTREATED DT mortality can be as high as ~50%, falling to low single digits with prompt benzodiazepine treatment. Both sources concur. Absolute annual DT/withdrawal death count is not citable as a clean integer (sources report per-million incidence rates and case-fatality %, not an annual death total), and no clean GBD 2021 cause maps specifically to 'alcohol withdrawal / delirium tremens' (GBD 'alcohol use disorders' is broader), so dalys and mortality are set null per the brief's weighting rules and the burden is recorded here in text.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "alcohol-withdrawal",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "severe / delirium tremens",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "lorazepam",
+            "brand": "Ativan",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8999393", "expiry": "2034-01-08" }
+              ],
+              "cliff_date": "2034-01-08",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for lorazepam (resolved in data/drug-facts.json). Innovator patent 8999393 (a specific extended-stability formulation) does not block the 14 already-marketed generic lorazepam ANDAs.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: lorazepam has 14 marketed generics (generic available) but is CURRENTLY IN FDA SHORTAGE (listed since 2018-05-03; 'Available - check wholesalers for inventory'), per data/drug-facts.json. The shortage is handled by the dashboard's exclude-shortaged toggle and does not erase generic availability.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "diazepam",
+            "brand": "Valium",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: diazepam is a decades-old multi-source small molecule with no unexpired innovator patent blocking the marketed generics (drug not in data/drug-facts.json; resolved via direct openFDA query).",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda query (diazepam): 24 ANDA (generic) applications marketed (e.g. Dr Reddys, Nuvo Pharm, Novel Labs) plus 4 NDAs; no current shortage record. Resolved by direct openFDA query (drug absent from data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "chlordiazepoxide",
+            "brand": "Librium",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: chlordiazepoxide is an off-patent multi-source small molecule with no unexpired innovator patent blocking the marketed generics (drug not in data/drug-facts.json; resolved via direct openFDA query).",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda query (chlordiazepoxide): 20 ANDA (generic) applications marketed plus 1 NDA; no current shortage record. Resolved by direct openFDA query (drug absent from data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22chlordiazepoxide%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "phenobarbital",
+            "brand": "Luminal",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Generic phenobarbital is a pre-1938 grandfathered (DESI-era) drug long marketed without an NDA/ANDA; the openFDA drugsfda endpoint surfaces only the 2022 branded NDA SEZABY (phenobarbital sodium injection, neonatal seizures, NDA215910). No unexpired patent blocks generic phenobarbital, which is a Schedule IV staple.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Generic phenobarbital (oral tablet and injectable, multiple manufacturers) is universally available as a low-cost generic but is a grandfathered pre-1938 product, so the openFDA ANDA-count proxy returns 0 (it shows only branded SEZABY, NDA215910). n_anda_marketed therefore set null rather than 0; generic_available=true reflects the real, well-documented multi-source generic supply. One manufacturer's oral phenobarbital tablet NDCs are flagged 'To Be Discontinued' in the FDA shortage feed, which is product-specific and not a system-wide shortage. Direct openFDA query (drug absent from data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22phenobarbital%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Symptom-triggered GABA-A agonist benzodiazepines (lorazepam / diazepam / chlordiazepoxide) titrated to a validated withdrawal scale (CIWA-Ar), with IV escalation for delirium tremens; phenobarbital (a long-acting barbiturate GABA-A agonist) as an alternative or benzodiazepine-sparing adjunct, especially in benzodiazepine-resistant or refractory severe withdrawal. This regimen IS the controlling-guideline standard of care and is composed entirely of generic molecules.",
+        "efficacy": {
+          "endpoint": "Prevention/control of withdrawal seizures and delirium tremens; reduction of withdrawal severity (CIWA-Ar) and progression to ICU/intubation",
+          "value": 1,
+          "comparator": "placebo / no specific pharmacotherapy (benzodiazepines proven superior to placebo for seizure and DT prevention; no on-patent agent shown superior to benzodiazepines)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Saitz R, Mayo-Smith MF, Roberts MS, Redmond HA, Bernard DR, Calkins DR. Individualized treatment for alcohol withdrawal. A randomized double-blind controlled trial. JAMA. 1994;272(7):519-523.",
+            "doi_pmid": "8046805",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/8046805/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Landmark symptom-triggered benzodiazepine RCT (Saitz JAMA 1994) read via the Kattimani systematic review (PMC4085800 L50, full citation L106 'Saitz R, Mayo-Smith MF, Roberts MS, Redmond HA, Bernard DR, Calkins DR. Individualized treatment for alcohol withdrawal. JAMA 1994;272:519-23, PMID 8046805'): chlordiazepoxide given symptom-triggered when CIWA-Ar >=8 reduced total benzodiazepine dose and detoxification duration versus fixed-dose, without increased complications. Concurs with Daeppen STT vs fixed-schedule RCT (Arch Intern Med 2002;162:1117-21, cited in PMC10805424 L130) and with the systematic review's conclusion that benzodiazepines are the most-supported pharmacotherapy. The frontier regimen is entirely generic, so efficacy_retention versus the best generic regimen is 1 by construction.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "benzodiazepines: oversedation, respiratory depression, delirium, risk of intubation/mechanical ventilation in severe DT",
+            "lorazepam preferred in significant hepatic impairment (glucuronidation-only, no active metabolites); diazepam/chlordiazepoxide accumulate with active metabolites in liver disease",
+            "phenobarbital: respiratory depression and hypotension (narrow therapeutic index), drug interactions (CYP induction); combination with benzodiazepines may increase need for intubation in some series",
+            "all: thiamine must be co-administered to prevent Wernicke encephalopathy"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Lindsay DL, Freedman K, Jarvis M, Lincoln P, Williams J, Nelson LS. Executive summary of the American Society of Addiction Medicine (ASAM) Clinical Practice Guideline on alcohol withdrawal management. J Addict Med. 2020;14(5):376-392.",
+            "doi_pmid": "32909985",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32909985/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "ASAM 2020 alcohol withdrawal management guideline established as Tier-1 controlling guideline, with full citation and recommendations read via the peer-reviewed Ratner review (PMC10805424 L6,L129,L57): symptom-triggered benzodiazepine administration based on a standardized scoring protocol (CIWA-Ar) is the most effective approach to severe withdrawal; lorazepam preferred in severe liver disease ('use medications with less dependence on hepatic metabolism'); carbamazepine/gabapentin/valproic acid may be used as adjuncts to benzodiazepines. Concurs with the Fiore dexmedetomidine meta-analysis (PMC11435123 L7,L12) which independently states first-line therapy for AWS from mild to severe remains benzodiazepines (ASAM recommendation V.36).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Filewod N, Hwang S, Turner CJ, et al. Phenobarbital for the management of severe acute alcohol withdrawal (the PHENOMANAL trial): a pilot randomized controlled trial. Pilot Feasibility Stud. 2022;8(1):16.",
+            "doi_pmid": "10.1186/s40814-021-00963-4",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8783453/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read directly (PMC8783453 L11,L23): 'benzodiazepines are considered first-line treatment for patients experiencing severe acute alcohol withdrawal syndrome' and barbiturates (phenobarbital) are a promising benzodiazepine-sparing adjunct highlighted in four clinical practice guidelines; in a small RCT (Rosenson et al.) a single IV phenobarbital dose added to lorazepam significantly reduced ICU admission (25% to 8%) and need for a lorazepam infusion (31% to 4%) without increased complications. Confirms phenobarbital as a generic alternative/adjunct, with no on-patent agent superior to benzodiazepines.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "lorazepam",
+            "brand": "Ativan",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8999393", "expiry": "2034-01-08" }
+              ],
+              "cliff_date": "2034-01-08",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for lorazepam (data/drug-facts.json). Innovator patent does not block the 14 already-marketed generic ANDAs.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: lorazepam has 14 marketed generics (generic available) but is currently in FDA shortage (since 2018-05-03), per data/drug-facts.json. Shortage handled by the dashboard's exclude-shortaged toggle; diazepam and chlordiazepoxide are non-shortaged generic benzodiazepine substitutes.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lorazepam%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "diazepam",
+            "brand": "Valium",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: diazepam off-patent multi-source small molecule (direct openFDA query).",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (diazepam): 24 marketed ANDA generics, no current shortage. Direct openFDA query (drug absent from data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22diazepam%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "chlordiazepoxide",
+            "brand": "Librium",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: chlordiazepoxide off-patent multi-source small molecule (direct openFDA query).",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda (chlordiazepoxide): 20 marketed ANDA generics, no current shortage. Direct openFDA query (drug absent from data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22chlordiazepoxide%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "phenobarbital",
+            "brand": "Luminal",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Generic phenobarbital is a pre-1938 grandfathered drug; no unexpired patent blocks it. openFDA shows only branded SEZABY (NDA215910).",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Generic phenobarbital (oral and injectable) is universally available at low cost but grandfathered (pre-1938), so the openFDA ANDA-count proxy returns 0; n_anda_marketed set null and generic_available=true reflects the real multi-source generic supply. Direct openFDA query (drug absent from data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22phenobarbital%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the entire controlling-guideline standard of care for severe alcohol withdrawal / delirium tremens (symptom-triggered benzodiazepines plus phenobarbital alternative/adjunct) is itself composed of generic molecules. The generics ARE the standard of care; there is no newer on-patent agent that displaces them.",
+        "efficacy": {
+          "endpoint": "Prevention/control of withdrawal seizures and delirium tremens; reduction of withdrawal severity (CIWA-Ar) and progression to ICU/intubation",
+          "value": 1,
+          "comparator": "placebo / no specific pharmacotherapy (same endpoint as frontier; frontier and generic are molecule-identical)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Saitz R, Mayo-Smith MF, Roberts MS, Redmond HA, Bernard DR, Calkins DR. Individualized treatment for alcohol withdrawal. A randomized double-blind controlled trial. JAMA. 1994;272(7):519-523.",
+            "doi_pmid": "8046805",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/8046805/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical safety profile to frontier (same molecules): benzodiazepine oversedation/respiratory depression; phenobarbital narrow therapeutic index; lorazepam preferred in hepatic impairment",
+            "all: co-administer thiamine to prevent Wernicke encephalopathy"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Lindsay DL, Freedman K, Jarvis M, Lincoln P, Williams J, Nelson LS. Executive summary of the American Society of Addiction Medicine (ASAM) Clinical Practice Guideline on alcohol withdrawal management. J Addict Med. 2020;14(5):376-392.",
+            "doi_pmid": "32909985",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32909985/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because every component of the ASAM 2020 standard of care (symptom-triggered benzodiazepines + phenobarbital alternative/adjunct) is generic-available, generic_best is molecule-identical to frontier_soc and efficacy_retention R=1. Confirmed via Ratner review (PMC10805424 L6) and the systematic review (PMC4085800 L50) that benzodiazepines are the most-supported, guideline-endorsed pharmacotherapy and that no on-patent drug is superior.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "dexmedetomidine",
+              "brand": "Precedex",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "FDA Orange Book / openFDA: dexmedetomidine is off-patent with multiple marketed generics; its role in alcohol withdrawal is adjunctive and not a guideline-endorsed first-line agent (direct openFDA query).",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "orange_book"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": 23,
+                "biosimilars_marketed": null,
+                "in_shortage": true,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA drugsfda (dexmedetomidine): 23 marketed ANDA generics (e.g. Fresenius Kabi, Amneal, Mylan); openFDA shortages shows the injection currently in shortage (27 'Current' shortage records). Direct openFDA query (drug absent from data/drug-facts.json). Listed in emerging because it is adjunct-only, not first-line.",
+                    "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22Dexmedetomidine%20Hydrochloride%22",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Alpha-2 adrenergic agonist used as an ADJUNCT (not a substitute) to benzodiazepines to control persistent autonomic hyperactivity in severe/refractory withdrawal in the ICU; controls sympathetic signs but does not treat the underlying GABA deficit, does not prevent seizures, and is NOT standard-of-care monotherapy. Already generic.",
+          "efficacy": {
+            "endpoint": "Tracheal intubation in alcohol withdrawal (adjunctive dexmedetomidine vs standard benzodiazepine-based care)",
+            "value": 0,
+            "comparator": "benzodiazepine-based standard of care"
+          },
+          "safety": {
+            "key_toxicities": ["bradycardia (significantly increased)", "hypotension", "does not provide seizure prophylaxis"]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Fiore M, Alfieri A, Torretta G, et al. Dexmedetomidine as Adjunctive Therapy for the Treatment of Alcohol Withdrawal Syndrome: A Systematic Review and Meta-Analysis. Pharmaceuticals (Basel). 2024;17(9):1125.",
+              "doi_pmid": "10.3390/ph17091125",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11435123/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "Read directly (PMC11435123 L7,L19,L21): as adjunctive therapy, dexmedetomidine did NOT significantly reduce tracheal intubation (RR 0.57, 95% CI 0.25-1.3, p=0.15) and significantly increased bradycardia (RR 2.68, 95% CI 1.79-4.16); first-line therapy remains benzodiazepines. Confirms dexmedetomidine is adjunct-only and not superior - placed in emerging, not in a SoC cell. NOTE: this is a Tier-4 meta-analysis legitimately placed in emerging because dexmedetomidine, though generic and approved, is not guideline-endorsed first-line therapy for this stratum.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ]
+        },
+        {
+          "drugs": [
+            {
+              "inn": "propofol",
+              "brand": "Diprivan",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "FDA Orange Book / openFDA: propofol is off-patent with multiple marketed generics; used as rescue sedation for refractory DT requiring intubation, not as first-line therapy (direct openFDA query).",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "orange_book"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": true,
+                "n_anda_marketed": 8,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA drugsfda (propofol): 8 marketed ANDA generics (e.g. Amneal, Hospira), no current shortage. Direct openFDA query (drug absent from data/drug-facts.json). Listed in emerging because it is a refractory-DT rescue sedative, not first-line therapy.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22propofol%22&limit=100",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "GABA-A agonist / general anesthetic used as ICU rescue sedation for benzodiazepine-refractory delirium tremens (requires intubation and mechanical ventilation); reserved adjunct, NOT standard-of-care first-line therapy. Already generic.",
+          "efficacy": {
+            "endpoint": "Control of benzodiazepine-refractory delirium tremens (rescue sedation; no completed phase-3 SoC superiority trial)",
+            "value": 0,
+            "comparator": "high-dose benzodiazepine / phenobarbital standard of care"
+          },
+          "safety": {
+            "key_toxicities": ["respiratory depression requiring mechanical ventilation", "hypotension", "propofol-related infusion syndrome", "hypertriglyceridemia"]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Meloy P, Rutz D, Bhambri A. Alcohol Withdrawal. J Educ Teach Emerg Med. 2025;10(1). (emergency-medicine teaching case; benzodiazepines first-line with barbiturates/ketamine/propofol as alternatives, ICU for refractory DT)",
+              "doi_pmid": "PMC11801492",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11801492/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "Read directly (PMC11801492 L10,L40): alcohol withdrawal managed primarily with benzodiazepines, 'though alternative medications such as barbiturates, ketamine, or propofol are also used'; severe/refractory withdrawal may progress to intubation and mechanical ventilation. Confirms propofol is a reserved rescue sedative for refractory DT, not first-line - correctly placed in emerging.",
+                "concurring_sources": 1,
+                "conflicting_sources": 0,
+                "status": "single"
+              }
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "Prevention/control of withdrawal seizures and delirium tremens (symptom-triggered benzodiazepines +/- phenobarbital; ASAM 2020 standard of care)",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Lindsay DL, Freedman K, Jarvis M, Lincoln P, Williams J, Nelson LS. Executive summary of the American Society of Addiction Medicine (ASAM) Clinical Practice Guideline on alcohol withdrawal management. J Addict Med. 2020;14(5):376-392.",
+          "doi_pmid": "32909985",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32909985/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "ASAM 2020 alcohol withdrawal management guideline is the Tier-1 controlling guideline; recommendations read via peer-reviewed Ratner review (PMC10805424 L6,L129): symptom-triggered benzodiazepines on a standardized CIWA-Ar protocol are the most effective approach to severe withdrawal, lorazepam preferred in severe liver disease. Independently concurred by Fiore meta-analysis (PMC11435123 L7,L12: 'first-line therapy for AWS ranging from mild to severe or complicated remains benzodiazepines', ASAM recommendation V.36). All recommended molecules are generic.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Kattimani S, Bharadwaj B. Clinical management of alcohol withdrawal: A systematic review. Ind Psychiatry J. 2013;22(2):100-108.",
+          "doi_pmid": "10.4103/0972-6748.132914",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4085800/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Read directly (PMC4085800 L45,L50): chlordiazepoxide and diazepam are the agents of choice, with lorazepam used in the presence of comorbidities; symptom-triggered treatment (Saitz et al. 1994, CIWA-Ar >=8) decreases benzodiazepine dose and detoxification duration versus fixed-dose. Establishes benzodiazepines as the most-supported pharmacotherapy and anchors the Saitz 1994 JAMA landmark RCT (full citation L106, PMID 8046805).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "disease_id": "severe-cap",
+  "burden": {
+    "dalys": null,
+    "mortality": 2500000,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "GBD 2019 Lower Respiratory Infections Collaborators. Age-sex differences in the global burden of lower respiratory infections and risk factors, 1990-2019: results from the Global Burden of Disease Study 2019. Lancet Infect Dis. 2022;22(11):1626-1647.",
+      "doi_pmid": "PMC9605880",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9605880/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Absolute annual mortality (GLOBAL, GBD-comparable) from the Global Burden of Disease Study 2019 lower respiratory infections analysis, read verbatim: in 2019, LRIs accounted for 1.30 million deaths among males (95% UI 1.18-1.42) and 1.20 million among females (95% UI 1.07-1.33) (PMC9605880 L9, L42), summing to ~2.50 million LRI deaths/yr globally. Community-acquired pneumonia is the dominant clinical syndrome within the LRI cause; the GBD LRI cause is used as the burden proxy for CAP/severe CAP. Cross-verified (Axiom 7) against the GBD 2021 non-COVID LRI update (Lancet Infect Dis 2024, PMC11339187) which reports LRI deaths of the same order (~2-2.5 million/yr); both GBD iterations concur on a multi-million absolute annual LRI death toll. Integer set to 2500000 (1.30M + 1.20M).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "severe-cap",
+      "stratum": {
+        "line_of_therapy": "1L empiric",
+        "stage": "ICU",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "ceftriaxone",
+            "brand": "Rocephin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: ceftriaxone sodium is a long-off-patent third-generation cephalosporin; no unexpired innovator patent blocker resolved (t_cliff UNVERIFIABLE/not applicable). 6 ANDA (generic) applications on file per data/drug-facts.json (openFDA drugsfda).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (entry 'ceftriaxone sodium'): nGen=6, shortage=false, generic_available_strict=true. Marketed generic ceftriaxone widely available.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22ceftriaxone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "azithromycin",
+            "brand": "Zithromax",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: azithromycin is a long-off-patent macrolide; no unexpired innovator patent blocker resolved (t_cliff UNVERIFIABLE/not applicable). 34 ANDA (generic) applications on file per data/drug-facts.json.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 34,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (entry 'azithromycin'): nGen=34, shortage=false, generic_available_strict=true. Marketed generic azithromycin widely available.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22azithromycin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "hydrocortisone",
+            "brand": "Solu-Cortef",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda: hydrocortisone is a long-off-patent corticosteroid; no unexpired innovator patent blocker. 53 ANDA (generic) applications on file (openFDA drugsfda, queried 2026-06-22). Adjunctive corticosteroid for severe CAP per CAPE COD / 2023-2025 trials.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydrocortisone%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 53,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 53 ANDA applications for hydrocortisone (drug absent from data/drug-facts.json, queried directly 2026-06-22). openFDA shortages records for hydrocortisone are all status 'Resolved' (no active shortage); in_shortage set false. Generic injectable hydrocortisone (Solu-Cortef equivalents) widely available.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydrocortisone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Empiric beta-lactam (3rd-gen cephalosporin) + macrolide combination plus adjunctive corticosteroid; respiratory-fluoroquinolone or ampicillin-sulbactam are interchangeable per-guideline alternatives, with anti-MRSA (vancomycin/linezolid) and antipseudomonal (piperacillin-tazobactam/cefepime/meropenem) coverage added when locally-validated risk factors are present",
+        "efficacy": {
+          "endpoint": "All-cause mortality in severe (ICU) community-acquired pneumonia (guideline-standard empiric antibiotics + adjunctive hydrocortisone vs antibiotics + placebo)",
+          "value": 0.52,
+          "ci": [0.28, 0.71],
+          "comparator": "Standard empiric antibiotics with placebo corticosteroid",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "See XY, Wang TH, Chang YC, et al. Impact of different corticosteroids on severe community-acquired pneumonia: a systematic review and meta-analysis. Thorax. 2024;79(8):769-777.",
+            "doi_pmid": "PMC10806634",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10806634/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "antibiotic-associated diarrhea / C. difficile",
+            "QT prolongation (macrolide/fluoroquinolone)",
+            "hyperglycemia (corticosteroid)",
+            "tendinopathy and CNS effects (fluoroquinolone)",
+            "nephrotoxicity (vancomycin if added)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Metlay JP, Waterer GW, Long AC, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America. Am J Respir Crit Care Med. 2019;200(7):e45-e67.",
+            "doi_pmid": "10.1164/rccm.201908-1581ST",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6812437/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Controlling guideline (Tier 1), read verbatim. PMC6812437 L158: 'In inpatient adults with severe CAP (see Table 1) without risk factors for MRSA or P. aeruginosa, we recommend ... a beta-lactam plus a macrolide (strong recommendation, moderate quality of evidence); or a beta-lactam plus a respiratory fluoroquinolone (strong recommendation, low quality of evidence)' with agents/doses per L147 (beta-lactam: ampicillin+sulbactam 1.5-3 g q6h, cefotaxime 1-2 g q8h, ceftriaxone 1-2 g daily, or ceftaroline 600 mg q12h; macrolide: azithromycin 500 mg daily or clarithromycin; respiratory fluoroquinolone: levofloxacin 750 mg daily or moxifloxacin 400 mg daily). L180: MRSA coverage = vancomycin 15 mg/kg q12h or linezolid 600 mg q12h; P. aeruginosa coverage = piperacillin-tazobactam 4.5 g q6h, cefepime 2 g q8h, ceftazidime, aztreonam, meropenem 1 g q8h, or imipenem, only when locally-validated risk factors present. Every recommended agent is a marketed generic small molecule. Cross-verified (Axiom 7) against the openFDA generic-availability data (data/drug-facts.json + direct openFDA ANDA queries) confirming generic status of each component; guideline and openFDA concur, no on-patent agent is required or preferred for this stratum.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "See XY, Wang TH, Chang YC, et al. Impact of different corticosteroids on severe community-acquired pneumonia: a systematic review and meta-analysis. Thorax. 2024;79(8):769-777.",
+            "doi_pmid": "PMC10806634",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10806634/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Adjunctive-corticosteroid evidence, read verbatim. PMC10806634 L21/L23: across 10 RCTs (1962 patients) in severe CAP, corticosteroids reduced all-cause mortality (RR 0.70, 95% CI 0.54-0.90); hydrocortisone specifically reduced mortality ~50% (RR 0.48, 95% CI 0.32-0.72). L33: the CAPE COD trial (Dequin PF et al, NEJM 2023; 795 ICU CAP patients) 'showed that hydrocortisone reduces all-cause mortality in patients with CAP admitted to an intensive care unit' (28-day mortality lower with hydrocortisone). Cross-verified (Axiom 7) against an independent meta-analysis (Gu X et al, Eur J Med Res 2025, PMC11951802 L11): hydrocortisone subgroup mortality 6.3% vs 14.6%, RR 0.43 (95% CI 0.29-0.62) - concordant direction and magnitude with PMC10806634. Status: concur. Hydrocortisone (and dexamethasone) are generic; corticosteroid is a generic add-on, so it does not create a frontier-vs-generic gap.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "ceftriaxone",
+            "brand": "Rocephin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (entry 'ceftriaxone sodium'): off-patent, nGen=6.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (entry 'ceftriaxone sodium'): nGen=6, shortage=false, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22ceftriaxone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "azithromycin",
+            "brand": "Zithromax",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (entry 'azithromycin'): off-patent, nGen=34.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 34,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (entry 'azithromycin'): nGen=34, shortage=false, generic_available_strict=true.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22azithromycin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "levofloxacin",
+            "brand": "Levaquin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: levofloxacin is a long-off-patent respiratory fluoroquinolone; 19 ANDA (generic) applications on file (drug absent from data/drug-facts.json, queried directly 2026-06-22). Per-guideline interchangeable alternative to the macrolide (beta-lactam + respiratory fluoroquinolone arm).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22levofloxacin%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 19,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 19 ANDA applications for levofloxacin; no active shortage record (queried 2026-06-22). Generic levofloxacin widely available. Included as the per-guideline fluoroquinolone alternative; not required simultaneously with azithromycin.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22levofloxacin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "vancomycin",
+            "brand": "Vancocin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (entry 'vancomycin hydrochloride'): the IV vancomycin used for MRSA coverage is long off-patent (the listed Orange Book patents refer to an oral-capsule formulation, not the injectable used for pneumonia); nGen=33. Added only when locally-validated MRSA risk factors present (guideline L180).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 33,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (entry 'vancomycin hydrochloride'): nGen=33, shortage=false, generic_available_strict=true. Optional MRSA-coverage component.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22vancomycin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "piperacillin-tazobactam",
+            "brand": "Zosyn",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (entry 'piperacillin'): off-patent, nGen=14. Antipseudomonal beta-lactam; added only when locally-validated P. aeruginosa risk factors present (guideline L180).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (entry 'piperacillin'): nGen=14, shortage=false, generic_available_strict=true. Optional antipseudomonal component; if used in place of ceftriaxone it itself provides the beta-lactam.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "hydrocortisone",
+            "brand": "Solu-Cortef",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: hydrocortisone off-patent, 53 ANDA applications (queried 2026-06-22). Adjunctive corticosteroid for severe CAP (CAPE COD).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydrocortisone%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 53,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 53 ANDA applications for hydrocortisone; all shortage records 'Resolved' (no active shortage), queried 2026-06-22. Dexamethasone (data/drug-facts.json nGen=49, generic_available_strict=true but currently in_shortage=true) is an equally-generic interchangeable corticosteroid; hydrocortisone preferred per CAPE COD and avoids the active dexamethasone shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22hydrocortisone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier_soc: generic beta-lactam + macrolide (or generic respiratory fluoroquinolone) with generic adjunctive corticosteroid (hydrocortisone), plus generic anti-MRSA (vancomycin) and antipseudomonal (piperacillin-tazobactam) coverage when risk factors present. The entire ATS/IDSA 2019 severe-CAP empiric armamentarium is generic.",
+        "efficacy": {
+          "endpoint": "All-cause mortality in severe (ICU) CAP (generic antibiotics + adjunctive hydrocortisone vs antibiotics + placebo)",
+          "value": 0.52,
+          "ci": [0.28, 0.71],
+          "comparator": "Standard empiric antibiotics with placebo corticosteroid",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "See XY, Wang TH, Chang YC, et al. Impact of different corticosteroids on severe community-acquired pneumonia: a systematic review and meta-analysis. Thorax. 2024;79(8):769-777.",
+            "doi_pmid": "PMC10806634",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10806634/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "antibiotic-associated diarrhea / C. difficile",
+            "QT prolongation (macrolide/fluoroquinolone)",
+            "hyperglycemia (corticosteroid)",
+            "tendinopathy and CNS effects (fluoroquinolone)",
+            "nephrotoxicity (vancomycin if added)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Metlay JP, Waterer GW, Long AC, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official Clinical Practice Guideline of the ATS and IDSA. Am J Respir Crit Care Med. 2019;200(7):e45-e67.",
+            "doi_pmid": "10.1164/rccm.201908-1581ST",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6812437/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Generic_best == frontier_soc by construction: every agent the 2019 ATS/IDSA guideline recommends for severe CAP (PMC6812437 L147, L158, L180 - beta-lactam: ceftriaxone/cefotaxime/ampicillin-sulbactam; macrolide: azithromycin; respiratory fluoroquinolone: levofloxacin/moxifloxacin; MRSA: vancomycin/linezolid; antipseudomonal: piperacillin-tazobactam/cefepime/meropenem) is a marketed generic small molecule. Generic availability of each cross-verified (Axiom 7) from data/drug-facts.json and direct openFDA ANDA queries (ceftriaxone 6, azithromycin 34, levofloxacin 19, moxifloxacin 16, ampicillin-sulbactam 24, vancomycin 33, piperacillin 14, hydrocortisone 53, dexamethasone 49). Sources concur; no on-patent agent is superior or required.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 1,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "endpoint": "All-cause mortality in severe (ICU) community-acquired pneumonia",
+        "comparator": "Same generic regimen (frontier_soc == generic_best)",
+        "uncertainty": [1, 1],
+        "rationale": "For 1L empiric ICU (severe) CAP in adults, the controlling guideline (ATS/IDSA 2019, PMC6812437) recommends a beta-lactam (ceftriaxone or ampicillin-sulbactam) plus either a macrolide (azithromycin) or a respiratory fluoroquinolone (levofloxacin/moxifloxacin), with anti-MRSA (vancomycin/linezolid) and antipseudomonal (piperacillin-tazobactam/cefepime/meropenem) coverage added only when locally-validated risk factors are present, and adjunctive corticosteroid (hydrocortisone per CAPE COD/Dequin NEJM 2023; dexamethasone an interchangeable generic) for severe CAP. Every one of these molecules is a marketed generic. The frontier standard of care IS the generic regimen, so frontier_soc == generic_best and R = 1 (NEGLIGIBLE). No on-patent agent is guideline-preferred or shown superior on mortality for this stratum.",
+        "notes": "R = 1 by construction (identical molecules). The adjunctive corticosteroid is generic (hydrocortisone, dexamethasone both off-patent); the dexamethasone active shortage is handled by the dashboard's exclude-shortaged toggle and does not erase the generic, and hydrocortisone (no active shortage) is the CAPE COD-supported choice."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Metlay JP, Waterer GW, Long AC, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America. Am J Respir Crit Care Med. 2019;200(7):e45-e67.",
+          "doi_pmid": "10.1164/rccm.201908-1581ST",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6812437/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Tier-1 controlling guideline for the severe (ICU) CAP empiric regimen, read verbatim at PMC6812437 L158 (beta-lactam + macrolide, or beta-lactam + respiratory fluoroquinolone; strong recommendations) with agents/doses at L147 and MRSA/Pseudomonas extended coverage at L180. Cross-verified against the openFDA generic-availability dataset; concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "See XY, Wang TH, Chang YC, et al. Impact of different corticosteroids on severe community-acquired pneumonia: a systematic review and meta-analysis (incl. CAPE COD / Dequin PF et al, NEJM 2023). Thorax. 2024;79(8):769-777.",
+          "doi_pmid": "PMC10806634",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10806634/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Adjunctive-corticosteroid anchor for severe CAP: PMC10806634 L21/L33 reports hydrocortisone reduces all-cause mortality (RR 0.48, 95% CI 0.32-0.72) and cites CAPE COD (Dequin, NEJM 2023, 795 ICU CAP patients) as showing hydrocortisone reduces ICU-CAP mortality. Cross-verified (Axiom 7) by Gu X et al (Eur J Med Res 2025, PMC11951802 L11): hydrocortisone RR 0.43 (95% CI 0.29-0.62); concur. Corticosteroid is generic, so it does not create a frontier-vs-generic gap.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

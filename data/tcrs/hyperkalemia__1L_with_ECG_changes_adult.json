@@ -1,0 +1,532 @@
+{
+  "disease_id": "hyperkalemia",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "with ECG changes",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "calcium gluconate",
+        "brand": "(generic; also calcium chloride)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "10130646",
+              "expiry": "2037-07-25"
+            },
+            {
+              "patent_no": "10342813",
+              "expiry": "2037-07-25"
+            }
+          ],
+          "cliff_date": "2037-07-25",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Generic-availability resolved in data/drug-facts.json from openFDA drugsfda + Orange Book (calcium gluconate: nGen=6, tCliff 2037-07-25, not in shortage). The listed Orange Book patents are on a single proprietary premixed bag formulation; multistrength generic calcium gluconate injection is widely marketed and is the agent used acutely.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22calcium+gluconate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (calcium gluconate: nGen=6, generic_available_strict=true, shortage=false), resolved from openFDA marketed-ANDA count.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22calcium+gluconate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "insulin human",
+        "brand": "Humulin R / Novolin R (regular)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Regular human insulin licensed via BLA (e.g. Humulin R BLA, Novolin R BLA); openFDA drugsfda returns 5 BLA records for generic_name:insulin human and no ANDA",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (insulin human: modality=biologic, tCliff/biosimilarsMarketed UNVERIFIABLE). openFDA drugsfda for generic_name:insulin human returns only BLA applications (no ANDA), consistent with insulin being a 351-transition biologic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": null,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Biosimilar/interchangeable count for regular human insulin is UNVERIFIABLE in data/drug-facts.json and could not be confirmed via openFDA (returns reference BLAs only); per brief, generic_available set null. Note: regular human insulin is universally stocked and inexpensive and is NOT the constraint on assembling the generic regimen (the calcium + albuterol + dialysis backbone is confirmed generic).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "albuterol sulfate",
+        "brand": "(generic; salbutamol)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Generic-availability resolved in data/drug-facts.json from openFDA drugsfda + Orange Book (albuterol sulfate: nGen=25, tCliff UNVERIFIABLE, no unexpired blocking patents).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albuterol%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 25,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2022-10-25",
+          "shortage_note": "Available",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (albuterol sulfate: nGen=25, generic_available_strict reflects shortage; shortage=true since 2022-10-25). openFDA shortages.json confirms Albuterol Sulfate Solution status=Current (initial posting 2022-10-25). Generic IS available (25 ANDAs); shortage is handled by the dashboard exclude-shortaged toggle, not by erasing the generic.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22albuterol%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Albuterol shortage cross-confirmed: drug-facts.json shortage=true (since 2022-10-25) and live openFDA shortages.json returns status=Current for Albuterol Sulfate Solution.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Bundled acute emergency: (1) membrane stabilization — IV calcium gluconate/chloride antagonizes the cardiac effect; (2) transcellular potassium shift — IV regular insulin with dextrose (Na/K-ATPase stimulation) + nebulized albuterol (beta-2 agonist, additive); (3) definitive removal — hemodialysis (modality of preference) or potassium binders. Calcium and shift agents buy time; only removal lowers total body potassium.",
+    "efficacy": {
+      "endpoint": "serum potassium reduction at ~60 min (shift step) with immediate ECG stabilization from calcium (1-3 min)",
+      "value": [
+        0.6,
+        1.2
+      ],
+      "comparator": "pretreatment serum potassium (no on-patent agent is superior for the acute ECG-change emergency)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Lindner G, Burdmann EA, Clase CM, et al. Acute hyperkalemia in the emergency department: a summary from a Kidney Disease: Improving Global Outcomes (KDIGO) conference. Eur J Emerg Med 2020;27:329-337 — Fig 3 algorithm: IV calcium for ECG changes (effective 1-3 min); IV regular insulin 5 units + 25 g glucose 'as effective as albuterol (salbutamol) 10 mg nebulized', additive; insulin 10 units lowers K comparably to 20 units (Harel-Kamel systematic review).",
+        "doi_pmid": "32852924",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7448835/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Potassium-lowering magnitudes (insulin 0.6-1.2 mmol/L at 1h; albuterol 0.6 mmol/L at 30 min/1.0 mmol/L at 1h) cross-read verbatim in Emektar 2023 (PMC10166290 L35,L42, Turk J Emerg Med) which gives identical figures and the same ERC calcium dosing as the KDIGO summary.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "insulin-dextrose: iatrogenic hypoglycemia (prevalence 8.7-75% in retrospective series; linked to increased mortality/length of stay) — give 25-50 g glucose, monitor blood glucose",
+        "calcium: tissue necrosis on extravasation (calcium chloride > gluconate); caution with concurrent digoxin toxicity",
+        "albuterol: tachycardia, tremor; large 10-20 mg nebulized doses; ~20-40% of patients are non-responders",
+        "shift agents do not remove potassium -> rebound hyperkalemia at 2-3 h, mandating definitive removal and frequent K re-measurement"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Lindner G, et al. Acute hyperkalemia in the emergency department: a summary from a KDIGO conference. Eur J Emerg Med 2020;27:329-337 — 'Membrane stabilization by calcium salts and potassium-shifting agents, such as insulin and salbutamol, is the cornerstone in the acute management of hyperkalemia. However, only dialysis, potassium-binding agents, and loop diuretics remove potassium from the body.'",
+        "doi_pmid": "32852924",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7448835/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Cornerstone framework (calcium membrane stabilization + insulin/salbutamol shift + dialysis/binders/loop diuretics for removal) cross-read verbatim against Emektar 2023 (PMC10166290 L22,L51) which states the identical three-pillar approach.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Emektar E. Acute hyperkalemia in adults. Turk J Emerg Med 2023;23:75-81 — IV calcium immediately for ECG findings; regular IV insulin ~10 units reduces K 0.6-1.2 mmol/L at 1h (onset <15 min); nebulized albuterol 10-20 mg reduces K 0.6 mmol/L (10 mg) to 1.0 mmol/L (20 mg); dextrose+insulin is the most efficient shift combination; hypoglycemia is the main complication.",
+        "doi_pmid": "37169032",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10166290/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "calcium gluconate",
+        "brand": "(generic; also calcium chloride)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "10130646",
+              "expiry": "2037-07-25"
+            },
+            {
+              "patent_no": "10342813",
+              "expiry": "2037-07-25"
+            }
+          ],
+          "cliff_date": "2037-07-25",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (calcium gluconate: nGen=6, generic_available_strict=true, shortage=false). Patents are on a proprietary premix; multistrength generic injection is the acute agent.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22calcium+gluconate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (calcium gluconate: nGen=6, generic_available_strict=true, shortage=false).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22calcium+gluconate%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "insulin human",
+        "brand": "Humulin R / Novolin R (regular)",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Regular human insulin (licensed via BLA); openFDA returns BLA records only, no ANDA",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (insulin human: biologic; biosimilarsMarketed UNVERIFIABLE). Regular human insulin is universally stocked and low-cost; it is not the constraint on assembling the generic regimen.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": null,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Biosimilar/interchangeable count for regular human insulin UNVERIFIABLE per data/drug-facts.json and not confirmable via openFDA; generic_available set null per brief. Clinically off-patent and ubiquitously available; does not gate the generic regimen.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "albuterol sulfate",
+        "brand": "(generic; salbutamol)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (albuterol sulfate: nGen=25, no unexpired blocking patents).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albuterol%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 25,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2022-10-25",
+          "shortage_note": "Available",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (albuterol sulfate: nGen=25, shortage=true since 2022-10-25). openFDA shortages.json status=Current. Generic available; shortage flagged separately.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22albuterol%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "IDENTICAL to frontier_soc — the entire acute life-saving frontier (calcium membrane stabilization + insulin-dextrose/albuterol shift + dialysis or potassium binders for removal) is assembled from generic-available molecules. There is no separate 'generic alternative' because the standard of care is itself generic.",
+    "efficacy": {
+      "endpoint": "serum potassium reduction at ~60 min with immediate ECG stabilization from calcium",
+      "value": [
+        0.6,
+        1.2
+      ],
+      "comparator": "pretreatment serum potassium (same regimen as frontier; R = 1)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Lindner G, et al. KDIGO acute hyperkalemia ED summary. Eur J Emerg Med 2020;27:329-337 — Fig 3 algorithm components (calcium gluconate/chloride, insulin 5-10 units + glucose, salbutamol 10 mg nebulized, hemodialysis) are all generic; identical to frontier_soc.",
+        "doi_pmid": "32852924",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7448835/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "same as frontier_soc: insulin-dextrose hypoglycemia, calcium extravasation necrosis, albuterol tachycardia/tremor, rebound hyperkalemia requiring definitive removal"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Lindner G, et al. KDIGO acute hyperkalemia ED summary. Eur J Emerg Med 2020;27:329-337 — the cornerstone agents (calcium salts, insulin, salbutamol, dialysis, loop diuretics, SPS) are all long-generic; the only on-patent options (patiromer, sodium zirconium cyclosilicate) are explicitly NOT preferred acutely.",
+        "doi_pmid": "32852924",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7448835/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier-is-generic conclusion cross-confirmed by openFDA: calcium gluconate (6 ANDAs), albuterol (25 ANDAs), SPS (8 ANDAs) are generic, while patiromer (NDA205739, Vifor) and sodium zirconium cyclosilicate (NDA207078, AstraZeneca) return brand NDA only with no ANDA.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "sodium zirconium cyclosilicate",
+          "brand": "Lokelma",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda for generic_name:sodium zirconium cyclosilicate returns a single NDA (NDA207078, AstraZeneca; Prescription) with no ANDA — on-patent, no marketed generic.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+zirconium+cyclosilicate%22&limit=50",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "On-patent potassium binder (NDA207078, AstraZeneca). Studied as add-on to insulin-glucose in the ED (ENERGIZE phase II, Peacock 2020), but similar potassium decrease to placebo at 4 h; acts too slowly for the acute ECG-change emergency. Adjunct/sub-acute role only.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+zirconium+cyclosilicate%22&limit=50",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        },
+        {
+          "inn": "patiromer",
+          "brand": "Veltassa",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "openFDA drugsfda for generic_name:patiromer returns a single NDA (NDA205739, Vifor Pharma) with no ANDA — on-patent, no marketed generic.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22patiromer%22&limit=50",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": 0,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "fda_label",
+                "authority_tier": 2,
+                "citation": "On-patent potassium binder (NDA205739, Vifor). KDIGO Fig 3 states 'patiromer not advisable as onset of action is 7 h'; in a 266-patient ED study, patiromer added to insulin did not improve K reduction vs insulin alone (-0.90 vs -0.98 mEq/L, p=0.51). Sub-acute/chronic control only.",
+                "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22patiromer%22&limit=50",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "openfda"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Novel gastrointestinal potassium binders (SZC = selective cation exchanger; patiromer = nonabsorbed polymer) — remove potassium via the gut over hours. On-patent but act too slowly for the acute ECG-change emergency; positioned as emerging adjuncts / for sub-acute and chronic potassium control, NOT as the acute frontier.",
+      "efficacy": {
+        "endpoint": "serum potassium reduction in the acute ED window (2-4 h)",
+        "value": 0,
+        "comparator": "insulin alone / placebo added to insulin-glucose",
+        "trial_ref": {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Goriacko P, Golestaneh L, Di Palo KE. A Retrospective Study of Patiromer as Adjunct to Insulin Therapy for Acute Hyperkalemia in the Emergency Department. Open Access Emerg Med 2024;16:289-298 — patiromer+insulin vs insulin alone: K change -0.90 vs -0.98 mEq/L (p=0.51), no significant benefit. REDUCE pilot: benefit at 2h but not 4 or 6h. ENERGIZE (SZC, Peacock 2020): similar K decrease to placebo at 4h.",
+          "doi_pmid": "39655083",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11626971/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Slow onset / no acute benefit cross-read against KDIGO 2020 Fig 3 (PMC7448835 L56, 'patiromer not advisable as onset of action is 7 h'; SZC/SPS limited acute data) and Emektar 2023 (PMC10166290 L47, ENERGIZE SZC ~placebo at 4h).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "SZC: edema/sodium load, GI; patiromer: constipation/hypomagnesemia, binds co-administered drugs; both slow onset (hours) — unsafe to rely on in an ECG-change emergency",
+          "older binder sodium polystyrene sulfonate (SPS, generic): rare but serious bowel/intestinal necrosis, especially with sorbitol; also too slow for acute use"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "observational",
+          "authority_tier": 5,
+          "citation": "Goriacko P, et al. Patiromer as Adjunct to Insulin for Acute Hyperkalemia in the ED. Open Access Emerg Med 2024;16:289-298 — adjunct patiromer did not improve acute K reduction over insulin alone; PLATINUM RCT ongoing. Emerging/adjunct only, not the acute ECG-change frontier.",
+          "doi_pmid": "39655083",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11626971/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "acute serum potassium reduction + ECG stabilization for hyperkalemia with ECG changes — the controlling-guideline frontier regimen (calcium + insulin-dextrose + albuterol + dialysis/binders) is entirely generic; generic_best is identical to frontier_soc",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE",
+    "uncertainty": [
+      1,
+      1
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Lindner G, Burdmann EA, Clase CM, et al. Acute hyperkalemia in the emergency department: a summary from a Kidney Disease: Improving Global Outcomes (KDIGO) conference. Eur J Emerg Med 2020;27:329-337 — controlling international consensus: IV calcium for ECG changes, insulin-glucose + salbutamol to shift, dialysis/binders/loop diuretics to remove; Fig 3 ED treatment algorithm with doses.",
+      "doi_pmid": "32852924",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7448835/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Algorithm and agent choices concordant with Emektar 2023 invited review (PMC10166290, Turk J Emerg Med) and consistent with UK/European resuscitation practice (European Resuscitation Council calcium dosing cited within); no conflicting frontier recommendation found.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Emektar E. Acute hyperkalemia in adults. Turk J Emerg Med 2023;23:75-81 — Invited Review: 'Calcium salts should be administered immediately in all patients with hyperkalemia and ECG findings,' plus insulin-glucose/beta-agonist shift and potassium extraction; frequent K re-evaluation for rebound.",
+      "doi_pmid": "37169032",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10166290/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "unverifiable"
+}

@@ -1,0 +1,348 @@
+{
+  "disease_id": "cardiac-arrest",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "non-shockable (PEA/asystole)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "epinephrine",
+        "brand": "epinephrine 0.1 mg/mL (1:10,000) IV/IO (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8367734",
+              "expiry": "2026-01-26"
+            },
+            {
+              "patent_no": "11590286",
+              "expiry": "2026-12-12"
+            },
+            {
+              "patent_no": "8206360",
+              "expiry": "2027-02-27"
+            },
+            {
+              "patent_no": "7947017",
+              "expiry": "2028-03-12"
+            },
+            {
+              "patent_no": "8231573",
+              "expiry": "2028-11-25"
+            },
+            {
+              "patent_no": "8226610",
+              "expiry": "2029-04-10"
+            },
+            {
+              "patent_no": "8021344",
+              "expiry": "2029-11-02"
+            },
+            {
+              "patent_no": "9119876",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "9295657",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "10130592",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "12280024",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "11141540",
+              "expiry": "2036-10-20"
+            },
+            {
+              "patent_no": "10688244",
+              "expiry": "2037-12-21"
+            },
+            {
+              "patent_no": "10842938",
+              "expiry": "2037-12-21"
+            },
+            {
+              "patent_no": "11771830",
+              "expiry": "2037-12-21"
+            },
+            {
+              "patent_no": "11173209",
+              "expiry": "2038-02-06"
+            },
+            {
+              "patent_no": "10576156",
+              "expiry": "2038-02-06"
+            },
+            {
+              "patent_no": "11918655",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11744895",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11717571",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11191838",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "10682414",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "12324838",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11083698",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "10653646",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "11207280",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "12133837",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Generic-availability and patent cliff resolved in data/drug-facts.json from FDA Orange Book + openFDA (epinephrine: tCliff 2045-01-17, nGen=27, shortage=true). Listed patents are device/formulation patents on branded autoinjectors; the molecule is off-patent and supplied as generic injectable for cardiac arrest.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-02-22",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27 marketed generics, shortage=true since 2012-02-22). SUPPLY ALERT: the single first-line drug for non-shockable arrest, epinephrine, is in active FDA shortage despite 27 marketed generics. Generic availability kept separate from shortage per brief (exclude-shortaged toggle).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-generic count (27 ANDAs) and active shortage both from FDA-resolved drug-facts.json (openFDA drugsfda + FDA shortages DB), re-confirmed by live openFDA shortages.json query returning Current epinephrine-containing injection shortage records. Availability and shortage kept separate per brief.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "ACLS for non-shockable arrest (PEA/asystole): high-quality CPR + IV/IO epinephrine 1 mg every 3-5 min administered as soon as feasible (non-selective adrenergic vasopressor raising coronary/cerebral perfusion pressure) + identification and treatment of reversible causes (Hs and Ts: hypoxia, hypovolaemia, hypo/hyperkalaemia, hydrogen ion/acidosis, hypothermia, tension pneumothorax, tamponade, toxins, thrombosis). No antiarrhythmic and no defibrillation (rhythm is non-shockable). Epinephrine is the sole guideline-recommended drug and is generic.",
+    "efficacy": {
+      "endpoint": "ROSC / survival to hospital discharge / survival with favourable neurological outcome",
+      "value": 1,
+      "comparator": "placebo (PARAMEDIC2: epinephrine vs placebo in OHCA)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Soar J, Berg KM, Andersen LW, et al. Adult Advanced Life Support: 2020 ILCOR/AHA CoSTR. Resuscitation 2020;156:A80-A119. 'For nonshockable rhythms (pulseless electric activity/asystole), we recommend administration of epinephrine as soon as feasible during CPR (strong recommendation, very low-certainty evidence)' (L131). Epinephrine is generic; no superior on-patent agent exists. Reversible causes are treated per the Hs and Ts.",
+        "doi_pmid": "33099419",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576326/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Epinephrine-as-sole-first-line for non-shockable arrest cross-verified: Tier-1 2020 ILCOR/AHA CoSTR (PMC7576326 L131, strong recommendation, epinephrine as soon as feasible for PEA/asystole) anchored to the landmark PARAMEDIC2 RCT (Perkins NEJM 2018), whose result (epinephrine increased 30-day survival vs placebo) is independently reported in ter Avest 2019 commentary (PMC6639839 L7/L11). Concur: frontier is a single generic molecule plus reversible-cause treatment.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "epinephrine: post-ROSC tachyarrhythmia, hypertension; increased survival with both favourable and unfavourable neurological outcome (PARAMEDIC2; CoSTR L136)",
+        "SUPPLY CONSTRAINT: epinephrine, the ONLY first-line drug for non-shockable arrest, is in active FDA shortage (drug-facts.json shortage=true since 2012) despite 27 marketed generics - dashboard exclude-shortaged toggle applies; this is a supply issue, not an efficacy gap"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Soar J, Berg KM, Andersen LW, et al. Adult Advanced Life Support: 2020 ILCOR/AHA CoSTR. Resuscitation 2020;156:A80-A119. For non-shockable rhythms (PEA/asystole), strong recommendation to administer epinephrine as soon as feasible during CPR (L131). Treat reversible causes (Hs and Ts).",
+        "doi_pmid": "33099419",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576326/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Sinha T, Reyaz I, Ibrahim RA, et al. Cureus 2024;16(3):e56037 (background, L15): in 2019 there were ~232,000 US ED visits for cardiac arrest and ~12% OHCA survival to discharge; cardiac arrest is described as the primary cause of mortality globally. Supports the burden and near-uniform fatality of arrest including non-shockable presentations (which carry the worst prognosis).",
+        "doi_pmid": "38623114",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11017951/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "epinephrine",
+        "brand": "epinephrine 0.1 mg/mL (1:10,000) IV/IO (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8367734",
+              "expiry": "2026-01-26"
+            },
+            {
+              "patent_no": "9295657",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier (epinephrine). Patent cliff (2045-01-17) reflects branded autoinjector device/formulation patents per data/drug-facts.json; generic injectable epinephrine for cardiac arrest is already marketed (27 ANDAs).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-02-22",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). The sole first-line drug is itself generic-available, so generic_best == frontier_soc (same molecule). Shortage surfaced separately and handled by exclude-shortaged toggle.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: high-quality CPR + generic IV/IO epinephrine + treatment of reversible causes (Hs and Ts). The sole guideline-recommended drug for non-shockable arrest is generic, so generic_best == frontier_soc and there is no superior on-patent agent.",
+    "efficacy": {
+      "endpoint": "ROSC / survival to hospital discharge / survival with favourable neurological outcome",
+      "value": 1,
+      "comparator": "placebo (identical to frontier; same molecule, same regimen)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Generic IV/IO epinephrine IS the 2020 ILCOR/AHA frontier standard of care for non-shockable arrest (Soar J, et al. Resuscitation 2020;156:A80-A119, L131). Efficacy retention R=1 by identity - the frontier is a single generic molecule.",
+        "doi_pmid": "33099419",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576326/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic are the same molecule (IV/IO epinephrine), so R=1 by identity; corroborated by Tier-1 CoSTR (PMC7576326 L131) naming epinephrine as the sole recommended drug with no superior pharmacologic alternative for PEA/asystole. Concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (epinephrine post-ROSC arrhythmia/hypertension)",
+        "active FDA epinephrine shortage applies equally (drug-facts.json shortage=true) - supply constraint, not an efficacy gap"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Soar J, et al. Adult Advanced Life Support: 2020 ILCOR/AHA CoSTR. Resuscitation 2020;156:A80-A119 - epinephrine as soon as feasible for PEA/asystole (L131); a generic small molecule, so the generic-available regimen IS the frontier.",
+        "doi_pmid": "33099419",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576326/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "data/drug-facts.json - epinephrine has 27 marketed generic ANDAs (generic_available true), confirming the sole first-line non-shockable-arrest drug is generic-available; in active shortage (handled separately).",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "ROSC / survival to hospital discharge / favourable neurological outcome",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Soar J, Berg KM, Andersen LW, et al. Adult Advanced Life Support: 2020 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations (ILCOR; basis of AHA 2020 ACLS guidelines). Resuscitation 2020;156:A80-A119. Non-shockable PEA/asystole: strong recommendation to administer epinephrine as soon as feasible during CPR (L131); treat reversible causes (Hs and Ts).",
+      "doi_pmid": "33099419",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576326/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Anchored to the landmark PARAMEDIC2 RCT (Perkins GD, et al. A Randomized Trial of Epinephrine in Out-of-Hospital Cardiac Arrest. N Engl J Med 2018;379:711-721), which randomized adrenaline vs placebo across OHCA (including non-shockable rhythms) and showed increased 30-day survival; independently reported in ter Avest 2019 commentary (PMC6639839 L7/L11/L14). Tier-1 guideline confirmed by Tier-3 RCT. Concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

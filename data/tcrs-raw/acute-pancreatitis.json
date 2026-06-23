@@ -1,0 +1,409 @@
+{
+  "disease_id": "acute-pancreatitis",
+  "burden": {
+    "dalys": null,
+    "mortality": 122416,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Li T, Qin C, Zhao B, Li Z, Zhao Y, Lin C, Wang W. Global and regional burden of pancreatitis: epidemiological trends, risk factors, and projections to 2050 from the Global Burden of Disease Study 2021. BMC Gastroenterol 2024;24:398. GBD 2021: the global number of pancreatitis deaths increased from approximately 68,490 in 1990 to 122,416 (95% UI 109,848-141,362) in 2021 (age-standardised mortality rate fell from 1.69 to 1.45 per 100,000; EAPC -0.498%). Figure is for pancreatitis (acute + chronic combined) as GBD does not split acute pancreatitis into a standalone cause; acute pancreatitis is the larger share of incident cases. Severe acute pancreatitis carries 15-40% case fatality and up to ~30% with infected necrosis.",
+      "doi_pmid": "39511469",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11545908/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Absolute global pancreatitis death count cross-read across two independent GBD analyses: Li 2024 GBD 2021 (PMC11545908 L40, 122,416 deaths in 2021, verbatim) and the earlier Li 2021 GBD 1990-2019 analysis (PMC8390209, same declining age-standardised mortality trend). GBD reports a single combined 'pancreatitis' cause, so the absolute count is for acute+chronic combined; case-fatality of severe acute pancreatitis (15-40%, up to 30% with infected necrosis) corroborated by de-Madaria/Beij 2025 review (PMC11866315 L15) and Ehsan 2024 meta-analysis (PMC11645159 L20). Concur on magnitude.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "acute-pancreatitis",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "severe",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "lactated Ringer's solution",
+            "brand": "Lactated Ringer's Injection USP (generic crystalloid; sodium chloride / sodium lactate / potassium chloride / calcium chloride)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Lactated Ringer's Injection USP is a long-established, unpatented generic balanced crystalloid (sterile electrolyte solution) marketed by multiple manufacturers (e.g., Baxter, B. Braun, ICU Medical). No active Orange Book patents on the molecule; cliff not applicable. Not in data/drug-facts.json, so generic status confirmed by openFDA drugsfda query.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+lactate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Lactated Ringer's / balanced crystalloid is a multi-source generic IV fluid (USP monograph) sold by numerous manufacturers; it is the guideline-preferred resuscitation fluid in acute pancreatitis. Generic availability is structural (commodity sterile fluid); not tracked in data/drug-facts.json.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&varApplNo=016800",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "morphine sulfate",
+            "brand": "morphine sulfate injection (generic); hydromorphone is an interchangeable generic opioid alternative",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Morphine sulfate is an off-patent generic opioid; openFDA drugsfda returns 24 marketed ANDA applications for morphine sulfate injection/oral products. No molecule patent cliff. Guideline analgesia uses the WHO step-up ladder (acetaminophen/NSAIDs then opioids); morphine and hydromorphone are the parenteral opioid mainstays for severe pain.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine+sulfate%22+AND+application_number:ANDA*&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 24 marketed ANDA generics for morphine sulfate (and 11 ANDA generics for hydromorphone hydrochloride, the interchangeable parenteral opioid). Opioids for pancreatitis pain are entirely generic-available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydromorphone+hydrochloride%22+AND+application_number:ANDA*&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "meropenem",
+            "brand": "meropenem for injection (generic carbapenem) - used ONLY for confirmed/suspected infected pancreatic necrosis, not routine pancreatitis",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic status resolved in data/drug-facts.json (meropenem: nGen=9 marketed generics, shortage=false, tCliff UNVERIFIABLE/off-patent). Confirmed by openFDA drugsfda query returning 12 application records of which 9 are ANDAs. Meropenem is a broad-spectrum carbapenem with good pancreatic penetration, used only for infected necrosis (not prophylactically).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 9,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (meropenem: nGen=9, shortage=false). Cross-confirmed via openFDA drugsfda (9 ANDA applications of 12 total) and FDA shortages database (0 shortage records for meropenem). Reserved for infected necrosis only.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22meropenem%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Meropenem marketed-generic count (9 ANDAs) from FDA-resolved drug-facts.json, independently reproduced via live openFDA drugsfda query (9 of 12 applications are ANDAs) and shortage status (0 records). Concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Supportive / organ-support care - there is NO disease-modifying pharmacologic frontier. Core elements: (1) goal-directed IV fluid resuscitation with lactated Ringer's (balanced crystalloid preferred over normal saline), moderate rate 1.5 mL/kg/h after a 10 mL/kg bolus if hypovolaemic, titrated to clinical/biochemical targets; (2) analgesia by the WHO step-up ladder (acetaminophen/NSAIDs then opioids - morphine/hydromorphone); (3) early enteral (oral or tube) nutrition; (4) broad-spectrum IV antibiotics (carbapenem, e.g., meropenem) covering gram-negative and gram-positive organisms ONLY for confirmed/suspected infected necrosis - antibiotics are NOT given prophylactically. Every component is a generic small molecule.",
+        "efficacy": {
+          "endpoint": "organ failure / progression to moderate-severe disease and mortality (severe acute pancreatitis); no pharmacologic agent modifies the natural history - supportive care vs no/late support",
+          "value": 1,
+          "comparator": "best supportive care (no superior on-patent pharmacologic alternative exists); within fluid strategy, moderate vs aggressive resuscitation (WATERFALL)",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis (WATERFALL). N Engl J Med 2022;387(11):989-1000. Open-label multicentre RCT, 249 patients randomised to aggressive (20 mL/kg bolus then 3 mL/kg/h) vs moderate (10 mL/kg bolus if hypovolaemic then 1.5 mL/kg/h) lactated Ringer's; aggressive resuscitation gave NO reduction in progression to moderate/severe disease (22.1% vs 17.3%) but significantly more fluid overload (20.5% vs 6.3%), so the trial was stopped early. Establishes that moderate goal-directed generic crystalloid is the standard and that more-intensive fluids do not improve outcomes.",
+            "doi_pmid": "36103415",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11866315/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "WATERFALL results cross-verified against two independent corpus sources: (1) de-Madaria/Beij 2025 review in United European Gastroenterology Journal (PMC11866315 L26), co-authored by WATERFALL lead author de-Madaria, quoting the trial verbatim (249 patients; 22.1% vs 17.3% moderate-to-severe; fluid overload 20.5% vs 6.3%; moderate resuscitation now standard); and (2) Ehsan 2024 updated meta-analysis (PMC11645159 L14,L53) of 6 RCTs / 632 patients showing aggressive fluid resuscitation INCREASED all-cause mortality (RR 2.40, 95% CI 1.38-4.19). Both independent of the NEJM primary. Concur: no benefit (indeed harm) from intensifying beyond moderate generic crystalloid.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Fluid overload / iatrogenic volume excess with aggressive resuscitation (20.5% vs 6.3% in WATERFALL) - pulmonary and renal complications; moderate goal-directed dosing mitigates this",
+            "Opioid-related: respiratory depression, sedation, ileus, dependence with prolonged use (WHO step-up ladder limits exposure)",
+            "Carbapenem (meropenem): risk of selecting resistant organisms and fungal superinfection with prolonged broad-spectrum use; reserved strictly for infected necrosis",
+            "NO disease-modifying drug exists: probiotics INCREASE mortality in predicted-severe pancreatitis and must be avoided; prophylactic antibiotics do not prevent pancreatic infection or death and are not recommended"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Beij A, Verdonk RC, van Santvoort HC, de-Madaria E, Voermans RP. Acute Pancreatitis: An Update of Evidence-Based Management and Recent Trends in Treatment Strategies. United European Gastroenterol J 2025;13(1):155-168. Evidence-based review (senior author de-Madaria): 'no drugs or measures are available to intervene in the natural history of acute pancreatitis' (L23); early management is supportive - moderate goal-directed fluid resuscitation with Ringer's lactate 1.5 mL/kg/h (L26, Fig 2[1]), WHO-ladder analgesia starting with acetaminophen/NSAIDs then opioids (L31, Fig 2[3]), early oral/enteral nutrition (L29, Fig 2[2]), and antibiotics ONLY for infected necrosis using empirical broad-spectrum IV agents covering gram-negative and gram-positive organisms; prophylactic antibiotics are ineffective and not recommended (L33).",
+            "doi_pmid": "39804691",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11866315/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Supportive, entirely-generic SoC and the absence of any pharmacologic frontier confirmed across two independent sources: de-Madaria/Beij 2025 evidence-based review (PMC11866315 L23/L26/L29/L31/L33) and Ehsan 2024 systematic review/meta-analysis (PMC11645159 L21: 'management of acute pancreatitis consists of supportive care, including fluid resuscitation, pain management, mobilization, and early enteral nutrition'; L53 confirming moderate over aggressive fluids). Concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Ehsan M, Ahmad AB, Javed H, et al. Aggressive Versus Moderate Fluid Replacement for Acute Pancreatitis: An Updated Systematic Review and Meta-Analysis. JGH Open 2024;8(12):e70073. Meta-analysis of 6 RCTs (632 patients): aggressive fluid resuscitation increased all-cause mortality vs moderate replacement (RR 2.40, 95% CI 1.38-4.19, I2=0%); no difference in organ failure, severe pancreatitis, necrosis, SIRS, or length of stay. Confirms the generic moderate-crystalloid strategy is optimal and that no intensified pharmacologic/fluid frontier improves survival.",
+            "doi_pmid": "39678630",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11645159/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "lactated Ringer's solution",
+            "brand": "Lactated Ringer's Injection USP (generic balanced crystalloid)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Identical to frontier - unpatented multi-source generic IV crystalloid. The frontier resuscitation fluid is itself generic, so generic_best == frontier_soc for this component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sodium+lactate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Multi-source generic balanced crystalloid; same as frontier.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&varApplNo=016800",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "morphine sulfate",
+            "brand": "morphine sulfate / hydromorphone injection (generic opioids)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Identical to frontier - off-patent generic opioids (24 ANDA morphine, 11 ANDA hydromorphone).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22morphine+sulfate%22+AND+application_number:ANDA*&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: 24 ANDA generics for morphine sulfate, 11 for hydromorphone. Same as frontier.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22hydromorphone+hydrochloride%22+AND+application_number:ANDA*&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "meropenem",
+            "brand": "meropenem for injection (generic carbapenem) - infected necrosis only",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Identical to frontier - data/drug-facts.json meropenem nGen=9, off-patent. Same molecule.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 9,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (meropenem: nGen=9, shortage=false). Same as frontier.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22meropenem%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier_soc - the entire standard of care (goal-directed lactated Ringer's, WHO-ladder generic opioids, early enteral nutrition, generic carbapenem for infected necrosis) is already composed of generic-available molecules. There is no separate 'best generic' regimen to assemble and no on-patent agent to substitute, because management is supportive and no disease-modifying drug exists. generic_best == frontier_soc.",
+        "efficacy": {
+          "endpoint": "organ failure / progression and mortality - same supportive regimen as frontier",
+          "value": 1,
+          "comparator": "best supportive care (same as frontier; same molecules, same goal-directed strategy)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Beij A, Verdonk RC, van Santvoort HC, de-Madaria E, Voermans RP. Acute Pancreatitis: An Update of Evidence-Based Management. United European Gastroenterol J 2025;13(1):155-168 - the frontier standard of care is entirely generic (Ringer's lactate, WHO-ladder opioids, enteral nutrition, broad-spectrum carbapenem for infected necrosis only). Efficacy retention is 1 by identity; no on-patent agent is superior.",
+            "doi_pmid": "39804691",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11866315/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Frontier and generic regimens are identical (same generic molecules and goal-directed supportive strategy), so R=1 by identity. Corroborated by de-Madaria/Beij 2025 review (PMC11866315 L23: no disease-modifying drug exists) and Ehsan 2024 meta-analysis (PMC11645159 L21: supportive care is the management). No superior pharmacologic frontier to retain efficacy against. Concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical to frontier (fluid overload if over-resuscitated; opioid effects; carbapenem resistance/fungal risk with prolonged use)",
+            "No efficacy gap versus frontier - the supportive regimen IS the frontier and is entirely generic"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Beij A, et al. (incl. de-Madaria). Acute Pancreatitis: An Update of Evidence-Based Management. United European Gastroenterol J 2025;13(1):155-168 - supportive management with generic fluids, analgesia, nutrition and (for infected necrosis) antibiotics; no pharmacologic agent modifies disease course, so the generic supportive regimen IS the standard of care.",
+            "doi_pmid": "39804691",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11866315/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Ehsan M, et al. Aggressive Versus Moderate Fluid Replacement for Acute Pancreatitis. JGH Open 2024;8(12):e70073 - confirms moderate generic crystalloid resuscitation is optimal (aggressive fluids increase mortality, RR 2.40); supportive care is the entire management paradigm.",
+            "doi_pmid": "39678630",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11645159/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "organ failure / progression to moderate-severe disease and mortality - frontier and generic are the SAME supportive regimen (goal-directed lactated Ringer's, WHO-ladder generic opioids, early enteral nutrition, generic carbapenem for infected necrosis). There is no specific pharmacologic frontier drug: management is entirely supportive and entirely generic.",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Beij A, Verdonk RC, van Santvoort HC, de-Madaria E, Voermans RP. Acute Pancreatitis: An Update of Evidence-Based Management and Recent Trends in Treatment Strategies. United European Gastroenterol J 2025;13(1):155-168. Concordant with the ACG 2024 (Tenner et al, Am J Gastroenterol 2024) and AGA acute pancreatitis guidelines: goal-directed moderate fluid resuscitation with lactated Ringer's, WHO-ladder analgesia (acetaminophen/NSAIDs then opioids), early enteral nutrition, and antibiotics only for infected necrosis (broad-spectrum carbapenem) - no disease-modifying pharmacotherapy exists.",
+          "doi_pmid": "39804691",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11866315/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Tier-1 supportive-only paradigm cross-verified: de-Madaria/Beij 2025 evidence-based review (PMC11866315 L21 'flow diagram: 1.5 mL/kg/h Ringer's lactate; WHO ladder; antibiotics only if procalcitonin-guided/infected necrosis') and the WATERFALL RCT it cites (de-Madaria NEJM 2022, PMID 36103415, moderate fluids standard). The ACG 2024 guideline (Tenner et al, Am J Gastroenterol 2024) makes the same core recommendations (early goal-directed lactated Ringer's, early enteral feeding, no prophylactic antibiotics). Concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "de-Madaria E, Buxbaum JL, Maisonneuve P, et al. Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis (WATERFALL). N Engl J Med 2022;387(11):989-1000. Landmark RCT anchoring the fluid-resuscitation standard: moderate goal-directed lactated Ringer's (generic) is preferred; aggressive fluids confer no benefit and more fluid overload. No on-patent agent outperforms generic supportive care.",
+          "doi_pmid": "36103415",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11866315/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

@@ -1,0 +1,693 @@
+{
+  "disease_id": "upper-gi-bleed",
+  "burden": {
+    "dalys": null,
+    "mortality": 230217,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Li Y, et al. Global burden and risk factors of peptic ulcer disease between 1990 and 2021: an analysis from the Global Burden of Disease Study 2021. PLoS One 2025.",
+      "doi_pmid": "PMC12250541",
+      "url": "https://citations.gxl.ai/papers/PMC12250541#L39",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GBD 2021: global PUD-attributable deaths in 2021 = 230,217 (95% UI 193,005-270,858), a 15.94% reduction since 1990; age-standardized mortality 2.75/100,000 (verbatim content.lines L39). Peptic ulcer bleeding is the dominant lethal manifestation and ~70% of UGIB is non-variceal/peptic-ulcer. Cross-checked vs GBD 2019 PUD burden study (PMC8832644) showing the same declining-mortality / rising-case-count pattern.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "upper-gi-bleed",
+      "stratum": { "line_of_therapy": "1L", "biomarker": "non-variceal (peptic ulcer)", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "pantoprazole sodium",
+            "brand": "Protonix IV",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda. Pantoprazole sodium for injection — 24 marketed ANDA applications (originator Protonix, NDA 020988/021153). Queried 2026-06.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pantoprazole+sodium%22+AND+application_number:ANDA*&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda + shortages. Pantoprazole sodium injection: 24 unique ANDA applications marketed (29 ANDA products Prescription), no active drug-shortage record. Queried 2026-06.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pantoprazole+sodium%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda returns 24 unique ANDA application numbers for pantoprazole sodium (small molecule -> nGen>=1 => generic_available true); openFDA shortages returns 0 records for pantoprazole sodium. Two independent openFDA endpoints concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "IV proton-pump inhibitor (irreversible H+/K+-ATPase inhibition; raises intragastric pH to stabilize clot) PLUS endoscopic hemostasis (thermal/clip + injection) of high-risk stigmata",
+        "efficacy": {
+          "endpoint": "30-day recurrent peptic-ulcer bleeding after endoscopic hemostasis (PPI vs comparator PPI route)",
+          "value": 0.96,
+          "ci": [0.65, 1.44],
+          "comparator": "intravenous PPI (route comparison; high-dose PPI is the common standard after endoscopy)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Csiki E, et al. Oral Proton Pump Inhibitors May Be as Effective as Intravenous in Peptic Ulcer Bleeding: A Systematic Review and Meta-analysis. Front Med (Lausanne) 2021.",
+            "doi_pmid": "PMC8049165",
+            "url": "https://citations.gxl.ai/papers/PMC8049165#L14",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Meta-analysis (14 RCTs, 1,951 PUB patients): no significant difference oral vs IV PPI in 30-day rebleeding (OR 0.96, CI 0.65-1.44) or 30-day mortality (OR 0.70, CI 0.35-1.40) (verbatim content.lines L14); abstract states current guidelines recommend IV PPI therapy (L10). Endoscopic hemostasis remains the cornerstone. Cross-checked vs ACG/Laine 2021 UGIB guideline recommendation of post-endoscopy high-dose PPI.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["hypomagnesemia with prolonged use", "Clostridioides difficile infection risk", "pneumonia risk (acid suppression)", "infusion-site reactions"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Csiki E, et al. Oral Proton Pump Inhibitors May Be as Effective as Intravenous in Peptic Ulcer Bleeding: A Systematic Review and Meta-analysis. Front Med (Lausanne) 2021.",
+            "doi_pmid": "PMC8049165",
+            "url": "https://citations.gxl.ai/papers/PMC8049165#L10,L14",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Laine L, Barkun AN, Saltzman JR, Martel M, Leontiadis GI. ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding. Am J Gastroenterol 2021;116:899-917.",
+            "doi_pmid": "10.14309/ajg.0000000000001245",
+            "url": "https://journals.lww.com/ajg/fulltext/2021/05000/acg_clinical_guideline__upper_gastrointestinal_and.14.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "pantoprazole sodium",
+            "brand": "Protonix IV",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda. Pantoprazole sodium for injection — 24 marketed ANDA applications. Queried 2026-06.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pantoprazole+sodium%22+AND+application_number:ANDA*&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda + shortages. Pantoprazole sodium injection: 24 unique ANDA applications, no shortage. Queried 2026-06.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pantoprazole+sodium%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA: 24 unique ANDAs (generic_available true), 0 shortage records. Two independent openFDA endpoints concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "IV proton-pump inhibitor (generic pantoprazole) PLUS endoscopic hemostasis — identical to frontier_soc; the controlling regimen is already entirely generic",
+        "efficacy": {
+          "endpoint": "30-day recurrent peptic-ulcer bleeding after endoscopic hemostasis",
+          "value": 1.0,
+          "comparator": "frontier IV PPI + endoscopy (same molecules)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Csiki E, et al. Oral PPIs May Be as Effective as IV in Peptic Ulcer Bleeding: Systematic Review and Meta-analysis. Front Med 2021.",
+            "doi_pmid": "PMC8049165",
+            "url": "https://citations.gxl.ai/papers/PMC8049165#L14",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Frontier SoC (IV pantoprazole + endoscopy) is itself fully generic (24 ANDAs), so generic_best == frontier_soc and efficacy retention R=1.0. No gap is manufactured.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["hypomagnesemia with prolonged use", "C. difficile infection risk", "pneumonia risk"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Laine L, Barkun AN, Saltzman JR, Martel M, Leontiadis GI. ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding. Am J Gastroenterol 2021;116:899-917.",
+            "doi_pmid": "10.14309/ajg.0000000000001245",
+            "url": "https://journals.lww.com/ajg/fulltext/2021/05000/acg_clinical_guideline__upper_gastrointestinal_and.14.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Csiki E, et al. Oral PPIs May Be as Effective as IV in Peptic Ulcer Bleeding. Front Med 2021.",
+            "doi_pmid": "PMC8049165",
+            "url": "https://citations.gxl.ai/papers/PMC8049165#L14",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "vonoprazan",
+              "brand": "Voquezna",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Efficacy of Vonoprazan vs. Intravenous Proton Pump Inhibitor in Prevention of Re-Bleeding of High-Risk Peptic Ulcers: A Randomized Controlled Pilot Study. 2024.",
+                    "doi_pmid": "PMC11204564",
+                    "url": "https://citations.gxl.ai/papers/PMC11204564",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": null,
+                "in_shortage": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Vonoprazan vs IV PPI in high-risk peptic ulcer rebleeding (pilot RCT). 2024.",
+                    "doi_pmid": "PMC11204564",
+                    "url": "https://citations.gxl.ai/papers/PMC11204564",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "potassium-competitive acid blocker (P-CAB) — faster, more sustained acid suppression than PPIs; investigational for peptic-ulcer-bleed rebleeding prophylaxis",
+          "efficacy": {
+            "endpoint": "rebleeding of high-risk peptic ulcers (pilot RCT, biomarker/surrogate)",
+            "value": [0, 0],
+            "comparator": "intravenous PPI",
+            "trial_ref": {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Vonoprazan vs IV PPI in prevention of re-bleeding of high-risk peptic ulcers: RCT pilot. 2024.",
+              "doi_pmid": "PMC11204564",
+              "url": "https://citations.gxl.ai/papers/PMC11204564",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": { "key_toxicities": ["hypergastrinemia", "headache", "limited long-term acute-bleed safety data"], "discontinuation_rate": null },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Efficacy of Vonoprazan vs. Intravenous Proton Pump Inhibitor in Prevention of Re-Bleeding of High-Risk Peptic Ulcers: A Randomized Controlled Pilot Study. 2024.",
+              "doi_pmid": "PMC11204564",
+              "url": "https://citations.gxl.ai/papers/PMC11204564",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1.0,
+        "gap_class": "NEGLIGIBLE",
+        "endpoint": "30-day recurrent peptic-ulcer bleeding after endoscopic hemostasis",
+        "evidence_quality": "head_to_head",
+        "common_comparator": "IV PPI + endoscopic hemostasis (frontier and generic share the same molecules)",
+        "notes": "Frontier SoC for non-variceal/peptic-ulcer UGIB (IV pantoprazole + endoscopic hemostasis) is already entirely generic (pantoprazole 24 ANDAs). generic_best == frontier_soc, R=1.0, no gap."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Laine L, Barkun AN, Saltzman JR, Martel M, Leontiadis GI. ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding. Am J Gastroenterol 2021;116:899-917.",
+          "doi_pmid": "10.14309/ajg.0000000000001245",
+          "url": "https://journals.lww.com/ajg/fulltext/2021/05000/acg_clinical_guideline__upper_gastrointestinal_and.14.aspx",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "ACG 2021 UGIB guideline recommends endoscopic hemostasis for high-risk ulcer stigmata plus high-dose PPI after endoscopy; pantoprazole IV is a standard agent. Corroborated by oral-vs-IV PPI meta-analysis (PMC8049165) which states current guidelines recommend IV PPI therapy and confirms route-equivalence.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    },
+    {
+      "disease_id": "upper-gi-bleed",
+      "stratum": { "line_of_therapy": "1L", "biomarker": "variceal", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "terlipressin",
+            "brand": "Terlivaz",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda. Terlipressin (Terlivaz), NDA 022231 (Mallinckrodt), original approval 2022-09-14; latest supplement approved 2026-06-10. No ANDA. Queried 2026-06.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number:%22NDA022231%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda. Terlipressin: only NDA 022231 (Terlivaz, Mallinckrodt); 0 marketed ANDAs -> on-patent, no generic. Queried 2026-06.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22terlipressin%22+AND+application_number:ANDA*&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda returns exactly one application for terlipressin (NDA022231, Terlivaz, approved 2022) and zero ANDA results -> small molecule with nGen=0 => generic_available false. Recently approved (US 2022), on-patent, consistent with brief's expectation of a small gap.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ceftriaxone sodium",
+            "brand": "Rocephin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA via data/drug-facts.json. Ceftriaxone sodium: 6 marketed generics, off-patent. Retrieved 2026-06-23.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (Orange Book + openFDA): ceftriaxone sodium nGen=6, not in shortage, generic_available_strict true.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "data/drug-facts.json reports ceftriaxone sodium nGen=6 (generic_available true) and shortage false; openFDA shortages query for ceftriaxone returns 0 records. Two independent sources concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "vasoactive splanchnic vasoconstrictor (terlipressin, vasopressin analog; lowers portal pressure) PLUS prophylactic 3rd-generation cephalosporin (ceftriaxone) PLUS endoscopic variceal band ligation",
+        "efficacy": {
+          "endpoint": "control of acute variceal bleeding after endoscopy / 6-week mortality (vasoactive agent as adjuvant to band ligation)",
+          "value": 89.1,
+          "comparator": "octreotide (other generic vasoactive agent) as adjuvant to endoscopic band ligation",
+          "trial_ref": {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Rehman H, et al. Real-world comparison of terlipressin vs. octreotide as an adjuvant treatment in the management of variceal bleeding. Sci Rep 2024.",
+            "doi_pmid": "PMC10954665",
+            "url": "https://citations.gxl.ai/papers/PMC10954665#L37",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Real-world cohort (n=842): control of variceal bleeding after EGD 89.1% terlipressin vs 87.6% octreotide (p=0.55); 6-week mortality 5.9% vs 6.9% (p=0.61) (verbatim content.lines L37). Cross-verified vs systematic review (PMC12306649): Wang et al. pooled mortality RR 0.96 (95% CI 0.81-1.14, p=0.64), no significant difference between vasoactive classes.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["terlipressin: ischemic events / dysrhythmias, hyponatremia, respiratory failure (ID/respiratory boxed concerns)", "ceftriaxone: hypersensitivity, biliary sludge", "band ligation: post-ligation ulcer bleeding"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Rehman H, et al. Real-world comparison of terlipressin vs. octreotide as adjuvant treatment in variceal bleeding. Sci Rep 2024.",
+            "doi_pmid": "PMC10954665",
+            "url": "https://citations.gxl.ai/papers/PMC10954665#L37",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "de Franchis R, Bosch J, Garcia-Tsao G, Reiberger T, Ripoll C; Baveno VII Faculty. Baveno VII - Renewing consensus in portal hypertension. J Hepatol 2022;76:959-974.",
+            "doi_pmid": "10.1016/j.jhep.2021.12.022",
+            "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(21)02299-6/fulltext",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Garcia-Tsao G, Abraldes JG, Berzigotti A, Bosch J; AASLD. Portal hypertensive bleeding in cirrhosis: Risk stratification, diagnosis, and management (AASLD Practice Guidance). Hepatology 2017;65:310-335; with Biggins SW, et al. AASLD Guidance 2021.",
+            "doi_pmid": "10.1002/hep.31884",
+            "url": "https://journals.lww.com/hep/fulltext/2021/08000/diagnosis,_evaluation,_and_management_of_ascites,.30.aspx",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "octreotide acetate",
+            "brand": "Sandostatin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda. Octreotide acetate — 15 marketed ANDA applications, off-patent. Queried 2026-06.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22octreotide+acetate%22+AND+application_number:ANDA*&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 15,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA openFDA drugsfda + shortages. Octreotide acetate: 15 unique ANDA applications, no active shortage record. Queried 2026-06.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22octreotide+acetate%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "openFDA drugsfda returns 15 unique ANDA application numbers for octreotide acetate (small molecule, nGen>=1 => generic_available true); openFDA shortages returns 0 records. Two independent openFDA endpoints concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ceftriaxone sodium",
+            "brand": "Rocephin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (Orange Book + openFDA): ceftriaxone sodium nGen=6, off-patent.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json: ceftriaxone sodium nGen=6, shortage false, generic_available_strict true.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "data/drug-facts.json reports ceftriaxone sodium nGen=6 and shortage false; openFDA shortages returns 0 records. Two independent sources concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "generic somatostatin-analog vasoactive agent (octreotide) PLUS generic prophylactic ceftriaxone PLUS endoscopic variceal band ligation — all components generic-available",
+        "efficacy": {
+          "endpoint": "control of acute variceal bleeding after endoscopy / all-cause mortality vs terlipressin (vasoactive adjuvant to band ligation)",
+          "value": 0.96,
+          "ci": [0.81, 1.14],
+          "comparator": "terlipressin (frontier on-patent vasoactive agent) as adjuvant to band ligation",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Swami SS, et al. Choosing Wisely: A Systematic Review of Terlipressin Versus Octreotide for Variceal Bleeding. Cureus 2025.",
+            "doi_pmid": "PMC12306649",
+            "url": "https://citations.gxl.ai/papers/PMC12306649#L52",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Systematic review reports Wang et al. pooled all-cause mortality RR 0.96 (95% CI 0.81-1.14, p=0.64) terlipressin-vasopressin vs octreotide-somatostatin: no significant difference; any of the three splanchnic vasoconstrictors may be used interchangeably as adjunct to endoscopy (content.lines L52,L56). R(octreotide vs terlipressin) approx 0.96-1.0. Cross-verified vs real-world cohort PMC10954665 (control 87.6% vs 89.1%, mortality 6.9% vs 5.9%, both NS).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["octreotide: hyperglycemia/hypoglycemia, bradycardia, generally fewer ischemic events than terlipressin", "ceftriaxone: hypersensitivity, biliary sludge", "band ligation: post-ligation ulcer bleeding"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Swami SS, et al. Choosing Wisely: A Systematic Review of Terlipressin Versus Octreotide for Variceal Bleeding. Cureus 2025.",
+            "doi_pmid": "PMC12306649",
+            "url": "https://citations.gxl.ai/papers/PMC12306649#L52,L56",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Wang Z, Hu HS, Zhao LM, Li Y, Liu XD. Effectiveness of prophylactic antibacterial drugs for patients with liver cirrhosis and upper gastrointestinal bleeding: a systematic review and meta-analysis. Front Pharmacol 2024.",
+            "doi_pmid": "PMC10973544",
+            "url": "https://citations.gxl.ai/papers/PMC10973544#L9",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Antibiotic prophylaxis in cirrhotic UGIB reduced mortality (RR 0.66, 95% CI 0.51-0.83), infection (RR 0.41), and rebleeding (RR 0.42); cephalosporins effective (content.lines L9). Confirms ceftriaxone component value. Cross-verified vs 3rd-gen cephalosporin RCT (PMC2722000): early rebleeding 4.8% vs 20.7% (p=0.012).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Jun CH, Park CH, Lee WS, et al. Antibiotic Prophylaxis Using Third Generation Cephalosporins Can Reduce the Risk of Early Rebleeding in the First Acute Gastroesophageal Variceal Hemorrhage: A Prospective Randomized Study. J Korean Med Sci 2006;21:883-890.",
+            "doi_pmid": "PMC2722000",
+            "url": "https://citations.gxl.ai/papers/PMC2722000#L6,L30",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": 0.96,
+        "gap_class": "NEGLIGIBLE",
+        "endpoint": "all-cause mortality / control of variceal bleeding (vasoactive agent as adjuvant to band ligation)",
+        "evidence_quality": "network_meta",
+        "common_comparator": "endoscopic band ligation + prophylactic ceftriaxone (shared); vasoactive agent differs (terlipressin vs octreotide)",
+        "notes": "Octreotide (generic, 15 ANDAs) is clinically equivalent to terlipressin (Terlivaz, on-patent, 0 ANDAs): pooled mortality RR 0.96 (0.81-1.14, NS); real-world control 87.6% vs 89.1% and mortality 6.9% vs 5.9% (both NS). Only the frontier-preferred vasopressor (terlipressin) is on-patent; the generic regimen (octreotide + ceftriaxone + band ligation) retains essentially full efficacy. R range approx 0.90-1.02."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "de Franchis R, Bosch J, Garcia-Tsao G, Reiberger T, Ripoll C; Baveno VII Faculty. Baveno VII - Renewing consensus in portal hypertension. J Hepatol 2022;76:959-974.",
+          "doi_pmid": "10.1016/j.jhep.2021.12.022",
+          "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(21)02299-6/fulltext",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Baveno VII and AASLD 2021 recommend, for acute variceal bleeding: early vasoactive drug (terlipressin, somatostatin, or octreotide), short-term antibiotic prophylaxis for any cirrhotic with UGIB, and endoscopic band ligation. Corroborated by antibiotic-prophylaxis meta-analysis (PMC10973544) which cites the AASLD 2021 (Biggins) and Baveno VII recommendations for short-term antibacterial prophylaxis (content.lines L16).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Wang Z, et al. Effectiveness of prophylactic antibacterial drugs for cirrhosis and upper GI bleeding: systematic review and meta-analysis (cites AASLD 2021 Biggins + Baveno VII de Franchis 2022). Front Pharmacol 2024.",
+          "doi_pmid": "PMC10973544",
+          "url": "https://citations.gxl.ai/papers/PMC10973544#L16",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

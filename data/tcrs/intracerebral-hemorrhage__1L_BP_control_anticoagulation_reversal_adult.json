@@ -1,0 +1,451 @@
+{
+  "disease_id": "intracerebral-hemorrhage",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "BP control + anticoagulation reversal",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "nicardipine hydrochloride",
+        "brand": "Cardene IV",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "9364564",
+              "expiry": "2027-12-26"
+            },
+            {
+              "patent_no": "7612102",
+              "expiry": "2027-12-26"
+            },
+            {
+              "patent_no": "8455524",
+              "expiry": "2027-04-18"
+            },
+            {
+              "patent_no": "7659291",
+              "expiry": "2027-04-18"
+            }
+          ],
+          "cliff_date": "2027-12-26",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA Orange Book / openFDA drugsfda — nicardipine hydrochloride, 16 marketed ANDA generics; latest listed patent expiry 2027-12-26 (formulation patents; molecule long off-patent).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA drugsfda/shortages): nicardipine hydrochloride nGen=16, not in shortage, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "labetalol hydrochloride",
+        "brand": "Trandate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA Orange Book / openFDA drugsfda — labetalol hydrochloride, 16 marketed ANDA generics, no unexpired listed patents (long off-patent).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA drugsfda/shortages): labetalol hydrochloride nGen=16, not in shortage, generic_available_strict=true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "andexanet alfa",
+        "brand": "Andexxa",
+        "modality": "biologic",
+        "patent_status": {
+          "orange_book_patents": [],
+          "purple_book": {
+            "ref_product": "Andexxa (coagulation factor Xa recombinant, inactivated-zhzo), BLA 125586",
+            "biosimilars": []
+          },
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA CDER. Clinical Pharmacology BLA Review — ANDEXXA (andexanet alfa), Portola Pharmaceuticals. 2018.",
+              "url": "https://citations.gxl.ai/fda/fda_8f663e53bf8b#L41",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            },
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "Hughes S. Andexanet Alfa Pulled From US Market. TCTMD (Cardiovascular Research Foundation), Dec 22, 2025.",
+              "url": "https://www.tctmd.com/news/andexanet-alfa-pulled-us-market",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": false,
+          "n_anda_marketed": null,
+          "biosimilars_marketed": 0,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "FDA Purple Book / BiologicsHQ. Andexxa (andexanet alfa) — no licensed biosimilar; on-patent recombinant biologic. data/drug-facts.json: biosimilarsMarketed UNVERIFIABLE, generic_available_biosim=null; verified June 2026 as zero biosimilars.",
+              "url": "https://purplebooksearch.fda.gov/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "FDA Purple Book search + BiologicsHQ biologics registry: no andexanet alfa biosimilar licensed. Corroborated by AstraZeneca/FDA Dec 2025 U.S. market withdrawal notice (sole U.S. source ceasing). This is the FXa-inhibitor-specific reversal biologic with NO generic equivalent.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "rapid IV BP lowering with titratable calcium-channel blocker (nicardipine) or alpha/beta-blocker (labetalol) to limit hematoma expansion, PLUS anticoagulation reversal tailored to agent (warfarin/VKA -> 4F-PCC + IV vitamin K; factor Xa inhibitor -> andexanet alfa or 4F-PCC; dabigatran -> idarucizumab)",
+    "efficacy": {
+      "endpoint": "death or disability (mRS) at 90 days under intensive vs standard SBP lowering (intensive SBP 110-139 vs 140-179 mmHg); andexanet adds hematoma/hemostatic control in FXa-inhibitor ICH",
+      "value": 0,
+      "comparator": "standard SBP target (140-179 mmHg) / usual-care reversal",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Qureshi AI, Palesch YY, Barsan WG, et al. Intensive Blood-Pressure Lowering in Patients with Acute Cerebral Hemorrhage (ATACH-2). N Engl J Med 2016;375:1033-1043.",
+        "doi_pmid": "27276234",
+        "url": "https://citations.gxl.ai/papers/PMC10865678#L40",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ATACH-2 used IV nicardipine for intensive BP lowering (110-139 mmHg) vs standard (140-179); death or disability at 90 days 38.7% vs 37.7% (no significant difference). INTERACT2 (n=2794) intensive 110-139 vs standard 140-179 likewise no significant difference in primary outcome. Verified verbatim in PMC10865678 L39-L41; andexanet hemostatic benefit anchored to ANNEXA-I/ANNEXA-4 (PMC8140631).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "excessive SBP reduction (<110 mmHg) -> cerebral hypoperfusion / secondary ischemic injury",
+        "nicardipine: reflex tachycardia, phlebitis, hypotension",
+        "labetalol: bradycardia, bronchospasm, hypotension",
+        "andexanet alfa: thromboembolic events (ANNEXA-I 14.6% vs 6.9% usual care); U.S. market withdrawal Dec 22, 2025 (FDA: thromboembolic risk outweighs benefit)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Greenberg SM, Ziai WC, Cordonnier C, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. Stroke 2022;53(7):e282-e361.",
+        "doi_pmid": "10.1161/STR.0000000000000407",
+        "url": "https://citations.gxl.ai/papers/PMC12706874#L32,L55",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "AHA/ASA 2022 ICH guideline (Greenberg et al., Stroke 2022), as operationalized in PMC12706874 (acute-care SOP, L32 + reference L55): rapid SBP lowering with titratable IV agents (nicardipine, labetalol, clevidipine) to SBP <=140 mmHg (range 130-150, avoid <110) within the first hour, PLUS reversal of coagulopathy — VKA -> 4F-PCC + IV vitamin K; FXa inhibitor -> andexanet alfa or 4F-PCC; dabigatran -> idarucizumab. Cross-verified vs ATACH-2/INTERACT2 (PMC10865678).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Qureshi AI, Palesch YY, Barsan WG, et al. Intensive Blood-Pressure Lowering in Patients with Acute Cerebral Hemorrhage (ATACH-2). N Engl J Med 2016;375:1033-1043.",
+        "doi_pmid": "27276234",
+        "url": "https://citations.gxl.ai/papers/PMC10865678#L40",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Connolly SJ, Sharma M, Cohen AT, et al. Andexanet for Factor Xa Inhibitor-Associated Acute Intracerebral Hemorrhage (ANNEXA-I). N Engl J Med 2024;390:1745-1755.",
+        "doi_pmid": "38749032",
+        "url": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2313040",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ANNEXA-I RCT (n=530): hemostatic efficacy 67.0% andexanet vs 53.1% usual care (adjusted difference 13.4 pp, P=.003) for FXa-inhibitor-associated ICH; supports andexanet as the FXa-specific reversal biologic. Cross-verified vs ANNEXA-4 ICrH substudy (PMC8140631).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "nicardipine hydrochloride",
+        "brand": "Cardene IV",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "9364564",
+              "expiry": "2027-12-26"
+            },
+            {
+              "patent_no": "7612102",
+              "expiry": "2027-12-26"
+            }
+          ],
+          "cliff_date": "2027-12-26",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA): nicardipine hydrochloride nGen=16, generic_available_strict=true, not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA drugsfda/shortages): nicardipine hydrochloride nGen=16, not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nicardipine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "labetalol hydrochloride",
+        "brand": "Trandate",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA): labetalol hydrochloride nGen=16, generic_available_strict=true, not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 16,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (openFDA drugsfda/shortages): labetalol hydrochloride nGen=16, not in shortage.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22labetalol%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "phytonadione",
+        "brand": "Vitamin K1 (phytonadione injection)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda query for openfda.generic_name:phytonadione returns 17 unique ANDA applications with marketed prescription products; long off-patent. Not a drug-facts.json entry — resolved by direct openFDA query.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22phytonadione%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 17,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA drugsfda: phytonadione has 17 unique marketed ANDA applications (generic available); openFDA drug/shortages returns NOT_FOUND for phytonadione (not in shortage). Direct openFDA query (not in data/drug-facts.json).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22phytonadione%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda: 17 unique ANDA applications for phytonadione (generic_name) -> marketed generic exists. openFDA drug/shortages query for phytonadione returns error code NOT_FOUND -> no active shortage. Two independent openFDA endpoints concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "fully-generic IV BP control (nicardipine or labetalol) — identical to the frontier BP regimen — plus generic warfarin/VKA reversal (IV vitamin K + fresh frozen plasma). NOTE: no generic exists for the factor-Xa-inhibitor-specific reversal biologic (andexanet alfa); generic 4F-PCC also does not exist (Kcentra is a single-source plasma-derived biologic), so FXa-inhibitor ICH reversal carries a residual generic gap.",
+    "efficacy": {
+      "endpoint": "death or disability (mRS) at 90 days under intensive vs standard SBP lowering — identical agents to frontier (ATACH-2 BP arm IS generic nicardipine)",
+      "value": 0,
+      "comparator": "standard SBP target (140-179 mmHg)",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Qureshi AI, Palesch YY, Barsan WG, et al. Intensive Blood-Pressure Lowering in Patients with Acute Cerebral Hemorrhage (ATACH-2). N Engl J Med 2016;375:1033-1043.",
+        "doi_pmid": "27276234",
+        "url": "https://citations.gxl.ai/papers/PMC10865678#L40",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "The landmark BP-control evidence (ATACH-2) used IV nicardipine — a generic small molecule — so the generic BP regimen is the SAME molecule studied in the trial; efficacy retention for BP control is therefore exactly 1. Verified in PMC10865678 L39-L41.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "excessive SBP reduction (<110 mmHg) -> cerebral hypoperfusion",
+        "nicardipine: reflex tachycardia, phlebitis; labetalol: bradycardia, bronchospasm",
+        "VKA reversal via FFP (vs 4F-PCC): slower INR correction, volume overload risk",
+        "no generic option for FXa-inhibitor-specific reversal -> reversal gap (relies on andexanet, a no-generic biologic, or single-source 4F-PCC)"
+      ]
+    },
+    "status": "approved",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Greenberg SM, Ziai WC, Cordonnier C, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage. Stroke 2022;53(7):e282-e361.",
+        "doi_pmid": "10.1161/STR.0000000000000407",
+        "url": "https://citations.gxl.ai/papers/PMC12706874#L32",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "AHA/ASA 2022 ICH guideline (via PMC12706874 L32): titratable IV nicardipine/labetalol are first-line BP agents (both generic) and IV vitamin K is core to VKA reversal; FFP listed as an alternative coagulopathy corrector. BP control component is fully generic. Cross-verified vs ATACH-2 (PMC10865678).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Qureshi AI, Palesch YY, Barsan WG, et al. Intensive Blood-Pressure Lowering in Patients with Acute Cerebral Hemorrhage (ATACH-2). N Engl J Med 2016;375:1033-1043.",
+        "doi_pmid": "27276234",
+        "url": "https://citations.gxl.ai/papers/PMC10865678#L40",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "death or disability (mRS) at 90 days driven by SBP control / hematoma expansion",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Greenberg SM, Ziai WC, Cordonnier C, et al. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. Stroke 2022;53(7):e282-e361.",
+      "doi_pmid": "10.1161/STR.0000000000000407",
+      "url": "https://citations.gxl.ai/papers/PMC12706874#L32,L55",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "AHA/ASA 2022 spontaneous ICH guideline (Greenberg et al., Stroke 2022), full citation + DOI verified at PMC12706874 L55; acute-management content (rapid SBP lowering to <=140 mmHg with titratable IV nicardipine/labetalol + agent-specific anticoagulation reversal) verified at L32. Independently corroborated by ATACH-2/INTERACT2 RCT data (PMC10865678).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "rct",
+      "authority_tier": 3,
+      "citation": "Qureshi AI, Palesch YY, Barsan WG, et al. Intensive Blood-Pressure Lowering in Patients with Acute Cerebral Hemorrhage (ATACH-2). N Engl J Med 2016;375:1033-1043.",
+      "doi_pmid": "27276234",
+      "url": "https://citations.gxl.ai/papers/PMC10865678#L40",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

@@ -1,0 +1,578 @@
+{
+  "disease_id": "severe-hypoglycemia",
+  "burden": {
+    "dalys": null,
+    "mortality": null,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Wang J, Geiss LS, Williams DE, Gregg EW. Trends in Emergency Department Visit Rates for Hypoglycemia and Hyperglycemic Crisis Among Adults With Diabetes, United States, 2006-2011. Prev Chronic Dis 2015;12:E134. Among US adults with diabetes there were an estimated 282,254 weighted ED visits for hypoglycemia in 2011 (L26), about 0.2% of which resulted in death in the ED or hospital. No clean standalone GBD cause exists for severe hypoglycemia (it is folded into diabetes mellitus), and no reliable absolute annual death count is available because hypoglycemia is markedly undercounted on death certificates: Zaccardi F, et al. Global burden of hypoglycaemia-related mortality in 109 countries, 2000-2014. (PMC6438613, L9) found hypoglycaemia accounted for only 4.49 deaths per 1000 total diabetes-related deaths recorded on death certificates, a proportion not usable for absolute weighting; hence dalys and mortality are set to null.",
+      "doi_pmid": "26312380",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4529297/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Hypoglycemia burden cross-read: Wang 2015 NEDS analysis (PMC4529297 L26: 282,254 ED visits for hypoglycemia among US diabetic adults in 2011; ~0.2% in-hospital case-fatality) for ED-visit burden, and Zaccardi 2018 death-certificate study (PMC6438613 L9: 4.49 hypoglycaemia deaths per 1000 diabetes deaths across 109 countries) for the mortality fraction. Both read directly from line-numbered full text; PMC6438613 also marked [OK] on paperclip repo verification. Because only a per-1000-deaths proportion and a per-100-population ED rate (not an absolute integer death count or a clean GBD DALY cause) are citable, dalys=null and mortality=null per brief, with the absolute ED-visit burden retained in the citation text. Concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "severe-hypoglycemia",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "dextrose",
+            "brand": "Dextrose 50% (D50W) injection (generic; e.g. Hospira, B. Braun, Baxter, Fresenius Kabi)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Dextrose is not listed in data/drug-facts.json; resolved directly via openFDA drugsfda. Concentrated IV dextrose (D50) is an old, unpatented small molecule with no Orange Book exclusivity blockers (cliff_date null). openFDA returns 79 distinct drugsfda applications under generic_name 'dextrose', of which 24 are marketed ANDAs (generic) and 55 are NDAs.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dextrose%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda: 24 marketed generic ANDAs under generic_name 'dextrose' (e.g. Fresenius Kabi ANDA211190/ANDA211194), confirming dextrose injection is unambiguously a multi-source generic. openFDA shortages database lists some concentrated dextrose injection presentations (including Dextrose Monohydrate 50% Injection) with status 'Current' shortage; per brief, supply shortage is kept SEPARATE from availability and is handled by the dashboard exclude-shortaged toggle, so generic_available remains true.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dextrose%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic availability (24 marketed ANDAs) and shortage status both taken from independent openFDA endpoints (drugsfda count + shortages database); availability and shortage kept as separate fields per brief. Concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "glucagon",
+            "brand": "Glucagon for injection 1 mg/vial (generic lyophilized kit; Amphastar, Mylan, Lupin, Cipla)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "10213487", "expiry": "2036-02-16" },
+                { "patent_no": "12370241", "expiry": "2036-02-16" },
+                { "patent_no": "9649364", "expiry": "2036-04-22" },
+                { "patent_no": "11590205", "expiry": "2036-04-22" },
+                { "patent_no": "10765602", "expiry": "2039-09-23" }
+              ],
+              "cliff_date": "2039-09-23",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability and patent cliff resolved in data/drug-facts.json from FDA Orange Book + openFDA (glucagon: tCliff 2039-09-23, nGen=4, shortage=false). The listed Orange Book patents (and NPP/CGT exclusivities) attach to newer branded ready-to-use glucagon products; the glucagon peptide itself is decades off-patent and available as marketed generic injectable kits.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22glucagon%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (glucagon: nGen=4 marketed generics, shortage=false), confirmed via openFDA drugsfda: 4 marketed glucagon ANDAs (ANDA208086 Amphastar, ANDA204468 Mylan, ANDA214457 Lupin, ANDA218813 Cipla), all Glucagon 1 mg/vial prescription injectable kits. So generic injectable glucagon (the conventional reconstituted rescue kit) is available.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22glucagon%22+AND+application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Glucagon marketed-generic count cross-verified: drug-facts.json (nGen=4) vs live openFDA drugsfda ANDA query returning exactly 4 marketed glucagon ANDAs (Amphastar, Mylan, Lupin, Cipla). Concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "emergency restoration of euglycemia by direct glucose repletion: intravenous concentrated dextrose (D50, ~25 g IV) when IV access is available, or, when no IV access, intramuscular/subcutaneous glucagon 1 mg which mobilizes hepatic glycogenolysis and gluconeogenesis. Both first-line options are generic small molecules",
+        "efficacy": {
+          "endpoint": "restoration of euglycemia / reversal of neuroglycopenia (return of plasma glucose to normal with neurological recovery)",
+          "value": 1,
+          "comparator": "no/delayed glucose repletion (no RCT; cross-society guideline standard of care — neurological recovery after glucose normalization is itself the diagnostic confirmation)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Seaquist ER, Anderson J, Childs B, et al. Hypoglycemia and Diabetes: A Report of a Workgroup of the American Diabetes Association and The Endocrine Society. Diabetes Care 2013;36(5):1384-1395. Severe hypoglycemia is defined as an event requiring assistance of another person to actively administer carbohydrates, glucagon, or take other corrective actions; neurological recovery following return of plasma glucose to normal is considered sufficient evidence the event was hypoglycemic (L30).",
+            "doi_pmid": "23589542",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3631867/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Treatment standard (glucose repletion: IV dextrose or glucagon, defined by neuroglycopenia reversal) cross-verified across two independent Tier-1 cross-society sources: the ADA/Endocrine Society joint workgroup report (PMC3631867 L30, severe hypoglycemia requires active administration of carbohydrates/glucagon, confirmed by neurological recovery) and the ADA Standards of Care 2024 + Endocrine Society 2023 guidelines as summarized in Goldman & Isaacs 2024 (PMC11486860 L6/L46: treatment plan = fast-acting carbohydrates plus glucagon; L34: when glucagon unavailable, first responders give IV dextrose). Read directly from line-numbered text. Concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "IV dextrose (D50): extravasation can cause tissue/venous injury (hyperosmolar, ~2520 mOsm/L); requires IV access which may be difficult or impossible in the field",
+            "glucagon: nausea and vomiting are common (place patient on their side to avoid aspiration); transient hyperglycemia; less effective when hepatic glycogen is depleted (e.g. prolonged fasting, alcohol-induced hypoglycemia, advanced hepatic disease)",
+            "conventional generic glucagon kit requires reconstitution before injection, which can delay or impair correct dosing by lay caregivers under stress",
+            "SUPPLY NOTE: some concentrated dextrose (D50) injection presentations are flagged in the openFDA shortages database (status 'Current'); this is a supply issue handled by the dashboard exclude-shortaged toggle, not an efficacy gap — glucagon injection itself is not in shortage"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Goldman JD, Isaacs D. Out of Sight, Out of Mind: A Call to Action for the Treatment of Hypoglycemia. Diabetes Spectr / summarizing ADA Standards of Care in Diabetes-2024 and Endocrine Society 2023 guideline. The treatment plan comprises fast-acting carbohydrates and ready-to-use glucagon for when the affected person is unwilling or unable to swallow (unconscious or in a coma) (L6, L46). When glucagon is not available, first responders administer intravenous dextrose, the most common approach in 2015 at 50% of EMS encounters, though venous access may be difficult or impossible (L34).",
+            "doi_pmid": "PMC11486860",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11486860/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "American Diabetes Association Professional Practice Committee. 6. Glycemic Goals and Hypoglycemia: Standards of Care in Diabetes-2024. Diabetes Care 2024;47(Suppl 1):S111-S125. doi:10.2337/dc24-S006 (controlling US guideline). Defines level 3 (severe) hypoglycemia as an event with severe cognitive/physical impairment requiring assistance of another person for recovery, and directs treatment with glucagon (ready-to-use formulations favored) plus glucose/carbohydrate repletion.",
+            "doi_pmid": "10.2337/dc24-S006",
+            "url": "https://doi.org/10.2337/dc24-S006",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "dextrose",
+            "brand": "Dextrose 50% (D50W) injection (generic)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same molecule as frontier (IV dextrose). Unpatented; 24 marketed generic ANDAs under generic_name 'dextrose' per openFDA drugsfda.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dextrose%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 24,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA: 24 marketed dextrose ANDAs. The frontier first-line option (IV dextrose) is itself entirely generic-available, so generic_best == frontier_soc for the IV-access pathway. Some D50 presentations flagged in the openFDA shortages database (handled separately by the exclude-shortaged toggle).",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dextrose%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "glucagon",
+            "brand": "Glucagon for injection 1 mg/vial (generic lyophilized kit; Amphastar, Mylan, Lupin, Cipla)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "9649364", "expiry": "2036-04-22" },
+                { "patent_no": "10765602", "expiry": "2039-09-23" }
+              ],
+              "cliff_date": "2039-09-23",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Same peptide as frontier (glucagon). Patent cliff (2039-09-23) per data/drug-facts.json reflects newer branded ready-to-use glucagon products; conventional generic injectable glucagon kits (which the no-IV-access pathway uses) are already marketed (4 ANDAs).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22glucagon%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 4,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (glucagon: nGen=4, shortage=false), confirmed by openFDA (4 marketed glucagon ANDAs). The no-IV-access first-line option is itself a generic small molecule, so generic_best == frontier_soc; the only on-patent items are the ready-to-use convenience formulations, which are not superior in efficacy (see emerging).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22glucagon%22+AND+application_number:ANDA*&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "identical to frontier — IV concentrated dextrose (D50, ~25 g) when IV access is available, or generic injectable glucagon 1 mg IM/SC when not. Both first-line agents are generic, so there is no separate 'best generic' to assemble and no efficacy gap to the frontier",
+        "efficacy": {
+          "endpoint": "restoration of euglycemia / reversal of neuroglycopenia",
+          "value": 1,
+          "comparator": "no/delayed glucose repletion (identical to frontier; same molecules, same routes)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Generic IV dextrose and generic injectable glucagon are the identical molecules and regimen as the frontier standard of care (ADA Standards of Care 2024 / Endocrine Society 2023; Seaquist 2013 ADA-Endocrine Society workgroup). Efficacy retention is 1 by identity.",
+            "doi_pmid": "23589542",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3631867/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Frontier and generic are the same molecules (IV dextrose; injectable glucagon), so R=1 by identity; corroborated by the Tier-1 cross-society sources (PMC3631867, PMC11486860) which name glucose repletion (IV dextrose / glucagon) as the sole emergency therapy with no superior pharmacologic alternative. Concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier (IV dextrose: extravasation, requires IV access; glucagon: nausea/vomiting, reduced efficacy when hepatic glycogen depleted, requires reconstitution)",
+            "any D50 supply shortage applies equally (handled separately by the exclude-shortaged toggle) — supply constraint, not an efficacy gap"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Goldman JD, Isaacs D. Out of Sight, Out of Mind: A Call to Action for the Treatment of Hypoglycemia (summarizing ADA Standards of Care-2024 and Endocrine Society 2023). The hypoglycemia treatment plan is fast-acting carbohydrates plus glucagon; when glucagon is unavailable, IV dextrose is given (L6, L34, L46). No superior pharmacologic frontier exists, so the generic-available molecules ARE the frontier.",
+            "doi_pmid": "PMC11486860",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11486860/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "openFDA / data/drug-facts.json — dextrose has 24 marketed generic ANDAs and glucagon has 4 marketed generic ANDAs, confirming both first-line molecules are generic-available; D50 supply shortage is handled separately.",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22glucagon%22+AND+application_number:ANDA*&limit=5",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "glucagon",
+              "brand": "Baqsimi (nasal glucagon powder 3 mg, Eli Lilly/Amphastar, NDA210134)",
+              "modality": "device_combo",
+              "patent_status": {
+                "orange_book_patents": [
+                  { "patent_no": "9649364", "expiry": "2036-04-22" },
+                  { "patent_no": "11590205", "expiry": "2036-04-22" }
+                ],
+                "cliff_date": "2036-04-22",
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Baqsimi (glucagon nasal powder), NDA210134, FDA-approved July 2019 for treatment of severe hypoglycemia in patients with diabetes age >=4 years; 3 mg single intranasal dose. A needle-free, no-reconstitution DEVICE/route variant delivering the same molecule (glucagon); on-patent convenience formulation (Orange Book patents to ~2036 per data/drug-facts.json).",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210134",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Baqsimi is a branded on-patent product (NDA210134); no generic of the nasal-powder device exists. Listed in emerging as an FDA-approved ready-to-use convenience variant of glucagon, NOT a superior-efficacy agent.",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210134",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "glucagon delivered intranasally (same peptide; needle-free, no-reconstitution device addressing caregiver-administration failure with the conventional kit). ADA 2024 / Endocrine Society 2023 FAVOR ready-to-use over reconstituted glucagon for caregiver-administration reliability, not for greater efficacy",
+          "efficacy": {
+            "endpoint": "restoration of euglycemia / hypoglycemia reversal (treatment success; not superiority over injectable glucagon)",
+            "value": 1,
+            "comparator": "traditional lyophilized (reconstituted) injectable glucagon",
+            "trial_ref": {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Goldman JD, Isaacs D. Out of Sight, Out of Mind (PMC11486860, L63): in independent published studies, efficacy was demonstrated for each ready-to-use glucagon formulation and each performed as well as traditional lyophilized glucagon requiring reconstitution; no head-to-head studies among the ready-to-use formulations exist, so direct efficacy comparisons cannot be made; euglycemia generally returned 10-15 minutes after administration. The advantage is caregiver-administration reliability (L47), not greater efficacy.",
+              "doi_pmid": "PMC11486860",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11486860/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "nasal congestion, nasal/throat discomfort, watery eyes (route-specific)",
+              "nausea and vomiting (common to all glucagon)",
+              "no reconstitution needed — improves the proportion of caregivers delivering a full dose vs the conventional kit"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Baqsimi (glucagon nasal powder) US Prescribing Information, NDA210134 — FDA-approved (2019) for severe hypoglycemia; 3 mg intranasal. An approved no-reconstitution device/route variant of glucagon (ADA/Endocrine Society favor ready-to-use for caregiver reliability), not a superior-efficacy molecule.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210134",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            }
+          ]
+        },
+        {
+          "drugs": [
+            {
+              "inn": "glucagon",
+              "brand": "Gvoke (glucagon injection, room-temperature stable, autoinjector / prefilled syringe, Xeris, NDA212097)",
+              "modality": "device_combo",
+              "patent_status": {
+                "orange_book_patents": [
+                  { "patent_no": "10765602", "expiry": "2039-09-23" }
+                ],
+                "cliff_date": "2039-09-23",
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Gvoke (glucagon injection), NDA212097, FDA-approved September 2019 for severe hypoglycemia in patients age >=2 years; liquid-stable, ready-to-use (HypoPen autoinjector, prefilled syringe). Same molecule (glucagon); on-patent convenience/stability formulation (data/drug-facts.json glucagon tCliff 2039-09-23).",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212097",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Gvoke is a branded on-patent 505(b)(2) product (NDA212097); no generic exists. Listed in emerging as an approved ready-to-use convenience variant of glucagon, not a superior-efficacy agent.",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212097",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "room-temperature-stable liquid glucagon in a ready-to-use autoinjector/prefilled syringe (same peptide; no reconstitution). Convenience/administration-reliability advantage, not greater efficacy",
+          "efficacy": {
+            "endpoint": "restoration of euglycemia / hypoglycemia reversal (treatment success; not superiority over injectable glucagon)",
+            "value": 1,
+            "comparator": "traditional lyophilized (reconstituted) injectable glucagon",
+            "trial_ref": {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Goldman JD, Isaacs D (PMC11486860, L63): each ready-to-use glucagon formulation performed as well as traditional lyophilized glucagon; no head-to-head data among ready-to-use formulations; euglycemia returned ~10-15 min after administration. Benefit is caregiver-administration reliability (L47), not efficacy.",
+              "doi_pmid": "PMC11486860",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11486860/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "injection-site discomfort/pain (route-specific)",
+              "nausea and vomiting (common to all glucagon)",
+              "ready-to-use; no reconstitution required"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Gvoke (glucagon injection) US Prescribing Information, NDA212097 — FDA-approved (2019) for severe hypoglycemia; liquid-stable autoinjector/prefilled syringe. An approved ready-to-use device variant of glucagon, not a superior-efficacy molecule.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212097",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            }
+          ]
+        },
+        {
+          "drugs": [
+            {
+              "inn": "dasiglucagon",
+              "brand": "Zegalogue (dasiglucagon injection, autoinjector / prefilled syringe, Zealand Pharma, NDA214231)",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Zegalogue (dasiglucagon), NDA214231, FDA-approved March 2021 for severe hypoglycemia in patients age >=6 years; a room-temperature-stable glucagon ANALOG, ready-to-use (autoinjector, prefilled syringe). New on-patent molecule; not in data/drug-facts.json. Listed in emerging only.",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214231",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Dasiglucagon (Zegalogue) is a branded on-patent glucagon analog (NDA214231); no generic exists. Emerging context only; a ready-to-use convenience analog, not demonstrated superior in efficacy to glucagon.",
+                    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214231",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "dasiglucagon — a stable glucagon-receptor agonist analog in a ready-to-use autoinjector/prefilled syringe; same therapeutic mechanism as glucagon (hepatic glycogenolysis/gluconeogenesis), positioned as a convenience/stability variant",
+          "efficacy": {
+            "endpoint": "restoration of euglycemia / hypoglycemia reversal (treatment success; not superiority over injectable glucagon)",
+            "value": 1,
+            "comparator": "traditional lyophilized (reconstituted) injectable glucagon",
+            "trial_ref": {
+              "source_type": "guideline",
+              "authority_tier": 1,
+              "citation": "Goldman JD, Isaacs D (PMC11486860, L63): dasiglucagon, like the other ready-to-use formulations, demonstrated efficacy and performed as well as traditional lyophilized glucagon; no head-to-head efficacy superiority among the ready-to-use options. Benefit is caregiver-administration reliability (L47), not greater efficacy.",
+              "doi_pmid": "PMC11486860",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11486860/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "injection-site pain, nausea, vomiting, headache",
+              "ready-to-use; no reconstitution required"
+            ]
+          },
+          "status": "approved",
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Zegalogue (dasiglucagon injection) US Prescribing Information, NDA214231 — FDA-approved (2021) for severe hypoglycemia; ready-to-use glucagon analog autoinjector/prefilled syringe. An approved convenience analog, not a superior-efficacy frontier.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214231",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "fda"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "restoration of euglycemia / reversal of neuroglycopenia — frontier and generic are the SAME molecules and regimen (IV dextrose D50 if IV access; generic injectable glucagon 1 mg IM/SC if not). On-patent ready-to-use glucagon products (Baqsimi, Gvoke, Zegalogue) are caregiver-convenience variants that perform as well as, not better than, generic glucagon",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "American Diabetes Association Professional Practice Committee. 6. Glycemic Goals and Hypoglycemia: Standards of Care in Diabetes-2024. Diabetes Care 2024;47(Suppl 1):S111-S125. doi:10.2337/dc24-S006 — controlling US guideline for severe (level 3) hypoglycemia; directs glucagon (ready-to-use formulations favored for caregiver reliability) and glucose/carbohydrate repletion; IV dextrose is used when IV access is available and glucagon is not.",
+          "doi_pmid": "10.2337/dc24-S006",
+          "url": "https://doi.org/10.2337/dc24-S006",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Severe-hypoglycemia SoC (glucose repletion via IV dextrose or glucagon; ready-to-use glucagon favored on caregiver-reliability not efficacy grounds) cross-verified across three independent Tier-1 sources: ADA Standards of Care 2024 (DOI 10.2337/dc24-S006, resolves via 302 to diabetesjournals.org Section 6), the Endocrine Society 2023 Clinical Practice Guideline (McCall et al., J Clin Endocrinol Metab 2023;108(3):529-562, Recommendation 10 favors no-reconstitution glucagon for severe hypoglycemia; URL resolves), and the ADA/Endocrine Society 2013 joint workgroup (PMC3631867 L30). Goldman & Isaacs 2024 (PMC11486860 L6/L34/L46/L47/L63) summarizes all and confirms IV dextrose as the no-glucagon alternative and that ready-to-use glucagon is equi-efficacious to lyophilized. Concur.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "McCall AL, Lieb DC, Gianchandani R, et al. Management of Individuals With Diabetes at High Risk for Hypoglycemia: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2023;108(3):529-562. Recommendation 10 favors glucagon preparations that do not require reconstitution over those that do for managing severe outpatient hypoglycemia; severe hypoglycemia is life-threatening and requires emergent treatment typically with glucagon.",
+          "doi_pmid": "36477488",
+          "url": "https://academic.oup.com/jcem/article/108/3/529/6880627",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Seaquist ER, Anderson J, Childs B, et al. Hypoglycemia and Diabetes: A Report of a Workgroup of the American Diabetes Association and The Endocrine Society. Diabetes Care 2013;36(5):1384-1395. Defines severe hypoglycemia by the need for another person to administer carbohydrates/glucagon, confirmed by neurological recovery after plasma glucose normalizes (L30) — the cross-society foundation for glucose-repletion management.",
+          "doi_pmid": "23589542",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3631867/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

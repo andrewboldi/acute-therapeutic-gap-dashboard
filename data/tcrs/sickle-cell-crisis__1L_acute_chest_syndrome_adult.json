@@ -1,0 +1,296 @@
+{
+  "disease_id": "sickle-cell-crisis",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "acute chest syndrome",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "ceftriaxone sodium",
+        "brand": "Rocephin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: ceftriaxone sodium tCliff UNVERIFIABLE (off-patent, no Orange Book blockers), nGen 6.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: ceftriaxone sodium nGen 6, shortage false, generic_available_strict true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "azithromycin",
+        "brand": "Zithromax",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: azithromycin tCliff UNVERIFIABLE (off-patent), nGen 34.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 34,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: azithromycin nGen 34, shortage false, generic_available_strict true. Macrolide for atypical (Mycoplasma/Chlamydophila) cover in ACS.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Empiric antibiotics (3rd-gen cephalosporin ceftriaxone + macrolide azithromycin) + blood transfusion (simple top-up or exchange) + analgesia + oxygen/respiratory support",
+    "efficacy": {
+      "endpoint": "Acute chest syndrome resolution / oxygenation recovery",
+      "value": 1,
+      "comparator": "supportive care (all standard components are generic)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Ahmed B, Arigliani M, Gupta A. Respiratory management of acute chest syndrome in children with sickle cell disease. Eur Respir Rev. 2024;33(173):240005.",
+        "doi_pmid": "10.1183/16000617.0005-2024",
+        "url": "https://citations.gxl.ai/papers/PMC11409057#L49-L56",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "antibiotic-associated GI effects / C. difficile",
+        "transfusion reactions",
+        "alloimmunisation",
+        "iron overload (with repeated transfusion)",
+        "hyperviscosity (exchange)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Yawn BP, Buchanan GR, Afenyi-Annan AN, et al. Management of sickle cell disease: summary of the 2014 evidence-based report by expert panel members (NHLBI). JAMA. 2014;312(10):1033-1048. Recommends empiric antibiotics (cephalosporin + macrolide) and transfusion for acute chest syndrome.",
+        "doi_pmid": "10.1001/jama.2014.10517 / PMID 25203083",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25203083/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Liem RI, Lanzkron S, Coates TD, et al. American Society of Hematology 2019 guidelines for sickle cell disease: cardiopulmonary and kidney disease. Blood Adv. 2019;3(23):3867-3897.",
+        "doi_pmid": "10.1182/bloodadvances.2019000916 / PMID 31794601",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31794601/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Ahmed B, Arigliani M, Gupta A. Respiratory management of acute chest syndrome in children with sickle cell disease. Eur Respir Rev. 2024;33(173):240005. ACS mainstays: oxygenation/ventilation, hydration, analgesia, antibiotics (macrolide for atypical cover + ceftriaxone for S. pneumoniae), and transfusion (simple or exchange).",
+        "doi_pmid": "10.1183/16000617.0005-2024",
+        "url": "https://citations.gxl.ai/papers/PMC11409057#L49-L56",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read line-numbered full text (PMC11409057 L49-L56) confirming antibiotics = macrolide + ceftriaxone, plus simple/exchange transfusion, oxygen, hydration, analgesia; repo claim verified [OK]. Concurs with NHLBI 2014 and ASH 2019 cardiopulmonary guideline.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "ceftriaxone sodium",
+        "brand": "Rocephin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: ceftriaxone sodium nGen 6.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 6,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: ceftriaxone sodium nGen 6, shortage false, generic_available_strict true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone+sodium%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "azithromycin",
+        "brand": "Zithromax",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: azithromycin nGen 34.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 34,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "data/drug-facts.json: azithromycin nGen 34, shortage false, generic_available_strict true.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Empiric antibiotics (ceftriaxone + azithromycin) + blood transfusion (simple/exchange) + analgesia + oxygen/respiratory support (identical to frontier; entirely generic)",
+    "efficacy": {
+      "endpoint": "Acute chest syndrome resolution / oxygenation recovery",
+      "value": 1,
+      "comparator": "supportive care",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Ahmed B, et al. Respiratory management of acute chest syndrome in SCD. Eur Respir Rev. 2024;33(173):240005.",
+        "doi_pmid": "10.1183/16000617.0005-2024",
+        "url": "https://citations.gxl.ai/papers/PMC11409057#L49-L56",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "antibiotic-associated GI effects / C. difficile",
+        "transfusion reactions",
+        "alloimmunisation",
+        "iron overload",
+        "hyperviscosity (exchange)"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Ahmed B, Arigliani M, Gupta A. Respiratory management of acute chest syndrome in children with sickle cell disease. Eur Respir Rev. 2024;33(173):240005. All ACS standard components (ceftriaxone, azithromycin, transfusion, oxygen) are generic.",
+        "doi_pmid": "10.1183/16000617.0005-2024",
+        "url": "https://citations.gxl.ai/papers/PMC11409057#L49-L56",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier ACS regimen is itself entirely generic (ceftriaxone + macrolide + transfusion + supportive care). generic_best == frontier_soc; no gap. Generic status copied from data/drug-facts.json (ceftriaxone nGen 6, azithromycin nGen 34); transfusion is a blood-bank service, not a patented product.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "Acute chest syndrome resolution / oxygenation recovery",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Yawn BP, Buchanan GR, Afenyi-Annan AN, et al. Management of sickle cell disease: summary of the 2014 evidence-based report by expert panel members (NHLBI). JAMA. 2014;312(10):1033-1048.",
+      "doi_pmid": "10.1001/jama.2014.10517 / PMID 25203083",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25203083/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Liem RI, Lanzkron S, Coates TD, et al. American Society of Hematology 2019 guidelines for sickle cell disease: cardiopulmonary and kidney disease. Blood Adv. 2019;3(23):3867-3897.",
+      "doi_pmid": "10.1182/bloodadvances.2019000916 / PMID 31794601",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31794601/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc"
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

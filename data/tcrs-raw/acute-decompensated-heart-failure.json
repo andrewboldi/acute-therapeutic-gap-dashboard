@@ -1,0 +1,520 @@
+{
+  "disease_id": "acute-decompensated-heart-failure",
+  "burden": {
+    "dalys": null,
+    "mortality": 67936,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Ullah I, Ahmad O, Farooqi HA, et al. Trends and disparities in heart failure-related mortality in the US adult population from 1999 to 2020. Arch Med Sci Atheroscler Dis 2024;9:e199655 — CDC WONDER analysis (underlying-cause death, ICD-10 I50.x) recorded 1,426,657 HF-related deaths in the US over 1999-2020 (21 years), i.e. an annual average of ~67,936 deaths; ~6.5 million US adults live with HF (projected 8 million by 2030), with $30.7 billion annual cost. Absolute annual US deaths derived as 1,426,657 / 21 ≈ 67,936. dalys is null because GBD 2021 provides no clean heart-failure cause-of-death/DALY estimate — HF is modeled as a sequela/outcome of multiple underlying etiologies (ischemic/hypertensive heart disease), not a GBD cause, so no attributable mortality or DALY count exists for the syndrome. Global HF prevalence is ~64 million.",
+      "doi_pmid": "40007982",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11851342/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "The 1,426,657 US HF-related deaths (1999-2020, CDC WONDER underlying cause I50.x) read verbatim at PMC11851342 L21 and L38; the 6.5 million prevalence and $30.7B cost at L27; annual figure is the quotient of two cited published quantities (deaths / 21 years). The absence of a clean GBD HF cause-of-death/DALY estimate is independently confirmed verbatim at PMC12587287 L78 ('since HF is viewed as an outcome of multiple aetiologies within the GBD framework... the unavailability of mortality data') and at PMC10398425 L41 ('As HF is a syndrome of many underlying causes... estimating the number of deaths attributable to HF as the actual cause of death is difficult'); global prevalence ~64 million at PMC10398425 L7. King et al. (PMC12449979 L35/L38) independently confirm HF rising as a US heart-disease death subtype (12% of heart-disease deaths in 2022; age-adjusted 32/100,000). Status concur (absolute count corroborated; rate-only sources kept in citation text, not used for weighting).",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "acute-decompensated-heart-failure",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "acute pulmonary edema / congestion",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "furosemide",
+            "brand": "Lasix (IV)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "11433044", "expiry": "2034-04-03" },
+                { "patent_no": "9884039", "expiry": "2034-04-03" },
+                { "patent_no": "12370168", "expiry": "2034-04-03" },
+                { "patent_no": "10272064", "expiry": "2034-04-03" }
+              ],
+              "cliff_date": "2034-04-03",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (resolved from Orange Book + openFDA): IV furosemide is a multi-source generic loop diuretic (20 marketed ANDAs). The 2034-04-03 cliff and listed patents (e.g. 11433044, 9884039) belong to a single proprietary subcutaneous/auto-injector furosemide product line, NOT to the long-generic IV/oral furosemide that is the acute-care standard. Generic IV furosemide remains the workhorse loop diuretic for ADHF decongestion.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22furosemide%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: furosemide nGen=20 (marketed generics) → generic_available=true. FDA shortage active since 2020-04-07 ('Limited Availability — Available on allocation'), so in_shortage=true. Per the dashboard convention, the shortage is tracked separately (exclude-shortaged toggle) and does NOT erase the generic; a marketed generic exists.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22furosemide%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Generic availability (nGen=20) and active shortage (since 2020-04-07) copied verbatim from data/drug-facts.json (openFDA drugsfda + shortages). Clinical first-line role of IV loop diuretics for ADHF congestion independently confirmed in full text at PMC4824339 L7 and PMC11313642 L12 (Class I). Status concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "nitroglycerin",
+            "brand": "Nitronal / generic IV nitroglycerin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "7872049", "expiry": "2029-03-12" },
+                { "patent_no": "9101592", "expiry": "2032-03-11" }
+              ],
+              "cliff_date": "2032-03-11",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (Orange Book + openFDA): nitroglycerin is a multi-source generic (16 marketed ANDAs). Listed patents (7872049, 9101592) cover specific newer formulations, not the long-generic IV nitroglycerin infusion used for acute pulmonary edema / hypertensive ADHF.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nitroglycerin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: nitroglycerin nGen=16 → generic_available=true; no active FDA shortage (in_shortage=false). Generic IV nitroglycerin is the preload-/afterload-reducing vasodilator added to loop diuretics for hypertensive ADHF / acute cardiogenic pulmonary edema.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22nitroglycerin%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "nGen=16, no shortage copied verbatim from data/drug-facts.json. Role of IV nitroglycerin as the vasodilator of choice for acute pulmonary edema / hypertensive ADHF confirmed in full text at PMC10132568 L52 ('The second therapeutic mainstay should be vasodilator (e.g. nitroglycerin, nitroprusside)') and L53 ('preferably nitroglycerin due to its venodilator capacity'). Status concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Acute decongestion of cardiogenic pulmonary edema / congestion with intravenous LOOP DIURETIC (furosemide, or bumetanide) as the Class I first-line agent — early, adequately dosed IV bolus or continuous infusion to relieve congestion — PLUS an intravenous VASODILATOR (nitroglycerin first-line, or sodium nitroprusside) when systolic BP is adequate/elevated (the 'warm-wet', hypertensive acute pulmonary edema profile), to cut preload, SVR, LV afterload and filling pressures. Inotropes (dobutamine or milrinone) are NOT part of this decongestion frontier and are reserved for the separate low-output / 'cold-wet' / cardiogenic-shock profile. Every agent on this acute frontier is a marketed generic small molecule; there is no on-patent agent that is superior for acute decongestion.",
+        "efficacy": {
+          "endpoint": "global symptom (dyspnea/congestion) relief over 72 h; no strategy superior for the co-primary symptom/renal endpoints",
+          "value": 1.0,
+          "comparator": "alternative IV loop-diuretic strategy (DOSE: bolus vs continuous, low- vs high-dose); within-generic",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Felker GM, Lee KL, Bull DA, et al. Diuretic Strategies in Patients with Acute Decompensated Heart Failure (DOSE-AHF). N Engl J Med 2011;364:797-805 — the largest double-blind RCT of initial diuretic strategy in ADHF (n=308, 2x2 factorial: IV furosemide twice-daily bolus vs continuous infusion, and low-dose [= oral dose IV] vs high-dose [2.5x oral dose IV]). No significant difference in either co-primary endpoint (patients' global assessment of symptoms by VAS-AUC over 72 h, or change in serum creatinine over 72 h) between bolus vs continuous infusion or between low- vs high-dose. The acute decongestion standard is thus an entirely generic loop-diuretic strategy with no superior on-patent comparator. (Primary-endpoint numbers read verbatim in the full-text restatement PMC4824339 L24-L26; trial URL is the PubMed record.)",
+            "doi_pmid": "21366472",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21366472/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "DOSE co-primary result ('no significant difference in either of the co-primary endpoints of global assessment of symptoms, or change in serum creatinine over 72 h, with diuretic administration by bolus or continuous infusion or with a low- versus a high-dose strategy') read verbatim at PMC4824339 L25; design (n=308, 2x2 factorial) at L24; 'no difference between giving diuretics as a continuous infusion versus boluses' at L26. Independently corroborated: PMC12535541 L26 cites DOSE for loop-diuretic monotherapy decongestion (<20% success), and PMC8725647 L28 cites the same trial literature. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "loop diuretic: hypokalemia/hypomagnesemia, hyponatremia, hypochloremic metabolic alkalosis, hypovolemia, transient rise in serum creatinine ('permissive hypercreatininemia'), ototoxicity at high IV rates/doses",
+            "IV nitroglycerin: hypotension, reflex tachycardia, headache, tachyphylaxis with prolonged infusion; contraindicated with recent PDE5 inhibitor use",
+            "diuretic resistance / incomplete decongestion at discharge (associated with rehospitalization and death)"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure (hospitalized/acute section), as summarized and compared with the 2021 ESC HF guideline in Badger S, McVeigh J, Indraratna P. Summary and Comparison of the 2022 ACC/AHA/HFSA and 2021 ESC Heart Failure Guidelines. Cardiol Ther 2023;12:571-584 — both guidelines: loop diuretics (furosemide or bumetanide) are the preferred agent in patients with evidence of fluid retention/congestion (Class I), with a thiazide (chlorthalidone/HCTZ) added for refractory fluid retention; diuretics' symptomatic decongestion benefit is well established. The four-pillar GDMT (RAASi/ARNi, beta-blocker, MRA, SGLT2i) is chronic HFrEF disease-modifying therapy, distinct from the acute decongestion frontier.",
+            "doi_pmid": "37653361",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10704008/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "'Loop diuretics such as frusemide or bumetanide are the preferred diuretic agent... addition of a thiazide... for refractory fluid retention' read verbatim at PMC10704008 L52; the four-pillar/ARNi/SGLT2i framing as chronic GDMT at L40, L42, L48. Independently confirmed: loop diuretics first-line/Class I for congestion at PMC11313642 L12 and PMC4824339 L7. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Felker GM, Lee KL, Bull DA, et al. DOSE-AHF. N Engl J Med 2011;364:797-805 — establishes the IV loop-diuretic strategy as the evidence-based acute decongestion standard; neither continuous-vs-bolus nor low-vs-high dose was superior on the co-primary symptom/renal endpoints, so the acute frontier is an entirely generic loop-diuretic regimen.",
+            "doi_pmid": "21366472",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21366472/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Marini M, Manfredi R, Battistoni I, et al. Acute heart failure: differential diagnosis and treatment. Eur Heart J Suppl 2023;25(Suppl C):suad027 — for acute cardiogenic pulmonary edema, after oxygen/NIV the second therapeutic mainstay is an IV vasodilator (nitroglycerin, nitroprusside) to reduce preload/SVR/LV afterload/PCWP; patients with pulmonary edema and severe hypertension should receive IV vasodilators rather than inotropes; a moderate loop-diuretic dose is added. Inotropes/vasopressors (dobutamine, milrinone, etc.) are reserved for the hypoperfusion / cardiogenic-shock profile, lowest dose/shortest time.",
+            "doi_pmid": "37125316",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10132568/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "IV vasodilator (nitroglycerin/nitroprusside) as the second mainstay and 'i.v. vasodilators rather than inotropes' for hypertensive pulmonary edema read verbatim at PMC10132568 L52-L53; inotropes/vasopressors (dobutamine, milrinone) reserved for hypoperfusion/cardiogenic shock at L55. Independently confirmed by PMC8725647 L34 ('use of inotropes to augment cardiac function is associated with increased mortality') and the wet-warm/wet-cold perfusion-congestion profile framework at PMC8725647 L14-L15. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "furosemide",
+            "brand": "Lasix (IV) / generic",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "11433044", "expiry": "2034-04-03" },
+                { "patent_no": "9884039", "expiry": "2034-04-03" },
+                { "patent_no": "12370168", "expiry": "2034-04-03" },
+                { "patent_no": "10272064", "expiry": "2034-04-03" }
+              ],
+              "cliff_date": "2034-04-03",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: IV/oral furosemide is a 20-ANDA multi-source generic; the 2034 patents pertain to a proprietary subcutaneous furosemide product, not the generic IV/oral drug used for ADHF.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22furosemide%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: furosemide nGen=20 → generic_available=true; FDA shortage since 2020-04-07 (allocation) → in_shortage=true (tracked separately, generic not erased). Bumetanide (nGen=19, also in shortage) is an interchangeable generic loop-diuretic alternative.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22furosemide%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "nGen=20 and active shortage copied verbatim from data/drug-facts.json. Status concur (same molecule as frontier).",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "nitroglycerin",
+            "brand": "generic IV nitroglycerin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "7872049", "expiry": "2029-03-12" },
+                { "patent_no": "9101592", "expiry": "2032-03-11" }
+              ],
+              "cliff_date": "2032-03-11",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: nitroglycerin is a 16-ANDA multi-source generic; IV nitroglycerin infusion is long off-patent and used as the vasodilator add-on for hypertensive ADHF.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22nitroglycerin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 16,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: nitroglycerin nGen=16, no shortage → generic_available=true, in_shortage=false.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22nitroglycerin%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "nGen=16, no shortage copied verbatim from data/drug-facts.json. Status concur (same molecule as frontier).",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "dobutamine",
+            "brand": "generic dobutamine",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: dobutamine is an off-patent generic (3 marketed ANDAs; no Orange Book patent cliff). Reserved for the low-output / cardiogenic-shock subset, NOT the decongestion frontier — listed here to show the inotrope rescue option is also fully generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22dobutamine%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json: dobutamine nGen=3 → generic_available=true; FDA shortage since 2017-11-06 ('Available') → in_shortage=true. Milrinone (nGen=11, no shortage) is the interchangeable generic inotrope alternative (DOREMI: milrinone vs dobutamine RR 0.90, 95% CI 0.69-1.19 in cardiogenic shock, no mortality difference).",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22dobutamine%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "nGen=3 and shortage (since 2017-11-06) copied verbatim from data/drug-facts.json; milrinone nGen=11/no shortage likewise. Inotrope reservation for cardiogenic shock and milrinone≈dobutamine equivalence confirmed in full text at PMC8725647 L34 and PMC10132568 L55. Status concur.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "IDENTICAL to the frontier: generic IV loop diuretic (furosemide / bumetanide, Class I decongestion) + generic IV vasodilator (nitroglycerin / nitroprusside) for the hypertensive 'warm-wet' acute pulmonary edema profile; generic inotrope (dobutamine / milrinone) held in reserve only for the low-output / cardiogenic-shock profile. Because the controlling-guideline acute decongestion regimen is composed ENTIRELY of marketed generics, generic_best == frontier_soc and there is no efficacy gap (R = 1). The sole caveat is supply, not patent: furosemide and dobutamine are in FDA shortage (handled by the dashboard's exclude-shortaged toggle), with generic bumetanide and milrinone as interchangeable alternatives.",
+        "efficacy": {
+          "endpoint": "global symptom (dyspnea/congestion) relief over 72 h — same regimen as frontier",
+          "value": 1.0,
+          "comparator": "alternative IV loop-diuretic strategy (DOSE); within-generic",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Felker GM, et al. DOSE-AHF. N Engl J Med 2011;364:797-805 — the acute decongestion standard is an all-generic IV loop-diuretic strategy; no on-patent agent is superior. (Co-primary symptom/renal endpoints non-significant across bolus/continuous and low/high dose; read verbatim at PMC4824339 L24-L26.)",
+            "doi_pmid": "21366472",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21366472/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Same DOSE evidence as the frontier cell, read verbatim at PMC4824339 L24-L26; the regimen is identical and entirely generic, so retention is exact. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "loop diuretic: electrolyte disturbance, hypovolemia, transient creatinine rise, ototoxicity at high IV rates",
+            "IV nitroglycerin: hypotension, headache, tachyphylaxis",
+            "inotropes (dobutamine/milrinone, low-output subset only): tachyarrhythmias, hypotension (milrinone), increased mortality with prolonged use"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Badger S, McVeigh J, Indraratna P. Summary and Comparison of the 2022 ACC/AHA/HFSA and 2021 ESC Heart Failure Guidelines. Cardiol Ther 2023;12:571-584 — loop diuretics (furosemide or bumetanide), all marketed generics, are the preferred Class I decongestion agent in both guidelines; the generic regimen IS the guideline-recommended acute decongestion standard, not a downgraded alternative.",
+            "doi_pmid": "37653361",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10704008/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Wu L, Rodriguez M, El Hachem K, Krittanawong C. Diuretic Treatment in Heart Failure: A Practical Guide for Clinicians. J Clin Med 2024;13:4470 — loop diuretics are the preferred diuretic and carry a Class I guideline recommendation for relief of congestion symptoms; they remain the backbone of contemporary ADHF management. Confirms the generic loop diuretic as first-line.",
+            "doi_pmid": "39124738",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11313642/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "'Loop diuretics is the preferred diuretic, and it has been given a class I recommendation by clinical guidelines for the relief of congestion symptoms' read verbatim at PMC11313642 L12. Concurs with PMC10704008 L52 and PMC4824339 L7. Status concur.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "empagliflozin",
+              "brand": "Jardiance",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "SGLT2 inhibitors (empagliflozin, dapagliflozin) are on-patent branded agents (not entries in data/drug-facts.json; brand-only in the US as of 2026). Listed here only as emerging in-hospital-initiated CHRONIC disease-modifying therapy, NOT part of the acute decongestion SoC cell.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10704008/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Empagliflozin/dapagliflozin remain brand-only (on-patent) in the US in 2026; no marketed ANDA. They are chronic GDMT, not the acute decongestion frontier.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12535541/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "SGLT2 inhibitor (empagliflozin/dapagliflozin) initiated DURING the heart-failure hospitalization — EMERGING and CHRONIC disease-modifying ('four-pillar' GDMT) therapy with mild natriuretic/diuretic adjunctive effect, plus in-hospital initiation of sacubitril/valsartan (ARNi). These reduce cardiovascular death/HF rehospitalization in HFrEF but are NOT the acute decongestion frontier — they are added on top of, and after, IV loop-diuretic decongestion. Included here purely to flag the emerging/chronic on-patent layer; they do not enter the acute SoC cell.",
+          "efficacy": {
+            "endpoint": "CV death or HF hospitalization (chronic HFrEF, not acute decongestion)",
+            "value": [0.25, 0.26],
+            "comparator": "placebo + standard care (DAPA-HF / EMPEROR-Reduced)",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "DAPA-HF (dapagliflozin) and EMPEROR-Reduced (empagliflozin), as summarized in Badger et al. Cardiol Ther 2023;12:571-584 — 26% and 25% relative reductions respectively in the primary endpoint (CV death or HF hospitalization) vs placebo in HFrEF, benefit independent of diabetes; SGLT2i natriuretic properties may reduce loop-diuretic requirement. This is chronic disease-modification, not acute decongestion efficacy.",
+              "doi_pmid": "37653361",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10704008/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc",
+              "verification": {
+                "method": "DAPA-HF 26% and EMPEROR-Reduced 25% primary-endpoint reductions read verbatim at PMC10704008 L48; SGLT2i/ARNi as in-hospital chronic GDMT (not acute decongestion) framing confirmed at PMC12535541 L21-L22 and PMC10704008 L40, L42. Status concur — correctly placed in emerging, not the SoC cell.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "SGLT2i: genital mycotic infection, volume depletion/hypotension, euglycemic ketoacidosis (rare), reversible creatinine rise",
+              "sacubitril/valsartan: hypotension, hyperkalemia, angioedema (requires ACEi washout)"
+            ]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "George J, Tang WHW. Evolving Decongestion Strategies in the Management of Acute Heart Failure. Curr Treat Options Cardiovasc Med 2025 — frames the modern acute HF algorithm as IV loop-diuretic decongestion FIRST, then transition to GDMT (ARNi, beta-blocker, MRA, SGLT2i) with natriuretic-peptide guidance; SGLT2i/ARNi are the disease-modifying transition, distinct from acute decongestion.",
+              "doi_pmid": "41116865",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12535541/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "acute decongestion / global symptom (dyspnea) relief over 72 h. The controlling-guideline acute decongestion frontier — IV loop diuretic (furosemide/bumetanide) + IV vasodilator (nitroglycerin) for hypertensive ADHF, with inotropes (dobutamine/milrinone) reserved for low-output/cardiogenic shock — is composed ENTIRELY of marketed generic small molecules. The DOSE trial shows no diuretic strategy superior on the co-primary symptom/renal endpoints, and no on-patent agent is superior for acute decongestion. generic_best == frontier_soc (same molecules); no gap exists. On-patent SGLT2i/ARNi are chronic disease-modifying therapy (emerging), not the acute decongestion cell. The only real-world caveat is supply: furosemide and dobutamine are in FDA shortage (generic bumetanide/milrinone interchangeable), which is a supply flag, not a patent gap.",
+        "efficacy_retention": 1.0,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1.0, 1.0]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Heidenreich PA, Bozkurt B, Aguilar D, et al. 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure (hospitalized/acute decongestion section) — IV loop diuretics (furosemide or bumetanide) are Class I first-line for decongestion of hospitalized HF with volume overload; IV vasodilators (e.g. nitroglycerin) are a reasonable adjunct for relief of dyspnea in acute/hypertensive pulmonary edema; IV inotropes are reserved for patients with cardiogenic shock / low output to maintain perfusion. Accessed via the peer-reviewed guideline comparison Badger S, McVeigh J, Indraratna P. Cardiol Ther 2023;12:571-584 (full text read).",
+          "doi_pmid": "37653361",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10704008/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Controlling Tier-1 guideline. Loop diuretics (furosemide/bumetanide) preferred Class I decongestion + thiazide add-on read verbatim at PMC10704008 L52; IV vasodilator (nitroglycerin) for acute/hypertensive pulmonary edema and inotrope reservation for cardiogenic shock independently read verbatim at PMC10132568 L52-L55; loop-diuretic Class I also at PMC11313642 L12. Status concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "McDonagh TA, Metra M, Adamo M, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J 2021;42:3599-3726 — acute HF: IV loop diuretics are recommended (Class I) in all patients with acute HF admitted with congestion to improve symptoms; IV vasodilators (nitroglycerin) may be considered (Class IIb) as adjunct when SBP >110 mmHg to relieve symptoms; inotropes (dobutamine/milrinone) considered only for hypotension/hypoperfusion (cardiogenic shock). Concordant with the 2022 ACC/AHA/HFSA guideline (publication-timing differences only), per Badger et al. Cardiol Ther 2023.",
+          "doi_pmid": "34447992",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10704008/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "2021 ESC alignment with 2022 ACC/AHA/HFSA on loop-diuretic-preferred decongestion confirmed verbatim at PMC10704008 L52 and L69 (both guidelines recommend diuretics to reduce congestion/improve symptoms); the IV-vasodilator-when-SBP-adequate and inotrope-for-hypoperfusion structure read verbatim at PMC10132568 L52-L55. Status concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

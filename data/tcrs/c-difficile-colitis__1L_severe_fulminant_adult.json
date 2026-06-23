@@ -1,0 +1,397 @@
+{
+  "disease_id": "c-difficile-colitis",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "severe / fulminant",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "fidaxomicin",
+        "brand": "Dificid",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA openFDA drugsfda resolved directly (fidaxomicin absent from data/drug-facts.json): originator NDAs 201699 and 213138 (Cubist/Merck). The marketed-formulation cliff has effectively lapsed - three ANDA generics (Actavis/Teva ANDA208443 first approved 2024-01-16, Torrent ANDA220374, Apotex ANDA219559) are now approved as 200 mg tablets with Prescription marketing status, so no enforced patent cliff blocks generic entry as of retrieval.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fidaxomicin%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 3,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "first_generic_date": "2024-01-16",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (resolved directly; fidaxomicin absent from data/drug-facts.json): meta.results.total = 3 marketed ANDA generics of fidaxomicin 200 mg tablet (Actavis Labs FL / Teva, Torrent, Apotex), all Prescription status; not in shortage (shortages.json returns 0 records). NOTE - this corrects the task's prior assumption that fidaxomicin was 'likely on-patent/limited generic': generic fidaxomicin IS now available (first ANDA approved 2024-01-16), so the frontier-preferred agent has itself begun to genericize, which narrows the frontier-vs-generic gap going forward.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22fidaxomicin%22+AND+application_number:ANDA*&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Narrow-spectrum macrocyclic (RNA polymerase inhibitor) antibiotic; minimal systemic absorption, high faecal concentration, prolonged post-antibiotic effect and less gut-microbiome disruption than vancomycin. IDSA/SHEA 2021 focused-update PREFERRED agent for the initial CDI episode (including severe) because it delivers comparable initial cure to vancomycin but lower recurrence. Oral fidaxomicin 200 mg twice daily x10 days. For FULMINANT CDI specifically (ileus, megacolon, shock) fidaxomicin is NOT recommended - those patients are escalated to high-dose oral vancomycin 500 mg QID PLUS IV metronidazole 500 mg q8h (+ rectal vancomycin if ileus), which is the fulminant frontier and is itself entirely generic.",
+    "efficacy": {
+      "endpoint": "Sustained clinical response / global cure (clinical cure without 30-day recurrence), fidaxomicin vs vancomycin",
+      "value": 91.7,
+      "ci": [
+        90.1,
+        93.4
+      ],
+      "comparator": "oral vancomycin",
+      "trial_ref": {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Crook DW, Walker AS, Kean Y, et al. Fidaxomicin versus vancomycin for Clostridium difficile infection: meta-analysis of pivotal randomized controlled trials. Clin Infect Dis. 2012;55(Suppl 2):S93-S103.",
+        "doi_pmid": "22752871",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3388031/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim (PMC3388031 L31, L44, L46): pooled fixed-effects meta-analysis of the two pivotal double-blind RCTs - study 003 (Louie TJ et al, NEJM 2011;364:422-31, PMID 21288078) and study 004 (Cornely OA et al, Lancet Infect Dis 2012;12:281-9, PMID 22321770), total n=1164 - showed fidaxomicin NONINFERIOR to vancomycin for clinical cure (the primary endpoint) but SUPERIOR for the secondary endpoints recurrence and global cure/sustained response (P<.0001); ITT time-to-event showed a 40% reduction (95% CI 26-51%) in persistent diarrhea, recurrence, or death. Initial cure rates ~87-92% for both arms; relative reduction in recurrence ~40-50% (Louie 2011 reported a 45% relative recurrence reduction). The value/ci shown (91.7%, 90.1-93.4) is the modern real-world fidaxomicin sustained-response rate from the propensity-matched analysis below; the pivotal RCTs anchor the underlying noninferior-cure / lower-recurrence pattern. CONCUR: pivotal RCT meta-analysis (Crook 2012, Tier 3) and real-world propensity-matched cohort (Dubberke 2024, OFID) agree on direction and magnitude.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "fidaxomicin: generally well tolerated; nausea, vomiting, abdominal pain; use caution with known macrolide allergy",
+        "minimal systemic absorption so few systemic toxicities; excluded from fulminant/life-threatening CDI trials so efficacy in fulminant disease is unproven"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Johnson S, Lavergne V, Skinner AM, et al. Clinical Practice Guideline by IDSA and SHEA: 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults. Clin Infect Dis. 2021;73(5):e1029-e1044.",
+        "doi_pmid": "34164674",
+        "url": "https://doi.org/10.1093/cid/ciab549",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "IDSA/SHEA 2021 focused update is the controlling US guideline: it preferentially recommends fidaxomicin (standard or extended-pulsed) over a standard vancomycin course for both an initial CDI episode and a first recurrence, on the basis of lower recurrence / higher sustained response; oral metronidazole is reserved for when neither vancomycin nor fidaxomicin is available. For FULMINANT CDI the guideline recommends high-dose oral vancomycin 500 mg QID PLUS IV metronidazole 500 mg q8h (and rectal vancomycin if ileus). Recommendation content read verbatim in the in-corpus 2024 therapy review by Morado & Nanda (Antibiotics 2024, PMC11762378 L22, L25-L26, L32): 'IDSA/SHEA CDI treatment guidelines preferentially recommend fidaxomicin for the treatment of the first episode of non-fulminant CDI' and 'For fulminant CDI, patients are treated with a higher dose of oral vancomycin plus intravenous metronidazole ... fidaxomicin is not recommended'. CONCUR with the ACG 2021 guideline (which lists vancomycin OR fidaxomicin) and the Ubsdell 2025 severe/fulminant review (PMC12022265 L74).",
+          "concurring_sources": 3,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Kelly CR, Fischer M, Allegretti JR, et al. ACG Clinical Guidelines: Prevention, Diagnosis, and Treatment of Clostridioides difficile Infections. Am J Gastroenterol. 2021;116(6):1124-1147.",
+        "doi_pmid": "34003176",
+        "url": "https://doi.org/10.14309/ajg.0000000000001278",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ACG 2021 guideline recommends EITHER oral vancomycin OR fidaxomicin as first-line for an initial CDI episode (citing comparable efficacy data and the lower cost of vancomycin), and for fulminant CDI recommends high-dose oral vancomycin 500 mg QID plus IV metronidazole (plus rectal vancomycin if ileus). Read verbatim via the in-corpus Morado 2024 review (PMC11762378 L26, L32): 'the ACG recommends either vancomycin or fidaxomicin based on comparable efficacy data and the lower cost associated with vancomycin' and 'For fulminant CDI, patients are treated with a higher dose of oral vancomycin plus intravenous metronidazole'. This is the gastroenterology-society Tier-1 anchor and concurs with IDSA/SHEA 2021 on the antibiotic backbone (ACG simply does not rank fidaxomicin above vancomycin, citing cost).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Dubberke ER, Li Q, Obi EN, Turzhitsky V, Siddiqui F, Nathanson BH. A Retrospective Assessment of Guideline Adherence and Treatment Outcomes From Clostridioides difficile Infection Following the IDSA 2021 Clinical Guideline Update. Open Forum Infect Dis. 2024;11(9):ofae524.",
+        "doi_pmid": "39355263",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11443340/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim (PMC11443340 L15, L45): contemporary post-IDSA-2021 propensity-matched analysis of 24,853 hospitalized CDI patients (PINC AI Healthcare Database, ~25% of US hospitals). Fidaxomicin vs vancomycin: higher sustained clinical response (91.71%, 95% CI 90.05-93.37 vs 88.23%, 95% CI 86.29-90.17; P=.008; OR 1.48) and lower CDI recurrence (6.44%, 95% CI 4.94-7.93 vs 10.08%, 95% CI 8.25-11.91; P=.003; OR 0.61); abstract reports 6.1% vs 10.2% recurrence and 91.7% vs 87.8% sustained response. This is the real-world source establishing the sustained-cure gap used in the R calculation. CONCUR with the pivotal-trial pattern (Crook 2012).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "vancomycin hydrochloride",
+        "brand": "Vancocin",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "10188697",
+              "expiry": "2035-11-06"
+            },
+            {
+              "patent_no": "10039804",
+              "expiry": "2035-11-06"
+            },
+            {
+              "patent_no": "11517609",
+              "expiry": "2035-11-06"
+            }
+          ],
+          "cliff_date": "2035-11-06",
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA Orange Book patent data for vancomycin hydrochloride (resolved in data/drug-facts.json, t_cliff 2035-11-06). These newer-formulation patents do NOT block the 33 already-marketed ANDAs of oral/injectable vancomycin used for CDI.",
+              "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 33,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda/shortages marketed-generic count for vancomycin hydrochloride (nGen=33, not in shortage), resolved in data/drug-facts.json. Oral vancomycin is the generic backbone for severe CDI and high-dose oral vancomycin for fulminant CDI.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22vancomycin%22",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "metronidazole",
+        "brand": "Flagyl",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA openFDA drugsfda resolved directly (metronidazole absent from data/drug-facts.json): metronidazole (oral and IV) is long off-patent, no enforced patent cliff; 38 ANDA applications returned for the injectable form. Used as adjunctive IV metronidazole 500 mg q8h ONLY for fulminant CDI (added to high-dose oral vancomycin).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22metronidazole%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 38,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "openFDA drugsfda (resolved directly): 38 marketed ANDA generics of metronidazole injection -> generic_available=true. shortages.json returns 4 'Current' shortage records for metronidazole injection 500 mg/100 mL (multiple NDCs). Per the brief, shortage is kept SEPARATE from availability: the generic exists (in_shortage=true is handled by the dashboard exclude-shortaged toggle, not by erasing the generic). Oral metronidazole is not in shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22metronidazole%22&limit=10",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Generic regimen for severe / fulminant CDI: oral vancomycin (severe: 125 mg QID x10 days; fulminant: high-dose 500 mg QID) as the bactericidal glycopeptide that achieves high colonic concentration, PLUS adjunctive IV metronidazole 500 mg q8h for fulminant disease (added because reduced colonic blood flow/ileus impairs luminal drug delivery), with rectal vancomycin if ileus is present. Both molecules are generic small molecules. This regimen retains most of the efficacy of the frontier (fidaxomicin) - similar initial cure - but carries a higher CDI recurrence rate.",
+    "efficacy": {
+      "endpoint": "Sustained clinical response / global cure (clinical cure without 30-day recurrence), vancomycin (reference arm)",
+      "value": 87.8,
+      "ci": [
+        86.3,
+        90.2
+      ],
+      "comparator": "oral vancomycin (self / fidaxomicin head-to-head)",
+      "trial_ref": {
+        "source_type": "observational",
+        "authority_tier": 5,
+        "citation": "Dubberke ER, Li Q, Obi EN, et al. A Retrospective Assessment of Guideline Adherence and Treatment Outcomes From Clostridioides difficile Infection Following the IDSA 2021 Clinical Guideline Update. Open Forum Infect Dis. 2024;11(9):ofae524.",
+        "doi_pmid": "39355263",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11443340/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim (PMC11443340 L15, L45): in the propensity-matched fidaxomicin-vs-vancomycin comparison, vancomycin sustained clinical response = 88.23% (95% CI 86.29-90.17), reported as 87.8% in the abstract, with CDI recurrence 10.08% (95% CI 8.25-11.91) / 10.2% in abstract. Vancomycin thus retains the large majority of fidaxomicin's sustained response (~88% vs ~92%) but with a markedly higher recurrence rate (~10% vs ~6%). CONCUR with the pivotal-trial direction (Crook 2012, fidaxomicin superior for recurrence and global cure).",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "oral vancomycin: minimal systemic absorption (rare nephrotoxicity at high oral doses with renal impairment), promotes VRE colonization",
+        "IV metronidazole: peripheral neuropathy with prolonged use, nausea, metallic taste, disulfiram-like reaction with alcohol; reserved for fulminant CDI as adjunct"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Kelly CR, Fischer M, Allegretti JR, et al. ACG Clinical Guidelines: Prevention, Diagnosis, and Treatment of Clostridioides difficile Infections. Am J Gastroenterol. 2021;116(6):1124-1147.",
+        "doi_pmid": "34003176",
+        "url": "https://doi.org/10.14309/ajg.0000000000001278",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "ACG 2021 explicitly endorses oral vancomycin as a co-first-line option for the initial CDI episode (citing comparable efficacy and lower cost vs fidaxomicin), and for fulminant CDI recommends high-dose oral vancomycin 500 mg QID plus IV metronidazole. Read verbatim via in-corpus Morado 2024 (PMC11762378 L26, L32). The entire generic regimen (vancomycin + IV metronidazole) is therefore guideline-endorsed standard of care; cross-confirmed by the Ubsdell 2025 severe/fulminant review (PMC12022265 L67, L80) which states vancomycin remains a first-line option and IV metronidazole is added for severe-complicated/fulminant disease.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      },
+      {
+        "source_type": "rct",
+        "authority_tier": 3,
+        "citation": "Crook DW, Walker AS, Kean Y, et al. Fidaxomicin versus vancomycin for Clostridium difficile infection: meta-analysis of pivotal randomized controlled trials. Clin Infect Dis. 2012;55(Suppl 2):S93-S103.",
+        "doi_pmid": "22752871",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3388031/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Read verbatim (PMC3388031 L31, L44): vancomycin (the comparator arm in studies 003/004, n=1164) achieved clinical cure noninferior to fidaxomicin but had significantly higher recurrence and lower global cure/sustained response than fidaxomicin (P<.0001). This establishes that the generic vancomycin backbone retains initial-cure efficacy but loses ground on sustained cure - the basis for the MODERATE gap. CONCUR with Dubberke 2024 real-world data.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "fecal microbiota, live - jslm (RBX2660)",
+          "brand": "Rebyota",
+          "modality": "cell_gene",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "FDA-approved live biotherapeutic (Rebyota, fecal microbiota live-jslm, 2022) for prevention of recurrent CDI after antibiotic treatment; positioned as adjunctive recurrence-prevention, NOT primary antibiotic therapy for severe/fulminant CDI.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11762378/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": false,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Live biotherapeutic microbiota products (Rebyota, Vowst) are on-patent/exclusive; no generic equivalent. Adjunct for recurrence prevention, not an antibiotic for acute severe/fulminant colitis.",
+                "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11762378/",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "Microbiome restoration (live biotherapeutic / FMT) to prevent CDI recurrence after standard antibiotic therapy - adjunctive recurrence-prevention, investigational/non-SoC for the acute severe/fulminant antibiotic-treatment decision",
+      "efficacy": {
+        "endpoint": "Reduction in CDI recurrence after standard-of-care antibiotics (recurrence-prevention setting; not an acute severe/fulminant treatment endpoint)",
+        "value": 0,
+        "comparator": "standard-of-care antibiotics +/- placebo"
+      },
+      "safety": {
+        "key_toxicities": [
+          "GI adverse events (diarrhea, abdominal pain, bloating); theoretical infectious-transmission risk from donor material"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Morado F, Nanda N. A Review of Therapies for Clostridioides difficile Infection. Antibiotics (Basel). 2024;14(1):17. (reviews microbiome-based therapies Rebyota/Vowst and bezlotoxumab as recurrence-prevention adjuncts; placed here as non-SoC context for the acute stratum)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11762378/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "Sustained clinical response / global cure (clinical cure without 30-day recurrence) in adult CDI, fidaxomicin vs oral vancomycin (head-to-head; vancomycin is both the generic agent and the common comparator)",
+    "efficacy_retention": [
+      0.9,
+      0.96
+    ],
+    "evidence_quality": "head_to_head",
+    "gap_class": "MODERATE",
+    "uncertainty": [
+      0.9,
+      0.96
+    ]
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Johnson S, Lavergne V, Skinner AM, et al. Clinical Practice Guideline by IDSA and SHEA: 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults. Clin Infect Dis. 2021;73(5):e1029-e1044.",
+      "doi_pmid": "34164674",
+      "url": "https://doi.org/10.1093/cid/ciab549",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "IDSA/SHEA 2021 focused update (controlling US guideline) preferentially recommends fidaxomicin over vancomycin for the initial CDI episode and first recurrence (lower recurrence); reserves metronidazole for when vancomycin/fidaxomicin unavailable; for fulminant CDI recommends high-dose oral vancomycin 500 mg QID + IV metronidazole 500 mg q8h. Recommendation content read verbatim in the in-corpus Morado 2024 review (PMC11762378 L22, L25-L26, L32) and the Ubsdell 2025 severe/fulminant review (PMC12022265 L74). CONCUR with ACG 2021.",
+        "concurring_sources": 3,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    },
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Kelly CR, Fischer M, Allegretti JR, et al. ACG Clinical Guidelines: Prevention, Diagnosis, and Treatment of Clostridioides difficile Infections. Am J Gastroenterol. 2021;116(6):1124-1147.",
+      "doi_pmid": "34003176",
+      "url": "https://doi.org/10.14309/ajg.0000000000001278",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "ACG 2021 guideline: vancomycin OR fidaxomicin first-line for initial CDI (comparable efficacy, vancomycin lower cost); fulminant CDI = high-dose oral vancomycin 500 mg QID + IV metronidazole (+ rectal vancomycin if ileus). Read verbatim via in-corpus Morado 2024 (PMC11762378 L26, L32). Gastroenterology-society Tier-1 anchor concurring with IDSA/SHEA 2021 on the antibiotic backbone.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

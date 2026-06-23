@@ -1,0 +1,477 @@
+{
+  "disease_id": "diabetic-ketoacidosis",
+  "burden": {
+    "dalys": null,
+    "mortality": 620,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Benoit SR, Zhang Y, Geiss LS, Gregg EW, Albright A. Trends in Diabetic Ketoacidosis Hospitalizations and In-Hospital Mortality - United States, 2000-2014. MMWR Morb Mortal Wkly Rep. 2018;67(12):362-365.",
+      "doi_pmid": "PMC5877353",
+      "url": "https://www.cdc.gov/mmwr/volumes/67/wr/mm6712a3.htm",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "CDC MMWR (Benoit 2018, read via cdc.gov mm6712a3 and PMC mirror PMC5877353): estimated absolute US in-hospital DKA deaths were 800 (2000), 611 (2009), and 620 (2014); in-hospital case-fatality rate declined from 1.1% to 0.4% (annual avg -6.8%, 63.6% overall decline) even as DKA hospitalizations rose. mortality set to the most recent absolute integer reported (620 US in-hospital DKA deaths, 2014). No clean GBD cause exists for DKA as a discrete entity (it sits within diabetes mellitus), so dalys=null. Cross-verified by Benoit 2020 Diabetes Care (PMC7171947, read directly L11,L30): ~184,255 US adult DKA events in 2014 with 'Less than 1% of patients died in the hospital' (case-fatality concordant with the 0.4% MMWR figure). Both CDC-authored sources concur; figure is in-hospital deaths only (true total including out-of-hospital/global is higher).",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "diabetic-ketoacidosis",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "sodium chloride",
+            "brand": "0.9% Sodium Chloride Injection (isotonic saline)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 0.9% sodium chloride injection is a decades-old, off-patent IV crystalloid with no innovator patent blocker; multi-source (queried openFDA drugsfda for generic_name SODIUM CHLORIDE: 33 injection applications, of which 14 ANDA + 19 NDA). Not in data/drug-facts.json; resolved by direct openFDA query 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name.exact:%22SODIUM+CHLORIDE%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 0.9% sodium chloride injection has 14 ANDA + 19 NDA applications (generic widely available, multi-source). openFDA shortages lists 3 records for 'Sodium Chloride 0.9% Injection' (specific ADD-Vantage flexible-container 50/100/250 mL presentations marked 'To Be Discontinued') — a presentation-level supply issue, not loss of the generic molecule. in_shortage set true (handled by the dashboard exclude-shortaged toggle). Queried 2026-06-22.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+chloride%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "insulin human",
+            "brand": "Humulin R / Novolin R / Myxredlin (regular insulin)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "regular human insulin (Humulin R BLA018780; Myxredlin ready-to-use BLA208157)",
+                "exclusivity_expiry": null,
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Regular human insulin is a long-off-patent biologic (transitioned to BLA/biologic regulation under the BPCIA on 23 March 2020). openFDA drugsfda shows the regular-insulin products on file are all reference BLAs (Humulin R PEN BLA018780, Myxredlin ready-to-use infusion BLA208157, Humulin N/70-30); exclusivityExpiry UNVERIFIABLE in data/drug-facts.json. No remaining innovator patent gates the molecule (cliff not applicable).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=20",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": null,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "HONEST NUANCE: drug-facts.json lists insulin human as biologic with biosimilarsMarketed UNVERIFIABLE -> per the brief's biologic rule generic_available is set null. Verified directly via FDA Purple Book / openFDA: the FDA-approved INTERCHANGEABLE insulin biosimilars (Semglee, Rezvoglar) are for insulin GLARGINE (long-acting), NOT for the short-acting REGULAR insulin used as the IV DKA infusion; as of 2026-06-22 there is no licensed biosimilar/interchangeable to regular human insulin (biosimilars_marketed=0). HOWEVER regular insulin is decades-old, off-patent, multi-sourced (Lilly Humulin R, Novo Novolin R, Baxter Myxredlin) and low-cost (e.g. OTC Walmart/ReliOn Novolin R ~USD 25/vial), so the molecule is widely available and cheap even though formal biosimilar interchangeability does not apply. openFDA lists no active shortage for insulin human (in_shortage=false). Access caveat: U.S. insulin list prices roughly tripled 2002-2013 and insulin rationing is itself a leading precipitant of DKA (Benoit 2020, PMC7171947 L48) -> the cost barrier is to OUTPATIENT chronic insulin, not to the inexpensive inpatient IV regular insulin used to treat the acute crisis.",
+                  "url": "https://purplebooksearch.fda.gov/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "potassium chloride",
+            "brand": "Potassium Chloride Injection",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "12539314", "expiry": "2039-03-07" }
+              ],
+              "cliff_date": "2039-03-07",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for potassium chloride (resolved in data/drug-facts.json). The single listed innovator patent (12539314, a specific formulation) does not block the 58 already-marketed generics of the IV electrolyte used for DKA potassium repletion.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 58,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: potassium chloride has 58 marketed generics (generic widely available) and is not in shortage (data/drug-facts.json). Used at 20-30 mmol per liter of IV fluid to maintain serum K 4-5 mmol/L.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium+chloride%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "sodium bicarbonate",
+            "brand": "Sodium Bicarbonate Injection (8.4%)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: sodium bicarbonate injection is a long-off-patent generic with no innovator blocker (t_cliff UNVERIFIABLE in data/drug-facts.json). Adjunct only, reserved for severe acidosis (pH <7.0); not part of routine DKA care.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: sodium bicarbonate injection has 22 marketed generics (generic exists) but is currently in shortage ('Unavailable - Next Delivery October 2026; manufacturing delay', since 2017-03-01) per data/drug-facts.json. Shortage handled by the exclude-shortaged toggle, not by erasing the generic. This is an optional adjunct (severe acidosis only), so its shortage does not break the core IV-fluids+insulin+potassium frontier.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+bicarbonate%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Acute decompensation (insulin needed NOW): the three pillars of DKA resuscitation per the 2024 ADA/EASD/JBDS/AACE/DTS consensus -- (1) IV volume repletion with isotonic 0.9% saline or a balanced crystalloid (Ringer's lactate / Plasma-Lyte-148) at 500-1,000 mL/h x first 2-4 h; (2) continuous IV short-acting (regular) insulin infusion at 0.1 units/kg/h (optional 0.1 units/kg bolus if venous-access delay; no high-dose loading bolus), reduced to 0.05 units/kg/h once glucose <250 mg/dL with addition of dextrose; (3) potassium repletion -- hold insulin until K >3.5 mmol/L, add 20-30 mmol K per liter of fluid once K <5.0 mmol/L, target 4-5 mmol/L. Sodium bicarbonate is NOT routinely recommended and is reserved for severe acidosis (pH <7.0). Every molecule is a long-available generic/low-cost product.",
+        "efficacy": {
+          "endpoint": "Resolution of ketoacidosis (plasma/blood ketone <0.6 mmol/L and venous pH >=7.3 or bicarbonate >=18 mmol/L; closure of the anion gap)",
+          "value": 1,
+          "comparator": "no superior on-patent comparator exists; the generic IV-fluids + regular-insulin + potassium regimen IS the guideline standard of care (frontier == generic)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024;47(8):1257-1275.",
+            "doi_pmid": "39052901",
+            "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "2024 ADA/EASD/JBDS/AACE/DTS consensus (Diabetes Care 47(8):1257-1275, PMC11272983; read via the diabetesjournals/PMC full text by WebFetch). Verbatim protocol: isotonic 0.9% saline OR balanced crystalloid at 500-1,000 mL/h first 2-4 h; short-acting insulin IV 0.1 units/kg/h (optional 0.1 units/kg bolus), reduce to 0.05 units/kg/h once glucose <250 mg/dL; potassium -- hold insulin until K >3.5 mmol/L, add 20-30 mmol/L when K <5.0, target 4-5; 'Routine bicarbonate administration is not recommended', consider only if pH <7.0; resolution = ketone <0.6 mmol/L and venous pH >=7.3 or bicarbonate >=18 mmol/L. Cross-verified by Aldhaeefi 2022 review (PMC10012093, read directly L32-L52): same cornerstones citing ADA + JBDS, insulin 0.14 units/kg/h without loading dose, K 20-30 mEq/L (4-5 target), bicarbonate only for pH<6.9 and 'consistently shows a lack of clinical benefit'. The two sources concur on the regimen.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "insulin (regular) IV: iatrogenic hypoglycemia (~25% of treated hyperglycemic-crisis patients even with protocols) and treatment-emergent hypokalemia (insulin drives K intracellularly) -- mandates hourly glucose and frequent electrolyte monitoring",
+            "0.9% saline: hyperchloremic metabolic acidosis from the high chloride load (rationale for balanced crystalloids, which gave faster DKA resolution in SMART/SALT-ED post-hoc and SCOPE-DKA at 24 h)",
+            "potassium chloride: hyperkalemia / cardiac arrhythmia if over-repleted or given in renal failure; phlebitis with peripheral high-concentration infusion",
+            "sodium bicarbonate (if used): paradoxical CNS acidosis, hypokalemia, hypernatremia, hypocalcemia, left-shift of the oxyhemoglobin curve; no proven benefit -> reserved for pH <7.0",
+            "cerebral edema: rare in adults >28 y but the feared catastrophic complication (more in children); avoid overly rapid osmolality fall / glucose drop"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024;47(8):1257-1275.",
+            "doi_pmid": "39052901",
+            "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Controlling Tier-1 guideline (ADA/EASD/JBDS/AACE/DTS 2024, PMC11272983), read via WebFetch of diabetesjournals/PMC full text. Mainstays of DKA/HHS treatment = fluid replacement, insulin therapy, electrolyte repletion, treatment of precipitants. Exact doses extracted verbatim (saline/balanced 500-1,000 mL/h; regular insulin 0.1 then 0.05 units/kg/h; K hold <3.5, add <5.0, target 4-5; bicarbonate not routine, only pH<7.0). Every recommended agent is generic. Cross-verified by Aldhaeefi 2022 (PMC10012093).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Aldhaeefi M, Aldardeer NF, Alkhani N, et al. Updates in the Management of Hyperglycemic Crisis. Front Clin Diabetes Healthc. 2022;2:820728.",
+            "doi_pmid": "10.3389/fcdhc.2021.820728",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10012093/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Comprehensive DKA/HHS management review, read directly (line-numbered full text). L32-L34: fluid is the cornerstone, 0.9% saline 15-20 mL/kg/h initial bolus per ADA. L40-L41: IV regular insulin continuous infusion at 0.14 units/kg/h without a loading dose (loading dose linked to cerebral edema). L46-L47: K repletion 20-30 mEq/L, maintain 4-5 mEq/L, hold insulin if K<3.3. L51-L52: sodium bicarbonate 'consistently shows a lack of clinical benefit', reserved for pH<6.9. L37: balanced crystalloids gave faster DKA resolution than saline (SMART/SALT-ED post-hoc 13.0 vs 16.9 h; SCOPE-DKA 69% vs 36% resolution at 24 h). Concurs with the ADA 2024 consensus on the generic regimen.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "sodium chloride",
+            "brand": "0.9% Sodium Chloride Injection (isotonic saline)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda: 0.9% sodium chloride injection is off-patent and multi-source (14 ANDA + 19 NDA injection applications). Identical to the frontier component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name.exact:%22SODIUM+CHLORIDE%22&limit=100",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: 14 ANDA + 19 NDA applications; only specific ADD-Vantage flexible-container presentations are 'To Be Discontinued' (presentation-level), not the molecule. Balanced crystalloids (Ringer's lactate, Plasma-Lyte-148) are equally-generic alternatives that may speed DKA resolution.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22sodium+chloride%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "insulin human",
+            "brand": "Humulin R / Novolin R / Myxredlin (regular insulin)",
+            "modality": "biologic",
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "regular human insulin (Humulin R BLA018780; Myxredlin ready-to-use BLA208157)",
+                "exclusivity_expiry": null,
+                "biosimilars": []
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "Regular human insulin: long-off-patent biologic (BPCIA transition 2020); only reference BLAs on file (Humulin R, Myxredlin ready-to-use IV); no remaining innovator patent gates the molecule. Identical to the frontier component.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22insulin+human%22&limit=20",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": null,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 0,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "generic_available=null per the brief's biologic rule (drug-facts.json biosimilarsMarketed UNVERIFIABLE). Verified: FDA interchangeable insulins (Semglee, Rezvoglar) are GLARGINE only; no biosimilar/interchangeable to short-acting REGULAR insulin exists as of 2026-06-22 (biosimilars_marketed=0). But regular insulin is decades-old, off-patent, multi-sourced and low-cost (e.g. OTC Novolin R ~USD 25/vial), i.e. the long-available molecule that defines this generic/frontier regimen -- there is NO superior on-patent IV insulin. The honest insulin cost barrier is to outpatient chronic insulin (a DKA precipitant via rationing), not to the inexpensive inpatient IV regular insulin that resolves the acute crisis.",
+                  "url": "https://purplebooksearch.fda.gov/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "potassium chloride",
+            "brand": "Potassium Chloride Injection",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "12539314", "expiry": "2039-03-07" }
+              ],
+              "cliff_date": "2039-03-07",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book (data/drug-facts.json): the lone listed formulation patent does not block the 58 marketed generics of the IV electrolyte. Identical to the frontier component.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 58,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: potassium chloride has 58 marketed generics and is not in shortage (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22potassium+chloride%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the core DKA resuscitation triad -- isotonic 0.9% saline (or equally-generic balanced crystalloid) + continuous IV regular insulin infusion + potassium repletion -- is itself entirely a generic/long-available regimen. The frontier here is NOT a newer expensive drug; the generics ARE the guideline standard of care. (Adjunct sodium bicarbonate, also generic but currently in shortage, is reserved for pH<7.0 and is not part of routine care, so it is omitted from the optimized generic regimen without any efficacy loss.) Insulin carries the caveat that no biosimilar exists for the regular form, but the molecule is off-patent, multi-sourced and inexpensive.",
+        "efficacy": {
+          "endpoint": "Resolution of ketoacidosis (ketone <0.6 mmol/L and venous pH >=7.3 or bicarbonate >=18 mmol/L; anion-gap closure)",
+          "value": 1,
+          "comparator": "molecule-identical to frontier_soc; no superior on-patent regimen exists for DKA",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024;47(8):1257-1275.",
+            "doi_pmid": "39052901",
+            "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because every component of the ADA 2024 frontier regimen (0.9% saline/balanced crystalloid, regular insulin, potassium chloride) is generic-available/long-available, generic_best is molecule-identical to frontier_soc. The guideline names no on-patent agent that outperforms this regimen for DKA resolution; insulin omission/rationing (not a newer drug) is the actual unmet-access problem. R=1.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical safety profile to frontier (same molecules): insulin-induced hypoglycemia and hypokalemia (mandating hourly glucose / frequent K monitoring); 0.9%-saline hyperchloremic acidosis (mitigated by balanced crystalloids); potassium over-repletion arrhythmia in renal impairment"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024;47(8):1257-1275.",
+            "doi_pmid": "39052901",
+            "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "The ADA 2024 consensus regimen (saline/balanced crystalloid + IV regular insulin 0.1->0.05 units/kg/h + potassium 20-30 mmol/L) is built entirely from generic/long-available molecules, so generic_best == frontier_soc. Read via WebFetch of full text. R=1, NEGLIGIBLE gap. Cross-verified by Aldhaeefi 2022 (PMC10012093, direct read).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Aldhaeefi M, Aldardeer NF, Alkhani N, et al. Updates in the Management of Hyperglycemic Crisis. Front Clin Diabetes Healthc. 2022;2:820728.",
+            "doi_pmid": "10.3389/fcdhc.2021.820728",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10012093/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Confirms the generic regimen IS the standard of care: 0.9% saline / balanced crystalloid fluids (L32-L37), IV regular insulin 0.14 units/kg/h infusion (L40-L41), potassium 20-30 mEq/L maintaining 4-5 mEq/L (L46-L47), bicarbonate of no benefit except pH<6.9 (L51-L52). All generic. Read directly (line-numbered). R=1.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "Resolution of ketoacidosis (ketone <0.6 mmol/L and venous pH >=7.3 or bicarbonate >=18 mmol/L) per the 2024 ADA/EASD/JBDS consensus; frontier and generic are the molecule-identical IV-fluids + regular-insulin + potassium regimen",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024;47(8):1257-1275.",
+          "doi_pmid": "39052901",
+          "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Controlling US/international guideline for adult DKA (ADA/EASD/JBDS/AACE/DTS 2024, PMC11272983), read via WebFetch of the diabetesjournals/PMC full text. Treatment mainstays = fluid replacement, insulin, electrolyte repletion, treat precipitants. Verbatim: isotonic 0.9% saline or balanced crystalloid 500-1,000 mL/h first 2-4 h; short-acting (regular) insulin IV 0.1 units/kg/h then 0.05 once glucose <250; potassium hold <3.5, add <5.0, target 4-5; bicarbonate not routine, only pH<7.0; resolution = ketone <0.6 and pH>=7.3 or bicarb>=18. Every agent generic. Cross-verified by Aldhaeefi 2022 review (PMC10012093, direct read L32-L52) which gives the same regimen citing ADA + JBDS.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Aldhaeefi M, Aldardeer NF, Alkhani N, et al. Updates in the Management of Hyperglycemic Crisis. Front Clin Diabetes Healthc. 2022;2:820728.",
+          "doi_pmid": "10.3389/fcdhc.2021.820728",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10012093/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Secondary anchor: comprehensive DKA/HHS management review presenting a pathway based on ADA 2009 + JBDS-IP 2021 guidelines (L29). Read directly: fluids cornerstone with 0.9% saline (L32-L34); IV regular insulin 0.14 units/kg/h without loading dose, subcutaneous insulin acceptable only for mild-moderate DKA, IV preferred overall (L40-L43); potassium repletion (L46-L47); bicarbonate without benefit except pH<6.9 (L51-L52). Confirms the generic regimen as SoC and the subcutaneous-vs-IV insulin context.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

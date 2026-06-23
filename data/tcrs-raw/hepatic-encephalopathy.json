@@ -1,0 +1,360 @@
+{
+  "disease_id": "hepatic-encephalopathy",
+  "burden": {
+    "dalys": 46417777,
+    "mortality": 1425142,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Tham EKJ, Tan DJH, Danpanichkul P, et al. The Global Burden of Cirrhosis and Other Chronic Liver Diseases in 2021. Liver Int 2025.",
+      "doi_pmid": "PMC11808647",
+      "url": "https://citations.gxl.ai/papers/PMC11808647#L42",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GBD 2021 (Global Burden of Disease): cirrhosis and other chronic liver diseases caused an estimated 1,425,142 deaths (95% UI 1,308,121-1,563,089) and 46,417,777 DALYs (95% UI 43,056,397-50,687,931) globally in 2021 (verbatim, content.lines L42). Cross-verified against GBD 2017 (Sepanlou et al., Lancet Gastroenterol Hepatol 2020, PMC7026710 L42): cirrhosis caused >1.32 million deaths globally in 2017 — concordant order of magnitude. Hepatic encephalopathy is a decompensating complication of this cirrhosis population; burden anchored to the parent cirrhosis/chronic-liver-disease cause as instructed.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "hepatic-encephalopathy",
+      "stratum": { "line_of_therapy": "1L", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "lactulose",
+            "brand": "Enulose/Generlac",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA drugsfda + shortages. Lactulose — long off-patent nonabsorbable disaccharide; no listed Orange Book patents (tCliff UNVERIFIABLE / none).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lactulose%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 13,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (resolved from openFDA drugsfda + shortages): lactulose nGen=13, shortage=false, generic_available_strict=true.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lactulose%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "rifaximin",
+            "brand": "Xifaxan",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8642573", "expiry": "2029-10-02" },
+                { "patent_no": "8969398", "expiry": "2029-10-02" },
+                { "patent_no": "7928115", "expiry": "2029-07-24" },
+                { "patent_no": "8193196", "expiry": "2027-09-02" },
+                { "patent_no": "8741904", "expiry": "2026-02-27" }
+              ],
+              "cliff_date": "2029-10-02",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (FDA Orange Book): rifaximin tCliff 2029-10-02, multiple listed patents (latest-expiring 8642573/8969398 to 2029-10-02).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifaximin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": false,
+              "n_anda_marketed": 0,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA openFDA drugsfda query for rifaximin returned a single application — NDA021361 (XIFAXAN, Salix Pharmaceuticals); no ANDA-approved marketed generic. Confirms data/drug-facts.json nGen=0, generic_available_strict=false.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rifaximin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Live openFDA drugsfda query (June 2026): only NDA021361 Xifaxan (Salix) marketed; zero ANDA generics. Concordant with data/drug-facts.json (nGen=0, generic_available_strict=false) and with on-patent status (latest patent to 2029-10-02). Rifaximin is therefore the on-patent add-on; only the brand Xifaxan is marketed.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "nonabsorbable disaccharide (lactulose: colonic acidification, ammonia->ammonium trapping, cathartic ammonia clearance) PLUS minimally-absorbed luminal antibiotic (rifaximin: suppression of ammoniagenic enteric flora) as add-on for recurrence reduction",
+        "efficacy": {
+          "endpoint": "complete reversal of overt hepatic encephalopathy (acute episode)",
+          "value": 76.0,
+          "comparator": "lactulose alone",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Oriko DO, Khawaj Z, Cheema MU, et al. Therapeutic Duel of Rifaximin Versus Lactulose in Hepatic Encephalopathy: A Systematic Review. Cureus 2025 (reporting Sharma et al. landmark double-blind RCT).",
+            "doi_pmid": "PMC12268772",
+            "url": "https://citations.gxl.ai/papers/PMC12268772#L43",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Sharma et al. pivotal double-blind RCT (reported in PMC12268772 L14/L43): rifaximin+lactulose gave complete HE reversal 76% vs 50.8% with lactulose alone (p<0.004), mortality 23.8% vs 49.1% (p<0.05), hospital stay 5.8 vs 8.2 d (p=0.001). Independently replicated by Alazazzi et al. randomized study (PMC12288574 L48/L55): acute OHE reversal within 10 d 80.3% (combination) vs 56.1% (lactulose) (p=0.005), which itself cites Sharma 76% vs 50%. Two independent sources concur on the combination-vs-lactulose-alone acute reversal gap.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["lactulose: diarrhea, bloating, dehydration/electrolyte loss (can itself precipitate HE if excessive), flatulence", "rifaximin: rare Clostridioides difficile-associated diarrhea, potential for drug-resistant bacteria with long-term use, caution in severe hepatic impairment (increased systemic exposure)"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Bass NM, Mullen KD, Sanyal A, et al. Rifaximin treatment in hepatic encephalopathy. N Engl J Med 2010;362:1071-1081.",
+            "doi_pmid": "20335583",
+            "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa0907893",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Pivotal phase-3 RCT (NCT00298038) underpinning rifaximin's HE indication; pooled with phase-4 trial in Sanyal et al. (PMC11093560 L20-L24, L40): rifaximin+lactulose vs lactulose alone reduced overt HE recurrence 19.1% vs 49.0%, HR 0.32 (95% CI 0.22-0.47), 68% RRR, and first HE-related hospitalization 11.9% vs 23.4% (HR 0.41) over 6 months. Bass citation confirmed in PMC11093560 reference list (L40, PMID 20335583).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "FDA CDER. XIFAXAN (rifaximin) 550 mg tablets prescribing information / NDA022554 review — indicated for reduction in the risk of overt hepatic encephalopathy recurrence in adults. Salix Pharmaceuticals.",
+            "doi_pmid": null,
+            "url": "https://citations.gxl.ai/fda/fda_b6b674711fc6",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "fda",
+            "verification": {
+              "method": "FDA Xifaxan label (fda_b6b674711fc6 NDA021361; fda_9f794942be29/fda_cb956aef19c5 NDA022554): rifaximin 550 mg indicated specifically for REDUCTION IN RISK OF OVERT HE RECURRENCE (maintenance of remission), not acute reversal — establishing rifaximin's incremental value as recurrence prevention added to the lactulose backbone.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Bloom PP, Tapper EB. Lactulose in cirrhosis: Current understanding of efficacy, mechanism, and practical considerations. Hepatol Commun 2023.",
+            "doi_pmid": "PMC10578757",
+            "url": "https://citations.gxl.ai/papers/PMC10578757#L11,L14",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "lactulose",
+            "brand": "Enulose/Generlac",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book / openFDA: lactulose off-patent nonabsorbable disaccharide; no listed Orange Book patents.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lactulose%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 13,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "data/drug-facts.json (openFDA): lactulose nGen=13, shortage=false, generic_available_strict=true.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22lactulose%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "nonabsorbable disaccharide (colonic acidification + ammonia trapping + catharsis); guideline first-line monotherapy. Historical generic adjuncts neomycin or metronidazole may be added for refractory cases but carry nephro/oto- and neuro-toxicity and are not part of the modern preferred backbone.",
+        "efficacy": {
+          "endpoint": "complete reversal of overt hepatic encephalopathy (acute episode)",
+          "value": 50.8,
+          "comparator": "no nonabsorbable disaccharide / placebo (Cochrane c_0); head-to-head value is vs combination arm",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Bloom PP, Tapper EB. Lactulose in cirrhosis: efficacy, mechanism, practical considerations. Hepatol Commun 2023 (Cochrane review of 38 RCTs of nonabsorbable disaccharides).",
+            "doi_pmid": "PMC10578757",
+            "url": "https://citations.gxl.ai/papers/PMC10578757#L11,L14",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Lactulose is the guideline first-line therapy for overt HE (PMC10578757 L14). Cochrane review of 38 RCTs of nonabsorbable disaccharides: beneficial effect on HE RR=0.58 (95% CI 0.50-0.69) vs placebo/no-intervention and reduced mortality to 8.5% vs 14% (L11). Acute complete-reversal rate of lactulose alone 50.8% in the head-to-head Sharma RCT (PMC12268772 L43), concordant with Alazazzi 56.1% (PMC12288574 L48). Lactulose alone reverses the majority of acute overt HE episodes.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": ["diarrhea, bloating, flatulence", "dehydration / electrolyte loss with excessive dosing (can itself precipitate HE)", "poor palatability / adherence"],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Bloom PP, Tapper EB. Lactulose in cirrhosis: Current understanding of efficacy, mechanism, and practical considerations. Hepatol Commun 2023.",
+            "doi_pmid": "PMC10578757",
+            "url": "https://citations.gxl.ai/papers/PMC10578757#L11,L14",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Lactulose first-line for overt HE; Cochrane 38-RCT nonabsorbable-disaccharide benefit RR=0.58 (0.50-0.69), mortality 8.5% vs 14% — verbatim content.lines L11/L14.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Oriko DO, Khawaj Z, Cheema MU, et al. Therapeutic Duel of Rifaximin Versus Lactulose in Hepatic Encephalopathy: A Systematic Review. Cureus 2025.",
+            "doi_pmid": "PMC12268772",
+            "url": "https://citations.gxl.ai/papers/PMC12268772#L43",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "efficacy_retention": [0.67, 0.90],
+        "gap_class": "MODERATE",
+        "endpoint": "complete reversal of overt hepatic encephalopathy (acute episode)",
+        "evidence_quality": "network_meta",
+        "rationale": "On the acute overt-HE REVERSAL axis, the generic lactulose-alone backbone retains most of the benefit: lactulose is the guideline first-line agent (Cochrane RR=0.58 vs placebo) and reverses ~50.8% of acute episodes outright (Sharma; 56.1% Alazazzi). Adding non-generic rifaximin raises acute reversal to ~76% (Sharma) / 80.3% (Alazazzi); the head-to-head reversal-rate ratio gives R~0.67-0.70 (lower bound). However, rifaximin's principal FDA-labeled and guideline-endorsed value is RECURRENCE reduction (HR 0.32, 68% RRR; Bass NEJM 2010 / Sanyal pooled) rather than acute reversal — on the pure acute-reversal endpoint lactulose retains the large majority of benefit, supporting an upper bound near 0.90. Net: a real but moderate gap driven entirely by rifaximin being on-patent (Xifaxan, zero ANDA generics, patents to 2029-10-02). gap_class = MODERATE.",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Oriko DO, et al. Therapeutic Duel of Rifaximin Versus Lactulose in HE: A Systematic Review (Sharma RCT: combination 76% vs lactulose-alone 50.8% acute reversal). Cureus 2025.",
+            "doi_pmid": "PMC12268772",
+            "url": "https://citations.gxl.ai/papers/PMC12268772#L43",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "R numerator/denominator both measured on acute complete HE reversal: generic (lactulose alone) 50.8% vs frontier (lactulose+rifaximin) 76% => ratio 0.67 (Sharma, PMC12268772 L43); replicated 56.1% vs 80.3% => 0.70 (Alazazzi, PMC12288574 L48). Upper bound 0.90 reflects that rifaximin's labeled benefit is recurrence (HR 0.32; Sanyal PMC11093560 L23) not acute reversal, on which lactulose retains most benefit. Driver of the gap is purely regulatory: rifaximin has zero marketed generics (openFDA: only NDA021361 Xifaxan).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Bass NM, Mullen KD, Sanyal A, et al. Rifaximin treatment in hepatic encephalopathy. N Engl J Med 2010;362:1071-1081.",
+            "doi_pmid": "20335583",
+            "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa0907893",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "European Association for the Study of the Liver. EASL Clinical Practice Guidelines on the management of hepatic encephalopathy. J Hepatol 2022;77:807-824.",
+          "doi_pmid": "35724930",
+          "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(22)00346-2/fulltext",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "AASLD (Vilstrup et al. 2014 practice guideline) and EASL 2022 CPG concordantly recommend lactulose as first-line therapy for overt HE and rifaximin as an effective add-on to lactulose to reduce recurrence/hospitalization. Stated in Sanyal pooled analysis (PMC11093560 L18, ref 8 = EASL 2022 J Hepatol 77:807-824 PMID 35724930) and in PMC12268772 L19/L44 (2014 AASLD: lactulose first-line, rifaximin adjunct). Two guideline bodies concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "fda_label",
+          "authority_tier": 2,
+          "citation": "FDA CDER. XIFAXAN (rifaximin) 550 mg — indicated for reduction in the risk of overt hepatic encephalopathy recurrence in adults; NDA022554. Salix Pharmaceuticals.",
+          "doi_pmid": null,
+          "url": "https://citations.gxl.ai/fda/fda_b6b674711fc6",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "fda"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

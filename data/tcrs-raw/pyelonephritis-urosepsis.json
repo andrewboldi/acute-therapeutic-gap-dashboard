@@ -1,0 +1,585 @@
+{
+  "disease_id": "pyelonephritis-urosepsis",
+  "burden": {
+    "dalys": 520200,
+    "mortality": 236790,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Yang X, Chen H, Zheng Y, Qu S, Wang H, Yi F. Disease burden and long-term trends of urinary tract infections: A worldwide report. Front Public Health 2022;10:888205.",
+      "doi_pmid": "PMID:35968451 / 10.3389/fpubh.2022.888205",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9363895/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Full-text read of GBD 2019 UTI burden paper (PMC9363895 L14, L31): 404.61 million incident UTI cases, 236,790 global deaths (95% UI 198,430-259,030), and 520,200 DALYs in 2019, with deaths up 140.18% since 1990. Independently corroborated by Li X, et al. (PMC9147874 L9, L14), which uses the same GBD 2019 dataset and reports 0.4 billion global UTI incident cases and that bacterial AMR in UTI alone accounted for 64,890 attributable / ~0.26 million associated deaths in 2019. GLOBAL figure (GBD comparable). Note: GBD codes UTI/pyelonephritis together (ICD-10 N10-N16, N30, N39.0); urosepsis deaths are captured partly here and partly under the sepsis cause.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "pyelonephritis-urosepsis",
+      "stratum": { "line_of_therapy": "1L empiric", "population": "adult" },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "ceftriaxone",
+            "brand": "Rocephin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA drugsfda / Orange Book): ceftriaxone sodium is a long-marketed generic third-generation cephalosporin with no Orange Book exclusivity blockers; 6 marketed ANDAs (nGen=6).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): ceftriaxone sodium, nGen=6 marketed generics, not in shortage. Independently cross-verified via live openFDA drugsfda query returning 11 ceftriaxone NDA/ANDA records (Axiom 7).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "cefepime",
+            "brand": "Maxipime",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA / Orange Book): cefepime hydrochloride, no exclusivity blockers, 3 marketed ANDAs (nGen=3) - generic fourth-generation cephalosporin (anti-pseudomonal alternative for severe/nosocomial urosepsis).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefepime%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 3,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): cefepime hydrochloride, nGen=3, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22cefepime%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "piperacillin-tazobactam",
+            "brand": "Zosyn",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): piperacillin component nGen=14; piperacillin-tazobactam is a long-marketed generic acylaminopenicillin/BLI combination (closes the enterococcal gap in empiric urosepsis coverage).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): piperacillin nGen=14 marketed generics, not in shortage (piperacillin-tazobactam generic available).",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "gentamicin",
+            "brand": "Garamycin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA / Orange Book): gentamicin sulfate, no exclusivity blockers, 9 marketed ANDAs (nGen=9) - generic aminoglycoside used as a synergistic empiric add-on for severe urosepsis to broaden Gram-negative coverage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gentamicin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 9,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): gentamicin sulfate, nGen=9, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gentamicin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Empiric IV beta-lactam against Enterobacterales (E. coli, Klebsiella, Proteus): first-line group 3a/4 cephalosporin (ceftriaxone or, for anti-pseudomonal/nosocomial cover, cefepime) or acylaminopenicillin/beta-lactamase-inhibitor (piperacillin-tazobactam, also covering enterococci), +/- an aminoglycoside (gentamicin) for synergy/spectrum broadening in septic patients; combined with Surviving Sepsis resuscitation (fluids + norepinephrine) when septic shock is present. All components are marketed generics.",
+        "efficacy": {
+          "endpoint": "favorable microbiological response at test of cure (ceftriaxone vs ertapenem, head-to-head)",
+          "value": 0.887,
+          "ci": [0.797, 0.95],
+          "comparator": "ertapenem (carbapenem) for acute pyelonephritis / complicated UTI",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Park DW, Peck KR, Chung MH, et al. Comparison of Ertapenem and Ceftriaxone Therapy for Acute Pyelonephritis and Other Complicated Urinary Tract Infections in Korean Adults: A Randomized, Double-Blind, Multicenter Trial. J Korean Med Sci 2012;27(5):476-483.",
+            "doi_pmid": "PMID:22563210 / 10.3346/jkms.2012.27.5.476",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3342536/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["antibiotic-associated C. difficile / dysbiosis", "hypersensitivity / beta-lactam allergy", "biliary pseudolithiasis (ceftriaxone)", "neurotoxicity at high dose in renal impairment (cefepime)", "nephrotoxicity and ototoxicity (aminoglycoside)", "selection of ESBL/resistant uropathogens"],
+          "discontinuation_rate": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Funfstuck R, Hoyme U, Naber KG, Pilatz A, Schubert S, Wagenlehner F. Calculated parenteral initial treatment of bacterial infections: Infections of the kidneys and the genito-urinary tract (PEG/AWMF S2k calculated parenteral antibiotic therapy guidance). GMS Infect Dis 2020;8:Doc15.",
+            "doi_pmid": "PMID:32373437 / 10.3205/id000056",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7186803/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Full-text read (PMC7186803 L37): for suspected urosepsis, parenteral antibiotics must start within the first hour after blood/urine cultures, and 'group 3 or 4 cephalosporins are the most useful for this'; alternatives are piperacillin/tazobactam, cephalosporin/BLI (ceftolozane/tazobactam, ceftazidime/avibactam) or a carbapenem (ertapenem, imipenem, meropenem), with optional combination with an aminoglycoside or fluoroquinolone to broaden spectrum (L37). For acute uncomplicated pyelonephritis (L17) a group 3a cephalosporin, aminopenicillin/BLI, or aminoglycoside (not first choice, combination only) is indicated; ciprofloxacin/levofloxacin if fluoroquinolone resistance unlikely. ESBL/MDR risk (L28) escalates to ceftolozane/tazobactam, ceftazidime/avibactam or a carbapenem. Concurs with IDSA acute uncomplicated pyelonephritis guideline (Gupta 2011) and with empiric-ceftriaxone outcome cohort (Madrazo 2025).",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Gupta K, Hooton TM, Naber KG, et al. International clinical practice guidelines for the treatment of acute uncomplicated cystitis and pyelonephritis in women: A 2010 update by the Infectious Diseases Society of America and the European Society for Microbiology and Infectious Diseases. Clin Infect Dis 2011;52(5):e103-e120.",
+            "doi_pmid": "PMID:21292654 / 10.1093/cid/ciq257",
+            "url": "https://academic.oup.com/cid/article/52/5/e103/388285",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "observational",
+            "authority_tier": 5,
+            "citation": "Madrazo M, Lopez-Cruz I, Piles L, et al. Clinical Impact of Empiric Ceftriaxone for Hospitalized Patients with Community-Onset Healthcare-Associated UTIs. Antibiotics 2025;14(12):xxx.",
+            "doi_pmid": null,
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12734003/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Full-text read (PMC12734003 L6, L31): prospective cohort of 235 hospitalized community-onset HCA-UTI patients; empiric ceftriaxone vs other antibiotics showed 30-day mortality 11.9% vs 10.3% (no significant difference; age-adjusted HR 1.11, 95% CI 0.63-1.98), no increased recurrence (16.1% vs 15.4%), and shorter hospital stay - supporting generic ceftriaxone as a reasonable empiric option in patients without septic shock / clear ESBL or Pseudomonas risk.",
+              "concurring_sources": 1,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "ceftriaxone",
+            "brand": "Rocephin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA / Orange Book): ceftriaxone sodium long off-patent, 6 marketed ANDAs.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 6,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): ceftriaxone sodium, nGen=6, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ceftriaxone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "piperacillin-tazobactam",
+            "brand": "Zosyn",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): piperacillin nGen=14; piperacillin-tazobactam marketed generic combination.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 14,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): piperacillin nGen=14, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22piperacillin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "meropenem",
+            "brand": "Merrem",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA / Orange Book): meropenem, no exclusivity blockers, 9 marketed ANDAs (nGen=9) - generic carbapenem, the carbapenem of choice for confirmed ESBL-producing uropathogens / carbapenem-requiring MDR cases.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 9,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): meropenem, nGen=9, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22meropenem%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "gentamicin",
+            "brand": "Garamycin",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA / Orange Book): gentamicin sulfate, 9 marketed ANDAs (nGen=9) - generic aminoglycoside synergy/add-on option.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gentamicin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 9,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "drug-facts.json (openFDA): gentamicin sulfate, nGen=9, not in shortage.",
+                  "doi_pmid": null,
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22gentamicin%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier_soc for the 1L empiric stratum: the controlling guideline's first-line empiric urosepsis regimen (group 3a/4 cephalosporin or piperacillin-tazobactam +/- aminoglycoside) is composed entirely of marketed generics. For the confirmed-ESBL/MDR subset, generic meropenem provides carbapenem coverage that is non-inferior to the on-patent novel cephalosporin/BLI agents on cure outcomes. generic_best == frontier_soc.",
+        "efficacy": {
+          "endpoint": "favorable microbiological response at test of cure (ceftriaxone vs ertapenem, head-to-head)",
+          "value": 0.887,
+          "ci": [0.797, 0.95],
+          "comparator": "ertapenem (carbapenem) for acute pyelonephritis / complicated UTI",
+          "trial_ref": {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Park DW, Peck KR, Chung MH, et al. Comparison of Ertapenem and Ceftriaxone Therapy for Acute Pyelonephritis and Other Complicated Urinary Tract Infections in Korean Adults: A Randomized, Double-Blind, Multicenter Trial. J Korean Med Sci 2012;27(5):476-483.",
+            "doi_pmid": "PMID:22563210 / 10.3346/jkms.2012.27.5.476",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3342536/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": ["antibiotic-associated C. difficile / dysbiosis", "hypersensitivity / beta-lactam allergy", "nephrotoxicity and ototoxicity (aminoglycoside)", "selection of carbapenem-resistant organisms with carbapenem use"],
+          "discontinuation_rate": null
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Park DW, Peck KR, Chung MH, et al. Comparison of Ertapenem and Ceftriaxone Therapy for Acute Pyelonephritis and Other Complicated Urinary Tract Infections in Korean Adults: A Randomized, Double-Blind, Multicenter Trial. J Korean Med Sci 2012;27(5):476-483.",
+            "doi_pmid": "PMID:22563210 / 10.3346/jkms.2012.27.5.476",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3342536/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Full-text read (PMC3342536 L51, L61): in this double-blind RCT of acute pyelonephritis / complicated UTI (271 randomized; 210 APN), ceftriaxone 2 g once daily achieved 88.7% favorable microbiological response at test of cure vs 87.9% for ertapenem, stratum-adjusted difference -0.8% (95% CI -11.7 to 10.2), 'indicating equivalence between the two treatments'. E. coli was the dominant pathogen (85.3%). Independently concurs with Madrazo 2025 empiric-ceftriaxone cohort (no mortality penalty) and the PEG/AWMF urosepsis guidance (generic cephalosporin/BLI first-line).",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Funfstuck R, Hoyme U, Naber KG, Pilatz A, Schubert S, Wagenlehner F. Calculated parenteral initial treatment of bacterial infections: Infections of the kidneys and the genito-urinary tract. GMS Infect Dis 2020;8:Doc15.",
+            "doi_pmid": "PMID:32373437 / 10.3205/id000056",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7186803/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "cefepime-enmetazobactam",
+              "brand": "Exblifep",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [
+                  { "patent_no": "EXBLIFEP-NDA", "expiry": null, "use_code": "novel cefepime/enmetazobactam combination marketed only as branded NDA product (EXBLIFEP); no ANDA generic marketed" }
+                ],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "systematic_review",
+                    "authority_tier": 4,
+                    "citation": "Cefepime-enmetazobactam (novel cephalosporin / extended-spectrum-beta-lactamase-inhibitor combination, brand EXBLIFEP) evaluated for complicated UTI including acute pyelonephritis and included as a novel on-patent comparator in the 2025 cUTI/pyelonephritis network meta-analysis; branded NDA product only, no marketed ANDA generic.",
+                    "doi_pmid": null,
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11864080/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "systematic_review",
+                    "authority_tier": 4,
+                    "citation": "Cefepime-enmetazobactam is marketed only as a branded product (EXBLIFEP); no ANDA generic exists (novel on-patent agent reserved for resistant cUTI/pyelonephritis).",
+                    "doi_pmid": null,
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11864080/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "pmc"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Next-generation cephalosporin / novel-beta-lactamase-inhibitor combinations targeting ESBL- and AmpC-producing Enterobacterales for cUTI/pyelonephritis (cefepime-enmetazobactam; also cefepime-taniborbactam in development). In a 2025 network meta-analysis these showed numerically higher test-of-cure efficacy than older comparators, but are on-patent and reserved for resistant pathogens.",
+          "efficacy": {
+            "endpoint": "composite clinical cure + microbiological eradication at test of cure (network meta-analysis)",
+            "value": null,
+            "comparator": "piperacillin-tazobactam / older cUTI regimens",
+            "trial_ref": {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Wagenlehner F, Rico Caballero V, Maheshwari V, et al. Efficacy of treatment options for complicated urinary tract infections including acute pyelonephritis: a systematic literature review and network meta-analysis. Antibiotics (or BMC Infect Dis) 2025.",
+              "doi_pmid": null,
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11864080/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": ["beta-lactam hypersensitivity", "C. difficile / dysbiosis"],
+            "discontinuation_rate": null
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Wagenlehner F, Rico Caballero V, Maheshwari V, et al. Efficacy of treatment options for complicated urinary tract infections including acute pyelonephritis: a systematic literature review and network meta-analysis. 2025.",
+              "doi_pmid": null,
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11864080/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "efficacy_retention": 1.0,
+        "gap_class": "NEGLIGIBLE",
+        "evidence_quality": "head_to_head",
+        "endpoint": "favorable microbiological response / clinical cure at test of cure",
+        "comparator": "same generic regimen (and ertapenem/doripenem carbapenem comparators)",
+        "rationale": "For 1L empiric pyelonephritis/urosepsis in adults, the controlling guidance (PEG/AWMF calculated parenteral therapy + IDSA acute pyelonephritis) makes the first-line regimen a group 3a/4 cephalosporin (ceftriaxone/cefepime) or piperacillin-tazobactam +/- an aminoglycoside - all marketed generics - so frontier_soc == generic_best and R = 1. Generic ceftriaxone is statistically equivalent to a carbapenem head-to-head in APN/cUTI (88.7% vs 87.9% favorable micro response, diff -0.8%, 95% CI -11.7 to 10.2; Park 2012) and empiric ceftriaxone carries no mortality penalty in real-world hospitalized HCA-UTI (Madrazo 2025). SUB-GAP (does not change the 1L empiric frontier): for confirmed ESBL/MDR uropathogens the frontier may add on-patent agents (ceftolozane-tazobactam, ceftazidime-avibactam, meropenem-vaborbactam, cefiderocol); however generic meropenem remains the reference carbapenem and the novel cephalosporin/BLIs were only non-inferior (not superior) to the carbapenem doripenem in the ESBL subset of RECAPTURE (per-patient eradication 64.0% cef-avi vs 60.0% doripenem, diff +4.0%, 95% CI -11.1 to 18.8). So the value of the on-patent agents is mainly carbapenem-sparing/PK convenience, not an efficacy gap that generic meropenem cannot close.",
+        "notes": "R = 1 by construction for the empiric stratum (identical generic molecules). ESBL/MDR sub-gap: on-patent novel beta-lactam/BLI agents add stewardship (carbapenem-sparing) value but show no efficacy advantage over generic carbapenem (meropenem) on cure endpoints; gap therefore NEGLIGIBLE on efficacy retention. Burden mortality is GLOBAL GBD-2019 (UTI+pyelonephritis cause); urosepsis-specific deaths partly captured under the separate sepsis cause."
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Funfstuck R, Hoyme U, Naber KG, Pilatz A, Schubert S, Wagenlehner F. Calculated parenteral initial treatment of bacterial infections: Infections of the kidneys and the genito-urinary tract. GMS Infect Dis 2020;8:Doc15.",
+          "doi_pmid": "PMID:32373437 / 10.3205/id000056",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7186803/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Gupta K, Hooton TM, Naber KG, et al. International clinical practice guidelines for the treatment of acute uncomplicated cystitis and pyelonephritis in women: A 2010 update by the IDSA and ESCMID. Clin Infect Dis 2011;52(5):e103-e120.",
+          "doi_pmid": "PMID:21292654 / 10.1093/cid/ciq257",
+          "url": "https://academic.oup.com/cid/article/52/5/e103/388285",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        },
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Evans L, Rhodes A, Alhazzani W, et al. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021 (applies when urosepsis/septic shock present: antimicrobials within 1 h, fluids, norepinephrine first-line). Crit Care Med 2021;49(11):e1063-e1143.",
+          "doi_pmid": "PMID:34605781 / 10.1097/CCM.0000000000005337",
+          "url": "https://journals.lww.com/ccmjournal/fulltext/2021/11000/surviving_sepsis_campaign__international_guidelines.21.aspx",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

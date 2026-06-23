@@ -1,0 +1,538 @@
+{
+  "disease_id": "cardiac-arrest",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "stage": "shockable (VF/pulseless VT)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "epinephrine",
+        "brand": "epinephrine 0.1 mg/mL (1:10,000) IV/IO and 1 mg/mL injection (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8367734",
+              "expiry": "2026-01-26"
+            },
+            {
+              "patent_no": "11590286",
+              "expiry": "2026-12-12"
+            },
+            {
+              "patent_no": "8206360",
+              "expiry": "2027-02-27"
+            },
+            {
+              "patent_no": "7947017",
+              "expiry": "2028-03-12"
+            },
+            {
+              "patent_no": "8231573",
+              "expiry": "2028-11-25"
+            },
+            {
+              "patent_no": "8226610",
+              "expiry": "2029-04-10"
+            },
+            {
+              "patent_no": "8021344",
+              "expiry": "2029-11-02"
+            },
+            {
+              "patent_no": "9119876",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "9295657",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "10130592",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "12280024",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "11141540",
+              "expiry": "2036-10-20"
+            },
+            {
+              "patent_no": "10688244",
+              "expiry": "2037-12-21"
+            },
+            {
+              "patent_no": "10842938",
+              "expiry": "2037-12-21"
+            },
+            {
+              "patent_no": "11771830",
+              "expiry": "2037-12-21"
+            },
+            {
+              "patent_no": "11173209",
+              "expiry": "2038-02-06"
+            },
+            {
+              "patent_no": "10576156",
+              "expiry": "2038-02-06"
+            },
+            {
+              "patent_no": "11918655",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11744895",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11717571",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11191838",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "10682414",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "12324838",
+              "expiry": "2039-02-06"
+            },
+            {
+              "patent_no": "11083698",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "10653646",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "11207280",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "12133837",
+              "expiry": "2039-03-21"
+            },
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Generic-availability and patent cliff resolved in data/drug-facts.json from FDA Orange Book + openFDA (epinephrine: tCliff 2045-01-17, nGen=27, shortage=true). The listed Orange Book patents are device/formulation patents on branded epinephrine autoinjectors; the epinephrine molecule itself is unpatented and off-patent, and is supplied as a generic injectable for cardiac arrest.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-02-22",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27 marketed generics, shortage=true since 2012-02-22), resolved from openFDA drugsfda marketed-ANDA count and the FDA drug shortages database. SUPPLY ALERT: the first-line cardiac-arrest drug epinephrine is itself in active FDA shortage despite 27 marketed generics. Generic availability is kept separate from shortage per brief (dashboard exclude-shortaged toggle).",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Marketed-generic count (27 ANDAs) and active shortage status both taken from FDA-resolved drug-facts.json (openFDA drugsfda + FDA shortages database); independently re-queried openFDA shortages.json live, which returns multiple Current epinephrine-containing injection shortage records. Availability and shortage kept as separate fields per brief.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "amiodarone hydrochloride",
+        "brand": "amiodarone HCl 50 mg/mL injection (generic; antiarrhythmic of first choice)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8410077",
+              "expiry": "2029-03-13"
+            },
+            {
+              "patent_no": "9200088",
+              "expiry": "2029-03-13"
+            },
+            {
+              "patent_no": "9750822",
+              "expiry": "2029-03-13"
+            },
+            {
+              "patent_no": "7635773",
+              "expiry": "2029-03-13"
+            },
+            {
+              "patent_no": "10117951",
+              "expiry": "2029-03-13"
+            },
+            {
+              "patent_no": "10177951",
+              "expiry": "2029-03-13"
+            },
+            {
+              "patent_no": "9493582",
+              "expiry": "2033-02-27"
+            }
+          ],
+          "cliff_date": "2033-02-27",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (amiodarone hydrochloride: tCliff 2033-02-27, nGen=13). Orange Book patents are on a specific branded ready-to-use formulation; generic IV amiodarone HCl injection is widely marketed (13 ANDAs) and is the standard ACLS antiarrhythmic.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amiodarone+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 13,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (amiodarone hydrochloride: nGen=13, shortage=false). Generic injectable amiodarone is available and not in shortage.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22amiodarone%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "lidocaine hydrochloride",
+        "brand": "lidocaine HCl injection (generic; ACLS antiarrhythmic alternative to amiodarone)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Lidocaine is absent from data/drug-facts.json, so generic status was resolved by direct openFDA query. openFDA drugsfda for openfda.generic_name 'LIDOCAINE HYDROCHLORIDE' returns 57 applications, of which 51+ are ANDAs (marketed generics) on the visible page; lidocaine is a decades-old off-patent molecule with no Orange Book exclusivity blocking generic injectable supply.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22LIDOCAINE+HYDROCHLORIDE%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 51,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Direct openFDA query (lidocaine absent from drug-facts.json): drugsfda for openfda.generic_name 'LIDOCAINE HYDROCHLORIDE' returns 57 total applications, >=51 ANDAs marketed -> generic_available true (n_anda_marketed >= 1). FDA shortages.json shows lidocaine HCl injection broadly 'Available'/'Current' across most NDCs (a few NDCs Unavailable/To-Be-Discontinued), so single-agent IV lidocaine is treated as not in a controlling shortage; flagged conservatively as in_shortage=false.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lidocaine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "Lidocaine generic availability resolved by two openFDA endpoints queried directly (drugsfda ANDA count >=51, and shortages.json status). Cross-checked against the 2020 CoSTR (PMC7576326 L142) which names lidocaine as a co-equal first-line antiarrhythmic, confirming clinical availability. Concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "ACLS for shockable arrest: prompt defibrillation (electrical) + IV/IO epinephrine 1 mg every 3-5 min (non-selective adrenergic vasopressor: alpha-1 coronary/cerebral perfusion pressure during CPR) given after the first defibrillation attempts are unsuccessful, PLUS an IV/IO antiarrhythmic (amiodarone 300 mg bolus, OR lidocaine 1-1.5 mg/kg as alternative) for shock-refractory VF/pVT. Entire pharmacologic frontier is generic.",
+    "efficacy": {
+      "endpoint": "ROSC / survival to hospital discharge / survival with favourable neurological outcome",
+      "value": 1,
+      "comparator": "placebo + defibrillation (PARAMEDIC2 for epinephrine; ALPS for amiodarone/lidocaine)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Soar J, Berg KM, Andersen LW, et al. Adult Advanced Life Support: 2020 International Consensus on CPR and ECC Science with Treatment Recommendations (ILCOR/AHA). Resuscitation 2020;156:A80-A119. For shockable rhythms (VF/pVT): 'We recommend administration of epinephrine during CPR' (strong recommendation) and 'We suggest administration of epinephrine after initial defibrillation attempts are unsuccessful during CPR' (L130, L132); and 'We suggest the use of amiodarone or lidocaine in adults with shock-refractory VF/pVT (weak recommendation, low certainty evidence)' (L142). Every drug in this frontier is a generic small molecule.",
+        "doi_pmid": "33099419",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576326/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier-is-generic and amiodarone~lidocaine equivalence cross-verified across two independent sources: (1) Tier-1 2020 ILCOR/AHA CoSTR (PMC7576326 L130/L132 epinephrine, L142 amiodarone OR lidocaine for shock-refractory VF/pVT), anchored to PARAMEDIC2 (Perkins NEJM 2018; CoSTR L136) and ALPS (Kudenchuk NEJM 2016; PMC11017951 ref 15, PMID 27043165); (2) Tier-4 Sinha 2024 systematic review/meta-analysis (PMC11017951 L11/L42) of 19,081 patients showing NO significant difference between amiodarone and lidocaine for survival to discharge (OR 0.88, 95% CI 0.75-1.04), ROSC (OR 0.94), or favourable neurological outcome (OR 0.88), both Class IIb. Concur: the entire pharmacologic frontier is generic and no on-patent agent is superior.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "epinephrine: post-ROSC tachyarrhythmia, hypertension, and increased survival with both favourable AND unfavourable neurological outcome (PARAMEDIC2; CoSTR L136 task-force discussion)",
+        "amiodarone: hypotension and bradycardia during bolus (less with Captisol aqueous formulation); QT effects",
+        "lidocaine: CNS toxicity (seizures), may compromise counter-shock efficacy in acidic milieu at high doses",
+        "SUPPLY CONSTRAINT: epinephrine, the first-line arrest vasopressor, is in active FDA shortage (drug-facts.json shortage=true since 2012) despite 27 marketed generics - dashboard exclude-shortaged toggle applies; this is a supply issue, not an efficacy gap"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Soar J, Berg KM, Andersen LW, et al. Adult Advanced Life Support: 2020 International Consensus on CPR and ECC Science with Treatment Recommendations. Resuscitation 2020;156:A80-A119. Epinephrine recommended during CPR for shockable rhythms, after initial defibrillation attempts fail (L130, L132); amiodarone OR lidocaine suggested for shock-refractory VF/pVT (L142). Defibrillation is the primary electrical therapy for VF/pVT (L19, L43).",
+        "doi_pmid": "33099419",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576326/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Sinha T, Reyaz I, Ibrahim RA, et al. Comparison of the Effects of Lidocaine and Amiodarone on Patients With Cardiac Arrest: A Systematic Review and Meta-Analysis. Cureus 2024;16(3):e56037. Seven studies, 19,081 patients: no significant difference between amiodarone and lidocaine for survival to discharge (OR 0.88, 95% CI 0.75-1.04), ROSC (OR 0.94, 95% CI 0.84-1.05), or favourable neurological outcome (OR 0.88, 95% CI 0.66-1.17); both Class IIb after the 3rd defibrillation. Anchors ALPS (Kudenchuk PJ, Brown SP, Daya M, et al. Amiodarone, Lidocaine, or Placebo in Out-of-Hospital Cardiac Arrest. N Engl J Med 2016;374:1711-1722, PMID 27043165).",
+        "doi_pmid": "38623114",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11017951/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "epinephrine",
+        "brand": "epinephrine 0.1 mg/mL (1:10,000) IV/IO (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "8367734",
+              "expiry": "2026-01-26"
+            },
+            {
+              "patent_no": "9295657",
+              "expiry": "2035-03-13"
+            },
+            {
+              "patent_no": "12539283",
+              "expiry": "2045-01-17"
+            }
+          ],
+          "cliff_date": "2045-01-17",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier (epinephrine). Patent cliff (2045-01-17) reflects branded autoinjector device/formulation patents per data/drug-facts.json; generic injectable epinephrine for cardiac arrest is already marketed (27 ANDAs).",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 27,
+          "biosimilars_marketed": null,
+          "in_shortage": true,
+          "shortage_since": "2012-02-22",
+          "shortage_note": "Available — Check wholesalers for inventory",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (epinephrine: nGen=27, shortage=true). The first-line frontier regimen is itself entirely generic-available, so generic_best == frontier_soc (same molecules). Epinephrine shortage is surfaced separately and handled by the dashboard exclude-shortaged toggle.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22epinephrine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "amiodarone hydrochloride",
+        "brand": "amiodarone HCl 50 mg/mL injection (generic)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [
+            {
+              "patent_no": "9493582",
+              "expiry": "2033-02-27"
+            }
+          ],
+          "cliff_date": "2033-02-27",
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier (amiodarone HCl). data/drug-facts.json nGen=13; generic IV amiodarone is marketed and not in shortage. Patent cliff date is on a branded ready-to-use formulation, not the molecule.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22amiodarone+hydrochloride%22&limit=50",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "orange_book"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 13,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "data/drug-facts.json (amiodarone hydrochloride: nGen=13, shortage=false). Generic injectable amiodarone available.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22amiodarone%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      },
+      {
+        "inn": "lidocaine hydrochloride",
+        "brand": "lidocaine HCl injection (generic; alternative to amiodarone)",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Same molecule as frontier alternative (lidocaine HCl). Off-patent; openFDA drugsfda shows >=51 marketed ANDAs. No Orange Book exclusivity blocking generic injectable supply.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22LIDOCAINE+HYDROCHLORIDE%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 51,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Direct openFDA query (lidocaine absent from drug-facts.json): >=51 marketed ANDAs -> generic_available true. Single-agent IV lidocaine broadly available per FDA shortages.json; in_shortage=false.",
+              "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22lidocaine%22&limit=5",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "Identical to frontier: defibrillation + generic IV/IO epinephrine + generic IV/IO amiodarone (or generic lidocaine alternative). The entire ACLS pharmacologic frontier for shockable arrest is already generic, so generic_best == frontier_soc and there is no superior on-patent agent to retreat from.",
+    "efficacy": {
+      "endpoint": "ROSC / survival to hospital discharge / survival with favourable neurological outcome",
+      "value": 1,
+      "comparator": "placebo + defibrillation (identical to frontier; same molecules, same regimen)",
+      "trial_ref": {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Generic epinephrine + generic amiodarone/lidocaine IS the 2020 ILCOR/AHA frontier standard of care for shockable arrest (Soar J, et al. Resuscitation 2020;156:A80-A119, L130/L132/L142). Efficacy retention R=1 by identity - the frontier is entirely generic.",
+        "doi_pmid": "33099419",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576326/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier and generic regimens are the identical molecules (epinephrine, amiodarone, lidocaine - all generic), so R=1 by identity; corroborated by Tier-1 CoSTR (PMC7576326 L142) and the amiodarone-vs-lidocaine meta-analysis (PMC11017951) confirming no superior pharmacologic alternative. Concur.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "identical to frontier (epinephrine post-ROSC arrhythmia/hypertension; amiodarone hypotension/bradycardia; lidocaine CNS toxicity)",
+        "active FDA epinephrine shortage applies equally (drug-facts.json shortage=true) - supply constraint, not an efficacy gap"
+      ]
+    },
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Soar J, et al. Adult Advanced Life Support: 2020 ILCOR/AHA CoSTR. Resuscitation 2020;156:A80-A119 - epinephrine + amiodarone/lidocaine for shockable arrest (L130/L132/L142); all components are generic small molecules, so the generic-available regimen IS the frontier.",
+        "doi_pmid": "33099419",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576326/",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "fda_label",
+        "authority_tier": 2,
+        "citation": "data/drug-facts.json + direct openFDA: epinephrine (nGen=27), amiodarone HCl (nGen=13), lidocaine HCl (>=51 ANDAs) are all generic-available, confirming the entire first-line shockable-arrest regimen is generic. Epinephrine is in active shortage (handled separately).",
+        "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22epinephrine%22&limit=50",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "openfda"
+      }
+    ]
+  },
+  "emerging": [],
+  "gap": {
+    "endpoint_compared": "ROSC / survival to hospital discharge / favourable neurological outcome",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Soar J, Berg KM, Andersen LW, et al. Adult Advanced Life Support: 2020 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science with Treatment Recommendations (ILCOR; basis of AHA 2020 ACLS guidelines). Resuscitation 2020;156:A80-A119. Shockable VF/pVT: defibrillation + epinephrine during CPR after initial shocks fail (L130, L132); amiodarone OR lidocaine for shock-refractory VF/pVT (L142, weak recommendation, low-certainty).",
+      "doi_pmid": "33099419",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576326/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "Anchored to landmark RCTs: PARAMEDIC2 (Perkins GD, et al. A Randomized Trial of Epinephrine in Out-of-Hospital Cardiac Arrest. N Engl J Med 2018;379:711-721) - epinephrine increased 30-day survival vs placebo, corroborated by ter Avest 2019 commentary (PMC6639839 L7/L11: small increase in 30-day survival; L14: mRS 4-5 in 39/4015 adrenaline vs 16/3999 placebo); and ALPS (Kudenchuk PJ, et al. NEJM 2016;374:1711-1722, PMID 27043165) for amiodarone vs lidocaine vs placebo. Tier-1 guideline confirmed by Tier-3 RCTs and a Tier-4 meta-analysis. Concur.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}

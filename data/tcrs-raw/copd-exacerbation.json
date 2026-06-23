@@ -1,0 +1,503 @@
+{
+  "disease_id": "copd-exacerbation",
+  "burden": {
+    "dalys": 79800000,
+    "mortality": 3700000,
+    "evidence": {
+      "source_type": "observational",
+      "authority_tier": 5,
+      "citation": "Cao Z, Tong X, He L, et al. Burden of chronic obstructive pulmonary disease and its attributable risk factors in 204 countries and territories, 1990-2021: results from the Global Burden of Disease Study 2021. BMJ Public Health 2026. GBD 2021 estimated COPD caused 3.7 million deaths globally (95% UI 3.3-4.1 million) and 79.8 million DALYs (95% UI 74.0-86.0) in 2021; COPD is the third leading cause of death worldwide and absolute death counts continue to rise with population ageing.",
+      "doi_pmid": "10.1136/bmjph-2024-002489",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12815125/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "COPD global mortality cross-read across two independent GBD analyses: GBD 2021 (PMC12815125 L22/L51/L70: 3.7 million deaths [3.3-4.1], 79.8 million DALYs in 2021) vs GBD 2019 (Safiri et al, BMJ 2022, PMC9326843 L30/L60/L65/L84: 3.3 million deaths and 74.4 million DALYs in 2019, rising from 2.5 million deaths in 1990). Both report a declining age-standardised death rate but a rising absolute death count; the 3.3M (2019) and 3.7M (2021) figures are concordant on the same upward trajectory. Absolute annual deaths and DALYs taken from the more recent GBD 2021 cause.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "copd-exacerbation",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "severe",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "albuterol sulfate",
+            "brand": "albuterol/salbutamol (ProAir, Ventolin, generic nebulizer solution and MDI)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Generic-availability resolved in data/drug-facts.json from FDA Orange Book + openFDA (albuterol sulfate: tCliff UNVERIFIABLE i.e. no listed blocking patents on the molecule, nGen=25 marketed generics, shortage=true since 2022-10-25). The albuterol molecule is long off-patent; remaining branded listings are device/inhaler formulations.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albuterol%20sulfate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 25,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (albuterol sulfate: nGen=25 marketed generics, shortage=true, shortage_since 2022-10-25). Small molecule with >=1 marketed ANDA => generic_available true. The active FDA shortage (driven historically by the Akorn closure / nebulizer-solution supply) is surfaced separately and handled by the dashboard 'exclude-shortaged' toggle; it does NOT erase generic availability.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22albuterol%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda",
+                  "verification": {
+                    "method": "Marketed-generic count (25 ANDAs) and active shortage status both taken from FDA-resolved drug-facts.json (openFDA drugsfda + FDA shortages database); availability and shortage are kept as separate fields per the brief.",
+                    "concurring_sources": 2,
+                    "conflicting_sources": 0,
+                    "status": "concur"
+                  }
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ipratropium bromide",
+            "brand": "Atrovent (and generic ipratropium nebulizer solution / MDI)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8474447", "expiry": "2030-01-17" }
+              ],
+              "cliff_date": "2030-01-17",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (ipratropium bromide: tCliff 2030-01-17 from Orange Book patent 8474447 plus a PC exclusivity expiring 2026-10-13, nGen=20, shortage=false). The remaining patent/exclusivity covers a branded combination/device; ipratropium itself is marketed generically (20 ANDAs).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ipratropium%20bromide%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (ipratropium bromide: nGen=20 marketed generics, shortage=false). Small molecule with >=1 marketed ANDA => generic_available true; not in shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22ipratropium%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "prednisone",
+            "brand": "prednisone (generic; prednisolone equivalent oral/IV)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "9504699", "expiry": "2027-08-03" },
+                { "patent_no": "8168218", "expiry": "2028-01-07" }
+              ],
+              "cliff_date": "2028-01-07",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (prednisone: tCliff 2028-01-07 from Orange Book patents 9504699/8168218, nGen=22, shortage=false). Those patents cover a delayed-release branded formulation (Rayos); immediate-release prednisone is decades off-patent and marketed generically (22 ANDAs).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (prednisone: nGen=22 marketed generics, shortage=false). Small molecule with >=1 marketed ANDA => generic_available true; not in shortage. REDUCE-trial regimen is 40 mg/day for 5 days.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22prednisone%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "azithromycin",
+            "brand": "azithromycin (generic; or doxycycline / amoxicillin-clavulanate as alternatives, all generic) for purulent exacerbations",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (azithromycin: tCliff UNVERIFIABLE i.e. no blocking molecule patents, nGen=34 marketed generics, shortage=false). Azithromycin is long off-patent. GOLD lists a macrolide, tetracycline (doxycycline), or aminopenicillin+clavulanate as first-line empiric options, all of which are generic small molecules.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 34,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (azithromycin: nGen=34 marketed generics, shortage=false). Antibiotic component is given only for exacerbations with increased sputum volume/purulence or requiring mechanical ventilation (GOLD). Doxycycline and amoxicillin-clavulanate are equally-generic alternatives.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22azithromycin%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Acute pharmacologic bundle for a severe COPD exacerbation: inhaled short-acting bronchodilators (albuterol = short-acting beta-2 agonist + ipratropium = short-acting antimuscarinic) for airflow obstruction; a short 5-day course of systemic corticosteroid (prednisone 40 mg/day) to reduce treatment failure, speed recovery and shorten hospital stay; antibiotics (macrolide/tetracycline/aminopenicillin-clavulanate) for purulent exacerbations or mechanical ventilation; plus non-invasive ventilation for acute hypercapnic respiratory failure. Every component is a generic small molecule.",
+        "efficacy": {
+          "endpoint": "treatment failure / recovery of a hospitalized (severe) COPD exacerbation (composite: no symptom resolution, need for additional/escalated therapy, relapse, length of stay, mortality)",
+          "value": 1,
+          "comparator": "placebo / no active exacerbation pharmacotherapy (component-level RCTs vs placebo; for corticosteroid duration, 5 days vs conventional 14 days)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Agusti A, Celli BR, Criner GJ, et al. Global Initiative for Chronic Obstructive Lung Disease 2023 Report: GOLD Executive Summary. Eur Respir J 2023;61(4):2300239. For an acute exacerbation: SABA with or without SAMA are the initial bronchodilators (L148); 40 mg prednisone-equivalent/day for 5 days is recommended, with longer courses increasing pneumonia and mortality (L150); antibiotics for 5-7 days for increased sputum volume/purulence or mechanical ventilation, empirically an aminopenicillin+clavulanate, macrolide or tetracycline (L152); NIV is the preferred initial ventilation for acute hypercapnic respiratory failure (L159).",
+            "doi_pmid": "10.1183/13993003.00239-2023",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10066569/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Exacerbation pharmacotherapy cross-verified against the landmark component trials: 5-day corticosteroid course anchored to the REDUCE RCT (40 mg prednisone 5 vs 14 days, n=314, non-inferior on re-exacerbation, no mortality difference; documented in the REDUCE/CORTICO-COP IPD pooled analysis, PMC8138920 L31/L38) and antibiotic benefit to the Puhan/Vollenweider systematic review (severe/inpatient exacerbations: treatment-failure OR 0.25 [0.16-0.39], NNT 4; mortality OR 0.20 [0.06-0.62], NNT 14; PMC1853091 L10/L55). GOLD recommendations and the underlying RCT/meta-analysis concur.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "albuterol/ipratropium: tachycardia, tremor, palpitations; rare paradoxical bronchospasm; dry mouth/urinary retention (antimuscarinic)",
+            "systemic corticosteroid (short 5-day course): hyperglycaemia, insomnia, mood change; longer (>=10-14 day) courses increase pneumonia and mortality risk (rationale for the 5-day REDUCE regimen)",
+            "antibiotics: GI upset, Clostridioides difficile risk, macrolide QT prolongation; reserve for purulent exacerbations / mechanical ventilation to limit resistance",
+            "SUPPLY CONSTRAINT: albuterol is in active FDA shortage (drug-facts.json shortage=true since 2022-10-25) despite 25 marketed generics; the dashboard 'exclude-shortaged' toggle applies. This is a supply issue, not an efficacy gap; ipratropium, prednisone and azithromycin are not in shortage."
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Agusti A, Celli BR, Criner GJ, et al. Global Initiative for Chronic Obstructive Lung Disease 2023 Report: GOLD Executive Summary. Eur Respir J 2023;61(4):2300239. ECOPD acute pharmacotherapy: short-acting inhaled beta-2 agonists with or without short-acting anticholinergics are the initial bronchodilators (L148); systemic glucocorticoids improve lung function/oxygenation and reduce treatment failure and length of stay, with 40 mg prednisone-equivalent per day for 5 days recommended (L150); antibiotics for increased sputum purulence/volume, 5-7 days (L152); NIV preferred initial ventilation (L159). The GOLD 2024 report carries forward the identical 40 mg x 5-day steroid and purulence-triggered antibiotic recommendations.",
+            "doi_pmid": "10.1183/13993003.00239-2023",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10066569/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "rct",
+            "authority_tier": 3,
+            "citation": "Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of chronic obstructive pulmonary disease: the REDUCE randomized clinical trial. JAMA 2013;309(21):2223-2231. Hospitalised AECOPD patients randomised to 5 days vs 14 days of 40 mg daily prednisone (n=314); the 5-day course was non-inferior for time-to-next-exacerbation with no difference in mortality and lower cumulative steroid exposure (design and results documented in the REDUCE/CORTICO-COP pooled IPD analysis, Sivapalan et al, Respir Res 2021, PMC8138920 L31/L38).",
+            "doi_pmid": "23695200",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8138920/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Puhan MA, Vollenweider D, Latshang T, Steurer J, Steurer-Stey C. Exacerbations of chronic obstructive pulmonary disease: when are antibiotics indicated? A systematic review. Respir Res 2007;8:30. In severe (inpatient) exacerbations antibiotics substantially reduced treatment failure (pooled OR 0.25, 95% CI 0.16-0.39, NNT 4) and mortality (OR 0.20, 95% CI 0.06-0.62, NNT 14), whereas mild-to-moderate outpatient exacerbations showed no clear benefit (OR 1.09, 95% CI 0.75-1.59) (L10, L55). Supports antibiotics for severe/purulent exacerbations; Vollenweider is a co-author of the related Cochrane review (Vollenweider et al, Cochrane Database Syst Rev 2012/2018, CD010257).",
+            "doi_pmid": "10.1186/1465-9921-8-30",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1853091/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "albuterol sulfate",
+            "brand": "albuterol/salbutamol (generic nebulizer solution and MDI)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Identical molecule to frontier. data/drug-facts.json: albuterol sulfate nGen=25, shortage=true. Molecule is off-patent; generic nebulizer solution and inhalers are marketed.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albuterol%20sulfate%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 25,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (albuterol sulfate: nGen=25, shortage=true). Component of the frontier regimen, which is itself entirely generic; shortage surfaced separately for the exclude-shortaged toggle.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22albuterol%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ipratropium bromide",
+            "brand": "Atrovent / generic ipratropium nebulizer solution / MDI",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8474447", "expiry": "2030-01-17" }
+              ],
+              "cliff_date": "2030-01-17",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Identical molecule to frontier. data/drug-facts.json: ipratropium bromide nGen=20, shortage=false; remaining patent covers a branded device/combination.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ipratropium%20bromide%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (ipratropium bromide: nGen=20, shortage=false). Generic-available; not in shortage.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22ipratropium%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "prednisone",
+            "brand": "prednisone (generic; prednisolone equivalent)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "9504699", "expiry": "2027-08-03" },
+                { "patent_no": "8168218", "expiry": "2028-01-07" }
+              ],
+              "cliff_date": "2028-01-07",
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Identical molecule to frontier. data/drug-facts.json: prednisone nGen=22, shortage=false; patents cover a delayed-release branded product, immediate-release is generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (prednisone: nGen=22, shortage=false). Generic-available; 40 mg/day x 5 days per REDUCE.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22prednisone%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "azithromycin",
+            "brand": "azithromycin / doxycycline / amoxicillin-clavulanate (all generic) for purulent exacerbations",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "Identical molecule to frontier. data/drug-facts.json: azithromycin nGen=34, shortage=false; off-patent. Doxycycline and amoxicillin-clavulanate are equally-generic alternatives.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22azithromycin%22&limit=50",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 34,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "data/drug-facts.json (azithromycin: nGen=34, shortage=false). Generic-available; used only for purulent/severe exacerbations.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22azithromycin%22&limit=5",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: short-acting bronchodilators (albuterol + ipratropium) + 5-day systemic prednisone + antibiotic (macrolide/tetracycline/aminopenicillin-clavulanate) for purulence + NIV. Every component of the controlling GOLD-recommended acute regimen is already a generic small molecule, so the best assemblable generic regimen IS the frontier standard of care - there is no separate 'best generic' to construct and no on-patent agent is superior for acute exacerbation management.",
+        "efficacy": {
+          "endpoint": "treatment failure / recovery of a hospitalized (severe) COPD exacerbation (identical endpoint and regimen to frontier)",
+          "value": 1,
+          "comparator": "placebo / no active exacerbation pharmacotherapy (identical to frontier; same molecules, same doses)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "The generic regimen is the identical set of molecules and doses as the GOLD-recommended frontier standard of care (Agusti A, et al. GOLD 2023 Executive Summary. Eur Respir J 2023;61(4):2300239). Efficacy retention is 1 by identity; no on-patent agent improves acute exacerbation outcomes.",
+            "doi_pmid": "10.1183/13993003.00239-2023",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10066569/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Frontier and generic are the same molecules and doses (albuterol+ipratropium, prednisone 40 mg x5d, generic antibiotic for purulence), so R=1 by identity. GOLD names exactly these generic agents as the controlling acute-exacerbation recommendations, with no superior on-patent acute therapy; the REDUCE RCT and Puhan/Vollenweider review back the corticosteroid and antibiotic components respectively.",
+              "concurring_sources": 3,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier (bronchodilator tachycardia/tremor; short-course steroid hyperglycaemia/insomnia; antibiotic GI/QT effects)",
+            "albuterol active FDA shortage applies equally (drug-facts.json shortage=true) - supply constraint, not an efficacy gap; other components not in shortage"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Agusti A, Celli BR, Criner GJ, et al. GOLD 2023 Executive Summary. Eur Respir J 2023;61(4):2300239 - the controlling acute-exacerbation regimen (SABA+/-SAMA, 40 mg prednisone x5d, antibiotics for purulence, NIV) is composed entirely of generic small molecules; no superior on-patent frontier exists, so the generic-available regimen IS the frontier.",
+            "doi_pmid": "10.1183/13993003.00239-2023",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10066569/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          },
+          {
+            "source_type": "fda_label",
+            "authority_tier": 2,
+            "citation": "data/drug-facts.json - albuterol (nGen=25), ipratropium (nGen=20), prednisone (nGen=22) and azithromycin (nGen=34) all have marketed generic ANDAs (generic_available true), confirming every component of the GOLD acute-exacerbation regimen is generic-available. Albuterol is in active shortage (handled separately).",
+            "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22albuterol%20sulfate%22&limit=50",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "openfda"
+          }
+        ]
+      },
+      "emerging": [],
+      "gap": {
+        "endpoint_compared": "treatment failure / recovery of a hospitalized severe COPD exacerbation - frontier and generic are the SAME molecules and doses (albuterol + ipratropium + prednisone 40 mg x5d + generic antibiotic for purulence + NIV)",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Agusti A, Celli BR, Criner GJ, et al. Global Initiative for Chronic Obstructive Lung Disease 2023 Report: GOLD Executive Summary. Eur Respir J 2023;61(4):2300239. Defines acute COPD exacerbation management: SABA with or without SAMA as initial bronchodilators (L148); systemic glucocorticoid 40 mg prednisone-equivalent/day for 5 days (L150); antibiotics 5-7 days for increased sputum purulence/volume or mechanical ventilation (L152); NIV as preferred initial ventilation (L159). All recommended agents are generic.",
+          "doi_pmid": "10.1183/13993003.00239-2023",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10066569/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "GOLD acute-exacerbation pharmacotherapy verified in full text (PMC10066569 L148/L150/L152/L159) and cross-anchored to the landmark component trials: the REDUCE RCT for the 5-day 40 mg prednisone course (PMC8138920 L31/L38) and the Puhan/Vollenweider systematic review for antibiotic benefit in severe exacerbations (PMC1853091 L10/L55). All concur; entire frontier regimen is generic so R=1.",
+            "concurring_sources": 3,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "rct",
+          "authority_tier": 3,
+          "citation": "Leuppi JD, Schuetz P, Bingisser R, et al. Short-term vs conventional glucocorticoid therapy in acute exacerbations of COPD: the REDUCE randomized clinical trial. JAMA 2013;309(21):2223-2231. Established that a 5-day course of 40 mg daily prednisone is non-inferior to 14 days for hospitalised AECOPD (n=314), with no mortality difference and reduced steroid exposure - the basis for GOLD's 5-day recommendation (design/results documented in REDUCE/CORTICO-COP IPD pooled analysis, PMC8138920 L31/L38).",
+          "doi_pmid": "23695200",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8138920/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

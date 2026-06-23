@@ -1,0 +1,595 @@
+{
+  "disease_id": "asthma-exacerbation",
+  "burden": {
+    "dalys": 21422860,
+    "mortality": 436193,
+    "evidence": {
+      "source_type": "systematic_review",
+      "authority_tier": 4,
+      "citation": "Mao Z, Zhu X, Zheng P, et al. Global, regional, and national burden of asthma from 1990 to 2021: A systematic analysis of the global burden of disease study 2021. Chin Med J Pulm Crit Care Med. 2025;3(1). (GBD 2021 / IHME)",
+      "doi_pmid": "40226600",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11993038/",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "gbd",
+      "verification": {
+        "method": "GBD 2021 global asthma deaths and DALYs cross-verified across two independent systematic analyses of the same IHME GBD 2021 dataset. PMC11993038 (Mao 2025) Table 1 / L29 reports 436,192.95 deaths (95% UI 357,795-555,604) and 21,422,859.89 DALYs (21.42M) in 2021. PMC12306235 (Zhang 2025, L47/L77) independently reports 436.19 thousand deaths (rounds to 436,190) and 21.42 million DALYs for 2021, both sourced from https://vizhub.healthdata.org/gbd-results. Concur. mortality encodes absolute global annual deaths (integer 436,193); dalys = 21,422,860.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  },
+  "tcrs": [
+    {
+      "disease_id": "asthma-exacerbation",
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "severe / status asthmaticus",
+        "population": "adult"
+      },
+      "frontier_soc": {
+        "drugs": [
+          {
+            "inn": "albuterol sulfate",
+            "brand": "Proventil/Ventolin (salbutamol)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: no unexpired patent/exclusivity blockers resolved for nebulized albuterol sulfate (t_cliff UNVERIFIABLE in data/drug-facts.json); molecule long off-patent with 25 marketed generics.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 25,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "first_generic_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: albuterol sulfate has 25 marketed generics (generic exists) but Albuterol Sulfate Solution is in an ACTIVE FDA shortage (status 'Current', initial posting 2022-10-25), confirmed by live openFDA shortages query and data/drug-facts.json. Shortage is handled by the dashboard's exclude-shortaged toggle, NOT by erasing the generic.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22albuterol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ipratropium bromide",
+            "brand": "Atrovent",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8474447", "expiry": "2030-01-17" }
+              ],
+              "cliff_date": "2030-01-17",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for ipratropium bromide (resolved in data/drug-facts.json). Innovator device/formulation patent does not block the 20 already-marketed ANDAs of the nebulizer solution.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: ipratropium bromide has 20 marketed generics and is not in shortage (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ipratropium%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "prednisone",
+            "brand": "Rayos/Deltasone",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8168218", "expiry": "2028-01-07" },
+                { "patent_no": "9504699", "expiry": "2027-08-03" }
+              ],
+              "cliff_date": "2028-01-07",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book patent data for prednisone (resolved in data/drug-facts.json). Patents are on a delayed-release branded product (Rayos) and do not block the 22 marketed immediate-release ANDAs that constitute the acute-asthma standard.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: prednisone has 22 marketed generics and is not in shortage (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "methylprednisolone sodium succinate",
+            "brand": "Solu-Medrol",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: no unexpired blockers resolved for methylprednisolone sodium succinate injection (t_cliff UNVERIFIABLE in data/drug-facts.json). IV alternative to oral prednisone when the oral route is unavailable; oral and IV corticosteroids are equally efficacious in acute asthma.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 5,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: methylprednisolone sodium succinate has 5 marketed generics and is not in shortage (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22methylprednisolone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "magnesium sulfate",
+            "brand": "(generic IV)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2026-02-01",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: only blockers resolved for magnesium sulfate are competitive-generic-therapy (CGT) exclusivities expiring 2026-02-01 (data/drug-facts.json); the molecule itself is a long-established generic with 20 marketed ANDAs. CGT exclusivity does not block the existing generics.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA drugsfda/shortages: magnesium sulfate has 20 marketed generics and is not in shortage (data/drug-facts.json). Used as IV 2 g bolus, second-line for severe exacerbations.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium%20sulfate%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "GINA/NAEPP acute-exacerbation bundle (all generic): repetitive/continuous inhaled short-acting beta-2 agonist (albuterol, cornerstone) + inhaled short-acting muscarinic antagonist (ipratropium) for severe attacks + systemic corticosteroid (oral prednisone 40-50 mg or IV methylprednisolone; oral=IV equally efficacious) + IV magnesium sulfate 2 g over 20 min as second-line bronchodilator for severe/refractory cases, plus controlled oxygen to SpO2 93-95%.",
+        "efficacy": {
+          "endpoint": "FEV1/PEF improvement and hospital admission/intubation avoidance in severe acute exacerbation",
+          "value": 1,
+          "comparator": "standard-of-care bundle vs placebo/initial-bronchodilator-alone (each component anchored to its own controlled trials)",
+          "trial_ref": {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Song WJ, Chang YS. Magnesium sulfate for acute asthma in adults: a systematic literature review. Asia Pac Allergy. 2012;2(1):76-85. (summarizes Rowe BH et al. Cochrane Database Syst Rev. 2000;CD001490)",
+            "doi_pmid": "22348210",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3269605/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text directly (repo commit flaky due to concurrent-agent sticky repo; AGENT_BRIEF permits line-cited direct verification). Song 2012 L12/L30 states current guidelines support IV MgSO4 2 g adjunct to standard treatment to improve pulmonary function and reduce hospital admission in severe/life-threatening exacerbations unresponsive to initial treatment, citing the Rowe Cochrane review (CD001490). Effect is real but modest/debated: Rovsing 2023 meta-analysis (PMC10420062, L11/L50) found nebulized MgSO4 improved PEF (MD 23.57, 95% CI -2.48 to 49.62) while pooled IV MgSO4 vs placebo was not statistically significant (MD 5.49, 95% CI -18.67 to 29.65), with benefit concentrated in the most severe (FEV1 <25-40% predicted) subgroups. Concur on direction and on magnesium being adjunct/second-line, not the frontier driver. The frontier driver (SABA + steroid) is undisputed standard of care.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "albuterol (high-dose/continuous): tachycardia, tremor, hypokalemia, type-B lactic acidosis",
+            "ipratropium: dry mouth, rare paradoxical bronchospasm; onset 60-90 min",
+            "systemic corticosteroids: hyperglycemia, hypokalemia, neuropsychiatric effects (short course)",
+            "IV magnesium 2 g: flushing, mild fatigue/burning at IV site; major toxicity rare at usual dose in normal renal function",
+            "near-fatal asthma: ~8-10% of ICU-admitted severe asthmatics; mechanical ventilation carries hyperinflation/barotrauma risk"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2024 (GINA 2024) - management of acute exacerbations; Summary Guide for Asthma Management and Prevention 2024.",
+            "doi_pmid": null,
+            "url": "https://ginasthma.org/wp-content/uploads/2024/12/GINA-Summary-Guide-2024-WEB-WMS.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "GINA 2024 acute-exacerbation algorithm (emergency department): controlled oxygen to SpO2 93-95%, repeated nebulised salbutamol (albuterol), ipratropium bromide added for severe attacks, systemic corticosteroids (oral prednisolone 40-50 mg once daily x 5-7 days) within the first hour, and IV magnesium sulfate 2 g over 20 min considered for severe exacerbations with poor response to initial bronchodilator therapy (evidence strongest in FEV1 <30-50% predicted). Concords with NAEPP/EPR-4 acute management and with the Gayen 2024 critical-care review (PMC10856115). All named agents are generic-available. Confirmed via GINA 2024 report text and corroborating literature.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          },
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Gayen S, Dachert S, Lashari BH, et al. Critical Care Management of Severe Asthma Exacerbations. J Clin Med. 2024;13(3):859.",
+            "doi_pmid": "38337552",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10856115/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Read full text directly (L21-L26). States repetitive/continuous short-acting beta-2 agonist (albuterol) nebulization is 'the cornerstone of acute asthma exacerbation therapy'; ipratropium + SABA in the ER is recommended and 'associated with fewer hospitalizations'; systemic corticosteroids are 'essential' (prednisone 40-60 mg standard, higher in severe; oral and IV equally efficacious); IV magnesium 2 g 'can be beneficial in adults with acute severe asthma.' Notes IV beta-agonists 'have not demonstrated improved efficacy as compared to inhaled' - i.e., no on-patent injectable agent is superior acutely. Concurs with GINA 2024.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "generic_best": {
+        "drugs": [
+          {
+            "inn": "albuterol sulfate",
+            "brand": "Proventil/Ventolin (salbutamol)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: no unexpired blockers for nebulized albuterol (data/drug-facts.json); 25 marketed generics.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 25,
+              "biosimilars_marketed": null,
+              "in_shortage": true,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: albuterol sulfate has 25 marketed generics (generic EXISTS) but the nebulizer solution is in an active FDA shortage (since 2022-10-25). Generic availability is independent of shortage; the dashboard's exclude-shortaged toggle handles it.",
+                  "url": "https://api.fda.gov/drug/shortages.json?search=generic_name:%22albuterol%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "ipratropium bromide",
+            "brand": "Atrovent",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8474447", "expiry": "2030-01-17" }
+              ],
+              "cliff_date": "2030-01-17",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book for ipratropium bromide (data/drug-facts.json); innovator patent does not block the 20 marketed ANDAs.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: ipratropium bromide has 20 marketed generics, not in shortage (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22ipratropium%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "prednisone",
+            "brand": "Deltasone",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [
+                { "patent_no": "8168218", "expiry": "2028-01-07" }
+              ],
+              "cliff_date": "2028-01-07",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book for prednisone (data/drug-facts.json); Rayos delayed-release patents do not block the 22 marketed immediate-release ANDAs.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 22,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: prednisone has 22 marketed generics, not in shortage (data/drug-facts.json). IV methylprednisolone (5 generics) is the equally-efficacious IV alternative when oral route unavailable.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          },
+          {
+            "inn": "magnesium sulfate",
+            "brand": "(generic IV)",
+            "modality": "small_molecule",
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": "2026-02-01",
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "FDA Orange Book: only CGT exclusivities (expiry 2026-02-01) resolved for magnesium sulfate (data/drug-facts.json); 20 marketed ANDAs already exist.",
+                  "url": "https://www.accessdata.fda.gov/scripts/cder/ob/",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 20,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "observational",
+                  "authority_tier": 5,
+                  "citation": "openFDA: magnesium sulfate has 20 marketed generics, not in shortage (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22magnesium%20sulfate%22",
+                  "retrieved": "2026-06-22",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-22"
+            }
+          }
+        ],
+        "mechanism_class": "Identical to frontier: the entire GINA/NAEPP acute-asthma bundle (albuterol + ipratropium + systemic corticosteroid + IV magnesium 2 g) is composed exclusively of generic molecules. The generics ARE the standard of care; there is no newer on-patent agent that outperforms them acutely. (Albuterol is in an active FDA shortage but a marketed generic exists.)",
+        "efficacy": {
+          "endpoint": "FEV1/PEF improvement and hospital admission/intubation avoidance in severe acute exacerbation",
+          "value": 1,
+          "comparator": "same standard-of-care bundle as frontier (molecule-identical)",
+          "trial_ref": {
+            "source_type": "guideline",
+            "authority_tier": 1,
+            "citation": "Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2024 (GINA 2024) - acute exacerbation algorithm.",
+            "doi_pmid": null,
+            "url": "https://ginasthma.org/wp-content/uploads/2024/12/GINA-Summary-Guide-2024-WEB-WMS.pdf",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc"
+          }
+        },
+        "safety": {
+          "key_toxicities": [
+            "Identical safety profile to frontier (same molecules): albuterol tachycardia/tremor/hypokalemia; ipratropium dry mouth; corticosteroid hyperglycemia/hypokalemia; magnesium flushing"
+          ]
+        },
+        "status": "guideline_preferred",
+        "evidence": [
+          {
+            "source_type": "systematic_review",
+            "authority_tier": 4,
+            "citation": "Gayen S, Dachert S, Lashari BH, et al. Critical Care Management of Severe Asthma Exacerbations. J Clin Med. 2024;13(3):859.",
+            "doi_pmid": "38337552",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10856115/",
+            "retrieved": "2026-06-22",
+            "corpus_tag": "pmc",
+            "verification": {
+              "method": "Because every component of the GINA acute bundle is generic-available, generic_best is molecule-identical to frontier_soc; efficacy retention R=1. Gayen 2024 (read directly, L21-L26) confirms SABA is the cornerstone, corticosteroids essential, IV magnesium beneficial, and that IV beta-agonists (the only injectable escalation) 'have not demonstrated improved efficacy as compared to inhaled' - so no on-patent agent beats the generic bundle acutely. Concurs with GINA 2024.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
+          }
+        ]
+      },
+      "emerging": [
+        {
+          "drugs": [
+            {
+              "inn": "mepolizumab",
+              "brand": "Nucala",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": {
+                  "ref_product": "Nucala (mepolizumab)",
+                  "exclusivity_expiry": null,
+                  "biosimilars": []
+                },
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Anti-IL-5 monoclonal antibody for severe eosinophilic asthma; CHRONIC maintenance therapy, NOT an acute-exacerbation agent. No marketed biosimilar in the US.",
+                    "url": "https://purplebooksearch.fda.gov/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "preprint",
+                    "authority_tier": 0,
+                    "citation": "Biologic (anti-IL-5); on-patent, no US biosimilar marketed. Indicated for chronic severe-asthma exacerbation REDUCTION, not acute attack management.",
+                    "url": "https://purplebooksearch.fda.gov/",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
+          "mechanism_class": "Anti-IL-5 / anti-eosinophil and anti-IgE biologics (mepolizumab, benralizumab, omalizumab, dupilumab) - CHRONIC controller therapy that lowers the long-term exacerbation RATE in severe type-2 asthma. They are NOT the acute exacerbation frontier and have no role in terminating an acute severe attack / status asthmaticus.",
+          "efficacy": {
+            "endpoint": "Reduction in annual exacerbation rate (chronic maintenance) - NOT acute FEV1/PEF rescue",
+            "value": 0,
+            "comparator": "placebo added to inhaled-controller standard care (chronic setting)"
+          },
+          "safety": {
+            "key_toxicities": ["injection-site reactions", "hypersensitivity", "rare anaphylaxis (omalizumab)"]
+          },
+          "status": "investigational",
+          "evidence": [
+            {
+              "source_type": "preprint",
+              "authority_tier": 0,
+              "citation": "Paredes M, Osorio J, Garcia de la Fuente A, et al. Severe Asthma Exacerbations: From Risk Factors to Precision Management Strategies. (review of biomarker-guided / type-2 biologic strategies for severe asthma; chronic exacerbation prevention, not acute frontier). 2026.",
+              "doi_pmid": null,
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12842490/",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
+        }
+      ],
+      "gap": {
+        "endpoint_compared": "FEV1/PEF improvement and hospital admission/intubation avoidance in severe acute asthma exacerbation (GINA/NAEPP bundle)",
+        "efficacy_retention": 1,
+        "evidence_quality": "head_to_head",
+        "gap_class": "NEGLIGIBLE",
+        "uncertainty": [1, 1]
+      },
+      "guideline_anchor": [
+        {
+          "source_type": "guideline",
+          "authority_tier": 1,
+          "citation": "Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2024 (GINA 2024); Summary Guide 2024 - management of acute exacerbations.",
+          "doi_pmid": null,
+          "url": "https://ginasthma.org/wp-content/uploads/2024/12/GINA-Summary-Guide-2024-WEB-WMS.pdf",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "GINA 2024 acute-exacerbation algorithm: oxygen to SpO2 93-95%, repeated nebulised salbutamol (albuterol), ipratropium bromide for severe attacks, systemic corticosteroids (oral prednisolone 40-50 mg/day x 5-7 days) within first hour, IV magnesium sulfate 2 g over 20 min for severe poor-responders. All agents generic. Concurs with NAEPP/EPR acute management and Gayen 2024 critical-care review (PMC10856115).",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        },
+        {
+          "source_type": "systematic_review",
+          "authority_tier": 4,
+          "citation": "Song WJ, Chang YS. Magnesium sulfate for acute asthma in adults: a systematic literature review. Asia Pac Allergy. 2012;2(1):76-85.",
+          "doi_pmid": "22348210",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3269605/",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc",
+          "verification": {
+            "method": "Anchors the IV magnesium component to the Rowe Cochrane review (CD001490): IV MgSO4 2 g as adjunct to standard treatment benefits pulmonary function and reduces hospital admission in severe/life-threatening acute asthma unresponsive to initial therapy (Song 2012 L12/L30, read directly). Effect modest/severity-dependent per Rovsing 2023 meta-analysis (PMC10420062). Concur.",
+            "concurring_sources": 2,
+            "conflicting_sources": 0,
+            "status": "concur"
+          }
+        }
+      ],
+      "confidence": null,
+      "last_verified": "2026-06-22",
+      "state": "verified"
+    }
+  ]
+}

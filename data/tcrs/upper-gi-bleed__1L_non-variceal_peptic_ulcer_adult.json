@@ -1,0 +1,315 @@
+{
+  "disease_id": "upper-gi-bleed",
+  "stratum": {
+    "line_of_therapy": "1L",
+    "biomarker": "non-variceal (peptic ulcer)",
+    "population": "adult"
+  },
+  "frontier_soc": {
+    "drugs": [
+      {
+        "inn": "pantoprazole sodium",
+        "brand": "Protonix IV",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA openFDA drugsfda. Pantoprazole sodium for injection — 24 marketed ANDA applications (originator Protonix, NDA 020988/021153). Queried 2026-06.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pantoprazole+sodium%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA openFDA drugsfda + shortages. Pantoprazole sodium injection: 24 unique ANDA applications marketed (29 ANDA products Prescription), no active drug-shortage record. Queried 2026-06.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pantoprazole+sodium%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA drugsfda returns 24 unique ANDA application numbers for pantoprazole sodium (small molecule -> nGen>=1 => generic_available true); openFDA shortages returns 0 records for pantoprazole sodium. Two independent openFDA endpoints concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "IV proton-pump inhibitor (irreversible H+/K+-ATPase inhibition; raises intragastric pH to stabilize clot) PLUS endoscopic hemostasis (thermal/clip + injection) of high-risk stigmata",
+    "efficacy": {
+      "endpoint": "30-day recurrent peptic-ulcer bleeding after endoscopic hemostasis (PPI vs comparator PPI route)",
+      "value": 0.96,
+      "ci": [
+        0.65,
+        1.44
+      ],
+      "comparator": "intravenous PPI (route comparison; high-dose PPI is the common standard after endoscopy)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Csiki E, et al. Oral Proton Pump Inhibitors May Be as Effective as Intravenous in Peptic Ulcer Bleeding: A Systematic Review and Meta-analysis. Front Med (Lausanne) 2021.",
+        "doi_pmid": "PMC8049165",
+        "url": "https://citations.gxl.ai/papers/PMC8049165#L14",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Meta-analysis (14 RCTs, 1,951 PUB patients): no significant difference oral vs IV PPI in 30-day rebleeding (OR 0.96, CI 0.65-1.44) or 30-day mortality (OR 0.70, CI 0.35-1.40) (verbatim content.lines L14); abstract states current guidelines recommend IV PPI therapy (L10). Endoscopic hemostasis remains the cornerstone. Cross-checked vs ACG/Laine 2021 UGIB guideline recommendation of post-endoscopy high-dose PPI.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hypomagnesemia with prolonged use",
+        "Clostridioides difficile infection risk",
+        "pneumonia risk (acid suppression)",
+        "infusion-site reactions"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Csiki E, et al. Oral Proton Pump Inhibitors May Be as Effective as Intravenous in Peptic Ulcer Bleeding: A Systematic Review and Meta-analysis. Front Med (Lausanne) 2021.",
+        "doi_pmid": "PMC8049165",
+        "url": "https://citations.gxl.ai/papers/PMC8049165#L10,L14",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Laine L, Barkun AN, Saltzman JR, Martel M, Leontiadis GI. ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding. Am J Gastroenterol 2021;116:899-917.",
+        "doi_pmid": "10.14309/ajg.0000000000001245",
+        "url": "https://journals.lww.com/ajg/fulltext/2021/05000/acg_clinical_guideline__upper_gastrointestinal_and.14.aspx",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "generic_best": {
+    "drugs": [
+      {
+        "inn": "pantoprazole sodium",
+        "brand": "Protonix IV",
+        "modality": "small_molecule",
+        "patent_status": {
+          "orange_book_patents": [],
+          "cliff_date": null,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA openFDA drugsfda. Pantoprazole sodium for injection — 24 marketed ANDA applications. Queried 2026-06.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pantoprazole+sodium%22+AND+application_number:ANDA*&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda"
+            }
+          ],
+          "retrieved": "2026-06-22"
+        },
+        "generic_status": {
+          "generic_available": true,
+          "n_anda_marketed": 24,
+          "biosimilars_marketed": null,
+          "in_shortage": false,
+          "sources": [
+            {
+              "source_type": "observational",
+              "authority_tier": 5,
+              "citation": "FDA openFDA drugsfda + shortages. Pantoprazole sodium injection: 24 unique ANDA applications, no shortage. Queried 2026-06.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22pantoprazole+sodium%22&limit=100",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "openfda",
+              "verification": {
+                "method": "openFDA: 24 unique ANDAs (generic_available true), 0 shortage records. Two independent openFDA endpoints concur.",
+                "concurring_sources": 2,
+                "conflicting_sources": 0,
+                "status": "concur"
+              }
+            }
+          ],
+          "retrieved": "2026-06-22"
+        }
+      }
+    ],
+    "mechanism_class": "IV proton-pump inhibitor (generic pantoprazole) PLUS endoscopic hemostasis — identical to frontier_soc; the controlling regimen is already entirely generic",
+    "efficacy": {
+      "endpoint": "30-day recurrent peptic-ulcer bleeding after endoscopic hemostasis",
+      "value": 1,
+      "comparator": "frontier IV PPI + endoscopy (same molecules)",
+      "trial_ref": {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Csiki E, et al. Oral PPIs May Be as Effective as IV in Peptic Ulcer Bleeding: Systematic Review and Meta-analysis. Front Med 2021.",
+        "doi_pmid": "PMC8049165",
+        "url": "https://citations.gxl.ai/papers/PMC8049165#L14",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc",
+        "verification": {
+          "method": "Frontier SoC (IV pantoprazole + endoscopy) is itself fully generic (24 ANDAs), so generic_best == frontier_soc and efficacy retention R=1.0. No gap is manufactured.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
+      }
+    },
+    "safety": {
+      "key_toxicities": [
+        "hypomagnesemia with prolonged use",
+        "C. difficile infection risk",
+        "pneumonia risk"
+      ]
+    },
+    "cost": {},
+    "status": "guideline_preferred",
+    "evidence": [
+      {
+        "source_type": "guideline",
+        "authority_tier": 1,
+        "citation": "Laine L, Barkun AN, Saltzman JR, Martel M, Leontiadis GI. ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding. Am J Gastroenterol 2021;116:899-917.",
+        "doi_pmid": "10.14309/ajg.0000000000001245",
+        "url": "https://journals.lww.com/ajg/fulltext/2021/05000/acg_clinical_guideline__upper_gastrointestinal_and.14.aspx",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      },
+      {
+        "source_type": "systematic_review",
+        "authority_tier": 4,
+        "citation": "Csiki E, et al. Oral PPIs May Be as Effective as IV in Peptic Ulcer Bleeding. Front Med 2021.",
+        "doi_pmid": "PMC8049165",
+        "url": "https://citations.gxl.ai/papers/PMC8049165#L14",
+        "retrieved": "2026-06-22",
+        "corpus_tag": "pmc"
+      }
+    ]
+  },
+  "emerging": [
+    {
+      "drugs": [
+        {
+          "inn": "vonoprazan",
+          "brand": "Voquezna",
+          "modality": "small_molecule",
+          "patent_status": {
+            "orange_book_patents": [],
+            "cliff_date": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Efficacy of Vonoprazan vs. Intravenous Proton Pump Inhibitor in Prevention of Re-Bleeding of High-Risk Peptic Ulcers: A Randomized Controlled Pilot Study. 2024.",
+                "doi_pmid": "PMC11204564",
+                "url": "https://citations.gxl.ai/papers/PMC11204564",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          },
+          "generic_status": {
+            "generic_available": false,
+            "n_anda_marketed": null,
+            "biosimilars_marketed": null,
+            "in_shortage": null,
+            "sources": [
+              {
+                "source_type": "preprint",
+                "authority_tier": 0,
+                "citation": "Vonoprazan vs IV PPI in high-risk peptic ulcer rebleeding (pilot RCT). 2024.",
+                "doi_pmid": "PMC11204564",
+                "url": "https://citations.gxl.ai/papers/PMC11204564",
+                "retrieved": "2026-06-22",
+                "corpus_tag": "pmc"
+              }
+            ],
+            "retrieved": "2026-06-22"
+          }
+        }
+      ],
+      "mechanism_class": "potassium-competitive acid blocker (P-CAB) — faster, more sustained acid suppression than PPIs; investigational for peptic-ulcer-bleed rebleeding prophylaxis",
+      "efficacy": {
+        "endpoint": "rebleeding of high-risk peptic ulcers (pilot RCT, biomarker/surrogate)",
+        "value": [
+          0,
+          0
+        ],
+        "comparator": "intravenous PPI",
+        "trial_ref": {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Vonoprazan vs IV PPI in prevention of re-bleeding of high-risk peptic ulcers: RCT pilot. 2024.",
+          "doi_pmid": "PMC11204564",
+          "url": "https://citations.gxl.ai/papers/PMC11204564",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      },
+      "safety": {
+        "key_toxicities": [
+          "hypergastrinemia",
+          "headache",
+          "limited long-term acute-bleed safety data"
+        ]
+      },
+      "status": "investigational",
+      "evidence": [
+        {
+          "source_type": "preprint",
+          "authority_tier": 0,
+          "citation": "Efficacy of Vonoprazan vs. Intravenous Proton Pump Inhibitor in Prevention of Re-Bleeding of High-Risk Peptic Ulcers: A Randomized Controlled Pilot Study. 2024.",
+          "doi_pmid": "PMC11204564",
+          "url": "https://citations.gxl.ai/papers/PMC11204564",
+          "retrieved": "2026-06-22",
+          "corpus_tag": "pmc"
+        }
+      ]
+    }
+  ],
+  "gap": {
+    "endpoint_compared": "30-day recurrent peptic-ulcer bleeding after endoscopic hemostasis",
+    "efficacy_retention": 1,
+    "evidence_quality": "head_to_head",
+    "gap_class": "NEGLIGIBLE"
+  },
+  "guideline_anchor": [
+    {
+      "source_type": "guideline",
+      "authority_tier": 1,
+      "citation": "Laine L, Barkun AN, Saltzman JR, Martel M, Leontiadis GI. ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding. Am J Gastroenterol 2021;116:899-917.",
+      "doi_pmid": "10.14309/ajg.0000000000001245",
+      "url": "https://journals.lww.com/ajg/fulltext/2021/05000/acg_clinical_guideline__upper_gastrointestinal_and.14.aspx",
+      "retrieved": "2026-06-22",
+      "corpus_tag": "pmc",
+      "verification": {
+        "method": "ACG 2021 UGIB guideline recommends endoscopic hemostasis for high-risk ulcer stigmata plus high-dose PPI after endoscopy; pantoprazole IV is a standard agent. Corroborated by oral-vs-IV PPI meta-analysis (PMC8049165) which states current guidelines recommend IV PPI therapy and confirms route-equivalence.",
+        "concurring_sources": 2,
+        "conflicting_sources": 0,
+        "status": "concur"
+      }
+    }
+  ],
+  "confidence": 1,
+  "last_verified": "2026-06-22",
+  "state": "verified"
+}
