@@ -2,7 +2,7 @@ import { type ReactNode, useMemo, useState } from "react";
 import { type CSystemResult, type Dashboard, recomputeCSystem } from "@acute/shared";
 import { Gloss } from "../components/Gloss";
 import { ViewIntro } from "../components/ViewIntro";
-import { nodesById, weightsMap } from "../lib/selectors";
+import { type FormularyStats, formularyStats, nodesById, weightsMap } from "../lib/selectors";
 
 function Toggle({
   on,
@@ -59,6 +59,8 @@ export function FormularySimulator({ dashboard }: { dashboard: Dashboard }) {
   const baseMap = new Map(baseline.perSystem.map((s) => [s.system, s.contribution]));
   const maxContrib = Math.max(0.0001, ...current.perSystem.map((s) => s.contribution));
 
+  const stats = useMemo(() => formularyStats(dashboard), [dashboard]);
+
   return (
     <div className="px-4 py-3 max-w-3xl">
       <ViewIntro
@@ -96,6 +98,8 @@ export function FormularySimulator({ dashboard }: { dashboard: Dashboard }) {
           },
         ]}
       />
+
+      <ResultsSummary stats={stats} cSystemPct={baseline.value * 100} />
 
       <div className="flex flex-col sm:flex-row gap-3 mb-5">
         <Toggle
@@ -158,6 +162,84 @@ export function FormularySimulator({ dashboard }: { dashboard: Dashboard }) {
         frontier biologics in this seed (rasburicase, andexanet, tenecteplase) have no marketed
         biosimilar, so none is recoverable; biosimilars chiefly close <em>chronic</em> oncology /
         immunology gaps, which are out of scope.
+      </p>
+    </div>
+  );
+}
+
+/** "A, B and C" from a list (caps at `max`). */
+function andList(items: string[], max = 3): string {
+  const xs = items.slice(0, max);
+  if (xs.length <= 1) return xs.join("");
+  return `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`;
+}
+
+const TIER_LABEL: Record<string, string> = {
+  curative: "curative",
+  disease_modifying: "disease-modifying",
+  symptomatic: "symptomatic",
+  marginal: "marginal",
+  supportive_only: "supportive-only",
+};
+
+/**
+ * Plain-language results paragraph. Every number is computed from live dashboard
+ * data (see formularyStats) so the prose can't drift out of sync with the grid.
+ */
+function ResultsSummary({ stats, cSystemPct }: { stats: FormularyStats; cSystemPct: number }) {
+  const sysNames = andList(stats.systems.map((s) => s.system));
+  const exampleNames = andList(
+    stats.worst.filter((w) => w.gapClass === "TRANSFORMATIVE").map((w) => w.name),
+    3,
+  );
+  // Largest absolute-efficacy tier on the frontier (optional flavor).
+  const topTier = stats.absMix.slice().sort((a, b) => b.count - a.count)[0];
+  const absTotal = stats.absMix.reduce((s, x) => s + x.count, 0);
+
+  return (
+    <div className="rounded-lg border border-line bg-panel/40 px-4 py-3 mb-5 text-sm text-text leading-relaxed">
+      <span className="text-xs uppercase tracking-wide text-muted block mb-1.5">Results, in plain language</span>
+      <p>
+        Across <span className="num">{stats.conditions}</span> acute conditions (
+        <span className="num">{stats.strata}</span> strata, the line-of-therapy /
+        biomarker / population sub-rows behind them), generic-only regimens retain{" "}
+        <span className="num font-semibold" style={{ color: "var(--gap-low)" }}>
+          {cSystemPct.toFixed(0)}%
+        </span>{" "}
+        of the <Gloss term="frontier">frontier</Gloss> <Gloss term="SoC">standard of care</Gloss>{" "}
+        system-wide (<Gloss term="C_system">C_system</Gloss>).{" "}
+        <span className="num">{stats.pctNegligible.toFixed(0)}%</span> of conditions sit in the{" "}
+        <Gloss term="NEGLIGIBLE">NEGLIGIBLE</Gloss> band — generics essentially match the frontier — while{" "}
+        only <span className="num">{stats.nTransformative}</span> are{" "}
+        <Gloss term="TRANSFORMATIVE">TRANSFORMATIVE</Gloss> (generics keep under 40%)
+        {stats.systems.length > 0 && (
+          <>
+            , concentrated in {sysNames}
+            {exampleNames && <> (e.g. {exampleNames})</>}
+          </>
+        )}
+        .{" "}
+        {stats.noGenericStrata > 0 && (
+          <>
+            <span className="num">{stats.noGenericStrata}</span>{" "}
+            {stats.noGenericStrata === 1 ? "stratum has" : "strata have"} no assemblable generic at all
+            {stats.shortageGenerics > 0 && (
+              <>
+                , and <span className="num">{stats.shortageGenerics}</span> distinct generics are in live FDA{" "}
+                <Gloss term="shortage">shortage</Gloss>
+              </>
+            )}
+            .
+          </>
+        )}
+        {topTier && absTotal > 0 && (
+          <>
+            {" "}
+            On <Gloss term="absolute efficacy">absolute efficacy</Gloss>, the largest share of frontier arms is{" "}
+            {TIER_LABEL[topTier.tier] ?? topTier.tier} (<span className="num">{topTier.count}</span> of{" "}
+            <span className="num">{absTotal}</span> strata).
+          </>
+        )}
       </p>
     </div>
   );

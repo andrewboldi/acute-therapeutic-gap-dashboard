@@ -1,4 +1,13 @@
-import type { CellState, Coverage, Dashboard, DiseaseNode, GapClass, Stratum, TCR } from "@acute/shared";
+import type {
+  AbsoluteEfficacyTier,
+  CellState,
+  Coverage,
+  Dashboard,
+  DiseaseNode,
+  GapClass,
+  Stratum,
+  TCR,
+} from "@acute/shared";
 
 /** Hide lifestyle-modifiable conditions unless `show` (recomputes coverage). */
 export function filterLifestyle(d: Dashboard, show: boolean): Dashboard {
@@ -105,3 +114,109 @@ export function displayGapClass(tcr: TCR): GapClass | null {
 
 export const SYSTEMS = (d: Dashboard): string[] =>
   [...new Set(d.ontology.map((n) => n.system))].sort();
+
+export interface FormularyStats {
+  conditions: number;
+  strata: number;
+  /** Per-condition distribution of the WORST gap class across its strata. */
+  byCondClass: Record<GapClass, number>;
+  pctNegligible: number; // % of conditions whose worst gap is NEGLIGIBLE
+  nTransformative: number; // conditions whose worst gap is TRANSFORMATIVE
+  nSubstantialPlus: number; // conditions TRANSFORMATIVE or SUBSTANTIAL
+  /** Worst-retention named conditions (TRANSFORMATIVE+SUBSTANTIAL), ascending R. */
+  worst: { name: string; system: string; gapClass: GapClass; r: number | null }[];
+  /** Organ systems where TRANSFORMATIVE+SUBSTANTIAL conditions cluster, by count. */
+  systems: { system: string; count: number }[];
+  noGenericStrata: number; // strata with generic_best == null
+  /** frontier absolute-efficacy tier mix (per stratum), only populated tiers. */
+  absMix: { tier: AbsoluteEfficacyTier; count: number }[];
+  shortageGenerics: number; // distinct generics in FDA shortage across all regimens
+}
+
+/**
+ * Plain-language stats for the Formulary Simulator, computed from live dashboard
+ * data so the prose summary never drifts. `cSystemValue` is passed in (the view
+ * already computes it via recomputeCSystem) to keep one source of truth.
+ */
+export function formularyStats(d: Dashboard): FormularyStats {
+  const byId = nodesById(d);
+
+  // Per-condition WORST gap class across its strata.
+  const condSev = new Map<string, { sev: number; cls: GapClass }>();
+  for (const t of d.tcrs) {
+    const cls = displayGapClass(t);
+    if (cls == null) continue;
+    const sev = GAP_ORDER[cls];
+    const prev = condSev.get(t.disease_id);
+    if (!prev || sev < prev.sev) condSev.set(t.disease_id, { sev, cls });
+  }
+  const byCondClass: Record<GapClass, number> = {
+    NEGLIGIBLE: 0,
+    MODERATE: 0,
+    SUBSTANTIAL: 0,
+    TRANSFORMATIVE: 0,
+  };
+  for (const { cls } of condSev.values()) byCondClass[cls] += 1;
+  const conditions = condSev.size;
+  const pctNegligible = conditions ? (100 * byCondClass.NEGLIGIBLE) / conditions : 0;
+
+  // Worst-retention named conditions (TRANSFORMATIVE + SUBSTANTIAL), dedup by
+  // disease keeping the lowest retention, ascending.
+  const worstByName = new Map<string, { name: string; system: string; gapClass: GapClass; r: number | null }>();
+  for (const t of d.tcrs) {
+    const cls = displayGapClass(t);
+    if (cls !== "TRANSFORMATIVE" && cls !== "SUBSTANTIAL") continue;
+    const node = byId.get(t.disease_id);
+    const name = node?.name ?? t.disease_id;
+    const dr = displayR(t);
+    const r = dr == null ? null : Array.isArray(dr) ? (dr[0] + dr[1]) / 2 : dr;
+    const prev = worstByName.get(name);
+    if (!prev || (r ?? 1) < (prev.r ?? 1)) {
+      worstByName.set(name, { name, system: node?.system ?? "Unknown", gapClass: cls, r });
+    }
+  }
+  const worst = [...worstByName.values()].sort((a, b) => (a.r ?? 1) - (b.r ?? 1));
+
+  // Organ-system clustering for those same conditions.
+  const sysCount = new Map<string, number>();
+  for (const { cls, system } of [...condSev].map(([id, v]) => ({ ...v, system: byId.get(id)?.system ?? "Unknown" }))) {
+    if (cls === "TRANSFORMATIVE" || cls === "SUBSTANTIAL") sysCount.set(system, (sysCount.get(system) ?? 0) + 1);
+  }
+  const systems = [...sysCount].map(([system, count]) => ({ system, count })).sort((a, b) => b.count - a.count);
+
+  const noGenericStrata = d.tcrs.filter((t) => t.generic_best == null).length;
+
+  // Frontier absolute-efficacy tier mix (per stratum).
+  const absCount = new Map<AbsoluteEfficacyTier, number>();
+  for (const t of d.tcrs) {
+    const tier = t.frontier_soc.absolute_efficacy?.tier;
+    if (tier) absCount.set(tier, (absCount.get(tier) ?? 0) + 1);
+  }
+  const ABS_ORDER: AbsoluteEfficacyTier[] = ["curative", "disease_modifying", "symptomatic", "marginal", "supportive_only"];
+  const absMix = ABS_ORDER.filter((t) => absCount.has(t)).map((tier) => ({ tier, count: absCount.get(tier) ?? 0 }));
+
+  // Distinct generics flagged in live FDA shortage across all regimens.
+  const shortInn = new Set<string>();
+  for (const t of d.tcrs) {
+    for (const reg of [t.frontier_soc, t.generic_best, ...t.emerging]) {
+      if (!reg) continue;
+      for (const drug of reg.drugs) {
+        if (drug.generic_status.in_shortage === true) shortInn.add(drug.inn);
+      }
+    }
+  }
+
+  return {
+    conditions,
+    strata: d.tcrs.length,
+    byCondClass,
+    pctNegligible,
+    nTransformative: byCondClass.TRANSFORMATIVE,
+    nSubstantialPlus: byCondClass.TRANSFORMATIVE + byCondClass.SUBSTANTIAL,
+    worst,
+    systems,
+    noGenericStrata,
+    absMix,
+    shortageGenerics: shortInn.size,
+  };
+}
