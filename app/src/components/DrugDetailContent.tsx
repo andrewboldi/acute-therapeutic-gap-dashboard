@@ -18,6 +18,18 @@ function modalityLabel(modality: DrugIndexEntry["modality"]): string {
   return modality ? (MODALITY_LABEL[modality] ?? modality) : "modality not recorded";
 }
 
+/**
+ * Slugify an INN into the structure-SVG filename stem. MUST stay in sync with
+ * the slug() in pipeline/src/generateStructures.ts, which writes the files to
+ * app/public/structures/{slug}.svg (served by Vite at /structures/{slug}.svg).
+ */
+function slug(inn: string): string {
+  return inn
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
 /** A clickable source link rendered from a Provenance stamp. */
 function SourceLink({ p, label }: { p: Provenance | null; label: string }) {
   if (!p) return null;
@@ -66,6 +78,7 @@ function Copyable({ value, ariaLabel }: { value: string; ariaLabel: string }) {
 
 function StructureBlock({ entry }: { entry: DrugIndexEntry }) {
   const s = entry.structure;
+  const [svgFailed, setSvgFailed] = useState(false);
   if (!s) {
     return (
       <div className="rounded-lg border border-line bg-panel/40 p-3 text-sm">
@@ -79,19 +92,33 @@ function StructureBlock({ entry }: { entry: DrugIndexEntry }) {
       </div>
     );
   }
+  // Locally pre-rendered RDKit SVG (from the SMILES we have), served by Vite
+  // from app/public/structures. Replaces the PubChem depiction PNG, which
+  // rendered blank for some CIDs. PubChem stays as a secondary text link.
+  const svgSrc = `/structures/${slug(entry.inn)}.svg`;
   return (
     <div className="flex flex-col sm:flex-row gap-3">
-      {s.pubchem_cid != null && (
-        <div className="flex-shrink-0">
+      <div className="flex-shrink-0">
+        {svgFailed ? (
+          <div
+            className="rounded-lg border border-line bg-panel/40 text-muted text-xs flex items-center justify-center text-center p-3"
+            style={{ width: 300, height: 200 }}
+          >
+            2D structure unavailable
+          </div>
+        ) : (
           <img
-            src={`https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/${s.pubchem_cid}/PNG`}
+            src={svgSrc}
             alt={`2D chemical structure of ${entry.inn}`}
             width={300}
-            height={300}
+            height={225}
             loading="lazy"
+            onError={() => setSvgFailed(true)}
             className="rounded-lg bg-white p-2"
             style={{ width: 300, height: "auto" }}
           />
+        )}
+        {s.pubchem_cid != null && (
           <div className="num text-muted mt-1" style={{ fontSize: 10 }}>
             PubChem CID{" "}
             <a
@@ -106,8 +133,8 @@ function StructureBlock({ entry }: { entry: DrugIndexEntry }) {
               <span> · matched “{s.matched_name}”</span>
             )}
           </div>
-        </div>
-      )}
+        )}
+      </div>
       <dl className="flex-1 space-y-2 min-w-0">
         {s.smiles && (
           <div>
