@@ -125,6 +125,16 @@ export function RegimenCard({
           <DrugRow key={`${d.inn}-${i}`} d={d} onOpenDrug={onOpenDrug} />
         ))}
       </ul>
+      {regimen.mechanism_explained && (
+        <div className="mb-3">
+          <div className="text-muted uppercase tracking-wide mb-0.5" style={{ fontSize: 10 }}>
+            How it works
+          </div>
+          <p className="text-sm leading-relaxed text-text">
+            <GlossText>{regimen.mechanism_explained}</GlossText>
+          </p>
+        </div>
+      )}
       <dl className="text-xs space-y-1">
         <div className="flex justify-between gap-2">
           <dt className="text-muted">Mechanism</dt>

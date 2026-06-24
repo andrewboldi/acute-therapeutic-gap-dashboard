@@ -4,7 +4,7 @@ import { stratumLabel } from "../lib/selectors";
 import { ConfidenceChip } from "./ConfidenceChip";
 import { DrugLink } from "./DrugLink";
 import { EffectivenessComparison } from "./EffectivenessComparison";
-import { Gloss } from "./Gloss";
+import { Gloss, GlossText } from "./Gloss";
 import { LifestyleBadge } from "./LifestyleBadge";
 import { ProvenancePopover } from "./ProvenancePopover";
 import { RegimenCard } from "./RegimenCard";
@@ -76,6 +76,18 @@ export function DeepDiveContent({
           {node?.lifestyle_modifiable && <LifestyleBadge />}
         </div>
       </div>
+
+      {/* How this disease works — plain-language pathophysiology */}
+      {node?.description && (
+        <details open className="mb-4">
+          <summary className="text-xs uppercase tracking-wide text-muted mb-1.5 cursor-pointer">
+            How this disease works
+          </summary>
+          <p className="text-sm leading-relaxed text-text">
+            <GlossText>{node.description}</GlossText>
+          </p>
+        </details>
+      )}
 
       {/* Head-to-head effectiveness: frontier, generic, and the difference */}
       <div className="mb-4">
