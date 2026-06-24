@@ -93,7 +93,7 @@ export function App() {
         ) : empty ? (
           <EmptyState />
         ) : view === "grid" ? (
-          <MasterGrid dashboard={dash} onSelect={setSelected} onOpenDrug={setDrugInn} />
+          <MasterGrid dashboard={dash} onOpenDrug={setDrugInn} />
         ) : view === "landscape" ? (
           <GapLandscape dashboard={dash} onSelect={setSelected} />
         ) : (

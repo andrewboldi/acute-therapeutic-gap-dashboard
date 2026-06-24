@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import type { Dashboard, GapClass, TCR } from "@acute/shared";
 import { TIER_META } from "../components/AbsoluteEfficacyBadge";
 import { ConfidenceChip } from "../components/ConfidenceChip";
+import { DeepDiveContent } from "../components/DeepDiveContent";
 import { DrugLink } from "../components/DrugLink";
 import { GapSpectrumBar } from "../components/GapSpectrumBar";
 import { Gloss } from "../components/Gloss";
@@ -16,6 +17,7 @@ import {
   displayGapClass,
   displayR,
   gapSeverity,
+  nodesById,
   unbuiltRows,
 } from "../lib/selectors";
 
@@ -103,11 +105,9 @@ const COLS: { key: SortKey; label: string; className?: string }[] = [
 
 export function MasterGrid({
   dashboard,
-  onSelect,
   onOpenDrug,
 }: {
   dashboard: Dashboard;
-  onSelect: (tcr: TCR) => void;
   onOpenDrug: (inn: string) => void;
 }) {
   const [q, setQ] = useState("");
@@ -117,6 +117,14 @@ export function MasterGrid({
 
   const rows = useMemo(() => buildRows(dashboard), [dashboard]);
   const unbuilt = useMemo(() => unbuiltRows(dashboard), [dashboard]);
+  const byId = useMemo(() => nodesById(dashboard), [dashboard]);
+
+  // Local selection drives the persistent right pane (default: worst-gap row).
+  const defaultSelected = useMemo(
+    () => [...rows].sort((a, b) => gapSeverity(a.tcr) - gapSeverity(b.tcr))[0]?.tcr ?? null,
+    [rows],
+  );
+  const [selected, setSelected] = useState<TCR | null>(defaultSelected);
 
   const filtered = useMemo(() => {
     let r = rows;
@@ -153,7 +161,8 @@ export function MasterGrid({
   };
 
   return (
-    <div className="px-4 py-3">
+    <div className="flex flex-col md:flex-row md:h-[calc(100vh-150px)] gap-0 px-4 py-3">
+      <div className="w-full md:w-2/3 md:overflow-y-auto md:pr-3">
       <ViewIntro
         title="Master Grid — every condition, scored"
         lead={
@@ -226,7 +235,13 @@ export function MasterGrid({
           </thead>
           <tbody>
             {sorted.map((r) => (
-              <GridRowItem key={r.key} row={r} onSelect={onSelect} onOpenDrug={onOpenDrug} />
+              <GridRowItem
+                key={r.key}
+                row={r}
+                onSelect={setSelected}
+                selected={r.tcr === selected}
+                onOpenDrug={onOpenDrug}
+              />
             ))}
             {sorted.length === 0 && (
               <tr>
@@ -256,6 +271,21 @@ export function MasterGrid({
           </div>
         </div>
       )}
+      </div>
+
+      <div className="w-full md:w-1/3 mt-4 md:mt-0 md:overflow-y-auto border-t md:border-t-0 md:border-l border-line pt-4 md:pt-0 md:pl-4">
+        {selected ? (
+          <DeepDiveContent
+            tcr={selected}
+            node={byId.get(selected.disease_id)}
+            onOpenDrug={onOpenDrug}
+          />
+        ) : (
+          <div className="text-sm text-muted">
+            Select a condition to see the head-to-head.
+          </div>
+        )}
+      </div>
     </div>
   );
 }
@@ -263,19 +293,24 @@ export function MasterGrid({
 function GridRowItem({
   row: r,
   onSelect,
+  selected,
   onOpenDrug,
 }: {
   row: GridRow;
   onSelect: (tcr: TCR) => void;
+  selected: boolean;
   onOpenDrug: (inn: string) => void;
 }) {
   const lifestyle = !!r.node?.lifestyle_modifiable;
   return (
     <tr
       tabIndex={0}
+      aria-selected={selected}
       onClick={() => onSelect(r.tcr)}
       onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), onSelect(r.tcr))}
-      className="border-b border-line/60 hover:bg-panel cursor-pointer focus:bg-panel"
+      className={`border-b border-line/60 cursor-pointer ${
+        selected ? "bg-panel2" : "hover:bg-panel focus:bg-panel"
+      }`}
     >
       <td className="px-3 py-2" style={lifestyle ? { boxShadow: "inset 3px 0 0 var(--gap-mid)" } : undefined}>
         <div className="text-text flex items-center gap-1.5 flex-wrap">
