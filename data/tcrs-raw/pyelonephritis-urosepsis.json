@@ -1,5 +1,8 @@
 {
   "disease_id": "pyelonephritis-urosepsis",
+  "node": {
+    "description": "Pyelonephritis is a bacterial infection of the kidney, usually when gut bacteria such as E. coli ascend from the bladder up the urinary tract and invade the kidney tissue, causing fever, flank pain, and inflammation. If the bacteria and their toxins spill into the bloodstream, the body's overwhelming response (urosepsis and septic shock) can drop blood pressure and shut down organs. It is one of the more serious urinary infections and matters because it can rapidly escalate from a treatable kidney infection to life-threatening sepsis, especially with antibiotic-resistant organisms; prompt antibiotics are decisive."
+  },
   "burden": {
     "dalys": 520200,
     "mortality": 236790,
@@ -22,7 +25,10 @@
   "tcrs": [
     {
       "disease_id": "pyelonephritis-urosepsis",
-      "stratum": { "line_of_therapy": "1L empiric", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L empiric",
+        "population": "adult"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "curative",
@@ -194,7 +200,10 @@
         "efficacy": {
           "endpoint": "favorable microbiological response at test of cure (ceftriaxone vs ertapenem, head-to-head)",
           "value": 0.887,
-          "ci": [0.797, 0.95],
+          "ci": [
+            0.797,
+            0.95
+          ],
           "comparator": "ertapenem (carbapenem) for acute pyelonephritis / complicated UTI",
           "trial_ref": {
             "source_type": "rct",
@@ -207,7 +216,14 @@
           }
         },
         "safety": {
-          "key_toxicities": ["antibiotic-associated C. difficile / dysbiosis", "hypersensitivity / beta-lactam allergy", "biliary pseudolithiasis (ceftriaxone)", "neurotoxicity at high dose in renal impairment (cefepime)", "nephrotoxicity and ototoxicity (aminoglycoside)", "selection of ESBL/resistant uropathogens"],
+          "key_toxicities": [
+            "antibiotic-associated C. difficile / dysbiosis",
+            "hypersensitivity / beta-lactam allergy",
+            "biliary pseudolithiasis (ceftriaxone)",
+            "neurotoxicity at high dose in renal impairment (cefepime)",
+            "nephrotoxicity and ototoxicity (aminoglycoside)",
+            "selection of ESBL/resistant uropathogens"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -251,7 +267,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Empiric intravenous beta-lactam antibiotics (ceftriaxone or cefepime, or piperacillin-tazobactam) kill the gram-negative bacteria, mainly E. coli, invading the kidney by blocking their cell-wall synthesis, with an aminoglycoside (gentamicin) added for synergy in severe sepsis and sepsis resuscitation when shock is present. Prompt antimicrobial killing cures the infection before it can fatally overwhelm the body."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -424,7 +441,10 @@
         "efficacy": {
           "endpoint": "favorable microbiological response at test of cure (ceftriaxone vs ertapenem, head-to-head)",
           "value": 0.887,
-          "ci": [0.797, 0.95],
+          "ci": [
+            0.797,
+            0.95
+          ],
           "comparator": "ertapenem (carbapenem) for acute pyelonephritis / complicated UTI",
           "trial_ref": {
             "source_type": "rct",
@@ -437,7 +457,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["antibiotic-associated C. difficile / dysbiosis", "hypersensitivity / beta-lactam allergy", "nephrotoxicity and ototoxicity (aminoglycoside)", "selection of carbapenem-resistant organisms with carbapenem use"],
+          "key_toxicities": [
+            "antibiotic-associated C. difficile / dysbiosis",
+            "hypersensitivity / beta-lactam allergy",
+            "nephrotoxicity and ototoxicity (aminoglycoside)",
+            "selection of carbapenem-resistant organisms with carbapenem use"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -466,7 +491,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The first-line empiric regimen is entirely generic, so the generic option uses the same cephalosporin/piperacillin-tazobactam (with generic meropenem reserved for resistant ESBL organisms), killing the bacteria identically; the novel on-patent agents add stewardship convenience, not a cure-rate advantage over generic carbapenem."
       },
       "emerging": [
         {
@@ -477,7 +503,11 @@
               "modality": "small_molecule",
               "patent_status": {
                 "orange_book_patents": [
-                  { "patent_no": "EXBLIFEP-NDA", "expiry": null, "use_code": "novel cefepime/enmetazobactam combination marketed only as branded NDA product (EXBLIFEP); no ANDA generic marketed" }
+                  {
+                    "patent_no": "EXBLIFEP-NDA",
+                    "expiry": null,
+                    "use_code": "novel cefepime/enmetazobactam combination marketed only as branded NDA product (EXBLIFEP); no ANDA generic marketed"
+                  }
                 ],
                 "cliff_date": null,
                 "sources": [
@@ -530,7 +560,10 @@
             }
           },
           "safety": {
-            "key_toxicities": ["beta-lactam hypersensitivity", "C. difficile / dysbiosis"],
+            "key_toxicities": [
+              "beta-lactam hypersensitivity",
+              "C. difficile / dysbiosis"
+            ],
             "discontinuation_rate": null
           },
           "status": "investigational",
@@ -548,7 +581,7 @@
         }
       ],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "endpoint": "favorable microbiological response / clinical cure at test of cure",

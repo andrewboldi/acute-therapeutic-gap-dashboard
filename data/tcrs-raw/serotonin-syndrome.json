@@ -1,5 +1,8 @@
 {
   "disease_id": "serotonin-syndrome",
+  "node": {
+    "description": "Serotonin syndrome is a potentially fatal reaction to too much serotonin activity in the nervous system, usually triggered by combining serotonergic drugs (antidepressants, certain opioids, MAO inhibitors, some recreational drugs) or overdosing on one. Excess stimulation of serotonin receptors over-drives the brain and autonomic nervous system, producing the classic triad of altered mental status (agitation, confusion), autonomic instability (fever, racing heart, sweating, high blood pressure), and neuromuscular hyperactivity (tremor, clonus, rigidity). It can come on within hours of a dose change and matters because severe cases cause dangerously high body temperature, muscle breakdown, and multi-organ failure that can kill if not recognized and reversed."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -27,6 +30,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "The first and most important step is stopping every serotonergic drug so no more serotonin is released, then supporting the body with IV fluids, cooling, and benzodiazepine sedation (lorazepam) to calm the agitation and muscle hyperactivity. In moderate-to-severe cases cyproheptadine, a serotonin 5-HT2A antagonist, directly blocks the receptors that are being over-stimulated, counteracting the excess serotonin signaling.",
         "drugs": [
           {
             "inn": "lorazepam",
@@ -179,6 +183,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: withdrawing the offending serotonergic agents removes the cause, generic benzodiazepines (lorazepam/diazepam) sedate the patient and dampen the neuromuscular overactivity, supportive cooling and fluids manage the autonomic storm, and generic cyproheptadine antagonizes 5-HT2A receptors to blunt the serotonin excess.",
         "drugs": [
           {
             "inn": "lorazepam",

@@ -5,7 +5,8 @@
     "system": "Oncology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Breast cancer arises from breast epithelial cells and is divided by the receptors driving its growth, which dictates treatment. Hormone-receptor-positive tumors are fueled by estrogen, HER2-positive tumors by overactive HER2 growth signaling, and triple-negative tumors lack these targets. When advanced or metastatic, the cancer spreads to bone, liver, lung, or brain and becomes life-threatening, so therapy targets whichever pathway drives that subtype."
   },
   "burden": {
     "dalys": null,
@@ -126,7 +127,10 @@
         "efficacy": {
           "endpoint": "overall survival (HR vs endocrine therapy alone)",
           "value": 0.24,
-          "ci": [0.14, 0.33],
+          "ci": [
+            0.14,
+            0.33
+          ],
           "comparator": "endocrine therapy (aromatase inhibitor) alone",
           "trial_ref": {
             "source_type": "rct",
@@ -139,7 +143,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["neutropenia", "QTc prolongation", "hepatotoxicity (transaminitis)", "diarrhea"]
+          "key_toxicities": [
+            "neutropenia",
+            "QTc prolongation",
+            "hepatotoxicity (transaminitis)",
+            "diarrhea"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -158,7 +167,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "For hormone-receptor-positive disease, an aromatase inhibitor (letrozole) blocks estrogen production to starve the estrogen-driven tumor, while a CDK4/6 inhibitor (ribociclib) blocks the cell-cycle kinases the cancer needs to divide, halting proliferation. Combining endocrine deprivation with cell-cycle blockade slows the cancer more than either alone."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -220,7 +230,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["arthralgia", "hot flashes", "bone mineral density loss"]
+          "key_toxicities": [
+            "arthralgia",
+            "hot flashes",
+            "bone mineral density loss"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -239,11 +253,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Generic aromatase-inhibitor monotherapy (letrozole) blocks the enzyme that makes estrogen, depriving the hormone-receptor-positive tumor of the estrogen it depends on to grow, without the on-patent CDK4/6 cell-cycle inhibitor."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.0, 0.0],
+        "efficacy_retention": [
+          0,
+          0
+        ],
         "gap_class": "SUBSTANTIAL",
         "common_comparator": "endocrine therapy (aromatase inhibitor) alone",
         "endpoint": "overall survival (1 - HR)",
@@ -339,7 +357,13 @@
             "patent_status": {
               "purple_book": {
                 "ref_product": "Herceptin (trastuzumab)",
-                "biosimilars": ["Kanjinti", "Ogivri", "Trazimera", "Herzuma", "Ontruzant"]
+                "biosimilars": [
+                  "Kanjinti",
+                  "Ogivri",
+                  "Trazimera",
+                  "Herzuma",
+                  "Ontruzant"
+                ]
               },
               "orange_book_patents": [],
               "cliff_date": null,
@@ -421,7 +445,10 @@
         "efficacy": {
           "endpoint": "overall survival (HR vs trastuzumab + docetaxel)",
           "value": 0.32,
-          "ci": [0.16, 0.44],
+          "ci": [
+            0.16,
+            0.44
+          ],
           "comparator": "trastuzumab + docetaxel",
           "trial_ref": {
             "source_type": "rct",
@@ -434,7 +461,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["diarrhea", "neutropenia / febrile neutropenia", "left ventricular dysfunction", "rash", "alopecia"]
+          "key_toxicities": [
+            "diarrhea",
+            "neutropenia / febrile neutropenia",
+            "left ventricular dysfunction",
+            "rash",
+            "alopecia"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -453,7 +486,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "For HER2-positive disease, dual HER2 blockade pairs trastuzumab, which binds HER2 to flag the cell for immune attack and block signaling, with pertuzumab, which prevents HER2 from dimerizing with HER3, more completely shutting down the HER2 growth pathway; a taxane (docetaxel) adds cytotoxic killing by disrupting microtubules."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -468,7 +502,13 @@
             "patent_status": {
               "purple_book": {
                 "ref_product": "Herceptin (trastuzumab)",
-                "biosimilars": ["Kanjinti", "Ogivri", "Trazimera", "Herzuma", "Ontruzant"]
+                "biosimilars": [
+                  "Kanjinti",
+                  "Ogivri",
+                  "Trazimera",
+                  "Herzuma",
+                  "Ontruzant"
+                ]
               },
               "orange_book_patents": [],
               "cliff_date": null,
@@ -556,7 +596,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["neutropenia", "left ventricular dysfunction", "alopecia", "fatigue"]
+          "key_toxicities": [
+            "neutropenia",
+            "left ventricular dysfunction",
+            "alopecia",
+            "fatigue"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -575,7 +620,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "A single anti-HER2 antibody (trastuzumab biosimilar) binds HER2 to block its growth signaling and recruit immune attack, combined with a taxane (docetaxel) that poisons microtubules to kill dividing cells, without the second HER2-dimerization-blocking antibody."
       },
       "emerging": [
         {
@@ -638,7 +684,12 @@
             }
           },
           "safety": {
-            "key_toxicities": ["interstitial lung disease / pneumonitis", "nausea", "neutropenia", "fatigue"]
+            "key_toxicities": [
+              "interstitial lung disease / pneumonitis",
+              "nausea",
+              "neutropenia",
+              "fatigue"
+            ]
           },
           "status": "approved",
           "evidence": [
@@ -655,7 +706,10 @@
         }
       ],
       "gap": {
-        "efficacy_retention": [0.0, 0.0],
+        "efficacy_retention": [
+          0,
+          0
+        ],
         "gap_class": "MODERATE",
         "common_comparator": "trastuzumab + docetaxel",
         "endpoint": "overall survival (1 - HR)",
@@ -786,7 +840,10 @@
         "efficacy": {
           "endpoint": "overall survival (HR vs chemotherapy alone, CPS >= 10)",
           "value": 0.27,
-          "ci": [0.05, 0.45],
+          "ci": [
+            0.05,
+            0.45
+          ],
           "comparator": "chemotherapy (nab-paclitaxel / paclitaxel / gemcitabine+carboplatin) alone",
           "trial_ref": {
             "source_type": "rct",
@@ -799,7 +856,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["immune-mediated adverse events (thyroid, pneumonitis, colitis, hepatitis)", "neutropenia", "anemia", "fatigue"]
+          "key_toxicities": [
+            "immune-mediated adverse events (thyroid, pneumonitis, colitis, hepatitis)",
+            "neutropenia",
+            "anemia",
+            "fatigue"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -818,7 +880,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "For PD-L1-high triple-negative disease, pembrolizumab blocks PD-1 to unleash the immune system against the tumor, and is combined with chemotherapy (nab-paclitaxel), a microtubule poison that both kills cancer cells and helps expose them to immune attack. Immunotherapy plus chemo together control this aggressive subtype."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -880,7 +943,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["neutropenia", "anemia", "peripheral neuropathy", "alopecia"]
+          "key_toxicities": [
+            "neutropenia",
+            "anemia",
+            "peripheral neuropathy",
+            "alopecia"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -899,7 +967,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Generic cytotoxic chemotherapy (a taxane such as paclitaxel, with or without gemcitabine and carboplatin) kills the rapidly dividing triple-negative tumor cells by disrupting microtubules and damaging DNA, the chemotherapy backbone without the immune checkpoint inhibitor."
       },
       "emerging": [
         {
@@ -962,7 +1031,12 @@
             }
           },
           "safety": {
-            "key_toxicities": ["neutropenia", "diarrhea", "anemia", "nausea"]
+            "key_toxicities": [
+              "neutropenia",
+              "diarrhea",
+              "anemia",
+              "nausea"
+            ]
           },
           "status": "approved",
           "evidence": [
@@ -979,7 +1053,10 @@
         }
       ],
       "gap": {
-        "efficacy_retention": [0.0, 0.0],
+        "efficacy_retention": [
+          0,
+          0
+        ],
         "gap_class": "MODERATE",
         "common_comparator": "chemotherapy (taxane / gemcitabine+carboplatin) alone",
         "endpoint": "overall survival (1 - HR)",

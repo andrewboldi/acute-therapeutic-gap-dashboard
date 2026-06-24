@@ -36,6 +36,7 @@ interface RawNode {
   name: string;
   system: string;
   type?: "disease" | "symptom" | "syndrome";
+  description?: string; // plain-language: how this disease works (pathophysiology)
   lifestyle_modifiable?: boolean;
   chronicity?: "acute" | "chronic";
 }
@@ -62,7 +63,7 @@ function strataOf(r: RawFile) {
 }
 
 /** Build a DiseaseNode from an agent-provided node block + burden + strata. */
-function nodeFromRaw(r: RawFile): import("@acute/shared").DiseaseNode {
+export function nodeFromRaw(r: RawFile): import("@acute/shared").DiseaseNode {
   const n = r.node!;
   const lifestyle = n.lifestyle_modifiable ?? false;
   return {
@@ -70,6 +71,7 @@ function nodeFromRaw(r: RawFile): import("@acute/shared").DiseaseNode {
     name: n.name,
     system: n.system,
     type: n.type ?? "disease",
+    description: n.description,
     burden: {
       dalys: r.burden?.dalys ?? null,
       mortality: r.burden?.mortality ?? null,
@@ -293,12 +295,19 @@ async function main(): Promise<void> {
   // Ontology = the acute seed (with burden attached) + any agent-defined nodes
   // from raw files not in the seed (open-ended expansion).
   const burdenByDisease = new Map(raws.map((r) => [r.disease_id, r.burden]));
+  // Agent-written disease descriptions live in the raw node block even for
+  // seeded conditions — merge them onto the seed node (which otherwise lacks one).
+  const descByDisease = new Map(
+    raws.filter((r) => r.node?.description).map((r) => [r.disease_id, r.node!.description as string]),
+  );
   const acuteIds = new Set(ACUTE_NODES.map((n) => n.id));
   const seedNodes = ACUTE_NODES.map((n) => {
     const b = burdenByDisease.get(n.id);
-    if (!b) return n;
+    const description = descByDisease.get(n.id) ?? n.description;
+    const base = description ? { ...n, description } : n;
+    if (!b) return base;
     return {
-      ...n,
+      ...base,
       burden: {
         dalys: b.dalys ?? null,
         mortality: b.mortality ?? null,

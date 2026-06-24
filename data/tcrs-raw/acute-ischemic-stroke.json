@@ -85,8 +85,11 @@
         "mechanism_class": "Recombinant fibrin-specific tissue plasminogen activator (single 0.25 mg/kg IV bolus, max 25 mg) for thrombolysis, PLUS endovascular mechanical thrombectomy (stent-retriever / aspiration) for the large-vessel occlusion. Tenecteplase has a longer half-life and ~14-fold higher fibrin specificity than alteplase, enabling single-bolus 'bolus-and-ship' workflow before EVT.",
         "efficacy": {
           "endpoint": "excellent functional outcome (mRS 0-1) at 90 days",
-          "value": 53.0,
-          "ci": [50, 56],
+          "value": 53,
+          "ci": [
+            50,
+            56
+          ],
           "comparator": "alteplase 0.9 mg/kg (± thrombectomy)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -161,7 +164,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Tenecteplase is a fibrin-specific tissue plasminogen activator that converts the body's plasminogen into plasmin to dissolve the clot and restore blood flow, while endovascular thrombectomy mechanically pulls out a large-vessel clot with a stent-retriever or aspiration. Reopening the artery rescues the threatened penumbra before it dies."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -216,8 +220,11 @@
         "mechanism_class": "Mechanical revascularization of the occluded large vessel by stent-retriever and/or direct aspiration thrombectomy, WITHOUT any thrombolytic drug (direct/primary thrombectomy). This is the only fully generic-available reperfusion option for this LVO-eligible stratum, because no generic (biosimilar) thrombolytic exists.",
         "efficacy": {
           "endpoint": "functional independence (mRS 0-2) at 90 days",
-          "value": 46.0,
-          "ci": [42, 50],
+          "value": 46,
+          "ci": [
+            42,
+            50
+          ],
           "comparator": "IV thrombolysis plus thrombectomy (bridging)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -264,7 +271,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Mechanical thrombectomy physically removes the obstructing large-vessel clot using a stent-retriever and/or aspiration catheter, reperfusing the brain without any clot-dissolving drug. It is the fully generic-available means of reopening the vessel and salvaging at-risk brain tissue."
       },
       "emerging": [
         {
@@ -322,7 +330,10 @@
             }
           },
           "safety": {
-            "key_toxicities": ["symptomatic intracranial hemorrhage in extended windows", "uncertain benefit-risk beyond imaging-selected patients"]
+            "key_toxicities": [
+              "symptomatic intracranial hemorrhage in extended windows",
+              "uncertain benefit-risk beyond imaging-selected patients"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -339,10 +350,13 @@
       ],
       "gap": {
         "endpoint_compared": "functional independence (mRS 0-2) at 90 days — head-to-head EVT alone vs IVT+EVT in LVO (Lin/Saver meta-analysis, 4 RCTs, 1633 patients): generic-best = thrombectomy alone (46.0%), frontier = thrombolysis + thrombectomy (45.5%)",
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [0.91, 1.0]
+        "uncertainty": [
+          0.91,
+          1
+        ]
       },
       "guideline_anchor": [
         {
@@ -374,5 +388,8 @@
       "last_verified": "2026-06-22",
       "state": "verified"
     }
-  ]
+  ],
+  "node": {
+    "description": "An acute ischemic stroke happens when a clot suddenly blocks an artery supplying the brain, cutting off oxygen and glucose to that territory. Brain tissue begins dying within minutes, and a surrounding 'penumbra' of stunned-but-salvageable tissue is lost if flow is not quickly restored. The result is permanent neurological disability or death, making rapid reopening of the vessel the priority ('time is brain')."
+  }
 }

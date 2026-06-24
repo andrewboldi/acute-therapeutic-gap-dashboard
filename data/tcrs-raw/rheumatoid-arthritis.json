@@ -5,7 +5,8 @@
     "system": "Rheumatology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Rheumatoid arthritis is a chronic autoimmune disease in which the immune system attacks the synovium, the lining of the joints, driving inflammation that thickens the lining and erodes the underlying cartilage and bone. The persistent inflammation, fueled by TNF and other cytokines, symmetrically swells and deforms the small joints of the hands and feet and can affect other organs, while also raising cardiovascular risk. It causes progressive pain, joint destruction, and disability and modestly increases mortality. It matters because early disease-modifying treatment can halt the joint damage before it becomes permanent."
   },
   "burden": {
     "dalys": 3060000,
@@ -93,7 +94,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["hepatotoxicity", "cytopenias", "stomatitis", "pneumonitis", "teratogenicity"]
+          "key_toxicities": [
+            "hepatotoxicity",
+            "cytopenias",
+            "stomatitis",
+            "pneumonitis",
+            "teratogenicity"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -112,7 +119,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Methotrexate is the anchor disease-modifying drug for rheumatoid arthritis: an antifolate that broadly damps the immune-driven joint inflammation, slowing the synovial attack and the cartilage-and-bone erosion it causes, which reduces long-term disability. In methotrexate-responsive patients it controls the disease at its inflammatory source."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -174,7 +182,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["hepatotoxicity", "cytopenias", "stomatitis", "teratogenicity"]
+          "key_toxicities": [
+            "hepatotoxicity",
+            "cytopenias",
+            "stomatitis",
+            "teratogenicity"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -187,7 +200,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Methotrexate is itself generic, so in methotrexate-responsive disease the generic option is the identical molecule providing the same disease-modifying, joint-protecting benefit; there is no efficacy gap."
       },
       "emerging": [],
       "gap": {
@@ -268,7 +282,18 @@
               "orange_book_patents": [],
               "purple_book": {
                 "ref_product": "Humira (adalimumab)",
-                "biosimilars": ["Amjevita (adalimumab-atto)", "Cyltezo (adalimumab-adbm)", "Hyrimoz (adalimumab-adaz)", "Hadlima (adalimumab-bwwd)", "Yusimry (adalimumab-aqvh)", "Hulio (adalimumab-fkjp)", "Abrilada (adalimumab-afzb)", "Simlandi (adalimumab-ryvk)", "Yuflyma (adalimumab-aaty)", "Idacio (adalimumab-aacf)"]
+                "biosimilars": [
+                  "Amjevita (adalimumab-atto)",
+                  "Cyltezo (adalimumab-adbm)",
+                  "Hyrimoz (adalimumab-adaz)",
+                  "Hadlima (adalimumab-bwwd)",
+                  "Yusimry (adalimumab-aqvh)",
+                  "Hulio (adalimumab-fkjp)",
+                  "Abrilada (adalimumab-afzb)",
+                  "Simlandi (adalimumab-ryvk)",
+                  "Yuflyma (adalimumab-aaty)",
+                  "Idacio (adalimumab-aacf)"
+                ]
               },
               "cliff_date": "2023-01-31",
               "sources": [
@@ -314,7 +339,10 @@
         "efficacy": {
           "endpoint": "ACR20 response at week 24 (biologic + MTX vs MTX, MTX-IR population; tocilizumab+MTX used as anchor)",
           "value": 0.529,
-          "ci": [0.147, 0.412],
+          "ci": [
+            0.147,
+            0.412
+          ],
           "comparator": "methotrexate monotherapy (ACR20 25.0%)",
           "trial_ref": {
             "source_type": "rct",
@@ -327,7 +355,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["serious infection", "injection-site reactions", "TB reactivation", "demyelination (rare)"]
+          "key_toxicities": [
+            "serious infection",
+            "injection-site reactions",
+            "TB reactivation",
+            "demyelination (rare)"
+          ]
         },
         "cost": {
           "wac_monthly": 6900,
@@ -367,7 +400,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "When methotrexate alone is inadequate, adding the anti-TNF biologic adalimumab neutralizes the inflammatory cytokine TNF that drives the synovial inflammation, roughly doubling response rates and further slowing joint destruction. It targets a specific cytokine atop the inflammatory cascade."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -420,7 +454,18 @@
               "orange_book_patents": [],
               "purple_book": {
                 "ref_product": "Humira (adalimumab)",
-                "biosimilars": ["Amjevita", "Cyltezo", "Hyrimoz", "Hadlima", "Yusimry", "Hulio", "Abrilada", "Simlandi", "Yuflyma", "Idacio"]
+                "biosimilars": [
+                  "Amjevita",
+                  "Cyltezo",
+                  "Hyrimoz",
+                  "Hadlima",
+                  "Yusimry",
+                  "Hulio",
+                  "Abrilada",
+                  "Simlandi",
+                  "Yuflyma",
+                  "Idacio"
+                ]
               },
               "cliff_date": "2023-01-31",
               "sources": [
@@ -472,7 +517,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["serious infection", "injection-site reactions", "TB reactivation"]
+          "key_toxicities": [
+            "serious infection",
+            "injection-site reactions",
+            "TB reactivation"
+          ]
         },
         "cost": {
           "generic_price_monthly": 1000,
@@ -497,7 +546,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "openfda"
           }
-        ]
+        ],
+        "mechanism_explained": "An adalimumab biosimilar is FDA-licensed as having no clinically meaningful difference from the reference antibody, so the generic combination (methotrexate plus adalimumab biosimilar) neutralizes TNF identically and is therapeutically equivalent to the frontier, at a fraction of the cost."
       },
       "emerging": [],
       "gap": {

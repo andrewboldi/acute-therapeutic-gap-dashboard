@@ -5,7 +5,8 @@
     "system": "Oncology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Prostate cancer arises from the glandular cells of the prostate and characteristically depends on male hormones (androgens) acting through the androgen receptor to grow. Most cases are slow-growing, but aggressive disease spreads to the bones and lymph nodes, where it causes pain, fractures, and, in the metastatic hormone-sensitive stage, eventual progression to lethal castration-resistant disease. It is the second most common cancer in men and a leading cause of male cancer death. It matters because its reliance on androgen signaling makes hormone-blocking therapy the backbone of treatment for advanced disease."
   },
   "burden": {
     "dalys": null,
@@ -163,7 +164,10 @@
         "efficacy": {
           "endpoint": "overall survival (HR vs ADT + docetaxel)",
           "value": 0.32,
-          "ci": [0.20, 0.43],
+          "ci": [
+            0.2,
+            0.43
+          ],
           "comparator": "ADT + docetaxel",
           "trial_ref": {
             "source_type": "rct",
@@ -176,7 +180,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["neutropenia / febrile neutropenia (docetaxel)", "fatigue", "hot flashes", "hypertension", "rash"]
+          "key_toxicities": [
+            "neutropenia / febrile neutropenia (docetaxel)",
+            "fatigue",
+            "hot flashes",
+            "hypertension",
+            "rash"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -195,7 +205,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "The triplet combines androgen-deprivation therapy (leuprolide shuts off testosterone production), the androgen-receptor inhibitor darolutamide (blocks the receptor the cancer depends on even at low hormone levels), and docetaxel chemotherapy (kills dividing tumor cells), attacking the hormone-driven cancer on three fronts and substantially extending survival. It deprives the tumor of its androgen fuel while killing cells directly."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -325,7 +336,10 @@
         "efficacy": {
           "endpoint": "overall survival (HR vs ADT + docetaxel)",
           "value": 0.25,
-          "ci": [0.10, 0.40],
+          "ci": [
+            0.1,
+            0.4
+          ],
           "comparator": "ADT + docetaxel",
           "trial_ref": {
             "source_type": "rct",
@@ -338,7 +352,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["neutropenia / febrile neutropenia (docetaxel)", "hypertension", "hypokalemia / mineralocorticoid excess (abiraterone)", "transaminitis", "fatigue"]
+          "key_toxicities": [
+            "neutropenia / febrile neutropenia (docetaxel)",
+            "hypertension",
+            "hypokalemia / mineralocorticoid excess (abiraterone)",
+            "transaminitis",
+            "fatigue"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -357,11 +377,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Because abiraterone is now generic, an all-generic triplet, leuprolide plus abiraterone/prednisone (abiraterone blocks androgen synthesis) plus docetaxel, reproduces most of the survival benefit; the on-patent receptor-blocker darolutamide adds only a modest cross-trial increment over the generic androgen-synthesis inhibitor."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.78, 0.92],
+        "efficacy_retention": [
+          0.78,
+          0.92
+        ],
         "gap_class": "MODERATE",
         "common_comparator": "ADT + docetaxel (and, for the doublet contrast, ADT alone)",
         "endpoint": "overall survival (1 - HR)",

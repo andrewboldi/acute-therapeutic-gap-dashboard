@@ -1,5 +1,8 @@
 {
   "disease_id": "sickle-cell-crisis",
+  "node": {
+    "description": "A sickle cell crisis (vaso-occlusive crisis) is an acute, intensely painful episode in people with sickle cell disease. Their abnormal hemoglobin polymerizes when red cells give up oxygen, warping the cells into rigid, sickle shapes that clump together and plug small blood vessels. The blocked vessels cut off blood flow to bone and tissue, causing sudden severe pain and ischemic damage; in the lungs this can escalate to acute chest syndrome, a leading cause of death. Crises can be triggered by infection, dehydration, cold, or stress, and they matter because they cause recurrent disabling pain and life-threatening organ complications."
+  },
   "burden": {
     "dalys": null,
     "mortality": 376000,
@@ -28,6 +31,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Acute pain crises are treated with supportive care that relieves suffering and reduces sickling: parenteral opioids (morphine, hydromorphone) control the severe ischemic pain, while IV hydration improves blood flow and helps un-clump the sickled cells obstructing small vessels. The opioids do not stop the vaso-occlusion itself but manage the pain it causes while the crisis resolves.",
         "drugs": [
           {
             "inn": "morphine sulfate",
@@ -178,6 +182,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic parenteral opioids (morphine, hydromorphone) and patient-controlled analgesia manage the severe pain of vessel occlusion, and IV fluids restore hydration and microvascular flow to help the crisis settle.",
         "drugs": [
           {
             "inn": "morphine sulfate",
@@ -428,6 +433,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Acute chest syndrome and infection-triggered crises are treated by killing the precipitating infection with empiric antibiotics (a cephalosporin plus a macrolide), giving oxygen, and transfusing blood - simple or exchange transfusion - to dilute the sickle red cells with normal cells, breaking the cycle of sickling and vessel blockage in the lungs.",
         "drugs": [
           {
             "inn": "ceftriaxone sodium",
@@ -577,6 +583,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic antibiotics (ceftriaxone plus azithromycin) clear the triggering infection, blood transfusion replaces sickling cells with normal red cells to reopen obstructed pulmonary vessels, and analgesia plus oxygen support the patient through the crisis.",
         "drugs": [
           {
             "inn": "ceftriaxone sodium",

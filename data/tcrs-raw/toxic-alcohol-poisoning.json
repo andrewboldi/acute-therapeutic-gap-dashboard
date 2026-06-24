@@ -1,5 +1,8 @@
 {
   "disease_id": "toxic-alcohol-poisoning",
+  "node": {
+    "description": "Toxic alcohol poisoning results from ingesting methanol or ethylene glycol (in antifreeze, solvents, and adulterated spirits). The alcohols themselves are only mildly intoxicating, but the body's enzyme alcohol dehydrogenase converts them into highly toxic metabolites - formate from methanol, and glycolic/oxalic acid from ethylene glycol. These metabolites cause a severe acid build-up in the blood and organ-specific injury: methanol's formate destroys the optic nerve, causing blindness, while ethylene glycol's oxalate crystallizes in the kidneys, causing kidney failure. It is dangerous because the toxic damage is delayed and can be fatal, but is preventable if the metabolic step is blocked early."
+  },
   "burden": {
     "dalys": null,
     "mortality": 29,
@@ -28,6 +31,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Fomepizole stops the poisoning at its source by potently inhibiting alcohol dehydrogenase, the enzyme that turns methanol and ethylene glycol into their toxic metabolites - so the parent alcohol is harmlessly excreted instead of converted. Cofactors (folinic acid for methanol, pyridoxine and thiamine for ethylene glycol) help detoxify any metabolite already formed, sodium bicarbonate corrects the acidosis, and hemodialysis removes both the alcohol and its toxic products.",
         "drugs": [
           {
             "inn": "fomepizole",
@@ -262,6 +266,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic fomepizole blocks alcohol dehydrogenase to prevent formation of the toxic metabolites, generic cofactors (folinic acid, pyridoxine, thiamine) speed clearance of any metabolite already made, generic sodium bicarbonate buffers the acid load, and hemodialysis (a generic procedure) removes the toxin - the whole regimen is generic-available.",
         "drugs": [
           {
             "inn": "fomepizole",

@@ -5,7 +5,8 @@
     "system": "Mental health",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "ADHD is a neurodevelopmental disorder marked by persistent inattention, impulsivity, and/or hyperactivity that interferes with daily functioning. It is linked to underactivity in the brain's frontostriatal circuits and deficient dopamine and norepinephrine signaling, which impair attention regulation and impulse control. Beginning in childhood and often continuing into adulthood, it impairs school, work, and relationships."
   },
   "burden": {
     "dalys": 1030941,
@@ -29,7 +30,10 @@
   "tcrs": [
     {
       "disease_id": "adhd",
-      "stratum": { "line_of_therapy": "1L", "population": "children/adolescents and adults with ADHD" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "children/adolescents and adults with ADHD"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "symptomatic",
@@ -114,7 +118,10 @@
         "mechanism_class": "Psychostimulant (methylphenidate / amphetamines); non-stimulant atomoxetine and alpha-2 agonists as alternatives",
         "efficacy": {
           "endpoint": "Change in ADHD core symptoms (clinicians' ratings) at ~12 weeks, SMD vs placebo",
-          "value": [-1.02, -0.45],
+          "value": [
+            -1.02,
+            -0.45
+          ],
           "comparator": "placebo",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -127,7 +134,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["stimulants: appetite suppression, insomnia, increased heart rate/blood pressure, abuse/diversion potential (Schedule II)", "atomoxetine: GI upset, modest BP increase"]
+          "key_toxicities": [
+            "stimulants: appetite suppression, insomnia, increased heart rate/blood pressure, abuse/diversion potential (Schedule II)",
+            "atomoxetine: GI upset, modest BP increase"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -146,7 +156,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Psychostimulants (methylphenidate, amphetamines) increase synaptic dopamine and norepinephrine, methylphenidate by blocking their reuptake and amphetamines also by promoting their release, restoring signaling in the frontostriatal attention circuits and improving focus and impulse control. The non-stimulant atomoxetine and alpha-2 agonists are alternatives."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -232,7 +243,10 @@
         "mechanism_class": "Psychostimulant + non-stimulant (atomoxetine/alpha-2 agonists); identical to frontier",
         "efficacy": {
           "endpoint": "Change in ADHD core symptoms (clinicians' ratings); identical to frontier (same molecules)",
-          "value": [-1.02, -0.45],
+          "value": [
+            -1.02,
+            -0.45
+          ],
           "comparator": "placebo",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -245,7 +259,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["stimulants: appetite suppression, insomnia, cardiovascular, abuse potential", "atomoxetine: GI upset, modest BP increase"]
+          "key_toxicities": [
+            "stimulants: appetite suppression, insomnia, cardiovascular, abuse potential",
+            "atomoxetine: GI upset, modest BP increase"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -258,13 +275,17 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Identical mechanism to the frontier: generic stimulants (methylphenidate) raise dopamine/norepinephrine in attention circuits, and the generic non-stimulant atomoxetine selectively inhibits norepinephrine reuptake for patients who cannot use stimulants. The standard agents are generic."
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "Change in ADHD core symptoms (clinicians' ratings, SMD vs placebo) - frontier and generic are the identical first-choice stimulants (methylphenidate, amphetamines) plus generic non-stimulants; gap is a supply shortage, not a generic-availability gap",
         "efficacy_retention": 1,
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "rationale": "ADHD pharmacotherapy is entirely generic. The preferred first-choice agents - methylphenidate (children) and amphetamines (adults) - plus the non-stimulants atomoxetine, guanfacine, and clonidine are all generic. Frontier == generic, R = 1. The only on-patent ADHD drug (viloxazine/Qelbree) is not first-choice and offers no efficacy advantage. IMPORTANT SHORTAGE SIGNAL: the controlled stimulants (methylphenidate ER, amphetamine mixed salts, lisdexamfetamine) are in an active, persistent US shortage (all flagged 'Current' in openFDA as of June 2026), driven by DEA quota constraints and demand - this is a supply/access problem, not a patent/generic-availability problem, and is surfaced via the in_shortage flags. Generic non-stimulant atomoxetine remains a shortage-resilient option."

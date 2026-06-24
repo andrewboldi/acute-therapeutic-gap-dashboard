@@ -5,7 +5,8 @@
     "system": "Hematology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Sickle cell disease is an inherited blood disorder caused by a single mutation in the beta-globin gene, producing abnormal hemoglobin S. When oxygen is released, hemoglobin S polymerizes and distorts red blood cells into rigid sickle shapes that are fragile (causing chronic anemia) and sticky (clogging small vessels). This leads over a lifetime to recurrent pain crises, strokes, organ damage to the spleen, kidneys, lungs and brain, and shortened life expectancy. Chronic management aims to reduce sickling and prevent these complications rather than just treat acute crises."
   },
   "burden": {
     "dalys": null,
@@ -35,6 +36,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Hydroxyurea is the disease-modifying anchor: it switches on production of fetal hemoglobin (HbF), which does not sickle, so red cells carrying it stay flexible and are far less likely to polymerize and occlude vessels - reducing pain crises, acute chest syndrome, and transfusion needs. Chronic or exchange transfusion adds normal red cells (and lowers the sickle fraction) to prevent stroke in high-risk patients.",
         "drugs": [
           {
             "inn": "hydroxyurea",
@@ -139,6 +141,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic hydroxyurea induces non-sickling fetal hemoglobin to keep red cells flexible and cut the rate of vaso-occlusion, while chronic/exchange transfusion replaces sickle cells with normal ones to protect against stroke and severe disease.",
         "drugs": [
           {
             "inn": "hydroxyurea",
@@ -349,6 +352,7 @@
         "population": "adolescent/adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "One-time gene therapy aims to cure the disease at its root by genetically reprogramming the patient's own blood stem cells - either editing the BCL11A gene to reactivate non-sickling fetal hemoglobin, or adding an engineered anti-sickling beta-globin gene - so the bone marrow permanently produces red cells that do not sickle, eliminating vaso-occlusive crises.",
         "drugs": [
           {
             "inn": "exagamglogene autotemcel",
@@ -438,6 +442,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "The best generic option remains hydroxyurea plus chronic/exchange transfusion: hydroxyurea boosts protective fetal hemoglobin to reduce sickling, and transfusion supplies normal red cells - meaningfully lowering crises but managing rather than curing the disease, unlike the one-time gene therapies.",
         "drugs": [
           {
             "inn": "hydroxyurea",

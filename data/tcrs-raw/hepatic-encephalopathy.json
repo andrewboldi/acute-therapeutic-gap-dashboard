@@ -1,5 +1,8 @@
 {
   "disease_id": "hepatic-encephalopathy",
+  "node": {
+    "description": "Hepatic encephalopathy is a reversible brain dysfunction that develops when a failing or bypassed liver can no longer clear gut-derived neurotoxins, chiefly ammonia, from the blood. The accumulating ammonia crosses into the brain and disturbs neurotransmission and causes astrocyte swelling, producing confusion, altered consciousness, asterixis, and in severe cases coma. It is a common, recurrent complication of cirrhosis and is dangerous because it signals advanced liver failure and can progress to coma without treatment."
+  },
   "burden": {
     "dalys": 46417777,
     "mortality": 1425142,
@@ -137,6 +140,7 @@
           }
         ],
         "mechanism_class": "nonabsorbable disaccharide (lactulose: colonic acidification, ammonia->ammonium trapping, cathartic ammonia clearance) PLUS minimally-absorbed luminal antibiotic (rifaximin: suppression of ammoniagenic enteric flora) as add-on for recurrence reduction",
+        "mechanism_explained": "Lactulose is a non-absorbable sugar that the colon bacteria ferment to acidify the bowel, which traps ammonia as ammonium that cannot be absorbed, and acts as a laxative to flush it out; rifaximin, a minimally-absorbed antibiotic, is added to suppress the ammonia-producing gut bacteria, together lowering the blood ammonia that poisons the brain.",
         "efficacy": {
           "endpoint": "complete reversal of overt hepatic encephalopathy (acute episode)",
           "value": 76,
@@ -260,6 +264,7 @@
           }
         ],
         "mechanism_class": "nonabsorbable disaccharide (colonic acidification + ammonia trapping + catharsis); guideline first-line monotherapy. Historical generic adjuncts neomycin or metronidazole may be added for refractory cases but carry nephro/oto- and neuro-toxicity and are not part of the modern preferred backbone.",
+        "mechanism_explained": "Generic lactulose alone is the guideline first-line: it acidifies the colon to trap ammonia as ammonium and purges it via catharsis, reducing the ammonia load reaching the brain; older generic antibiotics (neomycin or metronidazole) can be added for refractory cases despite their toxicities.",
         "efficacy": {
           "endpoint": "complete reversal of overt hepatic encephalopathy (acute episode)",
           "value": 50.8,

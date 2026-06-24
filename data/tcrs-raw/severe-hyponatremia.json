@@ -1,5 +1,8 @@
 {
   "disease_id": "severe-hyponatremia",
+  "node": {
+    "description": "Severe hyponatremia is a critically low blood sodium concentration, which matters because sodium controls how water distributes between the blood and the body's cells. When blood sodium drops, water shifts by osmosis into cells - including brain cells - causing them to swell. This cerebral edema is the dangerous part: it raises pressure inside the rigid skull, producing headache, confusion, seizures, coma, and potentially fatal brain herniation. It is most often caused by conditions that make the body retain water (such as SIADH, heart or liver failure), and acute symptomatic cases are a medical emergency."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -28,6 +31,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Hypertonic (3%) saline delivers a concentrated dose of sodium that acutely raises the blood sodium level, reversing the osmotic gradient so water moves back out of swollen brain cells and the cerebral edema subsides. It is given in small, carefully limited boluses because correcting the sodium too fast can itself injure the brain (osmotic demyelination).",
         "drugs": [
           {
             "inn": "sodium chloride",
@@ -136,6 +140,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic 3% hypertonic saline raises serum sodium in controlled increments, pulling water out of the swollen brain cells to relieve cerebral edema while strict correction limits prevent overcorrection injury.",
         "drugs": [
           {
             "inn": "sodium chloride",

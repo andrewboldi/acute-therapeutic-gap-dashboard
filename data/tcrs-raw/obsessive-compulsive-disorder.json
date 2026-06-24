@@ -5,7 +5,8 @@
     "system": "Mental health",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Obsessive-compulsive disorder is a chronic mental illness in which intrusive, distressing thoughts (obsessions) drive repetitive behaviors or mental acts (compulsions) performed to reduce the anxiety. It is linked to dysfunction in cortico-striato-thalamo-cortical brain circuits and serotonin signaling, which keeps the brain stuck in loops of doubt and ritual. The compulsions can consume hours a day and severely impair work, relationships, and daily functioning. It matters because it is often disabling and long-lasting, though rarely fatal, and is a substantial contributor to anxiety-disorder burden."
   },
   "burden": {
     "dalys": 42509645,
@@ -29,7 +30,10 @@
   "tcrs": [
     {
       "disease_id": "obsessive-compulsive-disorder",
-      "stratum": { "line_of_therapy": "1L", "population": "adult, obsessive-compulsive disorder" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, obsessive-compulsive disorder"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "symptomatic",
@@ -115,7 +119,10 @@
         "efficacy": {
           "endpoint": "Mean Y-BOCS reduction vs placebo (network meta-analysis)",
           "value": -14.48,
-          "ci": [-18.61, -10.23],
+          "ci": [
+            -18.61,
+            -10.23
+          ],
           "comparator": "drug placebo",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -128,7 +135,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia/somnolence", "discontinuation syndrome", "clomipramine: anticholinergic, cardiac, seizure risk"]
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "insomnia/somnolence",
+            "discontinuation syndrome",
+            "clomipramine: anticholinergic, cardiac, seizure risk"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -147,7 +160,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "High-dose SSRIs (sertraline, fluoxetine) boost serotonin signaling in the cortico-striatal circuits that are overactive in OCD, gradually loosening the obsession-compulsion loops, while exposure-and-response-prevention/CBT retrains the brain to tolerate the anxiety without ritualizing. Together they reduce symptom severity."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -234,7 +248,10 @@
         "efficacy": {
           "endpoint": "Mean Y-BOCS reduction vs placebo; identical to frontier (same molecules + ERP)",
           "value": -14.48,
-          "ci": [-18.61, -10.23],
+          "ci": [
+            -18.61,
+            -10.23
+          ],
           "comparator": "drug placebo",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -247,7 +264,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia", "discontinuation syndrome", "clomipramine: anticholinergic/cardiac/seizure"]
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "insomnia",
+            "discontinuation syndrome",
+            "clomipramine: anticholinergic/cardiac/seizure"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -260,13 +283,17 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The first-line SSRIs and the psychotherapy are identical to the frontier and entirely generic/non-pharmacologic, with generic clomipramine (a serotonergic tricyclic) available as a second-line option, so the same serotonergic and behavioral mechanisms control symptoms with no efficacy gap."
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "Mean Y-BOCS reduction vs placebo - frontier and generic are the identical high-dose SSRI molecules plus ERP/CBT, with generic clomipramine as second-line",
         "efficacy_retention": 1,
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "rationale": "OCD treatment is entirely generic. First-line pharmacotherapy is high-dose SSRIs (sertraline, fluoxetine, paroxetine, fluvoxamine - all generic), combined with exposure-and-response-prevention/CBT (a non-pharmacologic, freely deliverable first-line psychotherapy that the network meta-analysis ranked above medications). Clomipramine, the principal second-line agent, is also generic. Frontier == generic, so efficacy retention R = 1."

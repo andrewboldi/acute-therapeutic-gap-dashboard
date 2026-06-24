@@ -1,5 +1,8 @@
 {
   "disease_id": "preeclampsia-eclampsia",
+  "node": {
+    "description": "Preeclampsia is a pregnancy-specific disorder, rooted in abnormal placental blood-vessel development, that causes new high blood pressure and organ damage (typically protein in the urine) after 20 weeks of gestation. The injured, poorly perfused placenta releases factors that damage the mother's blood vessel lining throughout the body, raising blood pressure and threatening the kidneys, liver, and brain. Eclampsia is the most dangerous extreme: seizures that can cause stroke, organ failure, and death of mother and baby. It is the third-leading cause of maternal death worldwide and matters because the only definitive cure is delivery."
+  },
   "burden": {
     "dalys": null,
     "mortality": 46000,
@@ -22,7 +25,11 @@
   "tcrs": [
     {
       "disease_id": "preeclampsia-eclampsia",
-      "stratum": { "line_of_therapy": "1L", "stage": "severe / eclampsia", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "severe / eclampsia",
+        "population": "adult"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "disease_modifying",
@@ -35,7 +42,11 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "CGT-exclusivity", "expiry": "2026-02-01", "use_code": "competitive generic therapy exclusivity (not a composition patent)" }
+                {
+                  "patent_no": "CGT-exclusivity",
+                  "expiry": "2026-02-01",
+                  "use_code": "competitive generic therapy exclusivity (not a composition patent)"
+                }
               ],
               "cliff_date": "2026-02-01",
               "sources": [
@@ -196,7 +207,10 @@
         "efficacy": {
           "endpoint": "eclamptic seizure prevention (eclampsia incidence vs placebo, Magpie)",
           "value": 0.5,
-          "ci": [0.37, 0.63],
+          "ci": [
+            0.37,
+            0.63
+          ],
           "comparator": "placebo (no magnesium) on top of usual obstetric care including antihypertensives",
           "trial_ref": {
             "source_type": "rct",
@@ -215,7 +229,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["magnesium sulfate: loss of deep-tendon reflexes, respiratory depression, hypotension and cardiac arrest at toxic serum levels (antidote IV calcium gluconate); reduced clearance in renal impairment", "labetalol: maternal bradycardia, hypotension; avoid in asthma/heart block", "hydralazine: reflex tachycardia, maternal hypotension, headache; higher adverse-outcome rate than labetalol/nifedipine in comparative studies", "nifedipine (immediate-release): precipitous hypotension, headache, flushing, reflex tachycardia"],
+          "key_toxicities": [
+            "magnesium sulfate: loss of deep-tendon reflexes, respiratory depression, hypotension and cardiac arrest at toxic serum levels (antidote IV calcium gluconate); reduced clearance in renal impairment",
+            "labetalol: maternal bradycardia, hypotension; avoid in asthma/heart block",
+            "hydralazine: reflex tachycardia, maternal hypotension, headache; higher adverse-outcome rate than labetalol/nifedipine in comparative studies",
+            "nifedipine (immediate-release): precipitous hypotension, headache, flushing, reflex tachycardia"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -270,7 +289,8 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Magnesium sulfate stabilizes neuronal membranes and blocks NMDA receptors in the brain to prevent and stop eclamptic seizures, roughly halving seizure risk; rapid-acting antihypertensives (IV labetalol, hydralazine, or oral nifedipine) lower dangerously high blood pressure to protect against stroke; and delivery removes the diseased placenta, the only definitive cure. Together they avert maternal death."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -284,7 +304,11 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "CGT-exclusivity", "expiry": "2026-02-01", "use_code": "competitive generic therapy exclusivity (not a composition patent)" }
+                {
+                  "patent_no": "CGT-exclusivity",
+                  "expiry": "2026-02-01",
+                  "use_code": "competitive generic therapy exclusivity (not a composition patent)"
+                }
               ],
               "cliff_date": "2026-02-01",
               "sources": [
@@ -445,7 +469,10 @@
         "efficacy": {
           "endpoint": "eclamptic seizure prevention (eclampsia incidence vs placebo, Magpie)",
           "value": 0.5,
-          "ci": [0.37, 0.63],
+          "ci": [
+            0.37,
+            0.63
+          ],
           "comparator": "placebo (no magnesium) on top of usual obstetric care including antihypertensives",
           "trial_ref": {
             "source_type": "rct",
@@ -464,7 +491,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["magnesium sulfate: areflexia, respiratory depression, cardiac arrest at toxic levels (antidote calcium gluconate); reduced clearance in renal impairment", "labetalol: bradycardia, hypotension; avoid in asthma/heart block", "hydralazine: reflex tachycardia, hypotension, higher adverse-outcome rate than labetalol/nifedipine", "nifedipine IR: precipitous hypotension, headache, flushing"],
+          "key_toxicities": [
+            "magnesium sulfate: areflexia, respiratory depression, cardiac arrest at toxic levels (antidote calcium gluconate); reduced clearance in renal impairment",
+            "labetalol: bradycardia, hypotension; avoid in asthma/heart block",
+            "hydralazine: reflex tachycardia, hypotension, higher adverse-outcome rate than labetalol/nifedipine",
+            "nifedipine IR: precipitous hypotension, headache, flushing"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -498,7 +530,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The entire regimen, magnesium sulfate plus the rapid antihypertensives plus delivery, is built from generic drugs and is the same as the frontier, preventing seizures and controlling blood pressure identically; no on-patent agent has surpassed generic magnesium for this purpose."
       },
       "emerging": [],
       "gap": {

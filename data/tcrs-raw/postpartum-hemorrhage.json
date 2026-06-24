@@ -1,5 +1,8 @@
 {
   "disease_id": "postpartum-hemorrhage",
+  "node": {
+    "description": "Postpartum hemorrhage is excessive bleeding after childbirth, most often because the uterus fails to contract and clamp down on the blood vessels at the placental site (uterine atony). Other causes include retained placenta, genital-tract tears, and clotting problems. The uterus receives a huge blood supply at term, so bleeding can be torrential and cause fatal shock within minutes. It is the single largest cause of maternal death worldwide, killing roughly one woman every few minutes, and matters because it strikes healthy women and kills fast unless the uterus is made to contract and the blood is helped to clot."
+  },
   "burden": {
     "dalys": null,
     "mortality": 70000,
@@ -22,7 +25,10 @@
   "tcrs": [
     {
       "disease_id": "postpartum-hemorrhage",
-      "stratum": { "line_of_therapy": "1L", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "disease_modifying",
@@ -154,7 +160,10 @@
         "efficacy": {
           "endpoint": "death due to bleeding (TXA component, vs placebo on top of standard uterotonic care)",
           "value": 0.19,
-          "ci": [0.0, 0.35],
+          "ci": [
+            0,
+            0.35
+          ],
           "comparator": "placebo + usual care (usual care included oxytocin in 99.1%)",
           "trial_ref": {
             "source_type": "rct",
@@ -173,7 +182,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["oxytocin: hypotension/tachycardia with rapid IV bolus, hyponatremia with prolonged high-dose infusion", "tranexamic acid: no increase in thromboembolic events in WOMAN trial; rare seizures at high IV doses", "methylergonovine: hypertension (avoid in hypertensive disorders)", "carboprost: bronchospasm (avoid in asthma), diarrhea, pyrexia", "misoprostol: pyrexia, shivering, diarrhea"],
+          "key_toxicities": [
+            "oxytocin: hypotension/tachycardia with rapid IV bolus, hyponatremia with prolonged high-dose infusion",
+            "tranexamic acid: no increase in thromboembolic events in WOMAN trial; rare seizures at high IV doses",
+            "methylergonovine: hypertension (avoid in hypertensive disorders)",
+            "carboprost: bronchospasm (avoid in asthma), diarrhea, pyrexia",
+            "misoprostol: pyrexia, shivering, diarrhea"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -228,7 +243,8 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Oxytocin, the first-line uterotonic, makes the boggy uterus contract and clamp shut the bleeding vessels at the placental site; early tranexamic acid blocks clot breakdown (it is an antifibrinolytic) to reduce death from bleeding; and adjunct uterotonics (misoprostol, methylergonovine, carboprost) reinforce uterine contraction. Together they stop the hemorrhage and prevent fatal blood loss."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -361,7 +377,10 @@
         "efficacy": {
           "endpoint": "death due to bleeding (TXA component, vs placebo on top of standard uterotonic care)",
           "value": 0.19,
-          "ci": [0.0, 0.35],
+          "ci": [
+            0,
+            0.35
+          ],
           "comparator": "placebo + usual care (usual care included oxytocin in 99.1%)",
           "trial_ref": {
             "source_type": "rct",
@@ -380,7 +399,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["oxytocin: hypotension with rapid IV bolus, hyponatremia at high prolonged doses", "tranexamic acid: no thromboembolic signal in WOMAN", "methylergonovine: hypertension", "carboprost: bronchospasm, diarrhea, pyrexia", "misoprostol: pyrexia, shivering, diarrhea"],
+          "key_toxicities": [
+            "oxytocin: hypotension with rapid IV bolus, hyponatremia at high prolonged doses",
+            "tranexamic acid: no thromboembolic signal in WOMAN",
+            "methylergonovine: hypertension",
+            "carboprost: bronchospasm, diarrhea, pyrexia",
+            "misoprostol: pyrexia, shivering, diarrhea"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -414,7 +439,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Every component, oxytocin, tranexamic acid, and the adjunct uterotonics, is a generic small molecule, so the generic regimen is identical, contracting the uterus and stabilizing clot in exactly the same way with the same life-saving benefit."
       },
       "emerging": [
         {
@@ -482,7 +508,11 @@
             }
           },
           "safety": {
-            "key_toxicities": ["uterine perforation (rare)", "endometritis", "device-related cramping/pain"],
+            "key_toxicities": [
+              "uterine perforation (rare)",
+              "endometritis",
+              "device-related cramping/pain"
+            ],
             "discontinuation_rate": null
           },
           "status": "investigational",

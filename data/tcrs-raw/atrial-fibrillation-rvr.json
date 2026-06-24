@@ -118,7 +118,10 @@
         "efficacy": {
           "endpoint": "achievement of ventricular rate control target (<110/min) within 6 h",
           "value": 1.92,
-          "ci": [1.26, 2.90],
+          "ci": [
+            1.26,
+            2.9
+          ],
           "comparator": "IV metoprolol (generic beta-blocker)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -179,7 +182,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "AV-nodal rate control slows the fast ventricular response: a non-dihydropyridine calcium-channel blocker (diltiazem) or a beta-blocker (metoprolol) blunts conduction through the AV node, so fewer atrial impulses reach the ventricles, lowering the heart rate and improving filling and output in the hemodynamically stable patient."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -273,9 +277,18 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "9493582", "expiry": "2033-02-27" },
-                { "patent_no": "9200088", "expiry": "2029-03-13" },
-                { "patent_no": "8410077", "expiry": "2029-03-13" }
+                {
+                  "patent_no": "9493582",
+                  "expiry": "2033-02-27"
+                },
+                {
+                  "patent_no": "9200088",
+                  "expiry": "2029-03-13"
+                },
+                {
+                  "patent_no": "8410077",
+                  "expiry": "2029-03-13"
+                }
               ],
               "cliff_date": "2033-02-27",
               "sources": [
@@ -350,7 +363,10 @@
         "efficacy": {
           "endpoint": "achievement of ventricular rate control target (<110/min) within 6 h",
           "value": 1.92,
-          "ci": [1.26, 2.90],
+          "ci": [
+            1.26,
+            2.9
+          ],
           "comparator": "IV metoprolol (generic beta-blocker) — head-to-head between two generic first-line agents",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -394,15 +410,19 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Identical to the frontier: generic IV diltiazem (calcium-channel blockade) or metoprolol (beta-blockade) slows AV-nodal conduction to control the rate, with generic amiodarone or digoxin reserved for patients with heart failure or hypotension. The whole rate-control menu is generic."
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "achievement of ventricular rate control (<110/min) for hemodynamically stable AF-RVR. The frontier standard of care is itself composed entirely of generic small molecules (IV diltiazem or metoprolol first-line; IV amiodarone or digoxin for HFrEF/hypotension) — there is no on-patent rate-control agent that is superior. generic_best == frontier_soc, so efficacy retention is exactly 1.0 by construction. The diltiazem-vs-metoprolol head-to-head (OR 1.92, 95% CI 1.26-2.90; umbrella review RR 1.30, 1.09-1.56) is a comparison WITHIN the generic menu, not a frontier-vs-generic gap.",
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1.0, 1.0]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {
@@ -434,5 +454,8 @@
       "last_verified": "2026-06-22",
       "state": "verified"
     }
-  ]
+  ],
+  "node": {
+    "description": "Atrial fibrillation with rapid ventricular response is acute AF in which the chaotic atrial impulses bombard the AV node, conducting through to drive a fast, irregular heartbeat. The rapid rate gives the ventricles too little time to fill and the heart too little time to rest, causing palpitations, breathlessness, and reduced cardiac output. Slowing conduction through the AV node restores a more effective rate."
+  }
 }

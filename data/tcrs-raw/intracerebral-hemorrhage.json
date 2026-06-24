@@ -1,5 +1,8 @@
 {
   "disease_id": "intracerebral-hemorrhage",
+  "node": {
+    "description": "Intracerebral hemorrhage is bleeding directly into the brain tissue, usually from rupture of small vessels weakened by chronic hypertension or amyloid, and often worsened by anticoagulant drugs. The expanding blood clot physically compresses and destroys brain tissue and raises intracranial pressure; early hematoma expansion in the first hours markedly worsens outcome. It is the deadliest form of stroke, so the priorities are to control blood pressure and rapidly reverse any anticoagulation to limit bleeding."
+  },
   "burden": {
     "dalys": 79457427,
     "mortality": 3308367,
@@ -192,6 +195,7 @@
           }
         ],
         "mechanism_class": "rapid IV BP lowering with titratable calcium-channel blocker (nicardipine) or alpha/beta-blocker (labetalol) to limit hematoma expansion, PLUS anticoagulation reversal tailored to agent (warfarin/VKA -> 4F-PCC + IV vitamin K; factor Xa inhibitor -> andexanet alfa or 4F-PCC; dabigatran -> idarucizumab)",
+        "mechanism_explained": "Two interventions limit ongoing bleeding: rapid IV blood-pressure lowering with titratable nicardipine or labetalol reduces the hydraulic force driving hematoma expansion, and anticoagulation is reversed according to the offending agent — vitamin K plus 4-factor prothrombin complex concentrate for warfarin, and andexanet alfa (a decoy that sequesters the drug) for factor-Xa inhibitors — to restore clotting and stop the bleed.",
         "efficacy": {
           "endpoint": "death or disability (mRS) at 90 days under intensive vs standard SBP lowering (intensive SBP 110-139 vs 140-179 mmHg); andexanet adds hematoma/hemostatic control in FXa-inhibitor ICH",
           "value": 0,
@@ -409,6 +413,7 @@
           }
         ],
         "mechanism_class": "fully-generic IV BP control (nicardipine or labetalol) — identical to the frontier BP regimen — plus generic warfarin/VKA reversal (IV vitamin K + fresh frozen plasma). NOTE: no generic exists for the factor-Xa-inhibitor-specific reversal biologic (andexanet alfa); generic 4F-PCC also does not exist (Kcentra is a single-source plasma-derived biologic), so FXa-inhibitor ICH reversal carries a residual generic gap.",
+        "mechanism_explained": "Fully generic blood-pressure control (nicardipine or labetalol) limits hematoma expansion identically to the frontier, and generic warfarin reversal (IV vitamin K plus fresh frozen plasma) restores clotting factors; the gap is that no generic exists for the factor-Xa-inhibitor-specific reversal agent.",
         "efficacy": {
           "endpoint": "death or disability (mRS) at 90 days under intensive vs standard SBP lowering — identical agents to frontier (ATACH-2 BP arm IS generic nicardipine)",
           "value": 0,

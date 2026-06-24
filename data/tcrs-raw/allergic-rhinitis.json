@@ -5,7 +5,8 @@
     "system": "Ophthalmology / ENT",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Allergic rhinitis is an IgE-mediated allergic reaction in the nasal lining: inhaled allergens cross-link IgE on mast cells, which release histamine and other mediators and recruit inflammatory cells. This causes the sneezing, itching, runny nose, and congestion of hay fever. Though not dangerous, persistent moderate-to-severe disease substantially impairs sleep, concentration, and quality of life."
   },
   "burden": {
     "dalys": null,
@@ -23,7 +24,10 @@
   "tcrs": [
     {
       "disease_id": "allergic-rhinitis",
-      "stratum": { "line_of_therapy": "first-line pharmacotherapy for moderate-to-severe persistent allergic rhinitis", "population": "adults and children with moderate-to-severe AR" },
+      "stratum": {
+        "line_of_therapy": "first-line pharmacotherapy for moderate-to-severe persistent allergic rhinitis",
+        "population": "adults and children with moderate-to-severe AR"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "symptomatic",
@@ -126,8 +130,19 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["epistaxis", "nasal dryness/irritation", "bitter taste (intranasal azelastine)", "mild sedation (intranasal antihistamine)"], "discontinuation_rate": null },
-        "cost": { "wac_monthly": null, "generic_price_monthly": null },
+        "safety": {
+          "key_toxicities": [
+            "epistaxis",
+            "nasal dryness/irritation",
+            "bitter taste (intranasal azelastine)",
+            "mild sedation (intranasal antihistamine)"
+          ],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -139,7 +154,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Intranasal corticosteroids are the mainstay because they broadly suppress the inflammatory cascade in the nasal lining, reducing congestion, discharge, and itching; an intranasal antihistamine (azelastine) can be added to directly block histamine for fast symptom relief. Together they damp both the inflammation and the histamine-driven symptoms."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -243,8 +259,18 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["epistaxis", "nasal dryness", "mild drowsiness (cetirizine)"], "discontinuation_rate": null },
-        "cost": { "wac_monthly": null, "generic_price_monthly": null },
+        "safety": {
+          "key_toxicities": [
+            "epistaxis",
+            "nasal dryness",
+            "mild drowsiness (cetirizine)"
+          ],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -256,11 +282,12 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Identical mechanism to the frontier: generic intranasal corticosteroid (fluticasone) suppresses nasal inflammation while a generic oral or intranasal antihistamine (cetirizine) blocks histamine at H1 receptors, with saline irrigation as adjunct. All components are generic."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "common_comparator": "placebo (and shared molecules)",
@@ -275,7 +302,12 @@
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7251701/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
-            "verification": { "method": "ARIA verbatim read (L12, L41); generic == frontier.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+            "verification": {
+              "method": "ARIA verbatim read (L12, L41); generic == frontier.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
           }
         ]
       },

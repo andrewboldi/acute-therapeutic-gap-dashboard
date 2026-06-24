@@ -5,7 +5,8 @@
     "system": "Oncology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Bladder cancer (urothelial carcinoma) arises from the cells lining the bladder, most often after carcinogen exposure such as smoking damages their DNA. When it becomes locally advanced or metastatic, the tumor spreads beyond the bladder wall to lymph nodes and distant organs and is life-threatening. Treatment of advanced disease aims to kill or control the widespread tumor cells."
   },
   "burden": {
     "dalys": null,
@@ -134,7 +135,10 @@
         "efficacy": {
           "endpoint": "overall survival (HR vs platinum-gemcitabine chemotherapy)",
           "value": 0.53,
-          "ci": [0.42, 0.62],
+          "ci": [
+            0.42,
+            0.62
+          ],
           "comparator": "platinum (cisplatin or carboplatin) + gemcitabine chemotherapy",
           "trial_ref": {
             "source_type": "rct",
@@ -147,7 +151,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["peripheral neuropathy", "skin reactions (incl. severe cutaneous)", "hyperglycemia", "immune-mediated adverse events", "neutropenia"]
+          "key_toxicities": [
+            "peripheral neuropathy",
+            "skin reactions (incl. severe cutaneous)",
+            "hyperglycemia",
+            "immune-mediated adverse events",
+            "neutropenia"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -166,7 +176,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Enfortumab vedotin is an antibody-drug conjugate that homes to Nectin-4 on urothelial cancer cells and delivers a microtubule-disrupting toxin directly into them, while pembrolizumab blocks PD-1 to release the brakes on the immune system so T cells can attack the tumor. This chemotherapy-free pairing kills cancer cells directly and immunologically."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -271,7 +282,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["myelosuppression (neutropenia, thrombocytopenia, anemia)", "nephrotoxicity (cisplatin)", "nausea/vomiting", "fatigue"]
+          "key_toxicities": [
+            "myelosuppression (neutropenia, thrombocytopenia, anemia)",
+            "nephrotoxicity (cisplatin)",
+            "nausea/vomiting",
+            "fatigue"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -290,11 +306,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Generic platinum-doublet chemotherapy (cisplatin or carboplatin plus gemcitabine) kills the rapidly dividing urothelial cancer cells by cross-linking and disrupting their DNA so they cannot replicate, the long-standing cytotoxic approach to advanced disease."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.45, 0.55],
+        "efficacy_retention": [
+          0.45,
+          0.55
+        ],
         "gap_class": "SUBSTANTIAL",
         "common_comparator": "platinum (cisplatin/carboplatin) + gemcitabine (generic chemotherapy)",
         "endpoint": "overall survival (median-OS ratio and 1 - HR)",

@@ -5,7 +5,8 @@
     "system": "Infectious",
     "type": "disease",
     "chronicity": "acute",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Measles is caused by a highly contagious airborne virus that enters through the respiratory tract, replicates in immune cells, and spreads throughout the body, producing high fever, cough, runny nose, and the characteristic full-body rash. The infection temporarily wipes out immune memory ('immune amnesia') and suppresses immunity for weeks, leaving children vulnerable to secondary bacterial pneumonia, severe diarrhea, and dehydration, which cause most measles deaths. Rare but devastating complications include encephalitis (brain inflammation) and, years later, the fatal degenerative brain disease SSPE. It overwhelmingly affects unvaccinated young children, especially where vitamin A deficiency and malnutrition are common."
   },
   "burden": {
     "dalys": null,
@@ -140,7 +141,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "There is no effective antiviral, so care is supportive (fluids, fever control, nutrition, and antibiotics for secondary bacterial infection) combined with two doses of vitamin A, which replenishes the retinol stores the infection depletes and restores the immune and epithelial defenses, sharply cutting measles mortality. It addresses the complications that kill rather than the virus itself."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -192,7 +194,7 @@
             }
           }
         ],
-        "mechanism_class": "identical to frontier \u2014 supportive care + two-dose vitamin A. Every component (vitamin A, antipyretics, fluids, antibiotics for secondary infection) is a generic-available molecule, so generic_best == frontier_soc and R=1 by identity.",
+        "mechanism_class": "identical to frontier — supportive care + two-dose vitamin A. Every component (vitamin A, antipyretics, fluids, antibiotics for secondary infection) is a generic-available molecule, so generic_best == frontier_soc and R=1 by identity.",
         "efficacy": {
           "endpoint": "measles-specific mortality (vitamin A >=2 doses)",
           "value": 0.62,
@@ -232,7 +234,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "openfda"
           }
-        ]
+        ],
+        "mechanism_explained": "The regimen is identical, built entirely from generic vitamin A and generic supportive medicines, so it repletes retinol and supports the body against secondary infection in exactly the same way, with the same mortality benefit."
       },
       "emerging": [
         {
@@ -275,7 +278,7 @@
               }
             }
           ],
-          "mechanism_class": "live attenuated vaccine \u2014 measles is overwhelmingly a vaccine-PREVENTABLE disease; two MMR doses are ~97-98% effective at preventing measles. The true frontier against measles burden is prevention, not acute drug therapy.",
+          "mechanism_class": "live attenuated vaccine — measles is overwhelmingly a vaccine-PREVENTABLE disease; two MMR doses are ~97-98% effective at preventing measles. The true frontier against measles burden is prevention, not acute drug therapy.",
           "efficacy": {
             "endpoint": "prevention of measles disease (vaccine effectiveness)",
             "value": 0.85,
@@ -314,7 +317,7 @@
         }
       ],
       "gap": {
-        "endpoint_compared": "measles-specific mortality / acute management \u2014 frontier and generic are the SAME regimen (supportive care + two-dose generic vitamin A); no licensed antiviral exists.",
+        "endpoint_compared": "measles-specific mortality / acute management — frontier and generic are the SAME regimen (supportive care + two-dose generic vitamin A); no licensed antiviral exists.",
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
@@ -327,7 +330,7 @@
         {
           "source_type": "systematic_review",
           "authority_tier": 4,
-          "citation": "Sudfeld CR, Navar AM, Halsey NA. Effectiveness of measles vaccination and vitamin A treatment. Int J Epidemiol 2010;39(Suppl1):i48-i55 \u2014 codifies the WHO standard: supportive care + two-dose vitamin A for acute measles (RR 0.38 for >=2 doses); MMR vaccine for prevention.",
+          "citation": "Sudfeld CR, Navar AM, Halsey NA. Effectiveness of measles vaccination and vitamin A treatment. Int J Epidemiol 2010;39(Suppl1):i48-i55 — codifies the WHO standard: supportive care + two-dose vitamin A for acute measles (RR 0.38 for >=2 doses); MMR vaccine for prevention.",
           "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2845860/",
           "retrieved": "2026-06-23",
           "corpus_tag": "pmc",

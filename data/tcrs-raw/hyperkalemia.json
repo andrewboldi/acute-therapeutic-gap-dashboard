@@ -1,5 +1,8 @@
 {
   "disease_id": "hyperkalemia",
+  "node": {
+    "description": "Hyperkalemia is a dangerously high blood potassium level, usually from impaired renal excretion (kidney failure, certain drugs) or a shift of potassium out of cells. Because potassium sets the electrical gradient across cell membranes, excess levels destabilize the heart's electrical conduction, which can progress through characteristic ECG changes to fatal arrhythmias or cardiac arrest. It is an acute, life-threatening emergency requiring immediate protection of the heart and lowering of potassium."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -162,6 +165,7 @@
           }
         ],
         "mechanism_class": "Bundled acute emergency: (1) membrane stabilization — IV calcium gluconate/chloride antagonizes the cardiac effect; (2) transcellular potassium shift — IV regular insulin with dextrose (Na/K-ATPase stimulation) + nebulized albuterol (beta-2 agonist, additive); (3) definitive removal — hemodialysis (modality of preference) or potassium binders. Calcium and shift agents buy time; only removal lowers total body potassium.",
+        "mechanism_explained": "The emergency bundle works in three steps: IV calcium gluconate immediately stabilizes the cardiac cell membranes to protect against arrhythmia (without lowering potassium); insulin (with dextrose) and nebulized albuterol then drive potassium back into cells by stimulating the Na/K-ATPase pump; and finally dialysis or potassium binders remove the excess potassium from the body.",
         "efficacy": {
           "endpoint": "serum potassium reduction at ~60 min (shift step) with immediate ECG stabilization from calcium (1-3 min)",
           "value": [
@@ -353,6 +357,7 @@
           }
         ],
         "mechanism_class": "IDENTICAL to frontier_soc — the entire acute life-saving frontier (calcium membrane stabilization + insulin-dextrose/albuterol shift + dialysis or potassium binders for removal) is assembled from generic-available molecules. There is no separate 'generic alternative' because the standard of care is itself generic.",
+        "mechanism_explained": "Identical to the frontier: every component — calcium gluconate to shield the heart, insulin-dextrose and albuterol to shift potassium into cells, and dialysis or potassium binders to eliminate it — is a generic-available agent, so the full life-saving sequence is reproduced without any branded drug.",
         "efficacy": {
           "endpoint": "serum potassium reduction at ~60 min with immediate ECG stabilization from calcium",
           "value": [

@@ -5,7 +5,8 @@
     "system": "Rare / genetic",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": true
+    "lifestyle_modifiable": true,
+    "description": "Phenylketonuria is an inherited metabolic disease caused by a deficiency of the enzyme phenylalanine hydroxylase, which normally converts the amino acid phenylalanine into tyrosine. Without it, phenylalanine builds up to toxic levels in the blood and brain, impairing brain development and causing intellectual disability, seizures, and behavioral problems if untreated from birth. Newborn screening now catches it early, and a strict low-phenylalanine diet largely prevents the brain damage. It matters as a treatable inborn error where lifelong control of blood phenylalanine, not a cure, protects the brain."
   },
   "burden": {
     "dalys": null,
@@ -145,7 +146,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["pegvaliase: hypersensitivity/anaphylaxis (boxed warning, requires premedication early), injection-site reactions, arthralgia, hypophenylalaninemia", "diet: nutritional adequacy/adherence burden"]
+          "key_toxicities": [
+            "pegvaliase: hypersensitivity/anaphylaxis (boxed warning, requires premedication early), injection-site reactions, arthralgia, hypophenylalaninemia",
+            "diet: nutritional adequacy/adherence burden"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -158,7 +162,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The foundation is a lifelong phenylalanine-restricted diet that simply limits intake of the amino acid the body cannot break down, keeping blood levels safe and protecting the brain; on top of this, pegvaliase is an enzyme-substitution biologic (a pegylated phenylalanine-ammonia-lyase) that supplies an alternative enzyme to degrade phenylalanine, lowering blood levels enough to liberalize the diet in refractory adults."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -252,7 +257,10 @@
         "mechanism_class": "lifelong dietary phenylalanine restriction (foundation) + generic BH4 cofactor (sapropterin) in the responsive subset",
         "efficacy": {
           "endpoint": "blood phenylalanine reduction to target (<=360 umol/L) and dietary Phe tolerance",
-          "value": [0.6, 0.9],
+          "value": [
+            0.6,
+            0.9
+          ],
           "comparator": "uncontrolled blood phenylalanine (diet non-adherence / no therapy)",
           "trial_ref": {
             "source_type": "rct",
@@ -265,7 +273,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["sapropterin: generally well-tolerated (headache, GI)", "diet: nutritional adequacy/adherence burden"]
+          "key_toxicities": [
+            "sapropterin: generally well-tolerated (headache, GI)",
+            "diet: nutritional adequacy/adherence burden"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -278,11 +289,15 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Diet, the therapy that actually prevents the intellectual disability, is freely available, and generic sapropterin (a synthetic BH4 cofactor) boosts any residual PAH enzyme activity to control phenylalanine in the responsive subset; for the many non-responders, diet alone is the generic ceiling, since the enzyme-substitution biologic is on-patent."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.6, 0.9],
+        "efficacy_retention": [
+          0.6,
+          0.9
+        ],
         "gap_class": "MODERATE",
         "evidence_quality": "indirect_cross_trial",
         "rationale": "PKU is lifestyle_modifiable: the lifelong low-phenylalanine DIET is the genuine first-line frontier and is freely/generically available, so the generic column already captures the foundational therapy. On top of diet, the generic BH4 cofactor sapropterin (13 ANDAs) controls Phe in the BH4-responsive subset (~20-56% of patients). The remaining gap is the on-patent enzyme-substitution biologic pegvaliase (Palynziq, single-source BLA, no biosimilar), which lowers Phe ~71-77% and permits dietary liberalization in adults who are diet/sapropterin-refractory — a benefit the generic regimen cannot fully replicate for non-responders. Because diet+generic-sapropterin retains most of the achievable Phe control for a large fraction of patients but cannot match pegvaliase for refractory adults, R is placed in the MODERATE band (~0.6-0.9). Endpoints/populations differ, so the comparison is indirect_cross_trial.",

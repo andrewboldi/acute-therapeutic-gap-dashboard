@@ -5,7 +5,8 @@
     "system": "Dermatology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Atopic dermatitis (eczema) is a chronic inflammatory skin disease driven by a defective skin barrier and an overactive type-2 immune response, in which cytokines IL-4 and IL-13 fuel inflammation and itch. The impaired barrier lets in irritants and allergens, perpetuating intensely itchy, red, scaly skin and a vicious itch-scratch cycle. Moderate-to-severe disease badly disrupts sleep and quality of life."
   },
   "burden": {
     "dalys": null,
@@ -29,7 +30,12 @@
   "tcrs": [
     {
       "disease_id": "atopic-dermatitis",
-      "stratum": { "line_of_therapy": "systemic therapy for moderate-to-severe disease inadequately controlled by topicals", "biomarker": null, "stage": "moderate-to-severe", "population": "adults" },
+      "stratum": {
+        "line_of_therapy": "systemic therapy for moderate-to-severe disease inadequately controlled by topicals",
+        "biomarker": null,
+        "stage": "moderate-to-severe",
+        "population": "adults"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "disease_modifying",
@@ -42,7 +48,11 @@
             "modality": "biologic",
             "patent_status": {
               "orange_book_patents": [],
-              "purple_book": { "ref_product": "Dupixent (dupilumab)", "exclusivity_expiry": null, "biosimilars": [] },
+              "purple_book": {
+                "ref_product": "Dupixent (dupilumab)",
+                "exclusivity_expiry": null,
+                "biosimilars": []
+              },
               "cliff_date": null,
               "sources": [
                 {
@@ -100,7 +110,14 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["conjunctivitis", "injection-site reaction", "headache"], "discontinuation_rate": 0.043 },
+        "safety": {
+          "key_toxicities": [
+            "conjunctivitis",
+            "injection-site reaction",
+            "headache"
+          ],
+          "discontinuation_rate": 0.043
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -121,7 +138,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Dupilumab is a monoclonal antibody that blocks the shared IL-4 receptor alpha subunit, shutting down signaling from both IL-4 and IL-13, the central type-2 cytokines driving the skin inflammation and itch. By switching off this core pathway it clears the rash and relieves itching."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -275,7 +293,13 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["cyclosporine: nephrotoxicity, hypertension", "topical steroids: skin atrophy with chronic use"], "discontinuation_rate": null },
+        "safety": {
+          "key_toxicities": [
+            "cyclosporine: nephrotoxicity, hypertension",
+            "topical steroids: skin atrophy with chronic use"
+          ],
+          "discontinuation_rate": null
+        },
         "status": "approved",
         "evidence": [
           {
@@ -287,19 +311,83 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Generic systemic therapy works more broadly: the calcineurin inhibitor cyclosporine suppresses T-cell activation and the overactive immune response for severe disease, while generic topical corticosteroids and calcineurin inhibitors quell skin inflammation locally and emollients repair the barrier. These dampen the same type-2 inflammation, less selectively."
       },
       "emerging": [
         {
-          "drugs": [{ "inn": "upadacitinib", "brand": "Rinvoq", "modality": "small_molecule", "patent_status": { "orange_book_patents": [], "purple_book": null, "cliff_date": null, "sources": [{ "source_type": "observational", "authority_tier": 5, "citation": "openFDA: upadacitinib (RINVOQ) on-patent, no generic.", "doi_pmid": null, "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22upadacitinib%22&limit=20", "retrieved": "2026-06-22", "corpus_tag": "openfda" }], "retrieved": "2026-06-22" }, "generic_status": { "generic_available": false, "n_anda_marketed": 0, "biosimilars_marketed": null, "in_shortage": false, "first_generic_date": null, "sources": [{ "source_type": "observational", "authority_tier": 5, "citation": "openFDA: no generic.", "doi_pmid": null, "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22upadacitinib%22&limit=20", "retrieved": "2026-06-22", "corpus_tag": "openfda" }], "retrieved": "2026-06-22" } }],
+          "drugs": [
+            {
+              "inn": "upadacitinib",
+              "brand": "Rinvoq",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": null,
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA: upadacitinib (RINVOQ) on-patent, no generic.",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22upadacitinib%22&limit=20",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA: no generic.",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22upadacitinib%22&limit=20",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
           "mechanism_class": "oral JAK1 inhibitor (achieves high EASI-75/EASI-90; on-patent)",
-          "efficacy": { "endpoint": "EASI-75 at week 16", "value": [70, 80], "comparator": "placebo/dupilumab", "trial_ref": null },
+          "efficacy": {
+            "endpoint": "EASI-75 at week 16",
+            "value": [
+              70,
+              80
+            ],
+            "comparator": "placebo/dupilumab",
+            "trial_ref": null
+          },
           "status": "approved",
-          "evidence": [{ "source_type": "systematic_review", "authority_tier": 4, "citation": "Zheng Y, Ding R-L, Bu J. Effectiveness and safety of systemic therapy for moderate-to-severe atopic dermatitis: systematic review (JAK inhibitors and dupilumab show high efficacy). 2024.", "doi_pmid": "PMC11133567", "url": "https://citations.gxl.ai/papers/PMC11133567#L11", "retrieved": "2026-06-22", "corpus_tag": "pmc" }]
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Zheng Y, Ding R-L, Bu J. Effectiveness and safety of systemic therapy for moderate-to-severe atopic dermatitis: systematic review (JAK inhibitors and dupilumab show high efficacy). 2024.",
+              "doi_pmid": "PMC11133567",
+              "url": "https://citations.gxl.ai/papers/PMC11133567#L11",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
         }
       ],
       "gap": {
-        "efficacy_retention": [0.4, 0.7],
+        "efficacy_retention": [
+          0.4,
+          0.7
+        ],
         "gap_class": "SUBSTANTIAL",
         "evidence_quality": "indirect_cross_trial",
         "common_comparator": "topical/standard care and placebo",

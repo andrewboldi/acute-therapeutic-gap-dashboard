@@ -5,7 +5,8 @@
     "system": "Oncology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Non-small-cell lung cancer is the most common form of lung cancer (~85% of cases), arising when respiratory epithelial cells acquire driver mutations, often from tobacco smoke but also in never-smokers carrying EGFR or ALK alterations. The tumor grows in the lung and spreads to lymph nodes, the other lung, brain, bone, and liver, frequently producing few symptoms until advanced. It is the leading cause of cancer death worldwide because most cases are found late, after metastasis. Its behavior and treatment depend heavily on its molecular subtype, which determines whether targeted drugs or immunotherapy will work."
   },
   "burden": {
     "dalys": 46500000,
@@ -89,7 +90,10 @@
         "efficacy": {
           "endpoint": "overall survival (HR vs 1st-generation EGFR-TKI)",
           "value": 0.2,
-          "ci": [0.05, 0.36],
+          "ci": [
+            0.05,
+            0.36
+          ],
           "comparator": "gefitinib or erlotinib (1st-generation EGFR-TKI)",
           "trial_ref": {
             "source_type": "rct",
@@ -102,7 +106,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["rash", "diarrhea", "paronychia", "QTc prolongation", "rare cardiomyopathy / pneumonitis"]
+          "key_toxicities": [
+            "rash",
+            "diarrhea",
+            "paronychia",
+            "QTc prolongation",
+            "rare cardiomyopathy / pneumonitis"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -121,7 +131,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Osimertinib is a third-generation EGFR tyrosine-kinase inhibitor that selectively blocks the mutated EGFR protein driving the cancer's growth, and it penetrates the brain well to control metastases there. It shuts down the tumor's central growth signal, giving durable disease control with good tolerability."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -183,7 +194,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["rash", "diarrhea", "paronychia"]
+          "key_toxicities": [
+            "rash",
+            "diarrhea",
+            "paronychia"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -202,11 +217,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Generic first-generation EGFR inhibitors (gefitinib/erlotinib) block the same mutated EGFR signal and are themselves targeted therapies that capture the large majority of the survival benefit; they are less durable and offer weaker brain coverage than osimertinib but are far from inert."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.0, 0.0],
+        "efficacy_retention": [
+          0,
+          0
+        ],
         "gap_class": "MODERATE",
         "common_comparator": "1st-generation EGFR-TKI (gefitinib/erlotinib)",
         "endpoint": "overall survival (1 - HR)",
@@ -296,7 +315,10 @@
         "efficacy": {
           "endpoint": "progression-free survival (HR vs crizotinib)",
           "value": 0.57,
-          "ci": [0.42, 0.68],
+          "ci": [
+            0.42,
+            0.68
+          ],
           "comparator": "crizotinib (1st-generation ALK-TKI)",
           "trial_ref": {
             "source_type": "rct",
@@ -309,7 +331,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["myalgia", "anemia", "transaminitis", "photosensitivity", "bradycardia"]
+          "key_toxicities": [
+            "myalgia",
+            "anemia",
+            "transaminitis",
+            "photosensitivity",
+            "bradycardia"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -328,7 +356,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Alectinib is a second-generation, brain-penetrant ALK inhibitor that blocks the abnormal ALK fusion protein driving the tumor, producing multi-year disease control and excellent protection against brain metastases. It directly silences the oncogenic driver."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -377,7 +406,10 @@
         "mechanism_class": "platinum-doublet cytotoxic chemotherapy (pemetrexed + carboplatin/cisplatin)",
         "efficacy": {
           "endpoint": "progression-free survival (HR vs crizotinib)",
-          "value": [-0.3, 0.0],
+          "value": [
+            -0.3,
+            0
+          ],
           "comparator": "crizotinib (1st-generation ALK-TKI)",
           "trial_ref": {
             "source_type": "rct",
@@ -390,7 +422,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["neutropenia", "anemia", "nausea", "fatigue", "nephrotoxicity (cisplatin)"]
+          "key_toxicities": [
+            "neutropenia",
+            "anemia",
+            "nausea",
+            "fatigue",
+            "nephrotoxicity (cisplatin)"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -409,11 +447,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "No ALK-targeting drug is generic, so the best generic option is platinum-pemetrexed chemotherapy, which kills dividing cancer cells non-specifically by damaging DNA and blocking folate metabolism; it provides only months of disease control and little brain protection, far short of the ALK inhibitor."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.1, 0.25],
+        "efficacy_retention": [
+          0.1,
+          0.25
+        ],
         "gap_class": "TRANSFORMATIVE",
         "common_comparator": "platinum-pemetrexed chemotherapy (natural-history-adjacent for ALK+ PFS)",
         "endpoint": "progression-free survival (retained fraction vs alectinib)",
@@ -503,7 +545,10 @@
         "efficacy": {
           "endpoint": "progression-free survival (HR vs docetaxel)",
           "value": 0.34,
-          "ci": [0.15, 0.49],
+          "ci": [
+            0.15,
+            0.49
+          ],
           "comparator": "docetaxel",
           "trial_ref": {
             "source_type": "rct",
@@ -516,7 +561,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["transaminitis (hepatotoxicity)", "diarrhea", "nausea", "fatigue"],
+          "key_toxicities": [
+            "transaminitis (hepatotoxicity)",
+            "diarrhea",
+            "nausea",
+            "fatigue"
+          ],
           "discontinuation_rate": 0.1
         },
         "status": "approved",
@@ -536,7 +586,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Sotorasib is a covalent inhibitor that locks onto the mutant KRAS G12C protein and blocks its growth signaling; it improves the time to progression and shrinks tumors more often than chemotherapy, with an oral, better-tolerated profile, but does not extend overall survival beyond docetaxel."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -598,7 +649,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["neutropenia / febrile neutropenia", "neuropathy", "alopecia", "fatigue"]
+          "key_toxicities": [
+            "neutropenia / febrile neutropenia",
+            "neuropathy",
+            "alopecia",
+            "fatigue"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -617,11 +673,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Generic docetaxel is a taxane that kills dividing tumor cells by jamming their microtubule machinery; as the trial comparator it delivers essentially the same overall survival as sotorasib, so on that endpoint the generic fully matches the targeted agent."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.95, 1.0],
+        "efficacy_retention": [
+          0.95,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "common_comparator": "docetaxel",
         "endpoint": "overall survival",
@@ -715,7 +775,10 @@
         "efficacy": {
           "endpoint": "overall survival (HR vs platinum-doublet chemotherapy)",
           "value": 0.38,
-          "ci": [0.19, 0.52],
+          "ci": [
+            0.19,
+            0.52
+          ],
           "comparator": "platinum-doublet chemotherapy",
           "trial_ref": {
             "source_type": "rct",
@@ -728,7 +791,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["immune-mediated adverse events (pneumonitis, colitis, thyroid, hepatitis)", "fatigue", "rash"]
+          "key_toxicities": [
+            "immune-mediated adverse events (pneumonitis, colitis, thyroid, hepatitis)",
+            "fatigue",
+            "rash"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -747,7 +814,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Pembrolizumab is an anti-PD-1 checkpoint inhibitor that blocks the off-switch the tumor uses to evade T cells, unleashing the immune system to attack the cancer; in PD-L1-high tumors this roughly doubles long-term survival over chemotherapy, producing a durable tail of survivors."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -809,7 +877,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["neutropenia", "anemia", "nausea", "nephrotoxicity (cisplatin)", "fatigue"]
+          "key_toxicities": [
+            "neutropenia",
+            "anemia",
+            "nausea",
+            "nephrotoxicity (cisplatin)",
+            "fatigue"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -828,11 +902,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Generic platinum-doublet chemotherapy kills dividing cancer cells by cross-linking and disrupting DNA; it is meaningfully active and was the prior standard, but it cannot recruit the immune system, so it captures none of the durable immunotherapy survival increment over the shared baseline."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.0, 0.0],
+        "efficacy_retention": [
+          0,
+          0
+        ],
         "gap_class": "SUBSTANTIAL",
         "common_comparator": "platinum-doublet chemotherapy",
         "endpoint": "overall survival (1 - HR)",

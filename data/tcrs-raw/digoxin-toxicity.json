@@ -1,5 +1,8 @@
 {
   "disease_id": "digoxin-toxicity",
+  "node": {
+    "description": "Digoxin toxicity is poisoning by the cardiac drug digoxin, which works by inhibiting the sodium-potassium pump (Na/K-ATPase) in heart and other cells; in excess it over-inhibits this pump, deranging the heart's electrical activity and calcium handling and driving potassium out of cells into the blood. The result is dangerous slow or fast arrhythmias, heart block, and life-threatening hyperkalemia. It is dangerous because severe toxicity can cause fatal cardiac arrhythmias unless the drug is neutralized."
+  },
   "burden": {
     "dalys": null,
     "mortality": 28,
@@ -168,7 +171,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Digoxin immune Fab is an antibody fragment that binds free digoxin in the blood with extremely high affinity, greater than digoxin's affinity for its own Na/K-ATPase target, so it pulls digoxin off the pump and mops up circulating drug; the inactive Fab-digoxin complexes are then cleared by the kidneys, rapidly reversing the arrhythmias and hyperkalemia."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -365,7 +369,8 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Generic supportive drugs only temporize without removing digoxin: atropine speeds a dangerously slow heart rate, magnesium and lidocaine suppress ventricular arrhythmias, and insulin-dextrose drives excess potassium back into cells, but none neutralizes the digoxin or reverses the underlying intoxication."
       },
       "emerging": [],
       "gap": {

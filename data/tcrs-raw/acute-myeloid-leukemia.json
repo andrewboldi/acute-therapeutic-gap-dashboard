@@ -5,7 +5,8 @@
     "system": "Oncology",
     "type": "disease",
     "chronicity": "acute",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Acute myeloid leukemia is a cancer of the bone marrow in which immature myeloid cells (blasts) acquire mutations that lock them in an unregulated, proliferating state and block their maturation into normal blood cells. The marrow fills with useless blasts, crowding out normal production of red cells, white cells, and platelets, causing anemia, infection, and bleeding. Untreated it is rapidly fatal within weeks to months."
   },
   "burden": {
     "dalys": 4135056,
@@ -175,7 +176,10 @@
         "efficacy": {
           "endpoint": "overall survival (1 - HR vs 7+3 alone)",
           "value": 0.23,
-          "ci": [0.05, 0.37],
+          "ci": [
+            0.05,
+            0.37
+          ],
           "comparator": "placebo + 7+3 (daunorubicin/cytarabine) intensive chemotherapy",
           "trial_ref": {
             "source_type": "fda_label",
@@ -236,7 +240,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Standard '7+3' chemotherapy (cytarabine, which corrupts DNA synthesis, plus an anthracycline like daunorubicin that poisons topoisomerase and intercalates DNA) kills the rapidly dividing blasts, while midostaurin adds a FLT3 inhibitor that shuts off the mutated FLT3 growth signal driving these particular leukemic cells. Blocking that oncogenic driver on top of chemo deepens the kill."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -377,7 +382,7 @@
         "mechanism_class": "Generic '7+3' intensive induction WITHOUT the FLT3 inhibitor: cytarabine 100-200 mg/m2/day continuous IV x7 days + an anthracycline (daunorubicin 60-90 mg/m2/day x3, or idarubicin 12 mg/m2/day x3), then high-dose cytarabine consolidation, with allogeneic HSCT consolidation for FLT3-mutated/intermediate-adverse risk. Every component is a multi-source generic; curative in a meaningful fraction (cure ~35-45% under age 60), especially with allo-HSCT. This is the same backbone that anchors the frontier regimen; only the targeted midostaurin add-on is missing.",
         "efficacy": {
           "endpoint": "overall survival (1 - HR vs 7+3 alone, common comparator)",
-          "value": 0.0,
+          "value": 0,
           "comparator": "placebo + 7+3 (daunorubicin/cytarabine) intensive chemotherapy (= itself, the RATIFY control arm)",
           "trial_ref": {
             "source_type": "fda_label",
@@ -437,7 +442,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Generic '7+3' induction uses cytarabine (an antimetabolite that halts leukemic-cell DNA replication) plus an anthracycline (daunorubicin or idarubicin) that damages DNA and topoisomerase, to clear the marrow of dividing blasts and restore normal blood production, without the FLT3-targeted add-on."
       },
       "emerging": [
         {
@@ -495,7 +501,11 @@
             }
           },
           "safety": {
-            "key_toxicities": ["QT prolongation (quizartinib)", "myelosuppression", "uncertain comparative benefit-risk vs midostaurin"]
+            "key_toxicities": [
+              "QT prolongation (quizartinib)",
+              "myelosuppression",
+              "uncertain comparative benefit-risk vs midostaurin"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -515,7 +525,10 @@
         "efficacy_retention": 0.77,
         "evidence_quality": "head_to_head",
         "gap_class": "MODERATE",
-        "uncertainty": [0.63, 0.95]
+        "uncertainty": [
+          0.63,
+          0.95
+        ]
       },
       "guideline_anchor": [
         {
@@ -653,7 +666,10 @@
         "efficacy": {
           "endpoint": "overall survival (median, months) and 1-HR vs azacitidine alone",
           "value": 14.7,
-          "ci": [11.9, 18.7],
+          "ci": [
+            11.9,
+            18.7
+          ],
           "comparator": "azacitidine monotherapy + placebo (VIALE-A control arm)",
           "trial_ref": {
             "source_type": "fda_label",
@@ -715,7 +731,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Venetoclax blocks BCL-2, a survival protein leukemic cells use to evade programmed death, tipping them back into apoptosis, while azacitidine is a hypomethylating agent that reactivates silenced genes and is directly toxic to the blasts. The combination kills leukemia in patients too frail for intensive chemotherapy."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -815,7 +832,10 @@
         "efficacy": {
           "endpoint": "overall survival (median months) and 1-HR vs the common comparator (= itself, VIALE-A control)",
           "value": 9.6,
-          "ci": [7.4, 12.7],
+          "ci": [
+            7.4,
+            12.7
+          ],
           "comparator": "azacitidine monotherapy (VIALE-A placebo+azacitidine control arm; c0 = itself)",
           "trial_ref": {
             "source_type": "fda_label",
@@ -875,7 +895,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Hypomethylating-agent monotherapy with generic azacitidine (or decitabine) incorporates into the leukemic cells' DNA and reverses the abnormal methylation that keeps them malignant, slowing blast proliferation and partially restoring normal marrow function, without the venetoclax pro-apoptotic partner."
       },
       "emerging": [
         {
@@ -933,7 +954,11 @@
             }
           },
           "safety": {
-            "key_toxicities": ["infusion reactions / anemia (magrolimab)", "differentiation syndrome (menin/IDH inhibitors)", "added myelosuppression in triplets"]
+            "key_toxicities": [
+              "infusion reactions / anemia (magrolimab)",
+              "differentiation syndrome (menin/IDH inhibitors)",
+              "added myelosuppression in triplets"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -953,7 +978,10 @@
         "efficacy_retention": 0.65,
         "evidence_quality": "head_to_head",
         "gap_class": "SUBSTANTIAL",
-        "uncertainty": [0.52, 0.85]
+        "uncertainty": [
+          0.52,
+          0.85
+        ]
       },
       "guideline_anchor": [
         {

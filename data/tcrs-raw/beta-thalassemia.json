@@ -5,7 +5,8 @@
     "system": "Hematology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Beta-thalassemia is an inherited blood disorder in which mutations reduce or abolish production of the beta-globin chains of hemoglobin. The resulting imbalance of globin chains makes red cells fragile and ineffective, so they are produced poorly and destroyed early (ineffective erythropoiesis), causing severe anemia. In transfusion-dependent disease, lifelong transfusions sustain the patient but cause iron overload that damages the heart, liver, and endocrine organs."
   },
   "burden": {
     "dalys": 817875,
@@ -29,7 +30,11 @@
   "tcrs": [
     {
       "disease_id": "beta-thalassemia",
-      "stratum": { "line_of_therapy": "1L", "biomarker": "transfusion-dependent beta-thalassemia", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "biomarker": "transfusion-dependent beta-thalassemia",
+        "population": "adult"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "disease_modifying",
@@ -138,7 +143,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["thromboembolism (with prior risk factors)", "bone pain", "arthralgia", "hypertension", "extramedullary hematopoiesis progression (rare)"],
+          "key_toxicities": [
+            "thromboembolism (with prior risk factors)",
+            "bone pain",
+            "arthralgia",
+            "hypertension",
+            "extramedullary hematopoiesis progression (rare)"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -158,7 +169,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Regular red-cell transfusions correct the anemia caused by the failure to make functional hemoglobin, while iron chelators (deferasirox/deferiprone/deferoxamine) bind and remove the iron that accumulates from those transfusions to protect the organs; luspatercept, an erythroid maturation agent, promotes late-stage red-cell maturation to reduce how often transfusions are needed."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -263,7 +275,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["transfusional iron overload (mitigated by chelation)", "agranulocytosis/neutropenia (deferiprone)", "renal/hepatic effects (deferasirox)", "alloimmunization", "infusion burden (deferoxamine)"],
+          "key_toxicities": [
+            "transfusional iron overload (mitigated by chelation)",
+            "agranulocytosis/neutropenia (deferiprone)",
+            "renal/hepatic effects (deferasirox)",
+            "alloimmunization",
+            "infusion burden (deferoxamine)"
+          ],
           "discontinuation_rate": null
         },
         "status": "guideline_preferred",
@@ -283,7 +301,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Lifelong transfusions plus generic iron chelation (deferasirox, deferiprone, or deferoxamine, alone or combined) form the survival-determining backbone: transfusions overcome the anemia and the chelators clear transfusional iron to prevent organ damage, without the on-patent luspatercept add-on that reduces transfusion frequency."
       },
       "emerging": [
         {
@@ -345,7 +364,11 @@
             }
           },
           "safety": {
-            "key_toxicities": ["myeloablative busulfan conditioning toxicity", "no redosing", "insertional/long-term risks (surveillance ongoing)"],
+            "key_toxicities": [
+              "myeloablative busulfan conditioning toxicity",
+              "no redosing",
+              "insertional/long-term risks (surveillance ongoing)"
+            ],
             "discontinuation_rate": null
           },
           "status": "investigational",
@@ -363,7 +386,10 @@
         }
       ],
       "gap": {
-        "efficacy_retention": [0.7, 0.85],
+        "efficacy_retention": [
+          0.7,
+          0.85
+        ],
         "gap_class": "MODERATE",
         "common_comparator": "transfusion + chelation backbone (survival / transfusion burden)",
         "endpoint": "Transfusion burden reduction / prevention of iron-overload organ damage",

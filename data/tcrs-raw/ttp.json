@@ -1,5 +1,8 @@
 {
   "disease_id": "ttp",
+  "node": {
+    "description": "Thrombotic thrombocytopenic purpura (TTP) is a rare, rapidly fatal blood emergency. It is caused by a deficiency of ADAMTS13, the enzyme that normally chops up oversized von Willebrand factor (a clotting protein) - usually because an autoantibody destroys it. Without ADAMTS13, ultra-large von Willebrand factor multimers accumulate and snare platelets into tiny clots throughout the small vessels of the body. These microclots consume platelets (causing bleeding), shred passing red blood cells (causing anemia), and starve organs like the brain and kidneys of blood. It is dangerous because untreated it kills within days, but is highly treatable if recognized fast."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -27,6 +30,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Plasma exchange is the lifesaving core: it removes the patient's ADAMTS13 autoantibody and the ultra-large von Willebrand factor multimers while replacing the missing ADAMTS13 enzyme from donor plasma. Corticosteroids suppress autoantibody production, caplacizumab (an anti-von Willebrand factor nanobody) blocks the platelet clumping immediately, and rituximab depletes the B cells making the antibody to prevent relapse.",
         "drugs": [
           {
             "inn": "plasma exchange (therapeutic)",
@@ -298,6 +302,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "The generic backbone keeps the survival-critical elements: plasma exchange removes the autoantibody and giant von Willebrand factor while restoring ADAMTS13, corticosteroids dampen autoantibody production, and rituximab (available as a biosimilar) depletes the antibody-producing B cells - achieving survival and ADAMTS13 recovery without the rapid platelet-protective effect of the anti-von Willebrand factor nanobody.",
         "drugs": [
           {
             "inn": "plasma exchange (therapeutic)",

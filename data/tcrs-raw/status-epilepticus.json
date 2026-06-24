@@ -1,5 +1,8 @@
 {
   "disease_id": "status-epilepticus",
+  "node": {
+    "description": "Status epilepticus is a prolonged seizure (or repeated seizures without recovery between them) that has become a self-sustaining emergency. Normally a seizure self-terminates, but here the brain's inhibitory braking system (GABA) fails while excitatory signaling persists, so abnormal electrical activity continues unchecked. The ongoing seizure activity is dangerous because sustained neuronal firing causes excitotoxic brain injury, and the systemic effects (high temperature, acidosis, breathing compromise) damage other organs. The longer it continues the harder it is to stop and the worse the outcome, making rapid treatment critical."
+  },
   "burden": {
     "dalys": null,
     "mortality": 0.26,
@@ -27,6 +30,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "After first-line benzodiazepines fail, these second-line IV anti-seizure drugs are loaded to shut down the self-sustaining electrical storm: levetiracetam modulates synaptic vesicle release, fosphenytoin blocks voltage-gated sodium channels to stop repetitive neuronal firing, and valproate works through multiple mechanisms including boosting GABA - any one can halt the ongoing seizure and prevent excitotoxic injury.",
         "drugs": [
           {
             "inn": "levetiracetam",
@@ -237,6 +241,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: the standard second-line agents - generic levetiracetam, fosphenytoin, and valproate - are themselves generic and stop the seizure by, respectively, modulating vesicle release, blocking sodium channels to silence runaway firing, and enhancing GABAergic inhibition.",
         "drugs": [
           {
             "inn": "levetiracetam",

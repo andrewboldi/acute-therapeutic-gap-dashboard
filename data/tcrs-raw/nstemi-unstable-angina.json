@@ -1,5 +1,8 @@
 {
   "disease_id": "nstemi-unstable-angina",
+  "node": {
+    "description": "NSTEMI and unstable angina (together, non-ST-elevation acute coronary syndromes) occur when an atherosclerotic plaque in a coronary artery ruptures or erodes and a clot partially blocks blood flow to the heart muscle. The reduced flow starves part of the heart of oxygen, causing chest pain at rest; if cells actually die, troponin rises and it is an NSTEMI. It is dangerous because the partial blockage can progress to a complete one, causing a larger heart attack, dangerous arrhythmias, or death. It is one of the most common acute presentations of coronary disease, the world's leading killer."
+  },
   "burden": {
     "dalys": 188360600,
     "mortality": 8991600,
@@ -38,10 +41,26 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "10300065", "expiry": "2036-01-27", "use_code": null },
-                { "patent_no": "8425934", "expiry": "2030-04-17", "use_code": null },
-                { "patent_no": "8425934*PED", "expiry": "2030-10-17", "use_code": null },
-                { "patent_no": "10300065*PED", "expiry": "2036-07-27", "use_code": null }
+                {
+                  "patent_no": "10300065",
+                  "expiry": "2036-01-27",
+                  "use_code": null
+                },
+                {
+                  "patent_no": "8425934",
+                  "expiry": "2030-04-17",
+                  "use_code": null
+                },
+                {
+                  "patent_no": "8425934*PED",
+                  "expiry": "2030-10-17",
+                  "use_code": null
+                },
+                {
+                  "patent_no": "10300065*PED",
+                  "expiry": "2036-07-27",
+                  "use_code": null
+                }
               ],
               "cliff_date": "2036-07-27",
               "sources": [
@@ -218,7 +237,10 @@
         "efficacy": {
           "endpoint": "composite of vascular death, MI, or stroke at 12 months (RRR)",
           "value": 0.16,
-          "ci": [0.08, 0.23],
+          "ci": [
+            0.08,
+            0.23
+          ],
           "comparator": "clopidogrel + aspirin + invasive/anticoagulation backbone",
           "trial_ref": {
             "source_type": "rct",
@@ -308,7 +330,8 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "The strategy opens or stabilizes the clot-narrowed artery (early invasive angiography +/- stenting) while drugs prevent further clotting and protect the heart: ticagrelor plus aspirin are dual antiplatelets that block platelet aggregation on the ruptured plaque, an anticoagulant (heparin/enoxaparin) blocks the clotting cascade, and a high-intensity statin stabilizes the plaque for secondary prevention. Ticagrelor's potent, fast P2Y12 blockade reduces death, heart attack, and stroke versus clopidogrel."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -322,7 +345,11 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "10300065*PED", "expiry": "2036-07-27", "use_code": null }
+                {
+                  "patent_no": "10300065*PED",
+                  "expiry": "2036-07-27",
+                  "use_code": null
+                }
               ],
               "cliff_date": "2036-07-27",
               "sources": [
@@ -499,7 +526,10 @@
         "efficacy": {
           "endpoint": "composite of vascular death, MI, or stroke at 12 months (RRR)",
           "value": 0.16,
-          "ci": [0.08, 0.23],
+          "ci": [
+            0.08,
+            0.23
+          ],
           "comparator": "clopidogrel + aspirin + invasive/anticoagulation backbone",
           "trial_ref": {
             "source_type": "rct",
@@ -552,7 +582,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The generic regimen is the same: the potent P2Y12 inhibitor at the efficacy frontier (ticagrelor, or prasugrel) is itself now generic, paired with generic aspirin, generic enoxaparin (used to sidestep the heparin shortage), and a generic high-intensity statin, so it delivers identical antiplatelet, anticoagulant, and plaque-stabilizing benefit with no efficacy sacrificed."
       },
       "emerging": [
         {
@@ -631,10 +662,13 @@
       ],
       "gap": {
         "endpoint_compared": "composite of vascular death, MI, or stroke at 12 months — generic-best and frontier are the SAME ticagrelor (or prasugrel) + aspirin + anticoagulation + high-intensity statin regimen on an early-invasive backbone. The potent P2Y12 inhibitor at the efficacy frontier (ticagrelor, nGen=17; prasugrel, nGen=5) is itself generic, as are aspirin, enoxaparin/fondaparinux, and atorvastatin, so generic-best == frontier and no efficacy is sacrificed. Clopidogrel (also generic) is inferior per PLATO (9.8% vs 11.7%, HR 0.84) but is NOT needed — this is a gap CLOSED by generic entry, not an open gap. The only non-efficacy caveat is the active unfractionated-heparin shortage, which generic-best routes around by using non-shortage generic enoxaparin.",
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1.0, 1.0]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

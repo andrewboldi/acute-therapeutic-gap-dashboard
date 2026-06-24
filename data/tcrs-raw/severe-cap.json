@@ -1,5 +1,8 @@
 {
   "disease_id": "severe-cap",
+  "node": {
+    "description": "Severe community-acquired pneumonia is a serious lung infection, caught outside the hospital, that has progressed to the point of requiring intensive care - for breathing support or for shock. Bacteria (or sometimes viruses) multiply in the air sacs of the lung, which fill with pus and inflammatory fluid; this blocks oxygen transfer into the blood and, when the immune response spills over, can trigger sepsis and respiratory failure. It most often endangers older adults and people with chronic heart or lung disease or weakened immunity, and it matters because severe pneumonia is a leading infectious cause of death, driven by both the failing lungs and the systemic inflammatory response."
+  },
   "burden": {
     "dalys": null,
     "mortality": 2500000,
@@ -28,6 +31,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "A beta-lactam (ceftriaxone) kills the typical bacteria causing the pneumonia by blocking cell-wall synthesis, while a macrolide (azithromycin) covers 'atypical' organisms and adds an anti-inflammatory effect; together they clear the infection filling the air sacs. Adjunctive hydrocortisone calms the overshooting inflammatory response that drives respiratory failure and shock in severe cases.",
         "drugs": [
           {
             "inn": "ceftriaxone",
@@ -208,6 +212,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical in approach using generic agents: a generic beta-lactam plus a generic macrolide (or a generic respiratory fluoroquinolone) eradicate typical and atypical pathogens, generic vancomycin and piperacillin-tazobactam extend coverage to MRSA and Pseudomonas when needed, and generic hydrocortisone dampens the harmful inflammatory surge.",
         "drugs": [
           {
             "inn": "ceftriaxone",

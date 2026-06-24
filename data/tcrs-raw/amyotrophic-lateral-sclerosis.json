@@ -5,7 +5,8 @@
     "system": "Neurological",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "ALS is a relentless neurodegenerative disease in which the motor neurons that drive voluntary movement, both upper neurons in the brain and lower neurons in the spinal cord, progressively die. As the muscles they control lose their nerve supply, patients develop spreading weakness, wasting, and paralysis, eventually losing the ability to move, speak, swallow, and breathe. It is usually fatal within a few years, most often from respiratory failure."
   },
   "burden": {
     "dalys": 1034606,
@@ -29,7 +30,10 @@
   "tcrs": [
     {
       "disease_id": "amyotrophic-lateral-sclerosis",
-      "stratum": { "line_of_therapy": "disease-modifying (sporadic / non-SOD1 ALS)", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "disease-modifying (sporadic / non-SOD1 ALS)",
+        "population": "adult"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "disease_modifying",
@@ -105,7 +109,14 @@
           }
         },
         "safety": {
-          "key_toxicities": ["elevated transaminases (requires LFT monitoring)", "asthenia / fatigue", "nausea", "dizziness", "neutropenia (rare)", "for IV edaravone: bruising, gait disturbance, infusion reactions, sulfite hypersensitivity"],
+          "key_toxicities": [
+            "elevated transaminases (requires LFT monitoring)",
+            "asthenia / fatigue",
+            "nausea",
+            "dizziness",
+            "neutropenia (rare)",
+            "for IV edaravone: bruising, gait disturbance, infusion reactions, sulfite hypersensitivity"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -139,7 +150,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Riluzole reduces excitotoxicity by inhibiting glutamate release, lessening the excess glutamate stimulation thought to help kill motor neurons, and is the one drug proven to extend survival. The frontier regimen adds IV edaravone, a free-radical scavenger that reduces the oxidative stress damaging these neurons, plus multidisciplinary supportive care."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -216,7 +228,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["elevated transaminases (LFT monitoring)", "asthenia / fatigue", "nausea", "dizziness", "for IV edaravone: infusion reactions, sulfite hypersensitivity"],
+          "key_toxicities": [
+            "elevated transaminases (LFT monitoring)",
+            "asthenia / fatigue",
+            "nausea",
+            "dizziness",
+            "for IV edaravone: infusion reactions, sulfite hypersensitivity"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -241,7 +259,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Identical to the frontier: generic riluzole curbs glutamate-driven excitotoxic motor-neuron death to prolong survival, and generic IV edaravone scavenges damaging free radicals, alongside multidisciplinary support. Both disease-modifying agents are generic."
       },
       "emerging": [
         {
@@ -290,7 +309,10 @@
           "mechanism_class": "intrathecal antisense oligonucleotide (ASO) that degrades SOD1 mRNA via RNase H - on-patent disease-modifier ONLY for SOD1-mutation ALS (~2% of all ALS); accelerated approval based on neurofilament reduction, did NOT meet the functional primary endpoint",
           "efficacy": {
             "endpoint": "change in ALSFRS-R at 28 weeks vs placebo (VALOR primary endpoint) and plasma neurofilament light chain reduction; SOD1-ALS only",
-            "value": [0, 0],
+            "value": [
+              0,
+              0
+            ],
             "comparator": "placebo (VALOR phase 3, SOD1-ALS)",
             "trial_ref": {
               "source_type": "systematic_review",
@@ -308,7 +330,16 @@
               }
             }
           },
-          "safety": { "key_toxicities": ["serious neurologic events: myelitis, aseptic/chemical meningitis, radiculopathy, raised intracranial pressure, papilledema (~7%)", "CSF pleocytosis", "headache", "back pain", "procedure-related (lumbar puncture)"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "serious neurologic events: myelitis, aseptic/chemical meningitis, radiculopathy, raised intracranial pressure, papilledema (~7%)",
+              "CSF pleocytosis",
+              "headache",
+              "back pain",
+              "procedure-related (lumbar puncture)"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "approved",
           "evidence": [
             {
@@ -325,10 +356,16 @@
       ],
       "gap": {
         "endpoint_compared": "Tracheostomy-free survival and ALSFRS-R functional decline in sporadic (non-SOD1) ALS. The disease-modifying frontier for this stratum - riluzole (survival HR 0.84) plus IV edaravone (ALSFRS-R slowing) plus multidisciplinary supportive care - is now ENTIRELY assemblable from generic molecules: riluzole (4 ANDA) and IV edaravone (3 ANDA) are both generic. frontier_soc == generic_best, so efficacy_retention approx 1 / NEGLIGIBLE for non-SOD1 ALS. The only non-generic frontier elements are branded oral edaravone (Radicava ORS, a convenience formulation over generic IV) and the SOD1-specific antisense drug tofersen (separate ~2% subgroup, on-patent, functional benefit unproven). Critically, ALS remains poorly treatable with EITHER frontier or generic regimens - the absolute survival/functional gains are modest in both cases (riluzole ~2-3 months; edaravone modest functional slowing) - an honest assessment.",
-        "efficacy_retention": [0.9, 1],
+        "efficacy_retention": [
+          0.9,
+          1
+        ],
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [0.8, 1]
+        "uncertainty": [
+          0.8,
+          1
+        ]
       },
       "guideline_anchor": [
         {

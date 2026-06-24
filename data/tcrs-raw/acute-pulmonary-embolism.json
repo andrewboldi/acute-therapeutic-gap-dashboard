@@ -128,7 +128,10 @@
         "mechanism_class": "Primary reperfusion for hemodynamically unstable (high-risk/massive) PE: systemic IV thrombolysis with alteplase (recombinant tPA, 100 mg over 2 h, or accelerated/reduced dose) to lyse the obstructing clot and unload the right ventricle, PLUS immediate anticoagulation with IV unfractionated heparin; catheter-directed therapy or surgical pulmonary embolectomy as alternatives when thrombolysis is contraindicated/failed. Long-term (>=3 months) anticoagulation transitions to a DOAC (rivaroxaban or apixaban), preferred over a vitamin-K antagonist (ESC 2019 I,A).",
         "efficacy": {
           "endpoint": "all-cause mortality / hemodynamic outcome vs anticoagulation alone",
-          "value": [0.10, 0.30],
+          "value": [
+            0.1,
+            0.3
+          ],
           "comparator": "anticoagulation (heparin) alone, no reperfusion",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -191,7 +194,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "fda"
           }
-        ]
+        ],
+        "mechanism_explained": "For unstable, high-risk PE, systemic thrombolysis with alteplase (recombinant tPA) activates plasmin to rapidly dissolve the obstructing clot and unload the failing right ventricle, followed by an anticoagulant such as rivaroxaban (a factor Xa inhibitor) to stop new clot from forming. Lysing the clot reverses the hemodynamic collapse."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -386,7 +390,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "A fully generic high-risk regimen uses immediate IV unfractionated heparin to anticoagulate and halt clot propagation, with reperfusion achieved mechanically by surgical embolectomy or catheter thrombectomy, then transition to generic oral rivaroxaban. The clot is cleared physically rather than with a branded lytic."
       },
       "emerging": [
         {
@@ -464,10 +469,16 @@
       ],
       "gap": {
         "endpoint_compared": "Mortality/hemodynamic reperfusion outcome in high-risk PE. Common comparator c_0 = anticoagulation alone. FRONTIER = systemic thrombolysis (alteplase) + heparin: high-risk 30-day survival 16% vs 6% (Zhang meta-analysis), the largest reperfusion mortality signal. GENERIC-BEST = heparin + surgical/catheter embolectomy (no generic thrombolytic exists) + generic DOAC/warfarin: in the only matched comparison, surgical embolectomy gave in-hospital mortality 16.6% vs 25.0% for systemic thrombolysis (p=0.765, non-inferior, numerically better). R computed on mortality: the generic non-lytic reperfusion arm retains essentially the full mortality benefit of thrombolysis (point ~1.0), but evidence is INDIRECT (no head-to-head RCT in shock; embolectomy is observational/Tier-5 and patient-selected; thrombolysis high-risk data are meta-analytic). The residual gap is operational, not efficacy: a generic SYSTEMIC thrombolytic does not exist (alteplase/tenecteplase are sole-source biologics), so the fastest pharmacologic reperfusion is unavailable generically — where embolectomy/catheter access is not timely, an acute reperfusion gap is real. R range reflects this indirectness and the lytic-availability gap.",
-        "efficacy_retention": [0.7, 1.0],
+        "efficacy_retention": [
+          0.7,
+          1
+        ],
         "evidence_quality": "indirect_cross_trial",
         "gap_class": "MODERATE",
-        "uncertainty": [0.7, 1.0]
+        "uncertainty": [
+          0.7,
+          1
+        ]
       },
       "guideline_anchor": [
         {
@@ -505,5 +516,8 @@
       "last_verified": "2026-06-22",
       "state": "verified"
     }
-  ]
+  ],
+  "node": {
+    "description": "A pulmonary embolism is a clot, usually traveling from a leg vein, that lodges in the pulmonary arteries and blocks blood flow through the lungs. This obstruction strains the right side of the heart and impairs oxygenation; a large ('massive') clot can acutely overwhelm the right ventricle and cause shock or sudden death. Restoring flow and preventing further clot are the immediate goals."
+  }
 }

@@ -5,7 +5,8 @@
     "system": "Dermatology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Acne develops when hair-follicle pores become plugged by excess sebum (skin oil) and sticky shed skin cells, creating a clogged environment where the bacterium Cutibacterium (Propionibacterium) acnes overgrows and triggers inflammation. The resulting red papules, pustules, and deep nodules can scar permanently. Severe nodulocystic acne is disfiguring and, beyond the skin damage, carries a substantial psychological and social burden."
   },
   "burden": {
     "dalys": 5125473,
@@ -29,7 +30,12 @@
   "tcrs": [
     {
       "disease_id": "acne-vulgaris",
-      "stratum": { "line_of_therapy": "systemic therapy for severe / nodulocystic / treatment-resistant acne", "biomarker": null, "stage": "severe (conglobata / nodular-cystic) or moderate resistant to topicals+antibiotics", "population": "adolescents and adults" },
+      "stratum": {
+        "line_of_therapy": "systemic therapy for severe / nodulocystic / treatment-resistant acne",
+        "biomarker": null,
+        "stage": "severe (conglobata / nodular-cystic) or moderate resistant to topicals+antibiotics",
+        "population": "adolescents and adults"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "curative",
@@ -100,7 +106,15 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["teratogenicity (iPLEDGE REMS)", "mucocutaneous dryness/cheilitis", "dyslipidemia", "transaminase elevation"], "discontinuation_rate": null },
+        "safety": {
+          "key_toxicities": [
+            "teratogenicity (iPLEDGE REMS)",
+            "mucocutaneous dryness/cheilitis",
+            "dyslipidemia",
+            "transaminase elevation"
+          ],
+          "discontinuation_rate": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -121,7 +135,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Oral isotretinoin (13-cis-retinoic acid) attacks every driver of acne at once: it shrinks the sebaceous glands so they make far less oil, normalizes the shedding of follicular skin cells so pores stop clogging, starves C. acnes of its oily habitat, and dampens inflammation. Because it resets the follicle environment, a single course produces lasting remission in roughly two-thirds of patients."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -234,7 +249,14 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["teratogenicity (iPLEDGE REMS)", "mucocutaneous dryness", "dyslipidemia"], "discontinuation_rate": null },
+        "safety": {
+          "key_toxicities": [
+            "teratogenicity (iPLEDGE REMS)",
+            "mucocutaneous dryness",
+            "dyslipidemia"
+          ],
+          "discontinuation_rate": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -246,7 +268,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The same generic isotretinoin molecule and the same near-curative mechanism: it shrinks oil glands, unclogs follicles, suppresses C. acnes, and calms inflammation. For milder disease, generic topical retinoids plus benzoyl peroxide unplug pores and kill bacteria directly on the skin."
       },
       "emerging": [],
       "gap": {

@@ -159,6 +159,8 @@ const AbsoluteEfficacyZ = z.preprocess(
 const RegimenZ = z.object({
   drugs: z.array(DrugComponentZ),
   mechanism_class: z.string(),
+  // Optional plain-language explainer; absent → undefined, null tolerated.
+  mechanism_explained: nn(z.string()),
   efficacy: EfficacyProfileZ,
   safety: SafetyOrDefaultZ,
   cost: CostEstimateZ,

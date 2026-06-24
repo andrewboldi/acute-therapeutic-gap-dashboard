@@ -1,5 +1,6 @@
 import { expect, test } from "vitest";
 import type { EvidenceRef } from "@acute/shared";
+import { nodeFromRaw } from "../finalize";
 import { makeEvidenceRef, validateTCR } from "./validate";
 
 const guidelineRef = makeEvidenceRef({
@@ -122,4 +123,47 @@ test("absolute_efficacy is optional — absent and null both pass (fail-closed)"
   (withNull.frontier_soc as Record<string, unknown>).absolute_efficacy = null;
   const parsed = validateTCR(withNull);
   expect(parsed.frontier_soc.absolute_efficacy).toBeNull();
+});
+
+test("regimen.mechanism_explained validates and round-trips", () => {
+  const fixture = tcrFixture({ frontierEvidence: [guidelineRef] });
+  (fixture.frontier_soc as Record<string, unknown>).mechanism_explained =
+    "Adrenaline reverses the airway swelling and low blood pressure of anaphylaxis within minutes.";
+  const tcr = validateTCR(fixture);
+  expect(tcr.frontier_soc.mechanism_explained).toMatch(/Adrenaline reverses/);
+});
+
+test("regimen.mechanism_explained is optional — absent → undefined, null tolerated", () => {
+  // absent
+  const noField = validateTCR(tcrFixture({ frontierEvidence: [guidelineRef] }));
+  expect(noField.frontier_soc.mechanism_explained).toBeUndefined();
+
+  // explicit null coerces to undefined (agents emit null for "not applicable")
+  const withNull = tcrFixture({ frontierEvidence: [guidelineRef] });
+  (withNull.frontier_soc as Record<string, unknown>).mechanism_explained = null;
+  const parsed = validateTCR(withNull);
+  expect(parsed.frontier_soc.mechanism_explained).toBeUndefined();
+});
+
+test("node.description flows from the raw node block into the built DiseaseNode", () => {
+  const description =
+    "Asthma is reversible airway narrowing driven by chronic bronchial inflammation.";
+  const node = nodeFromRaw({
+    disease_id: "asthma",
+    node: { name: "Asthma", system: "Respiratory", description, chronicity: "chronic", lifestyle_modifiable: false },
+    tcrs: [],
+  });
+  expect(node.description).toBe(description);
+  // confirm the app-facing fields keep passing through alongside description
+  expect(node.chronicity).toBe("chronic");
+  expect(node.lifestyle_modifiable).toBe(false);
+});
+
+test("node.description is optional — absent → undefined in the built node", () => {
+  const node = nodeFromRaw({
+    disease_id: "asthma",
+    node: { name: "Asthma", system: "Respiratory" },
+    tcrs: [],
+  });
+  expect(node.description).toBeUndefined();
 });

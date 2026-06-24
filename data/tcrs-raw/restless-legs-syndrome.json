@@ -5,7 +5,8 @@
     "system": "Neurological",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Restless legs syndrome (Willis-Ekbom disease) is a chronic neurological disorder causing an irresistible urge to move the legs, usually with uncomfortable sensations, that worsens at rest and in the evening and is relieved by movement. It is linked to disturbed dopamine signaling and low brain iron, which together dysregulate the sensorimotor circuits controlling the limbs. It is not life-threatening but the relentless nighttime symptoms fragment sleep and impair daytime function and quality of life. It matters as a common, treatable disorder where iron repletion and the choice of drug class (to avoid worsening over time) are central."
   },
   "burden": {
     "dalys": null,
@@ -29,7 +30,10 @@
   "tcrs": [
     {
       "disease_id": "restless-legs-syndrome",
-      "stratum": { "line_of_therapy": "1L (moderate-to-severe primary RLS requiring pharmacotherapy)", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L (moderate-to-severe primary RLS requiring pharmacotherapy)",
+        "population": "adult"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "symptomatic",
@@ -105,7 +109,14 @@
           }
         },
         "safety": {
-          "key_toxicities": ["somnolence", "dizziness", "fatigue", "weight gain", "peripheral edema", "(gabapentinoids avoid the dopaminergic augmentation and impulse-control disorders seen with dopamine agonists)"],
+          "key_toxicities": [
+            "somnolence",
+            "dizziness",
+            "fatigue",
+            "weight gain",
+            "peripheral edema",
+            "(gabapentinoids avoid the dopaminergic augmentation and impulse-control disorders seen with dopamine agonists)"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -139,7 +150,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Alpha-2-delta ligands (gabapentin, pregabalin) calm the overexcitable sensorimotor circuits by dampening calcium-channel-mediated neurotransmitter release, relieving the urge-to-move and sensory symptoms without the worsening-over-time (augmentation) that plagues dopamine drugs; iron repletion corrects the low brain iron that underlies the disorder. Together they control the symptoms."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -216,7 +228,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["somnolence", "dizziness", "fatigue", "weight gain", "peripheral edema"],
+          "key_toxicities": [
+            "somnolence",
+            "dizziness",
+            "fatigue",
+            "weight gain",
+            "peripheral edema"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -241,7 +259,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Every first-line option, the gabapentinoids and generic oral or IV iron (with generic dopamine agonists as alternatives), is generic and identical to the frontier, so the same calcium-channel-modulating and iron-repleting mechanisms control symptoms with no efficacy gap."
       },
       "emerging": [],
       "gap": {
@@ -249,7 +268,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

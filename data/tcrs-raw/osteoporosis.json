@@ -5,7 +5,8 @@
     "system": "Endocrine / Metabolic",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Osteoporosis is a chronic skeletal disease in which bone is broken down faster than it is rebuilt, thinning the bone and degrading its internal architecture so it becomes fragile. The imbalance, often driven by estrogen loss after menopause and by aging, leaves bones prone to fracture from minor falls or even routine stress. The disease is silent until a bone breaks; hip and vertebral fractures are the consequence that matters, causing pain, disability, loss of independence, and excess death in the elderly. Women and the very old bear most of the ~8.9 million annual fragility fractures."
   },
   "burden": {
     "dalys": 17300000,
@@ -97,7 +98,14 @@
               "purple_book": {
                 "ref_product": "Prolia (denosumab, Amgen, BLA125320)",
                 "exclusivity_expiry": "UNVERIFIABLE",
-                "biosimilars": ["Wyost/Jubbonti (Sandoz)", "Ospomyv/Xbryk (Samsung Bioepis)", "Conexxence/Bomyntra (Fresenius Kabi)", "Stoboclo/Osenvelt (Celltrion)", "Bosaya (Biocon)", "Enoby (Hikma)"]
+                "biosimilars": [
+                  "Wyost/Jubbonti (Sandoz)",
+                  "Ospomyv/Xbryk (Samsung Bioepis)",
+                  "Conexxence/Bomyntra (Fresenius Kabi)",
+                  "Stoboclo/Osenvelt (Celltrion)",
+                  "Bosaya (Biocon)",
+                  "Enoby (Hikma)"
+                ]
               },
               "cliff_date": null,
               "sources": [
@@ -141,7 +149,10 @@
         "efficacy": {
           "endpoint": "New/worsening vertebral fracture risk reduction, romosozumab-then-alendronate vs alendronate-alone (head-to-head active-controlled, RRR)",
           "value": 0.48,
-          "ci": [0.34, 0.59],
+          "ci": [
+            0.34,
+            0.59
+          ],
           "comparator": "alendronate (generic bisphosphonate)",
           "trial_ref": {
             "source_type": "rct",
@@ -160,7 +171,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["romosozumab: possible CV (MI/stroke) signal vs alendronate (boxed) — avoid in recent CV event", "denosumab: rebound vertebral fractures on discontinuation; osteonecrosis of jaw, atypical femoral fracture (rare); hypocalcemia", "injection-site reactions"],
+          "key_toxicities": [
+            "romosozumab: possible CV (MI/stroke) signal vs alendronate (boxed) — avoid in recent CV event",
+            "denosumab: rebound vertebral fractures on discontinuation; osteonecrosis of jaw, atypical femoral fracture (rare); hypocalcemia",
+            "injection-site reactions"
+          ],
           "discontinuation_rate": 0.06
         },
         "status": "guideline_preferred",
@@ -195,7 +210,8 @@
               "status": "single"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "For very-high-risk patients, the anabolic agent romosozumab (an anti-sclerostin antibody) both stimulates new bone formation and curbs bone breakdown, rebuilding the skeleton and cutting fractures more than a bisphosphonate; it is followed by an antiresorptive (alendronate or denosumab) to lock in the gains. It rebuilds rather than merely preserving bone."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -208,7 +224,13 @@
             "brand": "Reclast / generic zoledronic acid (annual IV bisphosphonate)",
             "modality": "small_molecule",
             "patent_status": {
-              "orange_book_patents": [{"patent_no": "see Orange Book", "expiry": "2028-08-05", "use_code": "osteoporosis"}],
+              "orange_book_patents": [
+                {
+                  "patent_no": "see Orange Book",
+                  "expiry": "2028-08-05",
+                  "use_code": "osteoporosis"
+                }
+              ],
               "cliff_date": "2028-08-05",
               "sources": [
                 {
@@ -298,7 +320,13 @@
               "purple_book": {
                 "ref_product": "Prolia (Amgen)",
                 "exclusivity_expiry": "UNVERIFIABLE",
-                "biosimilars": ["Wyost/Jubbonti", "Ospomyv", "Stoboclo", "Conexxence", "Bosaya"]
+                "biosimilars": [
+                  "Wyost/Jubbonti",
+                  "Ospomyv",
+                  "Stoboclo",
+                  "Conexxence",
+                  "Bosaya"
+                ]
               },
               "cliff_date": null,
               "sources": [
@@ -342,7 +370,10 @@
         "efficacy": {
           "endpoint": "Vertebral/hip fracture risk reduction vs placebo; generic bisphosphonate/denosumab-biosimilar retains most antifracture efficacy, less than the romosozumab anabolic increment",
           "value": 0.7,
-          "ci": [0.55, 0.85],
+          "ci": [
+            0.55,
+            0.85
+          ],
           "comparator": "placebo / no therapy",
           "trial_ref": {
             "source_type": "rct",
@@ -361,7 +392,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["bisphosphonate: rare osteonecrosis of jaw / atypical femoral fracture, acute-phase reaction (IV zoledronic), esophagitis (oral)", "denosumab biosimilar: rebound on discontinuation, hypocalcemia", "hypocalcemia (correct vitamin D first)"],
+          "key_toxicities": [
+            "bisphosphonate: rare osteonecrosis of jaw / atypical femoral fracture, acute-phase reaction (IV zoledronic), esophagitis (oral)",
+            "denosumab biosimilar: rebound on discontinuation, hypocalcemia",
+            "hypocalcemia (correct vitamin D first)"
+          ],
           "discontinuation_rate": 0.05
         },
         "status": "guideline_preferred",
@@ -381,7 +416,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Generic bisphosphonates (zoledronic acid, alendronate) and biosimilar denosumab are potent antiresorptives that block the bone-destroying osteoclasts, capturing most of the fracture-prevention benefit; they preserve bone strongly but, lacking romosozumab's bone-building (anabolic) action, fall slightly short for the highest-risk patients."
       },
       "emerging": [
         {
@@ -446,7 +482,12 @@
             }
           },
           "safety": {
-            "key_toxicities": ["hypercalcemia/hypercalciuria", "orthostatic hypotension", "injection-site reactions", "rodent osteosarcoma class warning"],
+            "key_toxicities": [
+              "hypercalcemia/hypercalciuria",
+              "orthostatic hypotension",
+              "injection-site reactions",
+              "rodent osteosarcoma class warning"
+            ],
             "discontinuation_rate": 0.1
           },
           "status": "approved",
@@ -474,7 +515,10 @@
         "efficacy_retention": 0.82,
         "evidence_quality": "head_to_head",
         "gap_class": "MODERATE",
-        "uncertainty": [0.7, 0.92]
+        "uncertainty": [
+          0.7,
+          0.92
+        ]
       },
       "guideline_anchor": [
         {

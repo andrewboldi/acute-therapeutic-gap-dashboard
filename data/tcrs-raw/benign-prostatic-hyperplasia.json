@@ -5,7 +5,8 @@
     "system": "Nephrology / Genitourinary",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Benign prostatic hyperplasia is the non-cancerous enlargement of the prostate that occurs with aging as glandular and stromal tissue proliferates under the influence of dihydrotestosterone. The growing prostate squeezes the urethra, and increased smooth-muscle tone at the bladder neck adds dynamic obstruction, producing lower urinary tract symptoms such as weak stream, frequency, and incomplete emptying. Severe obstruction can cause retention and kidney damage."
   },
   "burden": {
     "dalys": 2236000,
@@ -149,7 +150,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["orthostatic hypotension/dizziness (alpha-blocker)", "retrograde ejaculation (tamsulosin/silodosin)", "intraoperative floppy iris syndrome (alpha-blocker, cataract surgery)", "decreased libido/erectile dysfunction/gynecomastia (5-ARI)", "reduced ejaculate volume (5-ARI)"],
+          "key_toxicities": [
+            "orthostatic hypotension/dizziness (alpha-blocker)",
+            "retrograde ejaculation (tamsulosin/silodosin)",
+            "intraoperative floppy iris syndrome (alpha-blocker, cataract surgery)",
+            "decreased libido/erectile dysfunction/gynecomastia (5-ARI)",
+            "reduced ejaculate volume (5-ARI)"
+          ],
           "discontinuation_rate": 0.1
         },
         "status": "guideline_preferred",
@@ -169,7 +176,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Treatment addresses both components of the obstruction: a selective alpha-1 blocker (tamsulosin) relaxes the smooth muscle of the prostate and bladder neck to relieve the dynamic component quickly, while a 5-alpha-reductase inhibitor (finasteride) blocks conversion of testosterone to dihydrotestosterone, shrinking an enlarged gland over months to reduce the static obstruction."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -243,7 +251,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["orthostatic dizziness", "retrograde ejaculation", "sexual side effects (5-ARI)"],
+          "key_toxicities": [
+            "orthostatic dizziness",
+            "retrograde ejaculation",
+            "sexual side effects (5-ARI)"
+          ],
           "discontinuation_rate": 0.1
         },
         "status": "guideline_preferred",
@@ -263,7 +275,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Identical to the frontier: generic tamsulosin relaxes prostatic and bladder-neck smooth muscle for rapid symptom relief, and a generic 5-alpha-reductase inhibitor (finasteride or dutasteride) shrinks the enlarged prostate by lowering dihydrotestosterone. Every component is generic."
       },
       "emerging": [],
       "gap": {
@@ -271,7 +284,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

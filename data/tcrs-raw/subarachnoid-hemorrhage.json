@@ -1,5 +1,8 @@
 {
   "disease_id": "subarachnoid-hemorrhage",
+  "node": {
+    "description": "Subarachnoid hemorrhage is bleeding into the space surrounding the brain, most often from a ruptured aneurysm - a weak ballooning of an artery wall that bursts. Blood under arterial pressure floods the subarachnoid space, abruptly raising pressure inside the skull and causing a sudden 'thunderclap' headache, loss of consciousness, and direct brain injury. A major secondary danger follows days later: the spilled blood irritates the brain's arteries, which can spasm and narrow (vasospasm), cutting off blood flow and causing delayed strokes. It is frequently fatal or disabling, which is why securing the aneurysm and preventing delayed ischemia are urgent priorities."
+  },
   "burden": {
     "dalys": 10600000,
     "mortality": 350000,
@@ -28,6 +31,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Oral nimodipine, an L-type calcium-channel blocker, is the only drug proven to improve outcome - it reduces delayed cerebral ischemia (the strokes caused by post-bleed vessel narrowing), likely by protecting brain tissue. IV antihypertensives (nicardipine, labetalol) control blood pressure to lower the risk of re-rupture before the aneurysm is secured, and the aneurysm itself is sealed off by endovascular coiling or surgical clipping to stop the bleeding.",
         "drugs": [
           {
             "inn": "nimodipine",
@@ -312,6 +316,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic oral nimodipine blocks calcium channels to reduce delayed cerebral ischemia and improve neurological outcome, generic IV nicardipine or labetalol controls blood pressure to prevent re-bleeding, and the aneurysm is definitively secured by coiling or clipping.",
         "drugs": [
           {
             "inn": "nimodipine",

@@ -5,7 +5,8 @@
     "system": "Infectious",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Tuberculosis is a chronic infection by Mycobacterium tuberculosis, a slow-growing bacterium that usually attacks the lungs but can spread anywhere. Inhaled bacteria are engulfed by immune cells but resist being killed, surviving inside them and provoking the body to wall them off in granulomas; when this containment breaks down the bacteria multiply, destroy lung tissue, and are coughed out to infect others. It causes prolonged cough, fever, weight loss, and progressive lung damage, and remains one of the world's leading infectious killers - especially dangerous in HIV infection and when the bacteria become drug-resistant."
   },
   "burden": {
     "dalys": null,
@@ -35,6 +36,7 @@
         "population": "adult, HIV-negative"
       },
       "frontier_soc": {
+        "mechanism_explained": "Drug-susceptible TB is cured by a four-drug combination (RIPE) given for months because the slow-growing, partly dormant bacteria must be hit by several mechanisms at once to prevent resistance: rifampin and isoniazid block RNA and cell-wall synthesis to kill actively dividing bacilli, pyrazinamide kills semi-dormant bacteria in acidic pockets, and ethambutol blocks cell-wall building - together sterilizing the infection.",
         "drugs": [
           {
             "inn": "rifampin",
@@ -234,6 +236,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: the generic 6-month RIPE regimen combines rifampin, isoniazid, pyrazinamide, and ethambutol to attack the bacteria through multiple mechanisms and sterilize even semi-dormant organisms - the standard cure is already entirely generic.",
         "drugs": [
           {
             "inn": "rifampin",
@@ -542,6 +545,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "For multidrug-resistant TB, the 6-month all-oral BPaLM regimen pairs newer and older agents that the resistant strain is still susceptible to: bedaquiline blocks the bacterium's ATP synthase (its energy supply), pretomanid disrupts cell-wall and energy metabolism, linezolid blocks protein synthesis, and moxifloxacin inhibits DNA replication - a much shorter, more effective cure than older regimens.",
         "drugs": [
           {
             "inn": "bedaquiline",
@@ -757,6 +761,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "The generic-only option is a longer 9-20 month regimen built from generic later-generation fluoroquinolones (levofloxacin/moxifloxacin) plus linezolid and companion generics like clofazimine and cycloserine, which attack DNA replication, protein synthesis, and the cell membrane - effective but slower and harder to tolerate than the newer bedaquiline-pretomanid frontier.",
         "drugs": [
           {
             "inn": "linezolid",

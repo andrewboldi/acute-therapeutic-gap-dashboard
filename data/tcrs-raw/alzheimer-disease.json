@@ -5,7 +5,8 @@
     "system": "Neurological",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Alzheimer's disease is a progressive neurodegeneration in which amyloid-beta plaques accumulate outside neurons and tau tangles form inside them, driving synaptic loss and widespread death of brain cells. As the cortex and hippocampus atrophy, memory, language, and reasoning steadily fail. It is the leading cause of dementia and is ultimately fatal, while imposing an enormous caregiving burden."
   },
   "burden": {
     "dalys": 45098000,
@@ -28,7 +29,12 @@
   },
   "tcrs": [
     {
-      "stratum": { "line_of_therapy": "disease-modifying / symptomatic (early symptomatic AD, amyloid-positive)", "biomarker": "amyloid-positive (PET or CSF)", "stage": "MCI / mild dementia due to AD", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "disease-modifying / symptomatic (early symptomatic AD, amyloid-positive)",
+        "biomarker": "amyloid-positive (PET or CSF)",
+        "stage": "MCI / mild dementia due to AD",
+        "population": "adult"
+      },
       "disease_id": "alzheimer-disease",
       "frontier_soc": {
         "absolute_efficacy": {
@@ -42,7 +48,11 @@
             "modality": "biologic",
             "patent_status": {
               "orange_book_patents": [],
-              "purple_book": { "ref_product": "lecanemab-irmb (Leqembi)", "exclusivity_expiry": "2035-07-06", "biosimilars": [] },
+              "purple_book": {
+                "ref_product": "lecanemab-irmb (Leqembi)",
+                "exclusivity_expiry": "2035-07-06",
+                "biosimilars": []
+              },
               "cliff_date": "2035-07-06",
               "sources": [
                 {
@@ -87,8 +97,14 @@
         "mechanism_class": "anti-amyloid-beta protofibril monoclonal antibody (lecanemab; alternatively donanemab, anti-N3pGlu plaque mAb) - the first DISEASE-MODIFYING AD drugs: they remove amyloid plaque and modestly slow clinical decline. Frontier regimen pairs an anti-amyloid mAb with generic symptomatic cholinesterase inhibitor +/- memantine for ongoing symptom management. CONTROVERSY: benefit is a slowing of decline (~27% on CDR-SB for lecanemab; ~22-35% on iADRS for donanemab), not improvement or arrest; requires amyloid confirmation, biweekly/monthly IV infusion, MRI monitoring, and carries ARIA (edema/hemorrhage) risk, especially in ApoE e4 homozygotes.",
         "efficacy": {
           "endpoint": "slowing of decline on CDR-SB (lecanemab Clarity-AD, 18 months) and iADRS (donanemab TRAILBLAZER-ALZ2, 76 weeks) vs placebo; NMA standardized mean difference on cognitive decline",
-          "value": [-0.239, -0.194],
-          "ci": [-0.343, -0.108],
+          "value": [
+            -0.239,
+            -0.194
+          ],
+          "ci": [
+            -0.343,
+            -0.108
+          ],
           "comparator": "placebo (amyloid-positive early AD); SMD on cognitive decline, more negative = greater slowing (donanemab -0.239, lecanemab -0.194)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -107,7 +123,14 @@
           }
         },
         "safety": {
-          "key_toxicities": ["amyloid-related imaging abnormalities - edema/effusion (ARIA-E)", "ARIA - hemorrhage/microhemorrhage (ARIA-H)", "higher ARIA risk in ApoE e4 homozygotes", "infusion-related reactions", "rare fatal cerebral hemorrhage (especially with anticoagulation)", "headache"],
+          "key_toxicities": [
+            "amyloid-related imaging abnormalities - edema/effusion (ARIA-E)",
+            "ARIA - hemorrhage/microhemorrhage (ARIA-H)",
+            "higher ARIA risk in ApoE e4 homozygotes",
+            "infusion-related reactions",
+            "rare fatal cerebral hemorrhage (especially with anticoagulation)",
+            "headache"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -143,7 +166,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Lecanemab is a monoclonal antibody that binds amyloid-beta protofibrils and clears amyloid plaque from the brain, targeting a core driver of the disease and modestly slowing the rate of cognitive and functional decline. It is among the first treatments to alter the underlying disease rather than just symptoms."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -242,7 +266,10 @@
         "efficacy": {
           "endpoint": "symptomatic cognitive benefit - donepezil SMD on cognitive decline vs placebo (NMA) and MMSE improvement (meta-analysis)",
           "value": -0.279,
-          "ci": [-0.410, -0.149],
+          "ci": [
+            -0.41,
+            -0.149
+          ],
           "comparator": "placebo (early AD); SMD on cognitive decline (donepezil, low certainty). NOTE: numerically similar magnitude to the mAbs on a cognitive SMD, but symptomatic (no disease modification)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -261,10 +288,19 @@
           }
         },
         "safety": {
-          "key_toxicities": ["cholinergic: nausea, diarrhea, anorexia, bradycardia/syncope (donepezil)", "vivid dreams / insomnia", "memantine: dizziness, headache, constipation", "generally well tolerated, no ARIA risk"],
+          "key_toxicities": [
+            "cholinergic: nausea, diarrhea, anorexia, bradycardia/syncope (donepezil)",
+            "vivid dreams / insomnia",
+            "memantine: dizziness, headache, constipation",
+            "generally well tolerated, no ARIA risk"
+          ],
           "discontinuation_rate": null
         },
-        "cost": { "wac_monthly": null, "generic_price_monthly": 10, "source": null },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": 10,
+          "source": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -291,7 +327,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Generic symptomatic therapy works on signaling, not the disease itself: the cholinesterase inhibitor donepezil raises acetylcholine to support memory and cognition, and memantine dampens excitotoxic NMDA-receptor overactivity. These modestly stabilize symptoms but do not remove amyloid or change the underlying course."
       },
       "emerging": [
         {
@@ -302,7 +339,11 @@
               "modality": "biologic",
               "patent_status": {
                 "orange_book_patents": [],
-                "purple_book": { "ref_product": "donanemab-azbt (Kisunla)", "exclusivity_expiry": "2036-07-02", "biosimilars": [] },
+                "purple_book": {
+                  "ref_product": "donanemab-azbt (Kisunla)",
+                  "exclusivity_expiry": "2036-07-02",
+                  "biosimilars": []
+                },
                 "cliff_date": "2036-07-02",
                 "sources": [
                   {
@@ -342,7 +383,10 @@
           "efficacy": {
             "endpoint": "iADRS slowing at week 76 vs placebo (TRAILBLAZER-ALZ2)",
             "value": 2.92,
-            "ci": [1.51, 4.33],
+            "ci": [
+              1.51,
+              4.33
+            ],
             "comparator": "placebo (amyloid- and tau-positive early symptomatic AD); iADRS LSM change difference (donanemab -10.19 vs placebo -13.11) = ~22% slowing (combined), up to ~35% in low-medium tau",
             "trial_ref": {
               "source_type": "rct",
@@ -360,7 +404,16 @@
               }
             }
           },
-          "safety": { "key_toxicities": ["ARIA-E (edema, ~24% on donanemab)", "ARIA-H (microhemorrhage)", "infusion reactions", "rare fatal ARIA", "higher risk in ApoE e4 homozygotes"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "ARIA-E (edema, ~24% on donanemab)",
+              "ARIA-H (microhemorrhage)",
+              "infusion reactions",
+              "rare fatal ARIA",
+              "higher risk in ApoE e4 homozygotes"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "approved",
           "evidence": [
             {
@@ -377,10 +430,16 @@
       ],
       "gap": {
         "endpoint_compared": "Slowing of clinical decline (CDR-SB / iADRS, cognition+function) in amyloid-positive early AD vs placebo. CONTROVERSY represented honestly: the frontier anti-amyloid mAbs (lecanemab, donanemab) are the FIRST disease-modifying AD drugs - high-certainty NMA shows they moderately slow progression (donanemab SMD -0.239, lecanemab -0.194; lecanemab 27% CDR-SB slowing, donanemab ~22-35% iADRS slowing) by clearing amyloid plaque. The best generic regimen (donepezil +/- memantine) is SYMPTOMATIC only - it modestly improves cognition (donepezil SMD -0.279 on a cognition scale, MMSE Hedges g 2.27) but does NOT remove amyloid or alter disease trajectory; its benefit is transient and washes out on discontinuation. Treating disease-modifying slowing as the frontier benefit, R approx 0.55-0.75 (MODERATE/debatable): generics retain meaningful symptomatic benefit but cannot reproduce disease modification. The mAbs' advantage is partly offset by high cost (~USD 26,000/yr + infusion/MRI/amyloid-confirmation), ARIA risk (edema/hemorrhage, rare fatalities, worse in ApoE e4 homozygotes), and debate over the clinical meaningfulness of a fraction-of-a-point CDR-SB difference. Reasonable experts disagree on whether the gap is MODERATE or SUBSTANTIAL.",
-        "efficacy_retention": [0.55, 0.75],
+        "efficacy_retention": [
+          0.55,
+          0.75
+        ],
         "evidence_quality": "indirect_cross_trial",
         "gap_class": "MODERATE",
-        "uncertainty": [0.4, 0.85]
+        "uncertainty": [
+          0.4,
+          0.85
+        ]
       },
       "guideline_anchor": [
         {

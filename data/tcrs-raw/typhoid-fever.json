@@ -5,7 +5,8 @@
     "system": "Infectious",
     "type": "disease",
     "chronicity": "acute",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Typhoid fever is a systemic infection caused by Salmonella Typhi, spread through food and water contaminated with feces. After ingestion the bacteria invade the gut wall, are taken up by immune cells, and spread through the bloodstream and lymphatic system to organs throughout the body, producing prolonged high fever, abdominal pain, and profound illness. It is dangerous because untreated it can cause intestinal perforation and bleeding, and because rising antibiotic resistance - including extensively drug-resistant strains - increasingly limits which drugs still work, making it harder to treat in the regions where it is common."
   },
   "burden": {
     "dalys": 7087733,
@@ -35,6 +36,7 @@
         "population": "uncomplicated/MDR typhoid (resistance-dependent agent choice)"
       },
       "frontier_soc": {
+        "mechanism_explained": "Antibiotics are chosen to match the local resistance pattern: ceftriaxone, a third-generation cephalosporin, blocks bacterial cell-wall synthesis and is used IV for hospitalized or multidrug-resistant disease, while oral azithromycin (a macrolide that blocks protein synthesis and penetrates the cells where Salmonella hides) treats uncomplicated outpatient cases - eradicating the bacteria from blood and tissue.",
         "drugs": [
           {
             "inn": "ceftriaxone",
@@ -168,6 +170,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic ceftriaxone inhibits cell-wall synthesis for IV treatment of resistant or severe disease, and generic azithromycin blocks bacterial protein synthesis and reaches intracellular organisms for oral treatment of uncomplicated cases - the guideline-recommended drugs are fully generic.",
         "drugs": [
           {
             "inn": "ceftriaxone",
@@ -336,6 +339,7 @@
         "population": "extensively drug-resistant (XDR) typhoid (resistant to first-line + fluoroquinolones + 3rd-gen cephalosporins)"
       },
       "frontier_soc": {
+        "mechanism_explained": "For extensively drug-resistant typhoid - resistant even to fluoroquinolones and third-generation cephalosporins - treatment falls back on the two classes that still work: meropenem, a carbapenem that blocks cell-wall synthesis and resists the bacterium's beta-lactamases, and/or azithromycin, which retains activity by inhibiting protein synthesis inside infected cells.",
         "drugs": [
           {
             "inn": "meropenem",
@@ -468,6 +472,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic meropenem (a carbapenem that withstands the resistance enzymes and blocks cell-wall synthesis) and/or generic azithromycin (blocking intracellular protein synthesis) are the same agents that remain effective against XDR strains, and both are fully generic.",
         "drugs": [
           {
             "inn": "meropenem",

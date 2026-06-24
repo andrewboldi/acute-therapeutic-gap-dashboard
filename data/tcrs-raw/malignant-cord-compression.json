@@ -1,5 +1,8 @@
 {
   "disease_id": "malignant-cord-compression",
+  "node": {
+    "description": "Malignant spinal cord compression happens when cancer that has spread to the spine (most often from prostate, breast, or lung tumors) grows in or around the vertebrae and presses on the spinal cord or the nerve roots leaving it. The tumor and the swelling (edema) it triggers squeeze the cord, cutting off blood flow and damaging the nerve tracts that carry signals for movement, sensation, and bladder/bowel control. It strikes roughly one in seven cancer patients and is a true emergency: without rapid relief of the pressure, the damage becomes permanent, leaving patients paralyzed and incontinent. Speed matters because neurological function lost before treatment usually does not come back."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -38,11 +41,26 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "8563027", "expiry": "2030-02-12" },
-                { "patent_no": "10028965", "expiry": "2034-05-23" },
-                { "patent_no": "10022502", "expiry": "2034-06-22" },
-                { "patent_no": "11097061", "expiry": "2039-06-23" },
-                { "patent_no": "12144889", "expiry": "2041-04-26" }
+                {
+                  "patent_no": "8563027",
+                  "expiry": "2030-02-12"
+                },
+                {
+                  "patent_no": "10028965",
+                  "expiry": "2034-05-23"
+                },
+                {
+                  "patent_no": "10022502",
+                  "expiry": "2034-06-22"
+                },
+                {
+                  "patent_no": "11097061",
+                  "expiry": "2039-06-23"
+                },
+                {
+                  "patent_no": "12144889",
+                  "expiry": "2041-04-26"
+                }
               ],
               "cliff_date": "2041-04-26",
               "sources": [
@@ -149,7 +167,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Dexamethasone is a potent glucocorticoid that shrinks the swelling (vasogenic edema) around the tumor and within the cord, mechanically relieving the pressure and pain while definitive radiotherapy or surgery is arranged. It is a symptomatic adjunct, not a treatment of the cancer itself, which buys time to preserve walking."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -163,9 +182,18 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "8563027", "expiry": "2030-02-12" },
-                { "patent_no": "10028965", "expiry": "2034-05-23" },
-                { "patent_no": "12144889", "expiry": "2041-04-26" }
+                {
+                  "patent_no": "8563027",
+                  "expiry": "2030-02-12"
+                },
+                {
+                  "patent_no": "10028965",
+                  "expiry": "2034-05-23"
+                },
+                {
+                  "patent_no": "12144889",
+                  "expiry": "2041-04-26"
+                }
               ],
               "cliff_date": "2041-04-26",
               "sources": [
@@ -230,7 +258,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "This is the same molecule as the frontier (dexamethasone is itself generic), so it relieves the peritumoral and cord edema identically, paired with the same non-drug definitive procedures (surgical decompression and/or radiotherapy)."
       },
       "emerging": [
         {
@@ -288,7 +317,11 @@
             }
           },
           "safety": {
-            "key_toxicities": ["vertebral compression fracture", "rare radiation myelopathy", "limited applicability when spinal cord dose constraints cannot be met"]
+            "key_toxicities": [
+              "vertebral compression fracture",
+              "rare radiation myelopathy",
+              "limited applicability when spinal cord dose constraints cannot be met"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -308,7 +341,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

@@ -1,5 +1,8 @@
 {
   "disease_id": "thyroid-storm",
+  "node": {
+    "description": "Thyroid storm is a rare, life-threatening surge of thyroid hormone effect - the extreme end of hyperthyroidism, usually precipitated in a thyrotoxic patient by infection, surgery, or stress. Massive thyroid hormone activity over-drives metabolism throughout the body, producing high fever, a racing or chaotic heartbeat, agitation or delirium, vomiting, and heart failure. It is dangerous because the hypermetabolic, hyperadrenergic state can rapidly cause cardiovascular collapse, and untreated it has a high mortality, so it requires immediate multi-pronged drug therapy."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -27,6 +30,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Several drugs block thyroid hormone at different points: propranolol (a beta-blocker) controls the racing heart and adrenergic symptoms and at high dose slows conversion of T4 to active T3; a thionamide (propylthiouracil or methimazole) halts new hormone synthesis; iodine, given after the thionamide, blocks release of stored hormone; and hydrocortisone reduces T4-to-T3 conversion and treats the relative adrenal insufficiency of the stressed state.",
         "drugs": [
           {
             "inn": "propranolol",
@@ -319,6 +323,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: the entire bundle is generic - propranolol blocks adrenergic overdrive and T4-to-T3 conversion, a thionamide (PTU/methimazole) stops new hormone production, inorganic iodine given after the thionamide blocks hormone release, and hydrocortisone curbs peripheral hormone conversion and supports the stressed adrenal axis.",
         "drugs": [
           {
             "inn": "propranolol",

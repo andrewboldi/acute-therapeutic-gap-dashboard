@@ -1,5 +1,8 @@
 {
   "disease_id": "upper-gi-bleed",
+  "node": {
+    "description": "Upper gastrointestinal bleeding is hemorrhage from the esophagus, stomach, or first part of the small intestine, presenting as vomiting blood or passing black, tarry stools. It has two broad causes: peptic ulcers, where stomach acid erodes through a blood vessel in the gut wall, and esophageal varices, where high pressure in the portal vein (from liver cirrhosis) swells fragile veins that can rupture and bleed torrentially. It is dangerous because rapid blood loss can cause shock and death, and the source must be found and stopped urgently while the patient is resuscitated."
+  },
   "burden": {
     "dalys": null,
     "mortality": 230217,
@@ -28,6 +31,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "For ulcer bleeding, an IV proton-pump inhibitor (pantoprazole) shuts down the stomach's acid pump, raising the pH so that the clot plugging the bleeding vessel can stabilize instead of being dissolved by acid; this is paired with endoscopic hemostasis - clips, thermal coagulation, or injection - that physically seals the bleeding vessel.",
         "drugs": [
           {
             "inn": "pantoprazole sodium",
@@ -142,6 +146,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic IV pantoprazole irreversibly blocks the gastric acid pump to raise intragastric pH and protect the forming clot, combined with endoscopic clipping or thermal therapy to directly stop the bleeding ulcer.",
         "drugs": [
           {
             "inn": "pantoprazole sodium",
@@ -370,6 +375,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "For variceal bleeding, terlipressin (a vasopressin analog) constricts the splanchnic arteries feeding the portal circulation, which lowers the pressure in the swollen esophageal veins so they stop bleeding; prophylactic ceftriaxone prevents the infections that commonly complicate cirrhotic bleeds, and endoscopic band ligation strangles the varices to control hemorrhage.",
         "drugs": [
           {
             "inn": "terlipressin",
@@ -534,6 +540,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "The generic option uses octreotide, a somatostatin analog that reduces splanchnic blood flow and portal pressure to slow variceal bleeding, plus generic prophylactic ceftriaxone to prevent infection and endoscopic band ligation to obliterate the varices - all components generic-available.",
         "drugs": [
           {
             "inn": "octreotide acetate",

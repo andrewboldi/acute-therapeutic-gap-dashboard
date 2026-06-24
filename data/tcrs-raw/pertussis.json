@@ -5,7 +5,8 @@
     "system": "Infectious",
     "type": "disease",
     "chronicity": "acute",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Pertussis (whooping cough) is a highly contagious respiratory infection caused by the bacterium Bordetella pertussis, which attaches to the lining of the airways and releases toxins that paralyze the cilia and trigger violent, prolonged coughing fits ending in a characteristic 'whoop.' The toxins and mucus obstruct breathing, and in young infants the disease causes apnea (pauses in breathing), pneumonia, and death. It is most dangerous in babies too young to be fully vaccinated, who bear the highest mortality. It matters as a vaccine-preventable disease that is resurging as immunity wanes."
   },
   "burden": {
     "dalys": 4556396,
@@ -130,7 +131,8 @@
             "corpus_tag": "pmc",
             "doi_pmid": "40051321"
           }
-        ]
+        ],
+        "mechanism_explained": "Azithromycin, a macrolide antibiotic, eradicates Bordetella pertussis from the airway lining, halting toxin production and rendering the patient non-infectious, and when given early it shortens the cough and reduces apnea; supportive care (oxygen, careful feeding, monitoring) carries infants through. It cures the bacterial infection and stops transmission."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -182,7 +184,7 @@
             }
           }
         ],
-        "mechanism_class": "identical to frontier \u2014 azithromycin (34 marketed generics) + supportive care. The entire pertussis standard of care is generic-available, so generic_best == frontier_soc and R=1 by identity.",
+        "mechanism_class": "identical to frontier — azithromycin (34 marketed generics) + supportive care. The entire pertussis standard of care is generic-available, so generic_best == frontier_soc and R=1 by identity.",
         "efficacy": {
           "endpoint": "reduction of cough duration/apnea + nasopharyngeal eradication",
           "value": 1,
@@ -218,7 +220,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "openfda"
           }
-        ]
+        ],
+        "mechanism_explained": "The same generic azithromycin plus supportive care is the identical regimen, eradicating the bacterium and arresting spread in exactly the same way (with generic TMP-SMX as a backup where the bacterium is macrolide-resistant)."
       },
       "emerging": [
         {
@@ -261,7 +264,7 @@
               }
             }
           ],
-          "mechanism_class": "vaccination (infant DTaP series + maternal Tdap in pregnancy) is the dominant intervention against pertussis burden \u2014 most deaths occur in infants too young to be fully vaccinated, so maternal immunization is key. Acellular-vaccine waning immunity drives the ongoing resurgence; next-generation pertussis vaccines are in development.",
+          "mechanism_class": "vaccination (infant DTaP series + maternal Tdap in pregnancy) is the dominant intervention against pertussis burden — most deaths occur in infants too young to be fully vaccinated, so maternal immunization is key. Acellular-vaccine waning immunity drives the ongoing resurgence; next-generation pertussis vaccines are in development.",
           "efficacy": {
             "endpoint": "prevention of infant pertussis (maternal Tdap / infant series)",
             "value": 1,
@@ -296,7 +299,7 @@
         }
       ],
       "gap": {
-        "endpoint_compared": "pertussis symptom mitigation / B. pertussis eradication \u2014 frontier and generic are the SAME regimen (generic azithromycin + supportive care).",
+        "endpoint_compared": "pertussis symptom mitigation / B. pertussis eradication — frontier and generic are the SAME regimen (generic azithromycin + supportive care).",
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
@@ -309,7 +312,7 @@
         {
           "source_type": "guideline",
           "authority_tier": 1,
-          "citation": "Mi YM et al. Expert consensus for pertussis in children. World J Pediatr 2024 (PMC11634942) \u2014 macrolides (azithromycin 10 mg/kg/d x5d) plus supportive care are the standard; TMP-SMX where ERBP prevalent. All first-line agents are generic.",
+          "citation": "Mi YM et al. Expert consensus for pertussis in children. World J Pediatr 2024 (PMC11634942) — macrolides (azithromycin 10 mg/kg/d x5d) plus supportive care are the standard; TMP-SMX where ERBP prevalent. All first-line agents are generic.",
           "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11634942/",
           "retrieved": "2026-06-23",
           "corpus_tag": "pmc",

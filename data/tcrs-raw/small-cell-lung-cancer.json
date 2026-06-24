@@ -5,7 +5,8 @@
     "system": "Oncology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Small-cell lung cancer is an aggressive, fast-growing cancer that arises from hormone-like (neuroendocrine) cells in the airways and is strongly tied to smoking. The cancer cells divide rapidly and spread early, so most cases are already widespread (extensive-stage) at diagnosis. It is dangerous because of how quickly it grows and metastasizes - to the liver, bones, brain, and elsewhere - and although it initially responds well to chemotherapy, it almost always recurs, making long-term survival poor."
   },
   "burden": {
     "dalys": 6500000,
@@ -36,6 +37,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Platinum chemotherapy (carboplatin) plus etoposide kills the rapidly dividing cancer cells by damaging their DNA and blocking the enzyme they need to replicate it, shrinking the tumor. Adding the anti-PD-L1 immunotherapy atezolizumab releases a brake on the immune system, letting T cells recognize and attack the cancer and modestly extending survival beyond chemotherapy alone.",
         "drugs": [
           {
             "inn": "atezolizumab",
@@ -224,6 +226,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "The generic backbone is the platinum-etoposide doublet: carboplatin cross-links tumor DNA and etoposide inhibits topoisomerase II, together killing the fast-dividing small-cell cancer cells - the same cytotoxic chemotherapy that drives the initial response, but without the immunotherapy's incremental survival benefit.",
         "drugs": [
           {
             "inn": "carboplatin",

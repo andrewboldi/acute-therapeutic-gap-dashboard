@@ -113,6 +113,7 @@ export type AbsoluteEfficacyTier =
 export interface Regimen {
   drugs: DrugComponent[];
   mechanism_class: string;
+  mechanism_explained?: string; // plain-language: how this treatment addresses the disease
   efficacy: EfficacyProfile;
   safety: SafetyProfile;
   cost?: CostEstimate;
@@ -161,6 +162,7 @@ export interface DiseaseNode {
   name: string;
   system: string; // organ system / GBD chapter
   type: "disease" | "symptom" | "syndrome";
+  description?: string; // plain-language: how this disease works (pathophysiology)
   burden: Burden;
   inclusion: InclusionCriteria;
   strata: Stratum[];

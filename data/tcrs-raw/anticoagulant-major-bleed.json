@@ -22,7 +22,11 @@
   "tcrs": [
     {
       "disease_id": "anticoagulant-major-bleed",
-      "stratum": { "line_of_therapy": "1L reversal", "biomarker": "factor Xa inhibitor-associated", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L reversal",
+        "biomarker": "factor Xa inhibitor-associated",
+        "population": "adult"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "disease_modifying",
@@ -93,8 +97,11 @@
         "mechanism_class": "recombinant decoy factor Xa (sequesters direct/indirect FXa inhibitors, restores endogenous FXa activity)",
         "efficacy": {
           "endpoint": "hemostatic efficacy at 12h (ANNEXA-I composite: hematoma expansion <=35%, NIHSS rise <7, no rescue therapy)",
-          "value": 67.0,
-          "ci": [13.4, 13.4],
+          "value": 67,
+          "ci": [
+            13.4,
+            13.4
+          ],
           "comparator": "usual care (predominantly 4-factor PCC)",
           "trial_ref": {
             "source_type": "rct",
@@ -113,7 +120,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["thromboembolic events (ANNEXA-I 14.6% vs 6.9% usual care)", "thrombosis-related death (2.5% vs 0.9% at 30d)", "ischemic stroke", "U.S. market withdrawal Dec 22, 2025 — FDA determined thromboembolic risks outweigh benefits"],
+          "key_toxicities": [
+            "thromboembolic events (ANNEXA-I 14.6% vs 6.9% usual care)",
+            "thrombosis-related death (2.5% vs 0.9% at 30d)",
+            "ischemic stroke",
+            "U.S. market withdrawal Dec 22, 2025 — FDA determined thromboembolic risks outweigh benefits"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -164,7 +176,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "fda"
           }
-        ]
+        ],
+        "mechanism_explained": "Andexanet alfa is a recombinant decoy factor Xa: it binds and sequesters the factor Xa inhibitor, pulling the drug off the patient's real factor Xa so the coagulation cascade can resume and the bleeding can be controlled. It directly reverses the specific anticoagulant blockade."
       },
       "generic_best": null,
       "emerging": [
@@ -213,7 +226,10 @@
           "mechanism_class": "small-molecule universal anticoagulant reversal agent (binds FXa inhibitors and direct thrombin inhibitors via charge-charge interaction)",
           "efficacy": {
             "endpoint": "restoration of whole-blood clotting time after apixaban/rivaroxaban (PD biomarker, healthy elderly)",
-            "value": [0, 0],
+            "value": [
+              0,
+              0
+            ],
             "comparator": "placebo",
             "trial_ref": {
               "source_type": "preprint",
@@ -225,7 +241,12 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": { "key_toxicities": ["transient mild flushing/warmth"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "transient mild flushing/warmth"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "investigational",
           "evidence": [
             {
@@ -273,7 +294,11 @@
     },
     {
       "disease_id": "anticoagulant-major-bleed",
-      "stratum": { "line_of_therapy": "1L reversal", "biomarker": "dabigatran-associated", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L reversal",
+        "biomarker": "dabigatran-associated",
+        "population": "adult"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "curative",
@@ -336,7 +361,10 @@
         "efficacy": {
           "endpoint": "maximum percentage reversal of dabigatran within 4h (dilute thrombin time / ecarin clotting time)",
           "value": 100,
-          "ci": [100, 100],
+          "ci": [
+            100,
+            100
+          ],
           "comparator": "no specific reversal agent (single-arm)",
           "trial_ref": {
             "source_type": "rct",
@@ -355,7 +383,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["thrombotic events from untreated underlying prothrombotic state if anticoagulation not resumed", "hypersensitivity", "rare rebound of dabigatran levels >24h"],
+          "key_toxicities": [
+            "thrombotic events from untreated underlying prothrombotic state if anticoagulation not resumed",
+            "hypersensitivity",
+            "rare rebound of dabigatran levels >24h"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -383,7 +415,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "fda"
           }
-        ]
+        ],
+        "mechanism_explained": "Idarucizumab is a monoclonal antibody fragment that binds dabigatran with far greater affinity than dabigatran has for thrombin, snatching the drug away from thrombin and instantly neutralizing its anticoagulant effect so normal clotting is restored to stop the bleed."
       },
       "generic_best": null,
       "emerging": [
@@ -432,7 +465,10 @@
           "mechanism_class": "small-molecule universal reversal agent (binds both direct thrombin inhibitors and FXa inhibitors)",
           "efficacy": {
             "endpoint": "anticoagulant reversal across DOAC classes (PD biomarker, investigational)",
-            "value": [0, 0],
+            "value": [
+              0,
+              0
+            ],
             "comparator": "placebo",
             "trial_ref": {
               "source_type": "preprint",
@@ -444,7 +480,12 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": { "key_toxicities": ["transient flushing"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "transient flushing"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "investigational",
           "evidence": [
             {
@@ -490,5 +531,8 @@
       "last_verified": "2026-06-22",
       "state": "verified"
     }
-  ]
+  ],
+  "node": {
+    "description": "Patients on anticoagulants can suffer life-threatening major bleeds (such as intracranial or gastrointestinal hemorrhage) because the very drug protecting them from clots also impairs their ability to form a clot at a bleeding site. Factor Xa inhibitors and direct thrombin inhibitors block specific steps of the coagulation cascade, so when serious bleeding occurs that blockade must be rapidly reversed to restore clotting and save the patient."
+  }
 }

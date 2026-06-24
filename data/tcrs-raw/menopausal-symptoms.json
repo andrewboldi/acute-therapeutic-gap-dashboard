@@ -5,7 +5,8 @@
     "system": "Women's health",
     "type": "symptom",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Menopausal vasomotor symptoms (hot flashes and night sweats) arise when the ovaries stop producing estrogen at menopause, destabilizing the brain's temperature-regulating center in the hypothalamus. Falling estrogen narrows the body's 'thermoneutral zone' and, through neurokinin-B/KNDy neuron signaling, triggers sudden inappropriate heat-dissipation responses: flushing, sweating, and a racing heart. More than 80% of women experience these episodes, which can persist for years and badly disrupt sleep, mood, and quality of life. They are not dangerous in themselves but are among the most common and bothersome features of the menopause transition."
   },
   "burden": {
     "dalys": null,
@@ -111,7 +112,7 @@
         "mechanism_class": "Menopausal hormone therapy (systemic estrogen +/- progestogen)",
         "efficacy": {
           "endpoint": "Proportion of women with abolition of hot flashes",
-          "value": 0.80,
+          "value": 0.8,
           "comparator": "Placebo",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -130,7 +131,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["VTE/stroke risk (oral)", "breast tenderness", "vaginal bleeding", "small breast cancer risk with combined therapy"]
+          "key_toxicities": [
+            "VTE/stroke risk (oral)",
+            "breast tenderness",
+            "vaginal bleeding",
+            "small breast cancer risk with combined therapy"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -152,7 +158,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Systemic estradiol replaces the estrogen the ovaries no longer make, restoring the brain's thermoregulatory set-point and widening the thermoneutral zone so hot flashes and night sweats subside; a progestogen is added in women with a uterus to protect the endometrium. It controls the vasomotor symptoms directly at their hormonal source."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -238,7 +245,7 @@
         "mechanism_class": "Generic menopausal hormone therapy (estrogen +/- progestogen); generic non-hormonal SSRI/SNRI/gabapentin where HT contraindicated",
         "efficacy": {
           "endpoint": "Proportion of women with abolition of hot flashes (generic HT)",
-          "value": 0.80,
+          "value": 0.8,
           "comparator": "Placebo",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -251,7 +258,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["VTE/stroke risk (oral HT)", "SSRI/SNRI adverse effects (nausea, sexual dysfunction) for non-hormonal option"]
+          "key_toxicities": [
+            "VTE/stroke risk (oral HT)",
+            "SSRI/SNRI adverse effects (nausea, sexual dysfunction) for non-hormonal option"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -264,7 +274,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The same generic estradiol (with a generic progestogen) replaces estrogen identically and abolishes hot flashes the same way; where hormones are contraindicated, generic SSRIs/SNRIs blunt the vasomotor reflex through serotonergic/noradrenergic pathways as a non-hormonal alternative."
       },
       "emerging": [
         {
@@ -322,7 +333,10 @@
             }
           },
           "safety": {
-            "key_toxicities": ["headache", "asymptomatic transaminase elevations (hepatic monitoring required)"]
+            "key_toxicities": [
+              "headache",
+              "asymptomatic transaminase elevations (hepatic monitoring required)"
+            ]
           },
           "status": "approved",
           "evidence": [

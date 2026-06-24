@@ -1,5 +1,8 @@
 {
   "disease_id": "symptomatic-bradycardia",
+  "node": {
+    "description": "Symptomatic bradycardia is a heart rate too slow to deliver enough blood to the body, causing symptoms such as dizziness, fainting, confusion, low blood pressure, or shock. It arises when the heart's natural pacemaker (the SA node) fires too slowly or when conduction through the AV node is blocked, often from drugs, heart attack, electrolyte problems, or degeneration of the conduction system. It matters because if the slow rate cannot sustain adequate circulation, vital organs are underperfused, and severe cases can deteriorate to collapse or cardiac arrest."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -28,6 +31,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Atropine, an antimuscarinic, is first-line: it blocks the vagus nerve's braking effect on the heart, speeding up the SA node and AV conduction to raise the rate. If atropine fails, chronotropic infusions - dopamine or epinephrine - stimulate cardiac beta receptors to directly increase heart rate and contractility, and transcutaneous or transvenous pacing electrically drives the heart when drugs are insufficient.",
         "drugs": [
           {
             "inn": "atropine sulfate",
@@ -244,6 +248,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic IV atropine blocks vagal tone to accelerate the SA node and AV conduction, and generic dopamine or epinephrine infusions stimulate cardiac beta receptors to raise the heart rate, with pacing as the definitive backup.",
         "drugs": [
           {
             "inn": "atropine sulfate",

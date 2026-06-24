@@ -1,5 +1,8 @@
 {
   "disease_id": "tumor-lysis-syndrome",
+  "node": {
+    "description": "Tumor lysis syndrome is a metabolic emergency that occurs when a large mass of cancer cells dies rapidly - typically when fast-growing leukemias or lymphomas are treated. The dying cells spill their contents into the blood faster than the kidneys can clear them, flooding it with potassium, phosphate, and uric acid (from broken-down DNA). The uric acid and phosphate crystallize in the kidneys, causing acute kidney failure, while the potassium surge can stop the heart. It is dangerous because these electrolyte derangements can cause fatal arrhythmias, seizures, and renal failure within hours of effective cancer treatment."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -28,6 +31,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Rasburicase is a recombinant version of the enzyme urate oxidase, which humans lack; it enzymatically breaks down uric acid that has already accumulated into a soluble compound (allantoin) the kidneys easily excrete - rapidly clearing the dangerous uric acid load and protecting the kidneys from crystal-induced failure.",
         "drugs": [
           {
             "inn": "rasburicase",
@@ -146,6 +150,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Generic allopurinol inhibits xanthine oxidase, the enzyme that makes uric acid, so it prevents new uric acid from forming - but unlike rasburicase it cannot break down uric acid that is already present, so it works prophylactically and is paired with aggressive IV hydration to flush the kidneys.",
         "drugs": [
           {
             "inn": "allopurinol",

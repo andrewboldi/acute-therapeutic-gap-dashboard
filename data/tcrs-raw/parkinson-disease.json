@@ -5,7 +5,8 @@
     "system": "Neurological",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Parkinson's disease is a progressive neurodegenerative disorder in which dopamine-producing neurons in the brain's substantia nigra die off, depleting the dopamine that the brain's movement circuits need. The dopamine loss, accompanied by abnormal alpha-synuclein protein clumps, produces the cardinal motor signs: tremor, rigidity, slowness (bradykinesia), and impaired balance, plus non-motor problems like constipation and dementia. It mainly affects older adults and steadily worsens. It is disabling rather than rapidly fatal; there is no therapy that stops the neuron loss, so treatment replaces the missing dopamine to control symptoms."
   },
   "burden": {
     "dalys": 7470000,
@@ -28,7 +29,10 @@
   },
   "tcrs": [
     {
-      "stratum": { "line_of_therapy": "motor symptom control (moderate-advanced disease)", "population": "adult idiopathic PD" },
+      "stratum": {
+        "line_of_therapy": "motor symptom control (moderate-advanced disease)",
+        "population": "adult idiopathic PD"
+      },
       "disease_id": "parkinson-disease",
       "frontier_soc": {
         "absolute_efficacy": {
@@ -145,10 +149,21 @@
           }
         },
         "safety": {
-          "key_toxicities": ["motor fluctuations / wearing-off with chronic use", "levodopa-induced dyskinesia", "nausea / orthostatic hypotension", "impulse-control disorders (more with dopamine agonists)", "hallucinations / psychosis (advanced disease)", "somnolence / sleep attacks (dopamine agonists)"],
+          "key_toxicities": [
+            "motor fluctuations / wearing-off with chronic use",
+            "levodopa-induced dyskinesia",
+            "nausea / orthostatic hypotension",
+            "impulse-control disorders (more with dopamine agonists)",
+            "hallucinations / psychosis (advanced disease)",
+            "somnolence / sleep attacks (dopamine agonists)"
+          ],
           "discontinuation_rate": null
         },
-        "cost": { "wac_monthly": null, "generic_price_monthly": null, "source": null },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -169,7 +184,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "openfda"
           }
-        ]
+        ],
+        "mechanism_explained": "Levodopa is converted in the brain into the dopamine that the dying neurons can no longer make, replenishing the depleted movement circuits and relieving tremor, rigidity, and slowness; carbidopa blocks its premature breakdown in the body so more reaches the brain. It is the most effective symptomatic therapy, though it does not stop the underlying neuron loss."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -286,10 +302,20 @@
           }
         },
         "safety": {
-          "key_toxicities": ["motor fluctuations / wearing-off", "levodopa-induced dyskinesia", "nausea / orthostatic hypotension", "impulse-control disorders (dopamine agonists)", "hallucinations (advanced disease)"],
+          "key_toxicities": [
+            "motor fluctuations / wearing-off",
+            "levodopa-induced dyskinesia",
+            "nausea / orthostatic hypotension",
+            "impulse-control disorders (dopamine agonists)",
+            "hallucinations (advanced disease)"
+          ],
           "discontinuation_rate": null
         },
-        "cost": { "wac_monthly": null, "generic_price_monthly": null, "source": null },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null,
+          "source": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -301,7 +327,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The gold-standard levodopa-carbidopa and all the adjunct dopaminergic drugs are generic, so the generic regimen is molecularly identical, replacing the missing dopamine the same way for the same symptom control; the on-patent options (continuous infusions, extended-release forms) are delivery refinements, not a higher efficacy ceiling."
       },
       "emerging": [
         {
@@ -368,7 +395,15 @@
               }
             }
           },
-          "safety": { "key_toxicities": ["infusion-site reactions / nodules / infection", "dyskinesia", "hallucinations", "orthostatic hypotension"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "infusion-site reactions / nodules / infection",
+              "dyskinesia",
+              "hallucinations",
+              "orthostatic hypotension"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "approved",
           "evidence": [
             {
@@ -388,7 +423,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [0.9, 1]
+        "uncertainty": [
+          0.9,
+          1
+        ]
       },
       "guideline_anchor": [
         {

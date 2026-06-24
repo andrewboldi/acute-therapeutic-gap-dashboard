@@ -39,10 +39,22 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "11433044", "expiry": "2034-04-03" },
-                { "patent_no": "9884039", "expiry": "2034-04-03" },
-                { "patent_no": "12370168", "expiry": "2034-04-03" },
-                { "patent_no": "10272064", "expiry": "2034-04-03" }
+                {
+                  "patent_no": "11433044",
+                  "expiry": "2034-04-03"
+                },
+                {
+                  "patent_no": "9884039",
+                  "expiry": "2034-04-03"
+                },
+                {
+                  "patent_no": "12370168",
+                  "expiry": "2034-04-03"
+                },
+                {
+                  "patent_no": "10272064",
+                  "expiry": "2034-04-03"
+                }
               ],
               "cliff_date": "2034-04-03",
               "sources": [
@@ -87,8 +99,14 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "7872049", "expiry": "2029-03-12" },
-                { "patent_no": "9101592", "expiry": "2032-03-11" }
+                {
+                  "patent_no": "7872049",
+                  "expiry": "2029-03-12"
+                },
+                {
+                  "patent_no": "9101592",
+                  "expiry": "2032-03-11"
+                }
               ],
               "cliff_date": "2032-03-11",
               "sources": [
@@ -131,7 +149,7 @@
         "mechanism_class": "Acute decongestion of cardiogenic pulmonary edema / congestion with intravenous LOOP DIURETIC (furosemide, or bumetanide) as the Class I first-line agent — early, adequately dosed IV bolus or continuous infusion to relieve congestion — PLUS an intravenous VASODILATOR (nitroglycerin first-line, or sodium nitroprusside) when systolic BP is adequate/elevated (the 'warm-wet', hypertensive acute pulmonary edema profile), to cut preload, SVR, LV afterload and filling pressures. Inotropes (dobutamine or milrinone) are NOT part of this decongestion frontier and are reserved for the separate low-output / 'cold-wet' / cardiogenic-shock profile. Every agent on this acute frontier is a marketed generic small molecule; there is no on-patent agent that is superior for acute decongestion.",
         "efficacy": {
           "endpoint": "global symptom (dyspnea/congestion) relief over 72 h; no strategy superior for the co-primary symptom/renal endpoints",
-          "value": 1.0,
+          "value": 1,
           "comparator": "alternative IV loop-diuretic strategy (DOSE: bolus vs continuous, low- vs high-dose); within-generic",
           "trial_ref": {
             "source_type": "rct",
@@ -197,7 +215,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Intravenous loop diuretics (furosemide) block sodium and water reabsorption in the kidney, rapidly offloading the excess fluid that is congesting the lungs and tissues, while IV nitroglycerin dilates veins and arteries to reduce the pressure the failing heart is pumping against. Together they decongest the lungs and ease the heart's workload."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -211,10 +230,22 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "11433044", "expiry": "2034-04-03" },
-                { "patent_no": "9884039", "expiry": "2034-04-03" },
-                { "patent_no": "12370168", "expiry": "2034-04-03" },
-                { "patent_no": "10272064", "expiry": "2034-04-03" }
+                {
+                  "patent_no": "11433044",
+                  "expiry": "2034-04-03"
+                },
+                {
+                  "patent_no": "9884039",
+                  "expiry": "2034-04-03"
+                },
+                {
+                  "patent_no": "12370168",
+                  "expiry": "2034-04-03"
+                },
+                {
+                  "patent_no": "10272064",
+                  "expiry": "2034-04-03"
+                }
               ],
               "cliff_date": "2034-04-03",
               "sources": [
@@ -259,8 +290,14 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "7872049", "expiry": "2029-03-12" },
-                { "patent_no": "9101592", "expiry": "2032-03-11" }
+                {
+                  "patent_no": "7872049",
+                  "expiry": "2029-03-12"
+                },
+                {
+                  "patent_no": "9101592",
+                  "expiry": "2032-03-11"
+                }
               ],
               "cliff_date": "2032-03-11",
               "sources": [
@@ -346,7 +383,7 @@
         "mechanism_class": "IDENTICAL to the frontier: generic IV loop diuretic (furosemide / bumetanide, Class I decongestion) + generic IV vasodilator (nitroglycerin / nitroprusside) for the hypertensive 'warm-wet' acute pulmonary edema profile; generic inotrope (dobutamine / milrinone) held in reserve only for the low-output / cardiogenic-shock profile. Because the controlling-guideline acute decongestion regimen is composed ENTIRELY of marketed generics, generic_best == frontier_soc and there is no efficacy gap (R = 1). The sole caveat is supply, not patent: furosemide and dobutamine are in FDA shortage (handled by the dashboard's exclude-shortaged toggle), with generic bumetanide and milrinone as interchangeable alternatives.",
         "efficacy": {
           "endpoint": "global symptom (dyspnea/congestion) relief over 72 h — same regimen as frontier",
-          "value": 1.0,
+          "value": 1,
           "comparator": "alternative IV loop-diuretic strategy (DOSE); within-generic",
           "trial_ref": {
             "source_type": "rct",
@@ -397,7 +434,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Identical to the frontier: generic IV loop diuretic (furosemide) clears the fluid overload and generic IV vasodilator (nitroglycerin) lowers filling and afterload pressures for the 'warm-wet' congested patient; generic dobutamine adds inotropic support if output is low. All components are generic."
       },
       "emerging": [
         {
@@ -443,7 +481,10 @@
           "mechanism_class": "SGLT2 inhibitor (empagliflozin/dapagliflozin) initiated DURING the heart-failure hospitalization — EMERGING and CHRONIC disease-modifying ('four-pillar' GDMT) therapy with mild natriuretic/diuretic adjunctive effect, plus in-hospital initiation of sacubitril/valsartan (ARNi). These reduce cardiovascular death/HF rehospitalization in HFrEF but are NOT the acute decongestion frontier — they are added on top of, and after, IV loop-diuretic decongestion. Included here purely to flag the emerging/chronic on-patent layer; they do not enter the acute SoC cell.",
           "efficacy": {
             "endpoint": "CV death or HF hospitalization (chronic HFrEF, not acute decongestion)",
-            "value": [0.25, 0.26],
+            "value": [
+              0.25,
+              0.26
+            ],
             "comparator": "placebo + standard care (DAPA-HF / EMPEROR-Reduced)",
             "trial_ref": {
               "source_type": "rct",
@@ -483,10 +524,13 @@
       ],
       "gap": {
         "endpoint_compared": "acute decongestion / global symptom (dyspnea) relief over 72 h. The controlling-guideline acute decongestion frontier — IV loop diuretic (furosemide/bumetanide) + IV vasodilator (nitroglycerin) for hypertensive ADHF, with inotropes (dobutamine/milrinone) reserved for low-output/cardiogenic shock — is composed ENTIRELY of marketed generic small molecules. The DOSE trial shows no diuretic strategy superior on the co-primary symptom/renal endpoints, and no on-patent agent is superior for acute decongestion. generic_best == frontier_soc (same molecules); no gap exists. On-patent SGLT2i/ARNi are chronic disease-modifying therapy (emerging), not the acute decongestion cell. The only real-world caveat is supply: furosemide and dobutamine are in FDA shortage (generic bumetanide/milrinone interchangeable), which is a supply flag, not a patent gap.",
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1.0, 1.0]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {
@@ -524,5 +568,8 @@
       "last_verified": "2026-06-22",
       "state": "verified"
     }
-  ]
+  ],
+  "node": {
+    "description": "In acute decompensated heart failure, a weak or stiff heart can no longer pump fast enough to keep up with the body's circulation, so blood and fluid back up into the lungs and tissues. The resulting congestion floods the air sacs, causing severe breathlessness (pulmonary edema), and raises pressures throughout the circulation. Without rapid relief, oxygenation fails and the heart can be driven into a downward spiral."
+  }
 }

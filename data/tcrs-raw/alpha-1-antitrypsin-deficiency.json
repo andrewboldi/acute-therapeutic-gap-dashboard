@@ -5,7 +5,8 @@
     "system": "Rare / genetic",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Alpha-1 antitrypsin is a protein made by the liver that protects the lungs by neutralizing neutrophil elastase, an enzyme that otherwise digests lung tissue. In this inherited deficiency (especially the PI*ZZ genotype) too little functional protein reaches the lungs, so elastase runs unchecked and progressively destroys the alveoli, causing early-onset emphysema; misfolded protein can also accumulate in and damage the liver."
   },
   "burden": {
     "dalys": null,
@@ -88,7 +89,10 @@
         "mechanism_class": "intravenous A1-PI augmentation therapy (pooled human plasma-derived alpha-1 proteinase inhibitor, ~60 mg/kg weekly)",
         "efficacy": {
           "endpoint": "slowing of CT lung-density decline (15th-percentile lung density, PD15) — a structural surrogate",
-          "value": [0.2, 0.4],
+          "value": [
+            0.2,
+            0.4
+          ],
           "comparator": "placebo (no augmentation; supportive care only)",
           "trial_ref": {
             "source_type": "rct",
@@ -107,7 +111,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["infusion reactions", "theoretical blood-borne pathogen risk (plasma-derived)", "meta-analysis signal of increased exacerbations vs placebo"]
+          "key_toxicities": [
+            "infusion reactions",
+            "theoretical blood-borne pathogen risk (plasma-derived)",
+            "meta-analysis signal of increased exacerbations vs placebo"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -129,7 +137,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Intravenous augmentation therapy infuses pooled human plasma-derived alpha-1 proteinase inhibitor weekly to raise the blood and lung levels of the deficient protein above a protective threshold, restoring the antielastase shield so neutrophil elastase can no longer freely digest the alveolar walls. It replaces the missing protein to slow lung destruction."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -179,7 +188,10 @@
         "mechanism_class": "supportive COPD care only (generic bronchodilators/ICS, smoking cessation, vaccination, oxygen, pulmonary rehab) — no A1-PI replacement",
         "efficacy": {
           "endpoint": "symptom control / COPD management (no effect on the underlying A1-PI deficiency or structural lung-density decline)",
-          "value": [0.2, 0.4],
+          "value": [
+            0.2,
+            0.4
+          ],
           "comparator": "placebo / no disease-specific therapy",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -192,7 +204,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["bronchodilator class effects (dry mouth, tachycardia)", "ICS: pneumonia risk"]
+          "key_toxicities": [
+            "bronchodilator class effects (dry mouth, tachycardia)",
+            "ICS: pneumonia risk"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -205,11 +220,15 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "No generic equivalent of the protein replacement exists, so the best generic option is supportive COPD care: generic bronchodilators such as tiotropium open the airways, and smoking cessation, vaccination, oxygen, and rehab manage symptoms, but none replenish the missing alpha-1 antitrypsin or halt the underlying elastase-driven destruction."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.2, 0.4],
+        "efficacy_retention": [
+          0.2,
+          0.4
+        ],
         "gap_class": "MODERATE",
         "evidence_quality": "indirect_cross_trial",
         "rationale": "The only disease-specific therapy for AATD-related emphysema is intravenous A1-PI augmentation (pooled-human-plasma biologic; multi-brand but no generic/biosimilar — verified single-source plasma BLAs via openFDA). The best generic regimen is supportive COPD care (generic bronchodilators/ICS, smoking cessation, vaccination, oxygen, pulmonary rehab), which does NOT replace the deficient inhibitor. The size of the gap is genuinely uncertain and is flagged REVIEW per Axiom 7: augmentation's ONLY demonstrated advantage over supportive care is slowing CT lung-density (PD15) decline (RAPID + two density meta-analyses), a structural surrogate; placebo-controlled RCTs have NOT shown augmentation to improve FEV1, mortality, quality of life, DLCO, or exacerbations (and a meta-analysis found MORE exacerbations). If the density surrogate translates to clinical benefit, R is low (augmentation adds real value the generic column lacks); if it does not, R approaches 1. We place R in the MODERATE band (~0.2-0.4 retention of the augmentation-specific structural benefit) and flag the record REVIEW because the frontier-vs-generic clinical gap is contested across high-quality sources.",

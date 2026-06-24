@@ -5,7 +5,8 @@
     "system": "Mental health",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Opioid use disorder is a chronic, relapsing brain disease in which repeated opioid use rewires the reward, stress, and self-control circuits, producing compulsive drug-seeking, tolerance, and severe physical withdrawal when use stops. The neuroadaptation makes quitting extraordinarily hard and keeps people cycling through use, even against their own intentions. It is dangerous chiefly because it carries a high risk of fatal overdose, alongside infections and social devastation. It matters as a major driver of preventable death and lost healthy years, concentrated in high-income North America."
   },
   "burden": {
     "dalys": 11218519,
@@ -29,7 +30,10 @@
   "tcrs": [
     {
       "disease_id": "opioid-use-disorder",
-      "stratum": { "line_of_therapy": "1L", "population": "adult, moderate-to-severe opioid use disorder (maintenance / medications for OUD)" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, moderate-to-severe opioid use disorder (maintenance / medications for OUD)"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "disease_modifying",
@@ -114,8 +118,11 @@
         "mechanism_class": "Opioid agonist therapy (buprenorphine partial agonist or methadone full agonist); naltrexone antagonist as alternative",
         "efficacy": {
           "endpoint": "All-cause mortality rate in vs out of treatment (per 1000 person-years)",
-          "value": 3.20,
-          "ci": [2.65, 3.86],
+          "value": 3.2,
+          "ci": [
+            2.65,
+            3.86
+          ],
           "comparator": "no opioid agonist treatment (out-of-treatment)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -128,7 +135,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["methadone: QTc prolongation, respiratory depression / overdose risk during induction, requires opioid treatment program dosing", "buprenorphine: precipitated withdrawal if induced too early, diversion", "constipation, sedation"]
+          "key_toxicities": [
+            "methadone: QTc prolongation, respiratory depression / overdose risk during induction, requires opioid treatment program dosing",
+            "buprenorphine: precipitated withdrawal if induced too early, diversion",
+            "constipation, sedation"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -147,7 +158,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Opioid agonist therapy with buprenorphine (a partial agonist) or methadone (a full agonist) occupies the brain's opioid receptors steadily, preventing withdrawal and cravings and blunting the reward of illicit opioids, which keeps people in treatment and roughly cuts mortality threefold. It stabilizes the rewired brain circuitry rather than curing the disease."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -233,8 +245,11 @@
         "mechanism_class": "Opioid agonist therapy (buprenorphine or methadone); identical to frontier",
         "efficacy": {
           "endpoint": "All-cause mortality reduction in vs out of treatment; identical to frontier (same molecules)",
-          "value": 3.20,
-          "ci": [2.65, 3.86],
+          "value": 3.2,
+          "ci": [
+            2.65,
+            3.86
+          ],
           "comparator": "no opioid agonist treatment",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -247,7 +262,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["methadone: QTc prolongation, induction overdose risk", "buprenorphine: precipitated withdrawal, diversion"]
+          "key_toxicities": [
+            "methadone: QTc prolongation, induction overdose risk",
+            "buprenorphine: precipitated withdrawal, diversion"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -260,13 +278,17 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Both life-saving agonists are generic, so the generic regimen is molecularly identical, occupying the opioid receptors the same way to suppress withdrawal and cravings and deliver the same mortality reduction; the on-patent depot formulations add only convenience, not efficacy."
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "All-cause and overdose mortality reduction (in vs out of opioid agonist treatment) and treatment retention - frontier and generic are the identical agonist medications (buprenorphine, methadone) plus generic naltrexone",
         "efficacy_retention": 1,
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "rationale": "Every evidence-based medication for opioid use disorder is generic: buprenorphine (partial agonist, incl. buprenorphine/naloxone), methadone (full agonist), and naltrexone (antagonist; oral generic). Opioid agonist treatment cuts all-cause mortality roughly 3-fold (methadone out-to-in RR 3.20; buprenorphine RR 2.20). Frontier == generic, R = 1. The on-patent extended-release injectable naltrexone (Vivitrol) and weekly/monthly buprenorphine depots are conveniences, not efficacy advances - the core life-saving therapy is fully generic. (The only proprietary item in the chain, the buprenorphine/naloxone branding, is itself genericized with 13 ANDAs.)"

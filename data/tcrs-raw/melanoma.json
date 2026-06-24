@@ -5,7 +5,8 @@
     "system": "Oncology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Cutaneous melanoma is a cancer of melanocytes, the pigment-producing cells of the skin, usually driven by DNA damage from ultraviolet (sun) exposure that switches on growth-promoting mutations such as BRAF V600E. Unlike more common skin cancers, melanoma readily invades deep into the skin and metastasizes early through lymph and blood to the lymph nodes, lungs, liver, and brain. Once it has spread widely it was historically almost uniformly fatal within months, making it one of the deadliest skin cancers despite its relatively low incidence. It is dangerous because of this aggressive, early metastatic behavior."
   },
   "burden": {
     "dalys": 1678836,
@@ -140,7 +141,10 @@
         "efficacy": {
           "endpoint": "median overall survival (months)",
           "value": 71.9,
-          "ci": [38.2, 114.4],
+          "ci": [
+            38.2,
+            114.4
+          ],
           "comparator": "ipilimumab monotherapy (CheckMate 067 internal control)",
           "trial_ref": {
             "source_type": "rct",
@@ -153,7 +157,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["grade 3-4 immune-related adverse events (colitis, hepatitis, hypophysitis, pneumonitis)", "frequent treatment discontinuation for toxicity"],
+          "key_toxicities": [
+            "grade 3-4 immune-related adverse events (colitis, hepatitis, hypophysitis, pneumonitis)",
+            "frequent treatment discontinuation for toxicity"
+          ],
           "discontinuation_rate": 0.4
         },
         "status": "guideline_preferred",
@@ -173,7 +180,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Nivolumab (anti-PD-1) plus ipilimumab (anti-CTLA-4) are checkpoint inhibitors that release the brakes the tumor uses to hide from the immune system, unleashing T cells to recognize and destroy melanoma cells throughout the body. Because melanoma is highly immunogenic, this can produce durable, sometimes years-long control of the metastatic disease."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -235,7 +243,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea/vomiting", "myelosuppression", "flu-like syndrome"]
+          "key_toxicities": [
+            "nausea/vomiting",
+            "myelosuppression",
+            "flu-like syndrome"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -254,11 +266,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Dacarbazine is an alkylating chemotherapy that damages tumor-cell DNA to slow growth, but it cannot mobilize the immune system; it shrinks some tumors transiently without producing the durable responses of checkpoint blockade, leaving outcomes near the untreated baseline."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.0, 0.15],
+        "efficacy_retention": [
+          0,
+          0.15
+        ],
         "gap_class": "TRANSFORMATIVE",
         "common_comparator": "historical untreated / dacarbazine baseline (median OS ~6-9 months)",
         "endpoint": "median overall survival and long-term (10-year) survival fraction",

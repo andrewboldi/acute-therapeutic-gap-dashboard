@@ -1,5 +1,8 @@
 {
   "disease_id": "necrotizing-fasciitis",
+  "node": {
+    "description": "Necrotizing fasciitis is a rapidly spreading bacterial infection (often group A Streptococcus, sometimes polymicrobial) that races along the fascial planes beneath the skin, destroying connective tissue, fat, and the small blood vessels feeding the skin. The bacteria release toxins and trigger clotting that kills the overlying tissue, while streptococcal superantigens can drive toxic shock and multi-organ failure. It advances by the hour, so delay is lethal: case-fatality runs from roughly 10% to over 70%. It is a surgical emergency because dead tissue cannot be reached by antibiotics and must be physically cut away to stop the spread."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -112,8 +115,14 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "10188697", "expiry": "2035-11-06" },
-                { "patent_no": "10039804", "expiry": "2035-11-06" }
+                {
+                  "patent_no": "10188697",
+                  "expiry": "2035-11-06"
+                },
+                {
+                  "patent_no": "10039804",
+                  "expiry": "2035-11-06"
+                }
               ],
               "cliff_date": "2035-11-06",
               "sources": [
@@ -239,7 +248,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Cure requires emergent surgical debridement to physically cut away the dead, infected tissue that antibiotics cannot penetrate, combined with broad-spectrum antibiotics: piperacillin-tazobactam and vancomycin kill the gram-negative, anaerobic, and MRSA organisms, while clindamycin shuts down bacterial toxin production (the Eagle effect) to halt the toxic-shock cascade. Source control plus antimicrobial coverage together eradicate the infection."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -327,8 +337,14 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "10188697", "expiry": "2035-11-06" },
-                { "patent_no": "10039804", "expiry": "2035-11-06" }
+                {
+                  "patent_no": "10188697",
+                  "expiry": "2035-11-06"
+                },
+                {
+                  "patent_no": "10039804",
+                  "expiry": "2035-11-06"
+                }
               ],
               "cliff_date": "2035-11-06",
               "sources": [
@@ -436,7 +452,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "This is the identical IDSA regimen assembled wholly from generic drugs plus the non-patented surgical procedure, so the surgery removes the necrotic tissue and the same antibiotics provide broad bacterial killing and toxin suppression, with no loss of efficacy."
       },
       "emerging": [
         {
@@ -483,7 +500,10 @@
           "efficacy": {
             "endpoint": "Mortality in necrotizing soft tissue infection (adjunctive IVIG vs placebo, on top of surgery + antibiotics)",
             "value": 0.2,
-            "ci": [-0.59, 0.6],
+            "ci": [
+              -0.59,
+              0.6
+            ],
             "comparator": "Placebo (added to surgical debridement + antibiotics)",
             "trial_ref": {
               "source_type": "rct",
@@ -527,7 +547,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

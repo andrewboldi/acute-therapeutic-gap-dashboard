@@ -5,7 +5,8 @@
     "system": "Mental health",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Post-traumatic stress disorder develops after exposure to a terrifying or life-threatening event, when the brain's fear and memory systems (amygdala, hippocampus, prefrontal cortex) fail to properly process and 'file away' the trauma. The result is intrusive flashbacks and nightmares, hypervigilance, emotional numbing, and avoidance of reminders that persist long after the danger has passed. It can be chronic and disabling, disrupting sleep, relationships, and work, and raises the risk of depression and suicide. It matters as a common, treatable consequence of trauma within the broad burden of stress-related disorders."
   },
   "burden": {
     "dalys": 42509645,
@@ -29,7 +30,10 @@
   "tcrs": [
     {
       "disease_id": "post-traumatic-stress-disorder",
-      "stratum": { "line_of_therapy": "1L", "population": "adult, post-traumatic stress disorder" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, post-traumatic stress disorder"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "symptomatic",
@@ -127,7 +131,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia/somnolence", "discontinuation syndrome (paroxetine)", "trauma-focused psychotherapy: higher dropout than non-trauma-focused therapy"]
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "insomnia/somnolence",
+            "discontinuation syndrome (paroxetine)",
+            "trauma-focused psychotherapy: higher dropout than non-trauma-focused therapy"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -146,7 +156,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Trauma-focused psychotherapy (prolonged exposure, CPT, EMDR) is the strongest treatment, helping the brain reprocess and re-file the traumatic memory so it stops triggering the fear response; SSRIs (sertraline, paroxetine) raise serotonin signaling to dampen the overactive fear circuitry and ease hyperarousal and avoidance. Together they reduce PTSD symptoms."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -245,7 +256,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea", "sexual dysfunction", "insomnia", "discontinuation syndrome", "prazosin: first-dose hypotension, dizziness"]
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "insomnia",
+            "discontinuation syndrome",
+            "prazosin: first-dose hypotension, dizziness"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -258,7 +275,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The first-line psychotherapy and SSRIs/SNRIs are identical to the frontier and fully non-pharmacologic/generic, with generic prazosin (an alpha-1 blocker) added for trauma nightmares, so the same memory-reprocessing and serotonergic mechanisms control symptoms with no efficacy gap."
       },
       "emerging": [
         {
@@ -317,7 +335,12 @@
             }
           },
           "safety": {
-            "key_toxicities": ["transient hypertension/tachycardia", "anxiety", "abuse liability", "FDA safety concerns cited in CRL"]
+            "key_toxicities": [
+              "transient hypertension/tachycardia",
+              "anxiety",
+              "abuse liability",
+              "FDA safety concerns cited in CRL"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -336,7 +359,10 @@
       "gap": {
         "endpoint_compared": "PTSD symptom reduction - frontier and generic share the identical first-line trauma-focused psychotherapy plus generic SSRI/SNRI molecules",
         "efficacy_retention": 1,
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "rationale": "PTSD standard of care is entirely generic. First-line is trauma-focused psychotherapy (CBT-TF, CPT, EMDR, prolonged exposure - non-pharmacologic, strongest ISTSS recommendation); first-line pharmacotherapy is generic SSRIs (sertraline and paroxetine are FDA-approved for PTSD; fluoxetine) and SNRI venlafaxine, with generic prazosin for trauma-related nightmares. MDMA-assisted psychotherapy is promising but investigational (FDA CRL Aug 2024) and sits in emerging only. Frontier == generic, so efficacy retention R = 1."

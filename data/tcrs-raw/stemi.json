@@ -1,5 +1,8 @@
 {
   "disease_id": "stemi",
+  "node": {
+    "description": "STEMI (ST-elevation myocardial infarction) is the most severe kind of heart attack, in which a coronary artery is completely blocked. A cholesterol plaque in the artery wall ruptures and a blood clot forms on it, abruptly cutting off all blood flow to a region of heart muscle. Starved of oxygen, that muscle begins to die within minutes, and the longer the artery stays blocked the more muscle is lost - 'time is muscle.' It is immediately life-threatening, causing dangerous arrhythmias, heart failure, and sudden death, so the goal is to reopen the artery as fast as possible."
+  },
   "burden": {
     "dalys": 188360600,
     "mortality": 8991600,
@@ -28,6 +31,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "The definitive treatment is primary PCI - mechanically reopening the blocked artery with a balloon and stent to restore blood flow before more muscle dies. Drugs support this: a potent P2Y12 inhibitor (ticagrelor) plus aspirin block platelets so the clot cannot re-form, and heparin prevents further clotting during the procedure.",
         "drugs": [
           {
             "inn": "ticagrelor",
@@ -228,6 +232,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: primary PCI physically reopens the occluded artery, while generic dual antiplatelet therapy (aspirin plus generic ticagrelor or prasugrel) blocks platelet aggregation to prevent the clot reforming and generic unfractionated heparin anticoagulates during the intervention - no efficacy compromise versus the frontier.",
         "drugs": [
           {
             "inn": "ticagrelor",

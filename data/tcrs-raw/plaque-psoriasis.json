@@ -5,7 +5,8 @@
     "system": "Dermatology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Plaque psoriasis is a chronic immune-mediated skin disease in which an overactive immune axis, the IL-23 / IL-17 pathway, drives skin cells (keratinocytes) to multiply far too fast. The cells pile up before they can mature, forming thick, red, silvery-scaled plaques, while the same inflammation can affect joints and raises cardiovascular risk. It is not contagious and rarely fatal, but moderate-to-severe disease is physically uncomfortable and psychologically burdensome, impairing quality of life. It matters as a common, lifelong inflammatory disease whose understanding of the IL-23/IL-17 axis has transformed treatment."
   },
   "burden": {
     "dalys": 3689928,
@@ -29,7 +30,12 @@
   "tcrs": [
     {
       "disease_id": "plaque-psoriasis",
-      "stratum": { "line_of_therapy": "systemic therapy for moderate-to-severe disease", "biomarker": null, "stage": "moderate-to-severe (candidate for systemic/biologic therapy)", "population": "adults" },
+      "stratum": {
+        "line_of_therapy": "systemic therapy for moderate-to-severe disease",
+        "biomarker": null,
+        "stage": "moderate-to-severe (candidate for systemic/biologic therapy)",
+        "population": "adults"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "disease_modifying",
@@ -42,7 +48,11 @@
             "modality": "biologic",
             "patent_status": {
               "orange_book_patents": [],
-              "purple_book": { "ref_product": "Skyrizi (risankizumab-rzaa)", "exclusivity_expiry": null, "biosimilars": [] },
+              "purple_book": {
+                "ref_product": "Skyrizi (risankizumab-rzaa)",
+                "exclusivity_expiry": null,
+                "biosimilars": []
+              },
               "cliff_date": null,
               "sources": [
                 {
@@ -82,7 +92,10 @@
         "efficacy": {
           "endpoint": "PASI 90 response rate (long-term, week 48-52)",
           "value": 85.3,
-          "ci": [81.4, 88.7],
+          "ci": [
+            81.4,
+            88.7
+          ],
           "comparator": "placebo (NMA-anchored; placebo PASI 90 1.1%)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -100,7 +113,14 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["upper respiratory infection", "injection-site reaction", "rare serious infection"], "discontinuation_rate": null },
+        "safety": {
+          "key_toxicities": [
+            "upper respiratory infection",
+            "injection-site reaction",
+            "rare serious infection"
+          ],
+          "discontinuation_rate": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -121,7 +141,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Risankizumab is an anti-IL-23 antibody that neutralizes a master cytokine at the top of the inflammatory cascade driving psoriasis, switching off the downstream IL-17 signal that makes skin cells overgrow, so the plaques clear and near-complete skin clearance becomes the norm. It targets the root immune driver of the disease."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -135,7 +156,22 @@
             "modality": "biologic",
             "patent_status": {
               "orange_book_patents": [],
-              "purple_book": { "ref_product": "Humira (adalimumab)", "exclusivity_expiry": null, "biosimilars": ["Amjevita","Cyltezo","Hadlima","Hyrimoz","Abrilada","Hulio","Yusimry","Yuflyma","Idacio","Simlandi"] },
+              "purple_book": {
+                "ref_product": "Humira (adalimumab)",
+                "exclusivity_expiry": null,
+                "biosimilars": [
+                  "Amjevita",
+                  "Cyltezo",
+                  "Hadlima",
+                  "Hyrimoz",
+                  "Abrilada",
+                  "Hulio",
+                  "Yusimry",
+                  "Yuflyma",
+                  "Idacio",
+                  "Simlandi"
+                ]
+              },
               "cliff_date": null,
               "sources": [
                 {
@@ -216,7 +252,10 @@
         "efficacy": {
           "endpoint": "PASI 90 response rate (adalimumab, long-term week 48-52)",
           "value": 51.6,
-          "ci": [41.8, 61.3],
+          "ci": [
+            41.8,
+            61.3
+          ],
           "comparator": "placebo (NMA-anchored; placebo PASI 90 1.1%). Methotrexate alone achieves PASI 75 ~45.2% (vs placebo 4.4%); adalimumab biosimilar is the higher-efficacy generic-available component.",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -234,7 +273,13 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["adalimumab: injection-site reaction, serious infection, TB reactivation", "methotrexate: hepatotoxicity, cytopenia, pneumonitis"], "discontinuation_rate": null },
+        "safety": {
+          "key_toxicities": [
+            "adalimumab: injection-site reaction, serious infection, TB reactivation",
+            "methotrexate: hepatotoxicity, cytopenia, pneumonitis"
+          ],
+          "discontinuation_rate": null
+        },
         "status": "approved",
         "evidence": [
           {
@@ -255,19 +300,87 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Generic systemic methotrexate broadly suppresses the overactive immune response, and an adalimumab biosimilar (an anti-TNF antibody) neutralizes the inflammatory cytokine TNF to substantially clear plaques; these disease-modifying immunomodulators achieve meaningful but less complete skin clearance than the newer IL-23/IL-17 biologics."
       },
       "emerging": [
         {
-          "drugs": [{ "inn": "bimekizumab", "brand": "Bimzelx", "modality": "biologic", "patent_status": { "orange_book_patents": [], "purple_book": { "ref_product": "Bimzelx", "exclusivity_expiry": null, "biosimilars": [] }, "cliff_date": null, "sources": [{ "source_type": "observational", "authority_tier": 5, "citation": "openFDA: bimekizumab originator only.", "doi_pmid": null, "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bimekizumab%22&limit=20", "retrieved": "2026-06-22", "corpus_tag": "openfda" }], "retrieved": "2026-06-22" }, "generic_status": { "generic_available": false, "n_anda_marketed": null, "biosimilars_marketed": 0, "in_shortage": false, "first_generic_date": null, "sources": [{ "source_type": "observational", "authority_tier": 5, "citation": "openFDA: no biosimilar.", "doi_pmid": null, "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bimekizumab%22&limit=20", "retrieved": "2026-06-22", "corpus_tag": "openfda" }], "retrieved": "2026-06-22" } }],
+          "drugs": [
+            {
+              "inn": "bimekizumab",
+              "brand": "Bimzelx",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": {
+                  "ref_product": "Bimzelx",
+                  "exclusivity_expiry": null,
+                  "biosimilars": []
+                },
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA: bimekizumab originator only.",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bimekizumab%22&limit=20",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "first_generic_date": null,
+                "sources": [
+                  {
+                    "source_type": "observational",
+                    "authority_tier": 5,
+                    "citation": "openFDA: no biosimilar.",
+                    "doi_pmid": null,
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22bimekizumab%22&limit=20",
+                    "retrieved": "2026-06-22",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-22"
+              }
+            }
+          ],
           "mechanism_class": "dual anti-IL-17A/IL-17F monoclonal antibody (highest PASI 100 rates; newest class)",
-          "efficacy": { "endpoint": "PASI 90 (vs comparators in BE-class trials)", "value": [85, 90], "comparator": "secukinumab/adalimumab", "trial_ref": null },
+          "efficacy": {
+            "endpoint": "PASI 90 (vs comparators in BE-class trials)",
+            "value": [
+              85,
+              90
+            ],
+            "comparator": "secukinumab/adalimumab",
+            "trial_ref": null
+          },
           "status": "approved",
-          "evidence": [{ "source_type": "systematic_review", "authority_tier": 4, "citation": "Armstrong AW, et al. NMA context: anti-IL-17 dual inhibition achieves the highest skin-clearance rates among approved psoriasis biologics. Dermatol Ther 2021.", "doi_pmid": "PMC8163943", "url": "https://citations.gxl.ai/papers/PMC8163943#L66", "retrieved": "2026-06-22", "corpus_tag": "pmc" }]
+          "evidence": [
+            {
+              "source_type": "systematic_review",
+              "authority_tier": 4,
+              "citation": "Armstrong AW, et al. NMA context: anti-IL-17 dual inhibition achieves the highest skin-clearance rates among approved psoriasis biologics. Dermatol Ther 2021.",
+              "doi_pmid": "PMC8163943",
+              "url": "https://citations.gxl.ai/papers/PMC8163943#L66",
+              "retrieved": "2026-06-22",
+              "corpus_tag": "pmc"
+            }
+          ]
         }
       ],
       "gap": {
-        "efficacy_retention": [0.59, 0.6],
+        "efficacy_retention": [
+          0.59,
+          0.6
+        ],
         "gap_class": "SUBSTANTIAL",
         "evidence_quality": "network_meta",
         "common_comparator": "placebo",

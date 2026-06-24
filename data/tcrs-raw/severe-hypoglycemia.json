@@ -1,5 +1,8 @@
 {
   "disease_id": "severe-hypoglycemia",
+  "node": {
+    "description": "Severe hypoglycemia is a dangerously low blood-sugar level, most often in people with diabetes who take insulin or sulfonylureas, severe enough that they cannot self-treat and need outside help. The brain runs almost entirely on glucose, so when blood sugar falls too far the brain is starved of fuel, causing confusion, seizures, loss of consciousness, and, if prolonged, permanent brain injury or death. It is an acute, rapidly reversible emergency: restoring glucose promptly reverses the symptoms, but delay can be fatal, which is why it is treated immediately."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -27,6 +30,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "Treatment directly refuels the glucose-starved brain: when an IV line is available, concentrated dextrose (D50) is pushed straight into the bloodstream to raise blood sugar instantly. When there is no IV access, injected glucagon mobilizes the liver's stored glycogen, releasing glucose into the blood to reverse the hypoglycemia.",
         "drugs": [
           {
             "inn": "dextrose",
@@ -192,6 +196,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic IV dextrose immediately replaces the missing blood glucose to restore brain fuel, or generic injectable glucagon triggers the liver to break down glycogen and release glucose when IV access is unavailable.",
         "drugs": [
           {
             "inn": "dextrose",

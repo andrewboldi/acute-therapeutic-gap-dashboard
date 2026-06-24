@@ -1,5 +1,8 @@
 {
   "disease_id": "supraventricular-tachycardia",
+  "node": {
+    "description": "Supraventricular tachycardia is a sudden run of abnormally fast heartbeats originating above the ventricles, usually from a short-circuit (re-entry) loop in or near the AV node where the electrical impulse spins in a self-sustaining circle instead of passing through once. This drives the heart to beat very rapidly, so it cannot fill properly between beats, causing palpitations, lightheadedness, chest discomfort, and sometimes fainting. It is usually not immediately life-threatening in otherwise healthy people but is distressing and, if very fast or prolonged, can compromise blood pressure."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -28,6 +31,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "The stepwise approach interrupts the re-entry circuit at the AV node: vagal maneuvers (modified Valsalva) reflexively slow AV conduction first; if that fails, IV adenosine briefly blocks the AV node entirely to break the loop and reset the rhythm; AV-nodal blockers - diltiazem or verapamil (calcium-channel blockers) or metoprolol (a beta-blocker) - slow conduction through the node to terminate or control the tachycardia.",
         "drugs": [
           {
             "inn": "adenosine",
@@ -264,6 +268,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: drug-free vagal maneuvers come first, then generic IV adenosine transiently blocks the AV node to terminate the re-entrant circuit, and generic non-dihydropyridine calcium-channel blockers (diltiazem/verapamil) or beta-blockers (metoprolol/esmolol) slow AV-nodal conduction to stop the arrhythmia.",
         "drugs": [
           {
             "inn": "adenosine",

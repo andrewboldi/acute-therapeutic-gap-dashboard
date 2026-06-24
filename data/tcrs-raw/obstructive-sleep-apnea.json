@@ -5,7 +5,8 @@
     "system": "Respiratory",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": true
+    "lifestyle_modifiable": true,
+    "description": "Obstructive sleep apnea is a chronic disorder in which the muscles of the upper airway relax during sleep and the throat repeatedly collapses, briefly cutting off breathing dozens of times an hour. Each apnea drops blood oxygen and jolts the brain awake to reopen the airway, fragmenting sleep and triggering surges of stress hormones and blood pressure. Excess weight is the dominant driver, narrowing the airway. It affects a large share of adults and matters because, beyond crippling daytime sleepiness, the repeated oxygen dips and arousals raise the risk of hypertension, heart disease, stroke, and accidents."
   },
   "burden": {
     "dalys": null,
@@ -83,7 +84,10 @@
         "efficacy": {
           "endpoint": "major adverse cardiovascular events (MACE) and cardiovascular mortality in CPAP-adherent patients; CPAP also abolishes apnea-hypopnea events and daytime sleepiness",
           "value": 0.29,
-          "ci": [0.03, 0.48],
+          "ci": [
+            0.03,
+            0.48
+          ],
           "comparator": "usual care / no CPAP (adherent subgroup, >=4 h/night)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -128,7 +132,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "CPAP delivers a gentle stream of pressurized air through a mask that pneumatically splints the floppy upper airway open during sleep, abolishing the obstructive apneas, the oxygen dips, and the sleep fragmentation; combined with weight loss to reduce the anatomical load, it corrects the disease physiology and, in adherent users, lowers cardiovascular risk."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -179,7 +184,10 @@
         "efficacy": {
           "endpoint": "MACE / cardiovascular mortality in adherent patients; abolition of apnea-hypopnea events and sleepiness (identical to frontier)",
           "value": 0.29,
-          "ci": [0.03, 0.48],
+          "ci": [
+            0.03,
+            0.48
+          ],
           "comparator": "usual care / no CPAP (adherent subgroup; identical device and behavioural intervention to frontier)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -222,7 +230,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "openfda"
           }
-        ]
+        ],
+        "mechanism_explained": "The standard of care is a commodity device plus lifestyle change, so the best generic regimen is the same CPAP and weight loss (with generic acetazolamide or modafinil as adjuncts); because no branded drug is being displaced, it abolishes apneas and confers the same benefit by identity."
       },
       "emerging": [
         {
@@ -269,7 +278,10 @@
           "mechanism_class": "GIP/GLP-1 dual incretin agonist (tirzepatide) - reduces OSA severity by inducing substantial weight loss, addressing the dominant modifiable anatomical driver; first drug approved for OSA (2024), positioned as adjunct/alternative to CPAP in patients with obesity.",
           "efficacy": {
             "endpoint": "change in apnea-hypopnea index (AHI, events/h) vs placebo at 52 weeks",
-            "value": [27.4, 30.4],
+            "value": [
+              27.4,
+              30.4
+            ],
             "comparator": "placebo (Study 1 without PAP; Study 2 with PAP)",
             "trial_ref": {
               "source_type": "rct",
@@ -280,7 +292,11 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": { "key_toxicities": ["gastrointestinal (nausea, diarrhea), generally mild-moderate"] },
+          "safety": {
+            "key_toxicities": [
+              "gastrointestinal (nausea, diarrhea), generally mild-moderate"
+            ]
+          },
           "status": "investigational",
           "evidence": [
             {
@@ -299,7 +315,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

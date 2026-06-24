@@ -1,5 +1,8 @@
 {
   "disease_id": "sepsis-septic-shock",
+  "node": {
+    "description": "Sepsis is a life-threatening emergency in which the body's response to an infection becomes dysregulated and starts injuring its own tissues and organs. Instead of staying localized, the immune reaction floods the bloodstream with inflammatory signals that make blood vessels leaky and abnormally dilated, so blood pressure falls, clotting goes haywire (microclots plus bleeding), and oxygen delivery to tissues fails. When low blood pressure persists despite fluids - septic shock - organs such as the kidneys, lungs, and heart begin to shut down. It can strike anyone but is most dangerous in the very young, the elderly, and the immunocompromised, and it kills quickly, so every hour of delay in antibiotics and resuscitation raises the risk of death."
+  },
   "burden": {
     "dalys": null,
     "mortality": 11000000,
@@ -28,6 +31,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "This bundle attacks both halves of sepsis at once: broad-spectrum antibiotics (a beta-lactam plus vancomycin for MRSA) kill the bacteria driving the dysregulated immune response, while IV crystalloid refills the leaky, dilated circulation. Norepinephrine then squeezes the dilated blood vessels by stimulating alpha-1 adrenergic receptors, restoring blood pressure and oxygen delivery to failing organs.",
         "drugs": [
           {
             "inn": "norepinephrine",
@@ -234,6 +238,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "Identical to frontier: generic broad-spectrum antibiotics eradicate the infection fueling the runaway inflammation, IV crystalloid restores the volume lost from leaky vessels, and norepinephrine constricts the dilated vasculature via alpha-1 receptors to reverse shock and reperfuse organs.",
         "drugs": [
           {
             "inn": "norepinephrine",
@@ -542,6 +547,7 @@
         "population": "adult"
       },
       "frontier_soc": {
+        "mechanism_explained": "When the bacteria are multidrug-resistant, ordinary beta-lactams fail because the organism makes enzymes (beta-lactamases) that destroy them; these newer agents pair a beta-lactam with a novel inhibitor of those enzymes (or use a siderophore cephalosporin smuggled in through iron-uptake channels) so the antibiotic can again kill the resistant organism driving the septic response.",
         "drugs": [
           {
             "inn": "ceftazidime-avibactam",
@@ -797,6 +803,7 @@
         }
       },
       "generic_best": {
+        "mechanism_explained": "The generic salvage option falls back on older last-resort antibiotics: polymyxins (colistin/polymyxin B) punch holes in the bacterial outer membrane and an aminoglycoside (amikacin) blocks bacterial protein synthesis, killing resistant gram-negatives - effective but more toxic and less reliable than the targeted newer beta-lactam/inhibitor agents.",
         "drugs": [
           {
             "inn": "colistimethate sodium",

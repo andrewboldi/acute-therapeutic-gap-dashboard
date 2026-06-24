@@ -4,6 +4,7 @@
     "name": "Leprosy (Hansen disease, Mycobacterium leprae infection)",
     "system": "Infectious",
     "type": "disease",
+    "description": "Leprosy (Hansen disease) is a chronic infection by Mycobacterium leprae, a slow-growing bacterium that preferentially invades the skin and peripheral nerves. The infection and the immune reaction to it damage the nerves, causing loss of sensation, skin lesions, and, through that numbness and secondary injury, the deformities and disability historically associated with the disease. It is curable with multidrug therapy, which both eradicates the organism and halts transmission.",
     "chronicity": "chronic",
     "lifestyle_modifiable": false
   },
@@ -148,6 +149,7 @@
           }
         ],
         "mechanism_class": "WHO multidrug therapy (MDT) for leprosy: rifampicin (bactericidal RNA-polymerase inhibitor, monthly supervised dose) + dapsone (bacteriostatic dihydropteroate-synthase inhibitor, daily) + clofazimine (riminophenazine, anti-inflammatory/weakly bactericidal, daily + monthly). Multibacillary (MB): all three drugs for 12 months. Paucibacillary (PB): historically rifampicin + dapsone for 6 months, but since the 2018 WHO guideline the same 3-drug regimen is recommended for ALL patients (uniform MDT), PB for 6 months. Every component is an old, off-patent generic molecule; the regimen is supplied free as WHO/Novartis-donated blister packs worldwide. There is NO newer on-patent regimen that displaces MDT as first-line cure.",
+        "mechanism_explained": "WHO multidrug therapy combines three drugs to kill the bacterium and prevent resistance: rifampicin is a potent bactericidal RNA-polymerase inhibitor given monthly, dapsone is a daily bacteriostatic agent that blocks bacterial folate synthesis, and clofazimine adds slow bactericidal and anti-inflammatory action, together curing the infection over 6-12 months.",
         "efficacy": {
           "endpoint": "Cure with low relapse: pooled prevalence of leprosy relapse after completing WHO MDT",
           "value": 0.04,
@@ -333,6 +335,7 @@
           }
         ],
         "mechanism_class": "Identical to frontier: WHO MDT (rifampicin + dapsone + clofazimine) is itself composed entirely of old, off-patent generic molecules and is the curative standard of care. generic_best == frontier_soc; there is no newer branded regimen to retreat from. The honest caveat is access (program delivery worldwide; US clofazimine via access program only) rather than any efficacy gap.",
+        "mechanism_explained": "Identical to the frontier: WHO multidrug therapy (rifampicin + dapsone + clofazimine) is composed entirely of old generic molecules that kill M. leprae through three complementary mechanisms, and it is the curative standard of care.",
         "efficacy": {
           "endpoint": "Cure with low relapse: pooled relapse proportion after WHO MDT",
           "value": 0.04,

@@ -5,7 +5,8 @@
     "system": "Rheumatology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Psoriatic arthritis is a chronic immune-mediated inflammatory arthritis that occurs in people with psoriasis, in which the same TNF-, IL-17-, and IL-23-driven inflammation attacks the joints, entheses (where tendons attach to bone), spine, and skin. The inflammation can erode and deform joints and cause swollen 'sausage' digits, enthesitis, and back pain across multiple disease domains. It is non-fatal but carries a high burden of disability and comorbidity. It matters because, untreated, the joint damage is progressive and irreversible, making early disease-modifying therapy important."
   },
   "burden": {
     "dalys": null,
@@ -97,7 +98,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["infection", "candidiasis (IL-17)", "inflammatory bowel disease flare (IL-17)", "injection-site reactions"]
+          "key_toxicities": [
+            "infection",
+            "candidiasis (IL-17)",
+            "inflammatory bowel disease flare (IL-17)",
+            "injection-site reactions"
+          ]
         },
         "cost": {
           "wac_monthly": 5500,
@@ -127,7 +133,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Secukinumab is an anti-IL-17A antibody that neutralizes a central inflammatory cytokine driving psoriatic arthritis, calming the inflammation across the joints, entheses, spine, and skin and halting structural damage. It is a disease-modifying biologic that targets a key immune driver of the disease."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -180,7 +187,18 @@
               "orange_book_patents": [],
               "purple_book": {
                 "ref_product": "Humira (adalimumab)",
-                "biosimilars": ["Amjevita", "Cyltezo", "Hyrimoz", "Hadlima", "Yusimry", "Hulio", "Abrilada", "Simlandi", "Yuflyma", "Idacio"]
+                "biosimilars": [
+                  "Amjevita",
+                  "Cyltezo",
+                  "Hyrimoz",
+                  "Hadlima",
+                  "Yusimry",
+                  "Hulio",
+                  "Abrilada",
+                  "Simlandi",
+                  "Yuflyma",
+                  "Idacio"
+                ]
               },
               "cliff_date": "2023-01-31",
               "sources": [
@@ -232,7 +250,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["serious infection", "TB reactivation", "injection-site reactions"]
+          "key_toxicities": [
+            "serious infection",
+            "TB reactivation",
+            "injection-site reactions"
+          ]
         },
         "cost": {
           "generic_price_monthly": 1000,
@@ -257,11 +279,15 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Generic methotrexate broadly suppresses the inflammatory response, and an adalimumab biosimilar (anti-TNF) neutralizes the cytokine TNF to control the arthritis with broadly comparable joint efficacy; this generic combination is disease-modifying and matches the frontier on joints, falling slightly short only on the skin domain."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.85, 1.0],
+        "efficacy_retention": [
+          0.85,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "network_meta",
         "rationale": "Generic-best (MTX + adalimumab anti-TNF BIOSIMILAR) is therapeutically equivalent to anti-TNF frontier (R=1 vs the TNF arm). Against the broader frontier (IL-17/IL-23 e.g. secukinumab, which are on-patent with NO biosimilar), network meta-analyses show anti-TNF and IL-17 have broadly comparable joint efficacy (ACR20 ~50%), with IL-17/IL-23 modestly favored for skin domain. So generic-best retains ~85-100% of frontier joint efficacy. The biosimilar toggle is decisive: WITHOUT biosimilars the only generic is MTX monotherapy (which has limited efficacy on enthesitis/axial/skin), dropping R into the SUBSTANTIAL range. Per PMC10831472, MTX adds little to biologic efficacy."

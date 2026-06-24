@@ -5,7 +5,8 @@
     "system": "Oncology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Renal cell carcinoma is the most common kidney cancer, arising from the cells lining the kidney's tubules, with clear-cell histology dominating. These tumors are typically driven by loss of the VHL tumor-suppressor, which switches on blood-vessel growth factors (VEGF) and makes the cancer highly vascular and prone to spreading to the lungs, bones, and brain. Advanced disease resists conventional chemotherapy. It matters because its reliance on VEGF-driven angiogenesis and its responsiveness to immune checkpoint blockade make targeted antiangiogenic drugs and immunotherapy, rather than chemotherapy, the foundation of treatment for metastatic disease."
   },
   "burden": {
     "dalys": null,
@@ -136,7 +137,10 @@
         "efficacy": {
           "endpoint": "overall survival (HR vs sunitinib)",
           "value": 0.16,
-          "ci": [0.01, 0.29],
+          "ci": [
+            0.01,
+            0.29
+          ],
           "comparator": "sunitinib",
           "trial_ref": {
             "source_type": "rct",
@@ -149,7 +153,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["immune-mediated adverse events (hepatitis, thyroid, colitis, pneumonitis)", "hypertension", "diarrhea", "hand-foot syndrome", "fatigue"]
+          "key_toxicities": [
+            "immune-mediated adverse events (hepatitis, thyroid, colitis, pneumonitis)",
+            "hypertension",
+            "diarrhea",
+            "hand-foot syndrome",
+            "fatigue"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -168,7 +178,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "The IO+TKI doublet pairs pembrolizumab, an anti-PD-1 checkpoint inhibitor that releases T cells to attack the tumor, with axitinib, a VEGFR tyrosine-kinase inhibitor that starves the highly vascular cancer of its blood supply; together they extend survival and produce durable, sometimes deep responses over single-agent TKI. They combine immune attack with antiangiogenic blockade."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -236,7 +247,14 @@
           }
         },
         "safety": {
-          "key_toxicities": ["hypertension", "fatigue", "hand-foot syndrome", "diarrhea", "cytopenias", "hypothyroidism"]
+          "key_toxicities": [
+            "hypertension",
+            "fatigue",
+            "hand-foot syndrome",
+            "diarrhea",
+            "cytopenias",
+            "hypothyroidism"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -255,11 +273,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Generic sunitinib is a VEGFR/PDGFR tyrosine-kinase inhibitor that blocks the tumor's angiogenic blood-vessel signaling and was the longstanding first-line standard, retaining the large majority of absolute survival; lacking the checkpoint inhibitor, it forgoes the qualitatively distinct, durable immunotherapy benefit."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.50, 0.70],
+        "efficacy_retention": [
+          0.5,
+          0.7
+        ],
         "gap_class": "SUBSTANTIAL",
         "common_comparator": "sunitinib (generic TKI)",
         "endpoint": "overall survival (median-OS ratio and 1 - HR)",

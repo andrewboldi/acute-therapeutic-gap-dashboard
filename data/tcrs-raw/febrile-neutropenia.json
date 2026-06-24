@@ -1,5 +1,8 @@
 {
   "disease_id": "febrile-neutropenia",
+  "node": {
+    "description": "Febrile neutropenia is fever arising in a patient whose neutrophil count has been driven dangerously low, almost always by cancer chemotherapy. With few neutrophils, the body cannot contain bacteria, so an infection that would normally be trivial can seed the bloodstream and progress to overwhelming sepsis within hours, frequently before any organism is identified. It is a medical emergency in cancer care because case-fatality rises steeply with comorbidity, making immediate broad-spectrum antibiotics essential."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -126,6 +129,7 @@
           }
         ],
         "mechanism_class": "Empiric anti-pseudomonal beta-lactam monotherapy (cefepime, OR a carbapenem [meropenem/imipenem-cilastatin], OR piperacillin-tazobactam) initiated within 1 h of presentation for high-risk febrile neutropenia per IDSA 2010/2011, PLUS myeloid growth factor support with G-CSF (filgrastim / pegfilgrastim) for primary prophylaxis when chemotherapy FN risk is >=20% per ASCO/NCCN. The antibiotic backbone is entirely generic; the G-CSF component is a biologic with marketed biosimilars.",
+        "mechanism_explained": "Because the patient has no neutrophil defense and the pathogen is unknown, an anti-pseudomonal beta-lactam (cefepime, a carbapenem, or piperacillin-tazobactam) is given immediately to kill the likely Gram-negative and Pseudomonas bacteria by disrupting their cell-wall synthesis; G-CSF (filgrastim) is added to stimulate the bone marrow to regenerate neutrophils and shorten the period of vulnerability.",
         "efficacy": {
           "endpoint": "treatment success / overall mortality with guideline-concordant empiric anti-pseudomonal beta-lactam (BISHOP cohort)",
           "value": 0.04,
@@ -295,6 +299,7 @@
           }
         ],
         "mechanism_class": "Identical to frontier: empiric anti-pseudomonal beta-lactam monotherapy (cefepime / meropenem / piperacillin-tazobactam - all generic) + G-CSF primary prophylaxis for high-risk (filgrastim biosimilar, e.g. Zarxio/Nivestym; or pegfilgrastim biosimilar). The molecules are the same as frontier; only the manufacturing route (biosimilar vs reference) differs for the G-CSF, with no clinically meaningful efficacy difference.",
+        "mechanism_explained": "Identical to the frontier in molecules: the same generic anti-pseudomonal beta-lactam destroys the offending bacteria's cell wall while a filgrastim biosimilar drives marrow recovery of neutrophils, reconstituting the missing immune defense at biosimilar cost.",
         "efficacy": {
           "endpoint": "treatment success / overall mortality (same generic-assemblable regimen as frontier)",
           "value": 0.04,

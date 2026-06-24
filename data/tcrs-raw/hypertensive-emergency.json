@@ -1,5 +1,8 @@
 {
   "disease_id": "hypertensive-emergency",
+  "node": {
+    "description": "A hypertensive emergency is severely elevated blood pressure accompanied by acute, ongoing damage to target organs such as the brain, heart, aorta, or kidneys. The extreme pressure overwhelms the vasculature's autoregulation, causing endothelial injury, bleeding, and ischemia (for example encephalopathy, pulmonary edema, or aortic dissection). It requires controlled intravenous blood-pressure reduction in real time, because lowering pressure too slowly risks ongoing organ damage and too fast risks under-perfusing vital organs."
+  },
   "burden": {
     "dalys": null,
     "mortality": 7955,
@@ -73,6 +76,7 @@
           }
         ],
         "mechanism_class": "Ultra-short-acting third-generation dihydropyridine L-type calcium-channel blocker delivered as a continuous IV lipid-emulsion infusion (typ. 1-2 mg/h titrated, half-life ~1 min via blood/tissue esterase metabolism), giving minute-to-minute titratability for controlled BP reduction in hypertensive emergency. Represents the on-patent end of the guideline's menu of titratable IV agents (clevidipine OR nicardipine, plus labetalol, esmolol, nitroprusside, nitroglycerin, fenoldopam, hydralazine selected by the end-organ scenario). Agent choice is driven by the clinical syndrome (e.g. beta-blocker/esmolol for aortic dissection; nitroglycerin/clevidipine for pulmonary edema), not by efficacy superiority of the branded agent.",
+        "mechanism_explained": "Clevidipine is an ultra-short-acting IV dihydropyridine calcium-channel blocker that relaxes arterial smooth muscle to drop blood pressure within minutes; metabolized by blood esterases with a roughly one-minute half-life, it allows precise minute-to-minute titration to bring pressure down in a controlled way and limit further organ injury.",
         "efficacy": {
           "endpoint": "achievement of target systolic BP range / controlled BP reduction (no head-to-head mortality superiority demonstrated)",
           "value": [
@@ -229,6 +233,7 @@
           }
         ],
         "mechanism_class": "Generic rapidly-titratable IV antihypertensives — first-line nicardipine (generic IV dihydropyridine CCB infusion) and/or labetalol (generic IV combined alpha/beta-blocker bolus or infusion), supplemented as the end-organ scenario requires by other fully generic agents: esmolol (9 ANDAs, generic; preferred for aortic dissection), sodium nitroprusside (10 ANDAs, generic), nitroglycerin, hydralazine, phentolamine. This generic menu reproduces the controlling-guideline first-line regimen essentially in full — clevidipine is the ONLY non-generic member of the class, and it is therapeutically equivalent to generic nicardipine (RR 1.15 for target-SBP achievement, p=0.81).",
+        "mechanism_explained": "Generic IV nicardipine (a dihydropyridine calcium-channel blocker infusion that relaxes arterial smooth muscle) and labetalol (a combined alpha/beta-blocker that lowers pressure and heart rate) are rapidly titratable generic agents that achieve the same controlled, real-time blood-pressure reduction, chosen to fit the specific end-organ scenario.",
         "efficacy": {
           "endpoint": "achievement of target systolic BP range within 30 min / controlled BP reduction",
           "value": 0.917,

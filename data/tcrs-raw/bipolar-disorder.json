@@ -5,7 +5,8 @@
     "system": "Mental health",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Bipolar disorder is a chronic mood disorder in which patients cycle between episodes of mania (or hypomania), elevated, energized, impulsive states, and depression. It reflects dysregulation of neurotransmitter and intracellular signaling systems that govern mood stability. The episodes disrupt functioning and judgment and carry a high risk of suicide, making long-term mood stabilization essential."
   },
   "burden": {
     "dalys": 8007783,
@@ -29,7 +30,10 @@
   "tcrs": [
     {
       "disease_id": "bipolar-disorder",
-      "stratum": { "line_of_therapy": "1L", "population": "adult, acute mania and maintenance" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, acute mania and maintenance"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "disease_modifying",
@@ -127,7 +131,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["lithium: tremor, polyuria, hypothyroidism, renal monitoring, narrow therapeutic index", "valproate: weight gain, teratogenicity, hepatotoxicity", "antipsychotics: metabolic syndrome, sedation"]
+          "key_toxicities": [
+            "lithium: tremor, polyuria, hypothyroidism, renal monitoring, narrow therapeutic index",
+            "valproate: weight gain, teratogenicity, hepatotoxicity",
+            "antipsychotics: metabolic syndrome, sedation"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -146,7 +154,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Lithium is a mood stabilizer that acts on intracellular signaling pathways to dampen the swings between mania and depression and is uniquely proven to reduce suicide; a second-generation antipsychotic (quetiapine) blocking dopamine and serotonin receptors can be added for acute mania, with valproate as an alternative stabilizer."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -245,7 +254,10 @@
           }
         },
         "safety": {
-          "key_toxicities": ["lithium: tremor, polyuria, hypothyroidism, renal monitoring", "antipsychotics: metabolic effects, sedation"]
+          "key_toxicities": [
+            "lithium: tremor, polyuria, hypothyroidism, renal monitoring",
+            "antipsychotics: metabolic effects, sedation"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -258,13 +270,17 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Identical to the frontier: generic lithium stabilizes mood through its effects on neuronal signaling, with a generic second-generation antipsychotic (quetiapine) added via dopamine/serotonin blockade for acute mania. The standard regimen is generic."
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "Acute-mania response (YMRS) and relapse prevention - frontier and generic are the identical mood stabilizers (lithium/valproate) and generic second-generation antipsychotics",
         "efficacy_retention": 1,
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "rationale": "Bipolar disorder pharmacotherapy is entirely generic: lithium and valproate (mood stabilizers) plus generic second-generation antipsychotics (quetiapine, aripiprazole, risperidone, olanzapine) and lamotrigine cover acute mania, bipolar depression, and maintenance. Frontier == generic, so efficacy retention R = 1. Note: lithium remains the gold-standard agent with anti-suicidal benefit and is one of the least expensive drugs in psychiatry."

@@ -5,7 +5,8 @@
     "system": "Oncology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Epithelial ovarian cancer, most commonly the aggressive high-grade serous type, arises from the cells of the ovary or fallopian tube and often carries defects in DNA-repair genes (BRCA mutations or broader homologous-recombination deficiency). Because the ovaries sit deep in the pelvis, the cancer typically grows and seeds throughout the abdominal cavity before causing symptoms, so most women are diagnosed at an advanced stage. This late, widespread presentation makes it the most lethal gynecologic cancer. Its HRD/BRCA status matters because those tumors are especially vulnerable to drugs that block DNA repair."
   },
   "burden": {
     "dalys": null,
@@ -122,7 +123,14 @@
             "patent_status": {
               "purple_book": {
                 "ref_product": "Avastin (bevacizumab)",
-                "biosimilars": ["Mvasi", "Zirabev", "Alymsys", "Vegzelma", "Avzivi", "Jobevne"]
+                "biosimilars": [
+                  "Mvasi",
+                  "Zirabev",
+                  "Alymsys",
+                  "Vegzelma",
+                  "Avzivi",
+                  "Jobevne"
+                ]
               },
               "orange_book_patents": [],
               "cliff_date": null,
@@ -210,7 +218,10 @@
         "efficacy": {
           "endpoint": "overall survival (HR vs bevacizumab maintenance alone, HRD-positive)",
           "value": 0.38,
-          "ci": [0.15, 0.55],
+          "ci": [
+            0.15,
+            0.55
+          ],
           "comparator": "carboplatin-paclitaxel + bevacizumab, with bevacizumab maintenance alone",
           "trial_ref": {
             "source_type": "rct",
@@ -223,7 +234,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["myelosuppression (anemia, neutropenia, thrombocytopenia)", "hypertension/proteinuria (bevacizumab)", "fatigue", "nausea", "rare MDS/AML (PARP inhibitor)"]
+          "key_toxicities": [
+            "myelosuppression (anemia, neutropenia, thrombocytopenia)",
+            "hypertension/proteinuria (bevacizumab)",
+            "fatigue",
+            "nausea",
+            "rare MDS/AML (PARP inhibitor)"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -242,7 +259,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "After surgery, carboplatin and paclitaxel chemotherapy kill the bulk of the tumor by damaging DNA and microtubules; bevacizumab starves it of blood supply by blocking VEGF; and maintenance olaparib, a PARP inhibitor, blocks the backup DNA-repair pathway in HRD/BRCA-deficient tumors that already cannot repair DNA well, causing them to accumulate lethal damage. The PARP inhibitor adds a large, durable survival gain."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -331,7 +349,14 @@
             "patent_status": {
               "purple_book": {
                 "ref_product": "Avastin (bevacizumab)",
-                "biosimilars": ["Mvasi", "Zirabev", "Alymsys", "Vegzelma", "Avzivi", "Jobevne"]
+                "biosimilars": [
+                  "Mvasi",
+                  "Zirabev",
+                  "Alymsys",
+                  "Vegzelma",
+                  "Avzivi",
+                  "Jobevne"
+                ]
               },
               "orange_book_patents": [],
               "cliff_date": null,
@@ -382,7 +407,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["myelosuppression", "hypertension/proteinuria (bevacizumab)", "peripheral neuropathy", "nausea", "alopecia"]
+          "key_toxicities": [
+            "myelosuppression",
+            "hypertension/proteinuria (bevacizumab)",
+            "peripheral neuropathy",
+            "nausea",
+            "alopecia"
+          ]
         },
         "status": "approved",
         "evidence": [
@@ -401,11 +432,15 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "The generic backbone, generic carboplatin-paclitaxel plus a bevacizumab biosimilar, delivers the curative-intent chemotherapy and antiangiogenic maintenance that capture the large majority of survival; it omits only the on-patent PARP inhibitor, so it forgoes the extra DNA-repair-blocking increment in the HRD/BRCA subset."
       },
       "emerging": [],
       "gap": {
-        "efficacy_retention": [0.65, 0.80],
+        "efficacy_retention": [
+          0.65,
+          0.8
+        ],
         "gap_class": "MODERATE",
         "common_comparator": "carboplatin-paclitaxel + bevacizumab with bevacizumab-alone maintenance",
         "endpoint": "overall survival (1 - HR) and 5-year OS retention",

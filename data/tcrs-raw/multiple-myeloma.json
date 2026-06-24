@@ -5,7 +5,8 @@
     "system": "Oncology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Multiple myeloma is a cancer of plasma cells, the antibody-producing white blood cells in the bone marrow. The malignant plasma cells crowd out normal blood production and pour out a single useless antibody (monoclonal protein) that damages the kidneys, while they also activate bone-destroying cells, producing painful lytic bone lesions, fractures, high blood calcium, anemia, and recurrent infections. It mainly affects older adults and remains incurable, characterized by repeated cycles of remission and relapse. It matters because the bone destruction, kidney failure, and immune collapse it causes are progressively disabling and ultimately fatal."
   },
   "burden": {
     "dalys": 2595595,
@@ -223,7 +224,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The D-Rd triplet attacks the myeloma plasma cells from three angles: daratumumab is an antibody that flags the CD38 protein on myeloma cells for immune destruction, lenalidomide is an immunomodulator that both kills the cells and boosts immune attack, and dexamethasone is a corticosteroid directly toxic to plasma cells. Together they drive deep, durable remissions in the bone marrow."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -407,7 +409,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The all-generic VRd triplet hits the same plasma cells with bortezomib (a proteasome inhibitor that poisons the cells' protein-disposal machinery), lenalidomide (immunomodulator), and dexamethasone (corticosteroid), capturing most of the survival benefit; it omits only the on-patent anti-CD38 antibody, so responses are slightly less deep."
       },
       "emerging": [
         {
@@ -488,7 +491,10 @@
         "efficacy_retention": 0.8,
         "evidence_quality": "network_meta",
         "gap_class": "MODERATE",
-        "uncertainty": [0.65, 0.9]
+        "uncertainty": [
+          0.65,
+          0.9
+        ]
       },
       "guideline_anchor": [
         {

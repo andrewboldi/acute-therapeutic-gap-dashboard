@@ -5,7 +5,8 @@
     "system": "Mental health",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Panic disorder is a chronic anxiety disorder marked by recurrent, unexpected panic attacks: sudden surges of intense fear with a pounding heart, shortness of breath, chest tightness, dizziness, and a feeling of impending doom. It reflects a hypersensitive brain fear network (amygdala and related circuits) that misfires the body's fight-or-flight alarm without real danger. Fear of further attacks often leads to avoidance and agoraphobia, shrinking the person's life. It is rarely fatal but can be highly disabling and contributes to the large global burden of anxiety disorders."
   },
   "burden": {
     "dalys": 42509645,
@@ -29,7 +30,10 @@
   "tcrs": [
     {
       "disease_id": "panic-disorder",
-      "stratum": { "line_of_therapy": "1L", "population": "adult, panic disorder with or without agoraphobia" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "population": "adult, panic disorder with or without agoraphobia"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "symptomatic",
@@ -127,7 +131,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea", "sexual dysfunction", "early activation/jitteriness (start low, go slow)", "discontinuation syndrome", "benzodiazepines: dependence (limit use)"]
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "early activation/jitteriness (start low, go slow)",
+            "discontinuation syndrome",
+            "benzodiazepines: dependence (limit use)"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -146,7 +156,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "SSRIs/SNRIs (sertraline, escitalopram) raise serotonin (and noradrenaline) signaling to dampen the hyperreactive brain fear network that misfires panic attacks, while CBT teaches the patient to reinterpret and tolerate the bodily alarm sensations. Together they reduce the frequency and severity of attacks."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -245,7 +256,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["nausea", "sexual dysfunction", "early activation", "discontinuation syndrome (venlafaxine, paroxetine)"]
+          "key_toxicities": [
+            "nausea",
+            "sexual dysfunction",
+            "early activation",
+            "discontinuation syndrome (venlafaxine, paroxetine)"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -258,13 +274,17 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "The first-line SSRIs/SNRIs (including generic venlafaxine) and CBT are identical to the frontier and fully generic/non-pharmacologic, so the same serotonergic and cognitive-behavioral mechanisms calm the fear circuitry with no efficacy gap."
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "Panic remission/response - frontier and generic are the identical first-line SSRI/SNRI molecules plus CBT",
         "efficacy_retention": 1,
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "rationale": "Panic disorder treatment is entirely generic. First-line pharmacotherapy is SSRIs (sertraline, escitalopram, paroxetine, fluoxetine - all generic) and the SNRI venlafaxine, combined with CBT (a non-pharmacologic first-line psychotherapy at least as effective as medication, with combination superior in the acute phase). Frontier == generic, so efficacy retention R = 1."

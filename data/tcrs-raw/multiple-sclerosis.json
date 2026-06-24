@@ -5,7 +5,8 @@
     "system": "Neurological",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Multiple sclerosis is an autoimmune disease in which the immune system, led by B cells and T cells, attacks the myelin sheaths that insulate nerve fibers in the brain and spinal cord. The resulting inflammation strips the myelin and scars (scleroses) the nerves, slowing or blocking the electrical signals and eventually damaging the underlying axons. In the relapsing-remitting form, attacks cause episodes of vision loss, weakness, numbness, and imbalance that partly recover, but accumulating damage drives long-term disability. It typically begins in young adults and is a leading non-traumatic cause of neurological disability, disabling rather than directly fatal."
   },
   "burden": {
     "dalys": 1100000,
@@ -28,7 +29,10 @@
   },
   "tcrs": [
     {
-      "stratum": { "line_of_therapy": "disease-modifying therapy (relapsing-remitting MS)", "population": "adult relapsing-remitting MS" },
+      "stratum": {
+        "line_of_therapy": "disease-modifying therapy (relapsing-remitting MS)",
+        "population": "adult relapsing-remitting MS"
+      },
       "disease_id": "multiple-sclerosis",
       "frontier_soc": {
         "absolute_efficacy": {
@@ -42,7 +46,11 @@
             "modality": "biologic",
             "patent_status": {
               "orange_book_patents": [],
-              "purple_book": { "ref_product": "ocrelizumab (Ocrevus)", "exclusivity_expiry": "2029-03-28", "biosimilars": [] },
+              "purple_book": {
+                "ref_product": "ocrelizumab (Ocrevus)",
+                "exclusivity_expiry": "2029-03-28",
+                "biosimilars": []
+              },
               "cliff_date": "2029-03-28",
               "sources": [
                 {
@@ -88,7 +96,10 @@
         "efficacy": {
           "endpoint": "annualized relapse rate (ARR) rate ratio vs placebo (network meta-analysis); ocrelizumab/anti-CD20 mAbs are the most efficacious DMT class",
           "value": 0.29,
-          "ci": [0.28, 0.34],
+          "ci": [
+            0.28,
+            0.34
+          ],
           "comparator": "placebo (relapsing MS NMA); ARR rate ratio ~0.28-0.34 for mAb class (lower = better; 1 - RR = ~66-72% relapse-rate reduction). Head-to-head: ocrelizumab gave 47% lower ARR vs interferon beta-1a (OPERA I/II)",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -107,7 +118,14 @@
           }
         },
         "safety": {
-          "key_toxicities": ["infusion-related reactions", "increased infection risk (respiratory, urinary, herpes)", "hypogammaglobulinemia with prolonged dosing", "rare PML (natalizumab, esp. JCV-antibody-positive)", "possible malignancy signal (breast) with ocrelizumab", "injection-site reactions (ofatumumab SC)"],
+          "key_toxicities": [
+            "infusion-related reactions",
+            "increased infection risk (respiratory, urinary, herpes)",
+            "hypogammaglobulinemia with prolonged dosing",
+            "rare PML (natalizumab, esp. JCV-antibody-positive)",
+            "possible malignancy signal (breast) with ocrelizumab",
+            "injection-site reactions (ofatumumab SC)"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -149,7 +167,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Ocrelizumab is an anti-CD20 antibody that depletes the B cells driving the autoimmune attack on myelin, sharply reducing the inflammatory relapses and new lesions and slowing disability accumulation. By removing the immune cells that orchestrate demyelination, it is the highest-efficacy disease-modifying therapy."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -248,7 +267,10 @@
         "efficacy": {
           "endpoint": "annualized relapse rate (ARR) rate ratio vs placebo (network meta-analysis); best generic oral = fingolimod",
           "value": 0.42,
-          "ci": [0.35, 0.50],
+          "ci": [
+            0.35,
+            0.5
+          ],
           "comparator": "placebo (relapsing MS NMA); fingolimod ARR RR 0.42 (1 - RR = ~58% relapse-rate reduction); dimethyl fumarate 0.50. Less efficacious than mAb class (RR 0.28-0.34) but moderate",
           "trial_ref": {
             "source_type": "systematic_review",
@@ -267,10 +289,19 @@
           }
         },
         "safety": {
-          "key_toxicities": ["fingolimod: first-dose bradycardia, macular edema, lymphopenia, rare PML, varicella reactivation", "dimethyl fumarate: flushing, GI upset, lymphopenia, rare PML", "glatiramer: injection-site reactions, lipoatrophy", "interferon: flu-like symptoms, injection-site reactions, LFT elevation"],
+          "key_toxicities": [
+            "fingolimod: first-dose bradycardia, macular edema, lymphopenia, rare PML, varicella reactivation",
+            "dimethyl fumarate: flushing, GI upset, lymphopenia, rare PML",
+            "glatiramer: injection-site reactions, lipoatrophy",
+            "interferon: flu-like symptoms, injection-site reactions, LFT elevation"
+          ],
           "discontinuation_rate": null
         },
-        "cost": { "wac_monthly": null, "generic_price_monthly": 500, "source": null },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": 500,
+          "source": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -297,7 +328,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Generic fingolimod is an oral S1P-receptor modulator that traps disease-causing lymphocytes inside lymph nodes so they cannot reach the brain, cutting relapse rates substantially; it modifies the disease but, being a moderate-efficacy agent, controls disability and MRI activity less completely than the anti-CD20 antibodies."
       },
       "emerging": [
         {
@@ -308,7 +340,13 @@
               "modality": "biologic",
               "patent_status": {
                 "orange_book_patents": [],
-                "purple_book": { "ref_product": "natalizumab (Tysabri)", "exclusivity_expiry": "2018-11-23", "biosimilars": ["natalizumab-sztn (Tyruko, Sandoz)"] },
+                "purple_book": {
+                  "ref_product": "natalizumab (Tysabri)",
+                  "exclusivity_expiry": "2018-11-23",
+                  "biosimilars": [
+                    "natalizumab-sztn (Tyruko, Sandoz)"
+                  ]
+                },
                 "cliff_date": "2018-11-23",
                 "sources": [
                   {
@@ -354,7 +392,10 @@
           "efficacy": {
             "endpoint": "annualized relapse rate rate ratio vs placebo (AFFIRM / NMA)",
             "value": 0.32,
-            "ci": [0.23, 0.42],
+            "ci": [
+              0.23,
+              0.42
+            ],
             "comparator": "placebo (relapsing MS); natalizumab ARR RR 0.32 (AFFIRM), among the most efficacious DMTs",
             "trial_ref": {
               "source_type": "systematic_review",
@@ -372,7 +413,15 @@
               }
             }
           },
-          "safety": { "key_toxicities": ["progressive multifocal leukoencephalopathy (PML) in JCV-antibody-positive patients", "infusion reactions", "hepatotoxicity", "rebound disease activity on discontinuation"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "progressive multifocal leukoencephalopathy (PML) in JCV-antibody-positive patients",
+              "infusion reactions",
+              "hepatotoxicity",
+              "rebound disease activity on discontinuation"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "approved",
           "evidence": [
             {
@@ -389,10 +438,16 @@
       ],
       "gap": {
         "endpoint_compared": "Annualized relapse rate, confirmed disability progression, and MRI activity in relapsing-remitting MS vs placebo. The frontier high-efficacy anti-CD20 mAbs (ocrelizumab, ofatumumab) and anti-VLA4 (natalizumab) are the most efficacious DMTs (ARR rate ratio 0.28-0.34 vs placebo; ocrelizumab 47% lower ARR and 40% less disability progression vs interferon in OPERA). The best generic-assemblable regimen is now the genericized oral DMTs - fingolimod (ARR RR 0.42) and dimethyl fumarate (0.50) - with fallback generic glatiramer (0.64) / interferon (0.64-0.79). On RELAPSE RATE the gap is MODERATE: best generic oral (fingolimod, RRR vs placebo ~58%) retains R approx 0.58/0.71 = ~0.82 of ocrelizumab's RRR (~71%), and a matched indirect comparison found the generic fumarate class statistically comparable to ocrelizumab on ARR (0.18 vs 0.16, p=0.347). On DISABILITY PROGRESSION and MRI lesion suppression the mAbs are clearly superior, pushing R toward ~0.6 (SUBSTANTIAL). If only the older platform injectables (generic glatiramer/interferon, RRR ~36%) are used, R approx 0.36/0.71 = ~0.51 (SUBSTANTIAL). Overall MODERATE-to-SUBSTANTIAL (R ~0.5-0.82 depending on endpoint and which generic). IMPORTANT trend: natalizumab now has a biosimilar (Tyruko, 2023), so a high-efficacy mAb is beginning to genericize - the gap is narrowing.",
-        "efficacy_retention": [0.5, 0.82],
+        "efficacy_retention": [
+          0.5,
+          0.82
+        ],
         "evidence_quality": "network_meta",
         "gap_class": "MODERATE",
-        "uncertainty": [0.5, 0.85]
+        "uncertainty": [
+          0.5,
+          0.85
+        ]
       },
       "guideline_anchor": [
         {

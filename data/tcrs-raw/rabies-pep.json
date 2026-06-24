@@ -5,7 +5,8 @@
     "system": "Infectious",
     "type": "syndrome",
     "chronicity": "acute",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Rabies is caused by a virus, usually transmitted through the bite of an infected animal (most often a dog), that travels slowly along peripheral nerves to the brain, where it causes a fatal encephalitis. Once symptoms appear, rabies is essentially 100% fatal. Post-exposure prophylaxis (PEP) exploits the virus's slow nerve transit: wound washing, rabies immune globulin to neutralize virus at the bite site, and a vaccine series to build immunity all race to stop the virus before it reaches the brain. It matters because PEP converts a uniformly lethal exposure into near-certain survival, yet ~59,000 people, mostly in poor regions, still die each year for lack of access."
   },
   "burden": {
     "dalys": 569550,
@@ -189,7 +190,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Post-exposure prophylaxis races the slowly nerve-traveling virus to the brain: thorough wound washing removes virus at the bite, human rabies immune globulin is infiltrated into the wound to immediately neutralize virus there, and a cell-culture vaccine series trains the immune system to make its own neutralizing antibodies. Given promptly and correctly, this prevents essentially all clinical rabies."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -309,7 +311,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "The vaccine and immune globulin are multi-source, effectively commoditized biologics, so the best generic regimen is identical and prevents rabies the same way; the real barrier is access and cost (especially of immune globulin in poor regions), not patents or efficacy."
       },
       "emerging": [
         {
@@ -358,7 +361,9 @@
             "comparator": "human/equine rabies immune globulin"
           },
           "safety": {
-            "key_toxicities": ["generally favorable; standardized recombinant product reduces plasma-derived/anaphylaxis risks"]
+            "key_toxicities": [
+              "generally favorable; standardized recombinant product reduces plasma-derived/anaphylaxis risks"
+            ]
           },
           "status": "investigational",
           "evidence": [
@@ -378,7 +383,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1],
+        "uncertainty": [
+          1,
+          1
+        ],
         "rationale": "Rabies PEP is a standard regimen of CBER-regulated biologics - cell-culture rabies vaccine (>=2 US-licensed: Imovax/HDCV, RabAvert/PCECV) plus human rabies immune globulin (>=2-3 US-licensed: HyperRAB, Imogam Rabies-HT, KEDRAB), with wound washing. These multi-source biologics ARE the standard; there is NO newer on-patent biologic that displaces them (anti-rabies monoclonals only substitute for the RIG component). PEP given promptly and correctly is ~100% effective (rabies is ~100% preventable by prompt PEP, ~100% fatal without it). generic_best == frontier_soc, so R=1 (NEGLIGIBLE). The honest barrier is ACCESS/COST - particularly the cost and availability of RIG and timely vaccine in canine-rabies-endemic low-income regions where the ~59,000 annual deaths occur - NOT patents or efficacy. The ANDA/biosimilar pathway does not apply to vaccines/plasma-derived RIG; multi-source = effectively commoditized.",
         "verification": {
           "method": "Axiom 7: frontier == generic confirmed by CDC ACIP 2008/2010 (Tier 1, read verbatim - regimen + multiple licensed manufacturers) and WHO PEP guidance (PMC10752235, Tier 1, read verbatim - same components, '100% preventable by prompt PEP'); clinical efficacy corroborated by Haradanhalli et al. (PMC9621008, Tier 5 - 123/123 category III subjects survived at 6 months). All concur that the multi-source biologic regimen is the standard and is ~100% effective when prompt. No conflicting source on the regimen or efficacy. R=1 by rule 5. (Note: a separate burden-magnitude conflict between GBD 2021 and Hampson is recorded in the burden block, not here.)",

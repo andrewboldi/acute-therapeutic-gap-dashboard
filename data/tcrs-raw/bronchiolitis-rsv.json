@@ -5,7 +5,8 @@
     "system": "Pediatric",
     "type": "disease",
     "chronicity": "acute",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Bronchiolitis is a viral infection, usually RSV, of the smallest airways (bronchioles) in infants. The virus inflames and swells the bronchiolar lining and fills it with mucus and sloughed cells, plugging these tiny airways and making it hard for the baby to breathe and oxygenate. It is the leading cause of infant hospitalization; most recover with support, but some develop respiratory failure."
   },
   "burden": {
     "dalys": null,
@@ -83,7 +84,7 @@
             }
           }
         ],
-        "mechanism_class": "SUPPORTIVE CARE ONLY \u2014 supplemental oxygen for hypoxemia (target SpO2 ~90-92%), maintenance of hydration (oral/NG/IV), and nasal suctioning. Per AAP and Australasian 2025 guidelines, bronchodilators, corticosteroids, nebulized epinephrine, hypertonic saline and antibiotics are NOT recommended for routine bronchiolitis (no proven benefit). There is no effective drug; the frontier acute treatment is itself non-pharmacologic and generic.",
+        "mechanism_class": "SUPPORTIVE CARE ONLY — supplemental oxygen for hypoxemia (target SpO2 ~90-92%), maintenance of hydration (oral/NG/IV), and nasal suctioning. Per AAP and Australasian 2025 guidelines, bronchodilators, corticosteroids, nebulized epinephrine, hypertonic saline and antibiotics are NOT recommended for routine bronchiolitis (no proven benefit). There is no effective drug; the frontier acute treatment is itself non-pharmacologic and generic.",
         "efficacy": {
           "endpoint": "clinical recovery (supportive care; no drug shown to alter the disease course)",
           "value": 1,
@@ -114,7 +115,7 @@
           {
             "source_type": "guideline",
             "authority_tier": 1,
-            "citation": "Borland ML, Loveys K, Babl FE, et al. Australasian Bronchiolitis Guideline: 2025 Update (PMC12397848) \u2014 supportive care (oxygen, hydration, suctioning); pharmacotherapy not routinely recommended.",
+            "citation": "Borland ML, Loveys K, Babl FE, et al. Australasian Bronchiolitis Guideline: 2025 Update (PMC12397848) — supportive care (oxygen, hydration, suctioning); pharmacotherapy not routinely recommended.",
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12397848/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
@@ -123,13 +124,14 @@
           {
             "source_type": "systematic_review",
             "authority_tier": 4,
-            "citation": "Eber E. Treatment of Acute Viral Bronchiolitis. Open Microbiol J 2011 (PMC3258671) \u2014 most common therapies lack clear benefit; supportive care is the mainstay.",
+            "citation": "Eber E. Treatment of Acute Viral Bronchiolitis. Open Microbiol J 2011 (PMC3258671) — most common therapies lack clear benefit; supportive care is the mainstay.",
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3258671/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
             "doi_pmid": "22262987"
           }
-        ]
+        ],
+        "mechanism_explained": "There is no effective drug, so care is purely supportive while the infection runs its course: supplemental oxygen corrects low oxygen levels, fluids (oral, NG, or IV) maintain hydration, and nasal suctioning clears the mucus plugging the airways. Bronchodilators and steroids are not recommended because they do not help."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -181,7 +183,7 @@
             }
           }
         ],
-        "mechanism_class": "identical to frontier \u2014 supportive care (oxygen, hydration, suctioning) is non-pharmacologic and universally available. There is no effective drug to substitute, so generic_best == frontier_soc and R=1 by identity.",
+        "mechanism_class": "identical to frontier — supportive care (oxygen, hydration, suctioning) is non-pharmacologic and universally available. There is no effective drug to substitute, so generic_best == frontier_soc and R=1 by identity.",
         "efficacy": {
           "endpoint": "clinical recovery (supportive care)",
           "value": 1,
@@ -189,7 +191,7 @@
           "trial_ref": {
             "source_type": "guideline",
             "authority_tier": 1,
-            "citation": "Same as frontier \u2014 supportive care (Australasian Bronchiolitis Guideline 2025 PMC12397848). R=1 by identity; no pharmacologic frontier exists.",
+            "citation": "Same as frontier — supportive care (Australasian Bronchiolitis Guideline 2025 PMC12397848). R=1 by identity; no pharmacologic frontier exists.",
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12397848/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
@@ -218,7 +220,8 @@
             "corpus_tag": "pmc",
             "doi_pmid": "40686343"
           }
-        ]
+        ],
+        "mechanism_explained": "Identical to the frontier: supportive care, oxygen, hydration, and nasal suctioning, is non-pharmacologic and universally available, supporting the infant until the viral inflammation resolves. There is no effective drug to substitute."
       },
       "emerging": [
         {
@@ -318,7 +321,7 @@
               }
             }
           ],
-          "mechanism_class": "PREVENTION FRONTIER (on-patent): the genuine frontier against RSV bronchiolitis burden is PROPHYLAXIS, not acute treatment. Nirsevimab (Beyfortus, 2023) is a single-dose long-acting anti-RSV-F monoclonal antibody for all infants entering their first RSV season; palivizumab (Synagis) is monthly prophylaxis for high-risk infants; maternal RSVpreF vaccine (Abrysvo) protects neonates. All are on-patent biologics (single sponsors) \u2014 this is the on-patent prevention frontier with no generic equivalent. Acute bronchiolitis itself remains supportive (R=1 for treatment).",
+          "mechanism_class": "PREVENTION FRONTIER (on-patent): the genuine frontier against RSV bronchiolitis burden is PROPHYLAXIS, not acute treatment. Nirsevimab (Beyfortus, 2023) is a single-dose long-acting anti-RSV-F monoclonal antibody for all infants entering their first RSV season; palivizumab (Synagis) is monthly prophylaxis for high-risk infants; maternal RSVpreF vaccine (Abrysvo) protects neonates. All are on-patent biologics (single sponsors) — this is the on-patent prevention frontier with no generic equivalent. Acute bronchiolitis itself remains supportive (R=1 for treatment).",
           "efficacy": {
             "endpoint": "medically attended RSV lower respiratory tract infection (nirsevimab vs placebo)",
             "value": 0.79,
@@ -353,7 +356,7 @@
             {
               "source_type": "systematic_review",
               "authority_tier": 4,
-              "citation": "Simoes EAF et al. Lancet Child Adolesc Health 2023 (PMC9940918) \u2014 nirsevimab ~79% efficacy vs placebo against medically attended RSV LRTI. On-patent prophylaxis frontier; no generic.",
+              "citation": "Simoes EAF et al. Lancet Child Adolesc Health 2023 (PMC9940918) — nirsevimab ~79% efficacy vs placebo against medically attended RSV LRTI. On-patent prophylaxis frontier; no generic.",
               "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9940918/",
               "retrieved": "2026-06-23",
               "corpus_tag": "pmc",
@@ -362,7 +365,7 @@
             {
               "source_type": "rct",
               "authority_tier": 3,
-              "citation": "Arbetter D et al. LRTI following nirsevimab vs placebo: analysis from the phase-3 MELODY RCT (PMC12497957) \u2014 nirsevimab reduced RSV-related LRTI including coinfections.",
+              "citation": "Arbetter D et al. LRTI following nirsevimab vs placebo: analysis from the phase-3 MELODY RCT (PMC12497957) — nirsevimab reduced RSV-related LRTI including coinfections.",
               "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12497957/",
               "retrieved": "2026-06-23",
               "corpus_tag": "pmc",
@@ -372,7 +375,7 @@
         }
       ],
       "gap": {
-        "endpoint_compared": "acute bronchiolitis recovery \u2014 frontier and generic are the SAME (non-pharmacologic supportive care; no effective drug). Prevention (nirsevimab/palivizumab/maternal vaccine) is the on-patent frontier but is prophylaxis, not acute treatment.",
+        "endpoint_compared": "acute bronchiolitis recovery — frontier and generic are the SAME (non-pharmacologic supportive care; no effective drug). Prevention (nirsevimab/palivizumab/maternal vaccine) is the on-patent frontier but is prophylaxis, not acute treatment.",
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
@@ -385,7 +388,7 @@
         {
           "source_type": "guideline",
           "authority_tier": 1,
-          "citation": "Borland ML et al. Australasian Bronchiolitis Guideline: 2025 Update (PMC12397848) \u2014 bronchiolitis management is supportive (oxygen, hydration); pharmacotherapy not routinely recommended. RSV prophylaxis (nirsevimab/palivizumab) is the on-patent prevention frontier.",
+          "citation": "Borland ML et al. Australasian Bronchiolitis Guideline: 2025 Update (PMC12397848) — bronchiolitis management is supportive (oxygen, hydration); pharmacotherapy not routinely recommended. RSV prophylaxis (nirsevimab/palivizumab) is the on-patent prevention frontier.",
           "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12397848/",
           "retrieved": "2026-06-23",
           "corpus_tag": "pmc",

@@ -4,6 +4,7 @@
     "name": "Epilepsy (chronic maintenance)",
     "system": "Neurological",
     "type": "disease",
+    "description": "Epilepsy is a tendency toward recurrent unprovoked seizures, which are bursts of abnormal, hypersynchronous electrical firing by populations of neurons in the brain. In focal epilepsy the discharge starts in one region (often after scarring, malformation, or an unknown genetic predisposition that tips the balance between excitatory and inhibitory signaling), and can spread to cause altered awareness, sensory or motor symptoms, or convulsions. It affects tens of millions of people of all ages and is dangerous because seizures cause injury, impair daily life, and in some cases lead to sudden unexpected death (SUDEP); roughly a third of patients are not fully controlled by medication.",
     "chronicity": "chronic",
     "lifestyle_modifiable": false
   },
@@ -83,6 +84,7 @@
           }
         ],
         "mechanism_class": "voltage-gated sodium-channel blockade (use-dependent), stabilising neuronal membranes and inhibiting glutamate release - oral first-line monotherapy for newly diagnosed focal epilepsy",
+        "mechanism_explained": "Lamotrigine blocks voltage-gated sodium channels in a use-dependent way, meaning it preferentially dampens neurons that are firing rapidly and abnormally; this stabilizes neuronal membranes and curbs the release of the excitatory neurotransmitter glutamate, raising the threshold at which a focal discharge can ignite and spread into a seizure.",
         "efficacy": {
           "endpoint": "time to 12-month remission from seizures (and time to treatment failure) - lamotrigine vs levetiracetam/zonisamide, head-to-head",
           "value": 1,
@@ -201,6 +203,7 @@
           }
         ],
         "mechanism_class": "voltage-gated sodium-channel blockade - oral first-line monotherapy; IDENTICAL to frontier_soc because the guideline first-line drug (lamotrigine) is already generic",
+        "mechanism_explained": "Identical to the frontier: generic lamotrigine uses the same use-dependent sodium-channel blockade to quiet hyperexcitable neurons and limit glutamate release, preventing focal discharges from propagating into clinical seizures.",
         "efficacy": {
           "endpoint": "time to 12-month remission from seizures (same drug as frontier_soc; R=1 by identity)",
           "value": 1,
@@ -365,6 +368,7 @@
           }
         ],
         "mechanism_class": "dual-mechanism antiseizure: preferential inhibition of the persistent (non-inactivating) sodium current plus positive allosteric modulation of GABA-A receptors at a non-benzodiazepine site - on-patent adjunctive therapy for drug-resistant focal seizures",
+        "mechanism_explained": "Cenobamate attacks refractory seizures by two mechanisms at once: it preferentially shuts down the persistent (non-inactivating) sodium current that lets neurons fire repetitively, and it positively modulates GABA-A receptors at a non-benzodiazepine site to boost inhibitory tone, together strongly suppressing the abnormal hypersynchronous firing that survives other drugs.",
         "efficacy": {
           "endpoint": "100% seizure freedom during 6-week maintenance (and >=50% responder rate), adjunctive, vs placebo in refractory focal epilepsy",
           "value": 28.3,
@@ -484,6 +488,7 @@
           }
         ],
         "mechanism_class": "selective enhancement of slow inactivation of voltage-gated sodium channels - generic adjunctive therapy for drug-resistant focal seizures (representative of the generic third-generation adjunct class: lacosamide, brivaracetam, perampanel)",
+        "mechanism_explained": "Lacosamide selectively enhances the slow inactivation of voltage-gated sodium channels, progressively silencing neurons that are firing repetitively during a seizure; as a representative generic third-generation adjunct it reduces the frequency of focal discharges added on top of background therapy, though with somewhat lower seizure-freedom rates than cenobamate.",
         "efficacy": {
           "endpoint": "100% seizure freedom and >=50% responder rate, adjunctive, in refractory focal epilepsy (indirect / network comparison vs cenobamate)",
           "value": [

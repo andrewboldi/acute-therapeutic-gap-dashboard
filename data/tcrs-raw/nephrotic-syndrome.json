@@ -5,7 +5,8 @@
     "system": "Nephrology / Urology",
     "type": "syndrome",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Nephrotic syndrome is a kidney disorder in which the glomeruli, the kidney's filtering units, become leaky and spill large amounts of protein from the blood into the urine. In primary forms like minimal change disease and FSGS, immune-mediated injury to the podocytes (the specialized cells forming the filtration barrier) is the underlying problem. Losing protein causes massive swelling (edema), low blood albumin, high cholesterol, and a dangerous tendency to form blood clots and infections. It matters because, untreated or in steroid-resistant cases, it can progress to chronic kidney failure."
   },
   "burden": {
     "dalys": null,
@@ -39,12 +40,25 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "8168218", "expiry": "2028-01-07" },
-                { "patent_no": "9504699", "expiry": "2027-08-03" }
+                {
+                  "patent_no": "8168218",
+                  "expiry": "2028-01-07"
+                },
+                {
+                  "patent_no": "9504699",
+                  "expiry": "2027-08-03"
+                }
               ],
               "cliff_date": "2028-01-07",
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "FDA Orange Book / openFDA drugsfda — prednisone (immediate-release base molecule generic for decades; listed patents apply to a delayed-release formulation only).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "FDA Orange Book / openFDA drugsfda — prednisone (immediate-release base molecule generic for decades; listed patents apply to a delayed-release formulation only).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
               ],
               "retrieved": "2026-06-23"
             },
@@ -54,7 +68,14 @@
               "biosimilars_marketed": null,
               "in_shortage": false,
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — prednisone, 22 marketed ANDA generics (data/drug-facts.json).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — prednisone, 22 marketed ANDA generics (data/drug-facts.json).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisone%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
               ],
               "retrieved": "2026-06-23"
             }
@@ -67,7 +88,14 @@
               "orange_book_patents": [],
               "cliff_date": null,
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — tacrolimus, multiple marketed ANDA generics; base patents long expired.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — tacrolimus, multiple marketed ANDA generics; base patents long expired.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
               ],
               "retrieved": "2026-06-23"
             },
@@ -77,7 +105,14 @@
               "biosimilars_marketed": null,
               "in_shortage": false,
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda query — tacrolimus returns 18 marketed ANDA applications (Prescription).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda query — tacrolimus returns 18 marketed ANDA applications (Prescription).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
               ],
               "retrieved": "2026-06-23"
             }
@@ -88,10 +123,24 @@
             "modality": "biologic",
             "patent_status": {
               "orange_book_patents": [],
-              "purple_book": { "ref_product": "Rituxan (BLA103705, Genentech)", "biosimilars": ["Truxima (BLA761088, Celltrion)", "Ruxience (BLA761103, Pfizer)", "Riabni (BLA761140, Amgen)"] },
+              "purple_book": {
+                "ref_product": "Rituxan (BLA103705, Genentech)",
+                "biosimilars": [
+                  "Truxima (BLA761088, Celltrion)",
+                  "Ruxience (BLA761103, Pfizer)",
+                  "Riabni (BLA761140, Amgen)"
+                ]
+              },
               "cliff_date": null,
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — rituximab: reference Rituxan plus three marketed biosimilars (Truxima, Ruxience, Riabni).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — rituximab: reference Rituxan plus three marketed biosimilars (Truxima, Ruxience, Riabni).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
               ],
               "retrieved": "2026-06-23"
             },
@@ -101,7 +150,14 @@
               "biosimilars_marketed": 3,
               "in_shortage": false,
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — three FDA-licensed rituximab biosimilars marketed (Truxima 2018, Ruxience 2019, Riabni 2020).", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — three FDA-licensed rituximab biosimilars marketed (Truxima 2018, Ruxience 2019, Riabni 2020).",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
               ],
               "retrieved": "2026-06-23"
             }
@@ -123,7 +179,11 @@
           }
         },
         "safety": {
-          "key_toxicities": ["Cushingoid effects, hyperglycemia, infection, osteoporosis (corticosteroids)", "nephrotoxicity, tremor, hypertension, diabetes (calcineurin inhibitors)", "infusion reactions, hypogammaglobulinemia, infection (rituximab)"]
+          "key_toxicities": [
+            "Cushingoid effects, hyperglycemia, infection, osteoporosis (corticosteroids)",
+            "nephrotoxicity, tremor, hypertension, diabetes (calcineurin inhibitors)",
+            "infusion reactions, hypogammaglobulinemia, infection (rituximab)"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -135,9 +195,15 @@
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9677715/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
-            "verification": { "method": "Tacrolimus-vs-prednisone RCT (Li et al., 96.2% vs 98.3% remission) and rituximab RCTs (Ravani, Iijima) cross-confirmed within the same review; KDIGO 2021 GN guideline concordant.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+            "verification": {
+              "method": "Tacrolimus-vs-prednisone RCT (Li et al., 96.2% vs 98.3% remission) and rituximab RCTs (Ravani, Iijima) cross-confirmed within the same review; KDIGO 2021 GN guideline concordant.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
           }
-        ]
+        ],
+        "mechanism_explained": "Corticosteroids (prednisone) suppress the immune attack on the podocytes to switch off the protein leak and induce remission; a calcineurin inhibitor (tacrolimus) blocks T-cell activation and directly stabilizes the podocyte cytoskeleton as a steroid-sparing agent; and rituximab depletes the B cells that drive frequently-relapsing disease. Together they restore the glomerular filtration barrier."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -153,7 +219,14 @@
               "orange_book_patents": [],
               "cliff_date": null,
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — prednisolone, 17 marketed ANDA generics.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisolone%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — prednisolone, 17 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisolone%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
               ],
               "retrieved": "2026-06-23"
             },
@@ -163,7 +236,14 @@
               "biosimilars_marketed": null,
               "in_shortage": false,
               "sources": [
-                { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — prednisolone returns 17 marketed ANDA applications.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisolone%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" }
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — prednisolone returns 17 marketed ANDA applications.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22prednisolone%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
               ],
               "retrieved": "2026-06-23"
             }
@@ -172,15 +252,83 @@
             "inn": "tacrolimus",
             "brand": "Tacrolimus (generic)",
             "modality": "small_molecule",
-            "patent_status": { "orange_book_patents": [], "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — tacrolimus generic.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22", "retrieved": "2026-06-23", "corpus_tag": "orange_book" } ], "retrieved": "2026-06-23" },
-            "generic_status": { "generic_available": true, "n_anda_marketed": 18, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugsfda — 18 marketed ANDA generics.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22+AND+application_number:ANDA*", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }
+            "patent_status": {
+              "orange_book_patents": [],
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — tacrolimus generic.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "orange_book"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": 18,
+              "biosimilars_marketed": null,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA drugsfda — 18 marketed ANDA generics.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22tacrolimus%22+AND+application_number:ANDA*",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
           },
           {
             "inn": "rituximab",
             "brand": "Truxima / Ruxience / Riabni (biosimilars)",
             "modality": "biologic",
-            "patent_status": { "orange_book_patents": [], "purple_book": { "ref_product": "Rituxan", "biosimilars": ["Truxima", "Ruxience", "Riabni"] }, "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — 3 marketed rituximab biosimilars.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" },
-            "generic_status": { "generic_available": true, "n_anda_marketed": null, "biosimilars_marketed": 3, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — Truxima/Ruxience/Riabni marketed biosimilars.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }
+            "patent_status": {
+              "orange_book_patents": [],
+              "purple_book": {
+                "ref_product": "Rituxan",
+                "biosimilars": [
+                  "Truxima",
+                  "Ruxience",
+                  "Riabni"
+                ]
+              },
+              "cliff_date": null,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — 3 marketed rituximab biosimilars.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            },
+            "generic_status": {
+              "generic_available": true,
+              "n_anda_marketed": null,
+              "biosimilars_marketed": 3,
+              "in_shortage": false,
+              "sources": [
+                {
+                  "source_type": "fda_label",
+                  "authority_tier": 2,
+                  "citation": "openFDA — Truxima/Ruxience/Riabni marketed biosimilars.",
+                  "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22rituximab%22",
+                  "retrieved": "2026-06-23",
+                  "corpus_tag": "openfda"
+                }
+              ],
+              "retrieved": "2026-06-23"
+            }
           }
         ],
         "mechanism_class": "Glucocorticoid + calcineurin inhibitor + anti-CD20 biosimilar — identical molecular toolkit to frontier",
@@ -198,7 +346,11 @@
             "corpus_tag": "pmc"
           }
         },
-        "safety": { "key_toxicities": ["identical to frontier — same molecules"] },
+        "safety": {
+          "key_toxicities": [
+            "identical to frontier — same molecules"
+          ]
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -209,18 +361,92 @@
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9677715/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
-            "verification": { "method": "openFDA generic counts (prednisolone 17 ANDA, tacrolimus 18 ANDA, rituximab 3 biosimilars) confirm full generic availability of frontier molecules.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+            "verification": {
+              "method": "openFDA generic counts (prednisolone 17 ANDA, tacrolimus 18 ANDA, rituximab 3 biosimilars) confirm full generic availability of frontier molecules.",
+              "concurring_sources": 2,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
           }
-        ]
+        ],
+        "mechanism_explained": "The generic regimen uses the identical molecular toolkit, generic prednisolone, generic tacrolimus, and rituximab biosimilars, so it suppresses the immune injury to the podocytes and closes the protein leak in exactly the same way, with the same remission rate."
       },
       "emerging": [
         {
-          "drugs": [ { "inn": "sparsentan", "brand": "Filspari", "modality": "small_molecule", "patent_status": { "orange_book_patents": [], "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "FDA approval — sparsentan (Filspari), on-patent dual ETA/ARB; approved for FSGS proteinuria pathway under evaluation.", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/", "retrieved": "2026-06-23", "corpus_tag": "fda" } ], "retrieved": "2026-06-23" }, "generic_status": { "generic_available": false, "n_anda_marketed": 0, "biosimilars_marketed": null, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — sparsentan NDA only, no ANDA.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sparsentan%22", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" } } ],
+          "drugs": [
+            {
+              "inn": "sparsentan",
+              "brand": "Filspari",
+              "modality": "small_molecule",
+              "patent_status": {
+                "orange_book_patents": [],
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "FDA approval — sparsentan (Filspari), on-patent dual ETA/ARB; approved for FSGS proteinuria pathway under evaluation.",
+                    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "fda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": 0,
+                "biosimilars_marketed": null,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA — sparsentan NDA only, no ANDA.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22sparsentan%22",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
           "mechanism_class": "Dual endothelin-A / angiotensin-II receptor antagonist (anti-proteinuric; FSGS)",
-          "efficacy": { "endpoint": "Proteinuria reduction (FSGS / DUET, interim)", "value": null, "comparator": "irbesartan", "trial_ref": { "source_type": "rct", "authority_tier": 3, "citation": "Komers R et al. Sparsentan vs irbesartan in primary FSGS (DUET). Kidney Int Rep 2017;2:654-664.", "doi_pmid": "29142983", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/", "retrieved": "2026-06-23", "corpus_tag": "pmc" } },
-          "safety": { "key_toxicities": ["hypotension", "hyperkalemia", "hepatotoxicity (boxed)", "embryo-fetal toxicity (boxed)"] },
+          "efficacy": {
+            "endpoint": "Proteinuria reduction (FSGS / DUET, interim)",
+            "value": null,
+            "comparator": "irbesartan",
+            "trial_ref": {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Komers R et al. Sparsentan vs irbesartan in primary FSGS (DUET). Kidney Int Rep 2017;2:654-664.",
+              "doi_pmid": "29142983",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "hypotension",
+              "hyperkalemia",
+              "hepatotoxicity (boxed)",
+              "embryo-fetal toxicity (boxed)"
+            ]
+          },
           "status": "investigational",
-          "evidence": [ { "source_type": "rct", "authority_tier": 3, "citation": "Komers R et al. Efficacy and safety of sparsentan compared with irbesartan in primary FSGS (DUET). Kidney Int Rep 2017;2:654-664.", "doi_pmid": "29142983", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/", "retrieved": "2026-06-23", "corpus_tag": "pmc" } ]
+          "evidence": [
+            {
+              "source_type": "rct",
+              "authority_tier": 3,
+              "citation": "Komers R et al. Efficacy and safety of sparsentan compared with irbesartan in primary FSGS (DUET). Kidney Int Rep 2017;2:654-664.",
+              "doi_pmid": "29142983",
+              "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10786616/",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "pmc"
+            }
+          ]
         }
       ],
       "gap": {
@@ -228,7 +454,12 @@
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "rationale": "The entire frontier standard of care for primary nephrotic syndrome — corticosteroids (induction), calcineurin inhibitors (steroid-sparing), and rituximab (steroid-dependent/frequently-relapsing) — is built from molecules that are all generic- or biosimilar-available. generic_best uses the identical molecules, so R = 1.",
-        "verification": { "method": "Tacrolimus-vs-prednisone head-to-head RCT (98.3% vs 96.2% remission) plus openFDA generic counts establish frontier = generic.", "concurring_sources": 2, "conflicting_sources": 0, "status": "concur" }
+        "verification": {
+          "method": "Tacrolimus-vs-prednisone head-to-head RCT (98.3% vs 96.2% remission) plus openFDA generic counts establish frontier = generic.",
+          "concurring_sources": 2,
+          "conflicting_sources": 0,
+          "status": "concur"
+        }
       },
       "guideline_anchor": [
         {

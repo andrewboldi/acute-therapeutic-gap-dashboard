@@ -39,11 +39,26 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "12097170", "expiry": "2041-03-08" },
-                { "patent_no": "11413259", "expiry": "2038-01-30" },
-                { "patent_no": "10420735", "expiry": "2038-01-30" },
-                { "patent_no": "10226436", "expiry": "2038-01-30" },
-                { "patent_no": "RE49422", "expiry": "2035-02-26" }
+                {
+                  "patent_no": "12097170",
+                  "expiry": "2041-03-08"
+                },
+                {
+                  "patent_no": "11413259",
+                  "expiry": "2038-01-30"
+                },
+                {
+                  "patent_no": "10420735",
+                  "expiry": "2038-01-30"
+                },
+                {
+                  "patent_no": "10226436",
+                  "expiry": "2038-01-30"
+                },
+                {
+                  "patent_no": "RE49422",
+                  "expiry": "2035-02-26"
+                }
               ],
               "cliff_date": "2041-03-08",
               "sources": [
@@ -130,7 +145,10 @@
         "mechanism_class": "First-line pharmacologic + reperfusion management of SCAI C-D cardiogenic shock in adults: intravenous NOREPINEPHRINE as the first-line vasopressor of choice (alpha- and beta-1 agonist; preferred over dopamine — SOAP-II showed fewer arrhythmias and a mortality signal favoring norepinephrine, especially in the cardiogenic-shock subgroup) titrated to MAP >=65 mmHg, PLUS intravenous DOBUTAMINE as the first-line inotrope (beta-1 agonist) for the low-cardiac-output state, PLUS — for AMI-CS — emergency REVASCULARIZATION (culprit-vessel primary PCI), the only therapy shown to reduce mortality in AMI-CS (SHOCK trial, 13% absolute 1-year mortality reduction). Both vasoactive drugs are marketed generic small molecules and there is no on-patent vasopressor or inotrope shown superior to them. Mechanical circulatory support (IABP, Impella, VA-ECMO) is device therapy, NOT pharmacotherapy, and is outside this drug frontier (IABP-SHOCK II showed no mortality benefit for routine IABP; ECMO/Impella trials have not shown a clear drug-comparable mortality benefit).",
         "efficacy": {
           "endpoint": "28-day all-cause mortality (norepinephrine vs dopamine as first-line vasopressor for shock)",
-          "value": [0.68, 0.92],
+          "value": [
+            0.68,
+            0.92
+          ],
           "comparator": "dopamine as first-line vasopressor (SOAP-II)",
           "trial_ref": {
             "source_type": "rct",
@@ -202,7 +220,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Norepinephrine, an alpha- and beta-1 agonist, is the first-line vasopressor that raises blood pressure and organ perfusion (preferred over dopamine because it causes fewer arrhythmias), while dobutamine, a beta-1 agonist inotrope, strengthens the weak heart's contraction to increase cardiac output, alongside emergency revascularization for a culprit heart attack."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -216,9 +235,18 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "12097170", "expiry": "2041-03-08" },
-                { "patent_no": "11413259", "expiry": "2038-01-30" },
-                { "patent_no": "RE49422", "expiry": "2035-02-26" }
+                {
+                  "patent_no": "12097170",
+                  "expiry": "2041-03-08"
+                },
+                {
+                  "patent_no": "11413259",
+                  "expiry": "2038-01-30"
+                },
+                {
+                  "patent_no": "RE49422",
+                  "expiry": "2035-02-26"
+                }
               ],
               "cliff_date": "2041-03-08",
               "sources": [
@@ -305,7 +333,10 @@
         "mechanism_class": "IDENTICAL to the frontier drug regimen: generic IV norepinephrine as first-line vasopressor (preferred over dopamine) + generic IV dobutamine as first-line inotrope for low output, alongside emergency PCI/revascularization for AMI-CS. Because the controlling-guideline first-line vasopressor and inotrope are BOTH marketed generic small molecules — and there is no on-patent vasopressor or inotrope shown superior — generic_best == frontier_soc and there is no efficacy gap (R = 1). The only real-world caveat is supply: dobutamine is in FDA shortage (handled by the dashboard's exclude-shortaged toggle), with generic milrinone as the interchangeable inotrope alternative; norepinephrine is not in shortage. Mechanical circulatory support (Impella/IABP/ECMO) is device therapy outside this drug frontier.",
         "efficacy": {
           "endpoint": "28-day all-cause mortality (norepinephrine vs dopamine first-line) — same regimen as frontier",
-          "value": [0.68, 0.92],
+          "value": [
+            0.68,
+            0.92
+          ],
           "comparator": "dopamine as first-line vasopressor (SOAP-II); within-generic",
           "trial_ref": {
             "source_type": "rct",
@@ -362,15 +393,19 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "Identical to the frontier: generic IV norepinephrine restores perfusion pressure and generic IV dobutamine boosts the failing heart's contractility and output, alongside emergency PCI for acute myocardial infarction. Because the frontier drugs are already generic, the best generic regimen is the same."
       },
       "emerging": [],
       "gap": {
         "endpoint_compared": "28-day all-cause mortality / vasopressor selection for SCAI C-D cardiogenic shock. The controlling-guideline drug frontier — first-line generic norepinephrine (preferred over dopamine, SOAP-II) + first-line generic dobutamine inotrope, alongside emergency PCI for AMI-CS — is composed ENTIRELY of marketed generic small molecules. SOAP-II establishes the superior vasopressor (norepinephrine) as itself a generic, and no on-patent vasopressor or inotrope has been shown superior. generic_best == frontier_soc (same molecules); no efficacy gap exists (R=1). Mechanical circulatory support (Impella/IABP/ECMO) is device therapy outside this drug frontier and is therefore not a pharmacotherapy gap. The only real-world caveat is supply: dobutamine is in FDA shortage (generic milrinone interchangeable), which is a supply flag tracked by the dashboard's exclude-shortaged toggle, not a patent/efficacy gap.",
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1.0, 1.0]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {
@@ -408,5 +443,8 @@
       "last_verified": "2026-06-22",
       "state": "verified"
     }
-  ]
+  ],
+  "node": {
+    "description": "Cardiogenic shock is a state in which the heart is too weak to pump enough blood to meet the body's needs, usually after a large heart attack. The failing pump causes blood pressure and organ perfusion to collapse, which further starves the heart of its own blood supply, creating a deadly spiral of worsening function and multi-organ failure. It carries very high mortality and demands rapid circulatory support and treatment of the cause."
+  }
 }

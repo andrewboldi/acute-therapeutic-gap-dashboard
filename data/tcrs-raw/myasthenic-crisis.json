@@ -1,5 +1,8 @@
 {
   "disease_id": "myasthenic-crisis",
+  "node": {
+    "description": "Myasthenia gravis is an autoimmune disease in which antibodies attack the acetylcholine receptors at the neuromuscular junction, blocking the chemical signal that tells muscles to contract, so muscles fatigue and weaken with use. A myasthenic crisis is the life-threatening extreme of this: the weakness spreads to the breathing and swallowing muscles, causing respiratory failure that requires a ventilator. It is dangerous because the patient can literally become unable to breathe, and crises are often triggered by infection, surgery, or certain drugs. Rapidly clearing the pathogenic antibodies and supporting breathing is what saves lives."
+  },
   "burden": {
     "dalys": null,
     "mortality": null,
@@ -22,7 +25,11 @@
   "tcrs": [
     {
       "disease_id": "myasthenic-crisis",
-      "stratum": { "line_of_therapy": "1L", "stage": "respiratory failure", "population": "adult" },
+      "stratum": {
+        "line_of_therapy": "1L",
+        "stage": "respiratory failure",
+        "population": "adult"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "disease_modifying",
@@ -86,8 +93,14 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "8168218", "expiry": "2028-01-07" },
-                { "patent_no": "9504699", "expiry": "2027-08-03" }
+                {
+                  "patent_no": "8168218",
+                  "expiry": "2028-01-07"
+                },
+                {
+                  "patent_no": "9504699",
+                  "expiry": "2027-08-03"
+                }
               ],
               "cliff_date": "2028-01-07",
               "sources": [
@@ -146,7 +159,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["thromboembolism (arterial/venous, esp. elderly, hyperviscosity)", "aseptic meningitis", "acute renal failure (sucrose-containing products)", "anaphylaxis in IgA deficiency", "volume overload/headache; corticosteroids may cause transient myasthenic worsening in the first days"],
+          "key_toxicities": [
+            "thromboembolism (arterial/venous, esp. elderly, hyperviscosity)",
+            "aseptic meningitis",
+            "acute renal failure (sucrose-containing products)",
+            "anaphylaxis in IgA deficiency",
+            "volume overload/headache; corticosteroids may cause transient myasthenic worsening in the first days"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -195,7 +214,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "IVIG floods the body with pooled donor antibodies that neutralize and accelerate clearance of the pathogenic anti-acetylcholine-receptor antibodies, restoring neuromuscular transmission; a corticosteroid suppresses ongoing antibody production, while ventilatory support keeps the patient breathing through the crisis. It rapidly reverses the muscle weakness without curing the underlying autoimmunity."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -249,8 +269,14 @@
             "modality": "small_molecule",
             "patent_status": {
               "orange_book_patents": [
-                { "patent_no": "8168218", "expiry": "2028-01-07" },
-                { "patent_no": "9504699", "expiry": "2027-08-03" }
+                {
+                  "patent_no": "8168218",
+                  "expiry": "2028-01-07"
+                },
+                {
+                  "patent_no": "9504699",
+                  "expiry": "2027-08-03"
+                }
               ],
               "cliff_date": "2028-01-07",
               "sources": [
@@ -309,7 +335,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["hemodynamic instability/hypotension", "central venous access complications (pneumothorax, infection, thrombosis)", "hypocalcemia (citrate)", "coagulopathy/transient fibrinogen depletion", "cannot be used in active sepsis; corticosteroids may cause transient myasthenic worsening early"],
+          "key_toxicities": [
+            "hemodynamic instability/hypotension",
+            "central venous access complications (pneumothorax, infection, thrombosis)",
+            "hypocalcemia (citrate)",
+            "coagulopathy/transient fibrinogen depletion",
+            "cannot be used in active sepsis; corticosteroids may cause transient myasthenic worsening early"
+          ],
           "discontinuation_rate": null
         },
         "cost": {
@@ -343,7 +375,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Plasma exchange physically filters the pathogenic autoantibodies out of the blood, directly removing the cause of the neuromuscular block and reversing the crisis at least as effectively as IVIG; it is a generic procedure paired with generic prednisone, so it carries no proprietary-drug premium."
       },
       "emerging": [
         {
@@ -397,7 +430,10 @@
           "mechanism_class": "neonatal Fc receptor (FcRn) antagonist (accelerates IgG/autoantibody catabolism) — investigational/emerging for myasthenic crisis; approved indication is chronic generalized MG maintenance",
           "efficacy": {
             "endpoint": "MG-ADL responder rate over a treatment cycle (chronic generalized MG, NOT crisis)",
-            "value": [0, 0],
+            "value": [
+              0,
+              0
+            ],
             "comparator": "placebo",
             "trial_ref": {
               "source_type": "preprint",
@@ -409,7 +445,15 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": { "key_toxicities": ["headache", "infections (urinary/respiratory)", "infusion reactions", "hypoalbuminemia/IgG lowering"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "headache",
+              "infections (urinary/respiratory)",
+              "infusion reactions",
+              "hypoalbuminemia/IgG lowering"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "investigational",
           "evidence": [
             {
@@ -434,7 +478,10 @@
                 "purple_book": {
                   "ref_product": "Soliris (eculizumab), BLA 125166",
                   "exclusivity_expiry": null,
-                  "biosimilars": ["Bkemv (eculizumab-aeeb)", "Epysqli (eculizumab-aagh)"]
+                  "biosimilars": [
+                    "Bkemv (eculizumab-aeeb)",
+                    "Epysqli (eculizumab-aagh)"
+                  ]
                 },
                 "cliff_date": null,
                 "sources": [
@@ -474,7 +521,10 @@
           "mechanism_class": "terminal complement (C5) inhibitor — emerging/case-level use in refractory myasthenic crisis; guideline-positioned for refractory generalized MG, not first-line crisis",
           "efficacy": {
             "endpoint": "change in MG-ADL in refractory generalized MG (NOT crisis)",
-            "value": [0, 0],
+            "value": [
+              0,
+              0
+            ],
             "comparator": "placebo",
             "trial_ref": {
               "source_type": "preprint",
@@ -486,7 +536,15 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": { "key_toxicities": ["meningococcal infection (boxed warning; vaccination required)", "headache", "upper respiratory infection", "nasopharyngitis"], "discontinuation_rate": null },
+          "safety": {
+            "key_toxicities": [
+              "meningococcal infection (boxed warning; vaccination required)",
+              "headache",
+              "upper respiratory infection",
+              "nasopharyngitis"
+            ],
+            "discontinuation_rate": null
+          },
           "status": "investigational",
           "evidence": [
             {

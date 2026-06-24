@@ -1,5 +1,8 @@
 {
   "disease_id": "opioid-overdose",
+  "node": {
+    "description": "An opioid overdose occurs when opioids (heroin, prescription painkillers, or potent synthetics like fentanyl) overstimulate mu-opioid receptors in the brainstem, suppressing the drive to breathe. Breathing slows and then stops, so oxygen levels plummet and the person dies of respiratory failure, often within minutes. The crisis is now dominated by fentanyl, which is so potent that overdose can happen extremely fast. It is a leading cause of preventable death in young adults; survival depends on rapidly reversing the opioid effect before the brain is starved of oxygen."
+  },
   "burden": {
     "dalys": null,
     "mortality": 80000,
@@ -135,7 +138,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Naloxone is a competitive mu-opioid receptor antagonist that rapidly displaces the opioid from the receptors in the brainstem, immediately reversing the respiratory depression and restoring breathing. Given intranasally or by injection, it is the antidote that turns a fatal overdose into survival."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -228,7 +232,8 @@
             "retrieved": "2026-06-22",
             "corpus_tag": "openfda"
           }
-        ]
+        ],
+        "mechanism_explained": "Naloxone is itself generic, so the generic option is the identical molecule acting the same way, displacing opioids from their receptors to restore breathing; there is no superior on-patent alternative to forgo."
       },
       "emerging": [
         {
@@ -407,7 +412,10 @@
         "efficacy_retention": 1,
         "evidence_quality": "head_to_head",
         "gap_class": "NEGLIGIBLE",
-        "uncertainty": [1, 1]
+        "uncertainty": [
+          1,
+          1
+        ]
       },
       "guideline_anchor": [
         {

@@ -5,7 +5,8 @@
     "system": "Ophthalmology / ENT",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Neovascular ('wet') age-related macular degeneration occurs when, in an aging eye, the growth factor VEGF drives fragile new blood vessels to sprout from the choroid beneath the macula, the central part of the retina used for sharp vision. These abnormal vessels leak fluid and blood, lifting and scarring the macula and rapidly destroying central vision. It is a leading cause of irreversible severe vision loss and legal blindness in older adults. Although it does not kill, the loss of central sight robs people of reading, driving, and recognizing faces, and untreated it progresses quickly."
   },
   "burden": {
     "dalys": null,
@@ -23,7 +24,10 @@
   "tcrs": [
     {
       "disease_id": "neovascular-amd",
-      "stratum": { "line_of_therapy": "first-line anti-VEGF, treatment-naive subfoveal choroidal neovascularization", "population": "adults with active wet AMD" },
+      "stratum": {
+        "line_of_therapy": "first-line anti-VEGF, treatment-naive subfoveal choroidal neovascularization",
+        "population": "adults with active wet AMD"
+      },
       "frontier_soc": {
         "absolute_efficacy": {
           "tier": "disease_modifying",
@@ -36,7 +40,14 @@
             "modality": "biologic",
             "patent_status": {
               "orange_book_patents": [],
-              "purple_book": { "ref_product": "Eylea (aflibercept)", "exclusivity_expiry": "UNVERIFIABLE", "biosimilars": ["Pavblu (aflibercept-ayyh)", "Ahzantive (aflibercept-mrbb)"] },
+              "purple_book": {
+                "ref_product": "Eylea (aflibercept)",
+                "exclusivity_expiry": "UNVERIFIABLE",
+                "biosimilars": [
+                  "Pavblu (aflibercept-ayyh)",
+                  "Ahzantive (aflibercept-mrbb)"
+                ]
+              },
               "cliff_date": null,
               "sources": [
                 {
@@ -90,8 +101,19 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["endophthalmitis (rare, injection-related)", "intraocular inflammation", "increased intraocular pressure", "retinal detachment (rare)"], "discontinuation_rate": null },
-        "cost": { "wac_monthly": null, "generic_price_monthly": null },
+        "safety": {
+          "key_toxicities": [
+            "endophthalmitis (rare, injection-related)",
+            "intraocular inflammation",
+            "increased intraocular pressure",
+            "retinal detachment (rare)"
+          ],
+          "discontinuation_rate": null
+        },
+        "cost": {
+          "wac_monthly": null,
+          "generic_price_monthly": null
+        },
         "status": "guideline_preferred",
         "evidence": [
           {
@@ -103,7 +125,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Aflibercept is a VEGF decoy injected into the eye that mops up the VEGF driving the abnormal choroidal vessels, stopping their leakage and growth so the macula dries out and central vision is preserved. By blocking the growth factor at the root of the disease, it halts the vision loss."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -117,7 +140,18 @@
             "modality": "biologic",
             "patent_status": {
               "orange_book_patents": [],
-              "purple_book": { "ref_product": "Avastin (bevacizumab)", "exclusivity_expiry": "expired", "biosimilars": ["Mvasi (bevacizumab-awwb)", "Zirabev (bevacizumab-bvzr)", "Alymsys (bevacizumab-maly)", "Vegzelma (bevacizumab-adcd)", "Avzivi (bevacizumab-tnjn)", "Jobevne (bevacizumab-nwgd)"] },
+              "purple_book": {
+                "ref_product": "Avastin (bevacizumab)",
+                "exclusivity_expiry": "expired",
+                "biosimilars": [
+                  "Mvasi (bevacizumab-awwb)",
+                  "Zirabev (bevacizumab-bvzr)",
+                  "Alymsys (bevacizumab-maly)",
+                  "Vegzelma (bevacizumab-adcd)",
+                  "Avzivi (bevacizumab-tnjn)",
+                  "Jobevne (bevacizumab-nwgd)"
+                ]
+              },
               "cliff_date": null,
               "sources": [
                 {
@@ -171,7 +205,14 @@
             }
           }
         },
-        "safety": { "key_toxicities": ["endophthalmitis (rare; compounding-related contamination risk)", "intraocular inflammation", "slightly higher systemic serious-adverse-event rate vs ranibizumab in CATT (39.9% vs 31.7% at 2 yr; absolute event rates low)"], "discontinuation_rate": null },
+        "safety": {
+          "key_toxicities": [
+            "endophthalmitis (rare; compounding-related contamination risk)",
+            "intraocular inflammation",
+            "slightly higher systemic serious-adverse-event rate vs ranibizumab in CATT (39.9% vs 31.7% at 2 yr; absolute event rates low)"
+          ],
+          "discontinuation_rate": null
+        },
         "cost": {
           "wac_monthly": null,
           "generic_price_monthly": null,
@@ -195,20 +236,90 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "Off-label bevacizumab is a full-length anti-VEGF antibody that binds and neutralizes the same VEGF, drying the macula and preserving vision essentially identically to aflibercept (proven equivalent in CATT) at roughly a fortieth of the per-dose cost."
       },
       "emerging": [
         {
-          "drugs": [ { "inn": "faricimab", "brand": "Vabysmo", "modality": "biologic", "patent_status": { "orange_book_patents": [], "purple_book": { "ref_product": "Vabysmo (faricimab-svoa)", "exclusivity_expiry": "UNVERIFIABLE", "biosimilars": [] }, "cliff_date": null, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA drugs@FDA: faricimab = single BLA761235 VABYSMO (Genentech); no biosimilar.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" }, "generic_status": { "generic_available": false, "n_anda_marketed": null, "biosimilars_marketed": 0, "in_shortage": false, "sources": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "Single reference BLA, no biosimilar marketed — on-patent.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22VABYSMO%22&limit=5", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ], "retrieved": "2026-06-23" } } ],
+          "drugs": [
+            {
+              "inn": "faricimab",
+              "brand": "Vabysmo",
+              "modality": "biologic",
+              "patent_status": {
+                "orange_book_patents": [],
+                "purple_book": {
+                  "ref_product": "Vabysmo (faricimab-svoa)",
+                  "exclusivity_expiry": "UNVERIFIABLE",
+                  "biosimilars": []
+                },
+                "cliff_date": null,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "openFDA drugs@FDA: faricimab = single BLA761235 VABYSMO (Genentech); no biosimilar.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              },
+              "generic_status": {
+                "generic_available": false,
+                "n_anda_marketed": null,
+                "biosimilars_marketed": 0,
+                "in_shortage": false,
+                "sources": [
+                  {
+                    "source_type": "fda_label",
+                    "authority_tier": 2,
+                    "citation": "Single reference BLA, no biosimilar marketed — on-patent.",
+                    "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.brand_name:%22VABYSMO%22&limit=5",
+                    "retrieved": "2026-06-23",
+                    "corpus_tag": "openfda"
+                  }
+                ],
+                "retrieved": "2026-06-23"
+              }
+            }
+          ],
           "mechanism_class": "Bispecific intravitreal anti-VEGF-A + anti-Ang-2 (extended dosing q8-16w)",
-          "efficacy": { "endpoint": "BCVA noninferiority vs aflibercept with extended dosing intervals", "value": 0, "comparator": "aflibercept 2 mg", "trial_ref": { "source_type": "fda_label", "authority_tier": 2, "citation": "Faricimab (Vabysmo) FDA-approved for wet AMD and DME; TENAYA/LUCERNE showed noninferiority to aflibercept with durability up to q16w. On-patent frontier-durability option.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20", "retrieved": "2026-06-23", "corpus_tag": "openfda" } },
-          "safety": { "key_toxicities": ["intraocular inflammation", "endophthalmitis (rare)"] },
+          "efficacy": {
+            "endpoint": "BCVA noninferiority vs aflibercept with extended dosing intervals",
+            "value": 0,
+            "comparator": "aflibercept 2 mg",
+            "trial_ref": {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "Faricimab (Vabysmo) FDA-approved for wet AMD and DME; TENAYA/LUCERNE showed noninferiority to aflibercept with durability up to q16w. On-patent frontier-durability option.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          },
+          "safety": {
+            "key_toxicities": [
+              "intraocular inflammation",
+              "endophthalmitis (rare)"
+            ]
+          },
           "status": "approved",
-          "evidence": [ { "source_type": "fda_label", "authority_tier": 2, "citation": "openFDA — VABYSMO BLA761235, Genentech, approved wet AMD/DME.", "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20", "retrieved": "2026-06-23", "corpus_tag": "openfda" } ]
+          "evidence": [
+            {
+              "source_type": "fda_label",
+              "authority_tier": 2,
+              "citation": "openFDA — VABYSMO BLA761235, Genentech, approved wet AMD/DME.",
+              "url": "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:%22faricimab%22&limit=20",
+              "retrieved": "2026-06-23",
+              "corpus_tag": "openfda"
+            }
+          ]
         }
       ],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "common_comparator": "ranibizumab 0.5 mg (and aflibercept, via overlapping head-to-head trials)",
@@ -223,7 +334,12 @@
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4759900/",
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc",
-            "verification": { "method": "Verbatim review read (PMC4759900 L64) plus 4 concurring noninferiority RCTs (IVAN, GEFAL, MANTA, LUCAS).", "concurring_sources": 4, "conflicting_sources": 0, "status": "concur" }
+            "verification": {
+              "method": "Verbatim review read (PMC4759900 L64) plus 4 concurring noninferiority RCTs (IVAN, GEFAL, MANTA, LUCAS).",
+              "concurring_sources": 4,
+              "conflicting_sources": 0,
+              "status": "concur"
+            }
           }
         ]
       },

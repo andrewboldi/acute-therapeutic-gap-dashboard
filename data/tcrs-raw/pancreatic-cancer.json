@@ -5,7 +5,8 @@
     "system": "Oncology",
     "type": "disease",
     "chronicity": "chronic",
-    "lifestyle_modifiable": false
+    "lifestyle_modifiable": false,
+    "description": "Pancreatic ductal adenocarcinoma is a cancer of the duct-lining cells of the pancreas, almost always driven by KRAS mutations and surrounded by a dense, drug-resistant scar-like (desmoplastic) stroma. It grows silently and spreads early to the liver and abdominal lining, so it is usually metastatic by the time it is found and is largely resistant to chemotherapy. It is among the deadliest cancers, with five-year survival around 13% and a near 1:1 ratio of deaths to new cases. It matters as a high-burden malignancy where even the best treatment extends life only modestly."
   },
   "burden": {
     "dalys": 8200000,
@@ -206,7 +207,13 @@
           }
         },
         "safety": {
-          "key_toxicities": ["febrile neutropenia", "diarrhea", "sensory neuropathy", "fatigue", "requires good performance status"]
+          "key_toxicities": [
+            "febrile neutropenia",
+            "diarrhea",
+            "sensory neuropathy",
+            "fatigue",
+            "requires good performance status"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -225,7 +232,8 @@
               "status": "concur"
             }
           }
-        ]
+        ],
+        "mechanism_explained": "FOLFIRINOX is a four-drug cytotoxic combination (fluorouracil and leucovorin block thymidine synthesis, irinotecan poisons topoisomerase-I, and oxaliplatin cross-links DNA) that attacks the rapidly dividing tumor on multiple fronts, extending survival over single-agent gemcitabine in fit patients. It modestly slows an aggressive, chemo-resistant cancer."
       },
       "generic_best": {
         "absolute_efficacy": {
@@ -398,7 +406,12 @@
           }
         },
         "safety": {
-          "key_toxicities": ["febrile neutropenia", "diarrhea", "sensory neuropathy", "fatigue"]
+          "key_toxicities": [
+            "febrile neutropenia",
+            "diarrhea",
+            "sensory neuropathy",
+            "fatigue"
+          ]
         },
         "status": "guideline_preferred",
         "evidence": [
@@ -411,7 +424,8 @@
             "retrieved": "2026-06-23",
             "corpus_tag": "pmc"
           }
-        ]
+        ],
+        "mechanism_explained": "FOLFIRINOX is itself composed entirely of generic cytotoxics, so the generic regimen is identical and delivers the same multi-pronged DNA-damaging attack with the same survival; the newer on-patent liposomal-irinotecan regimen is no better."
       },
       "emerging": [
         {
@@ -458,7 +472,10 @@
           "efficacy": {
             "endpoint": "progression-free survival (median, NALIRIFOX vs GEM-NABP)",
             "value": 7.4,
-            "ci": [6.1, 7.7],
+            "ci": [
+              6.1,
+              7.7
+            ],
             "comparator": "gemcitabine + nab-paclitaxel",
             "trial_ref": {
               "source_type": "rct",
@@ -470,7 +487,13 @@
               "corpus_tag": "pmc"
             }
           },
-          "safety": {"key_toxicities": ["diarrhea (higher than FOLFIRINOX)", "neutropenia (lower than FOLFIRINOX)", "fatigue"]},
+          "safety": {
+            "key_toxicities": [
+              "diarrhea (higher than FOLFIRINOX)",
+              "neutropenia (lower than FOLFIRINOX)",
+              "fatigue"
+            ]
+          },
           "status": "approved",
           "evidence": [
             {
@@ -486,7 +509,7 @@
         }
       ],
       "gap": {
-        "efficacy_retention": 1.0,
+        "efficacy_retention": 1,
         "gap_class": "NEGLIGIBLE",
         "evidence_quality": "head_to_head",
         "common_comparator": "gemcitabine monotherapy",
