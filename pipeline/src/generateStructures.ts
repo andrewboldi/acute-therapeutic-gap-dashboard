@@ -17,6 +17,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import type { RDKitLoader } from "@rdkit/rdkit";
+import { tidySvg } from "./supply/svg";
 
 const require = createRequire(import.meta.url);
 const here = dirname(fileURLToPath(import.meta.url));
@@ -73,7 +74,7 @@ async function main(): Promise<void> {
     }
     try {
       const svg = mol.get_svg(SVG_W, SVG_H);
-      writeFileSync(resolve(OUT_DIR, `${slug(entry.inn)}.svg`), svg, "utf8");
+      writeFileSync(resolve(OUT_DIR, `${slug(entry.inn)}.svg`), tidySvg(svg), "utf8");
       generated += 1;
     } finally {
       mol.delete();

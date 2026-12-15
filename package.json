@@ -14,7 +14,11 @@
     "finalize": "tsx pipeline/src/finalize.ts",
     "dev": "npm -w @acute/app run dev",
     "build:app": "npm -w @acute/app run build",
-    "typecheck": "tsc -p tsconfig.base.json --noEmit"
+    "typecheck": "tsc -p tsconfig.base.json --noEmit",
+    "supply:harvest": "tsx pipeline/src/supply/harvest.ts",
+    "supply:enrich": "tsx pipeline/src/supply/enrich.ts",
+    "supply:materials": "tsx pipeline/src/supply/materials.ts",
+    "supply:build": "tsx pipeline/src/supply/build.ts"
   },
   "devDependencies": {
     "@types/node": "^22.20.0",
