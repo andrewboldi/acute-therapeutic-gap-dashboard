@@ -1,73 +1,100 @@
-# Acute Therapeutic Gap Dashboard — *Frontier vs Generic*
+# Upstream: where medicines come from
 
-For acute, immediate-intervention conditions where the frontier of care **is** a drug or procedure, this dashboard renders — side by side, with citation-backed provenance and a quantified efficacy delta — the treatment a top hospital gives **today** versus the best regimen assemblable from **only marketed-generic molecules**. So you can see exactly where, and how much, generic-only practice falls behind the frontier.
+Pick a condition, see the drugs that treat it, and follow each one upstream: what it is made from, who makes the active ingredient, and where the finished medicine is made, country by country. Everything comes from FDA's public records and reference books and links back to them. Where the records are silent, the page says so instead of guessing.
 
-**Real, cross-verified data only.** No synthetic values anywhere. Patent/generic facts come from the live FDA **Orange Book**, **openFDA**, and **Purple Book**; clinical claims from practice guidelines, FDA labels, and landmark RCTs read full-text. Anything not traceable to a structured source is flagged `Unverifiable`, never guessed. Conditions whose true frontier is *behavioral* (e.g. early type-2 diabetes → diet/fasting) are **excluded by design** — there the frontier is not a molecule.
+**[Open the site](https://andrewboldi.github.io/acute-therapeutic-gap-dashboard/)**
 
-> 16 / 16 acute nodes · 18 verified strata · 0 review/provisional/unverifiable · C_system 91.3% · DoD P2–P7 ✅ · 86 tests ✅
-
-![Master Grid](docs/img/grid.png)
+![The home page: a search box and heparin's chain, from pig intestinal mucosa to heparin sodium to the injection](docs/img/home.png)
 
 ## What it shows
 
-**Master Grid** — every stratum grouped by organ system, with the signature **gap-spectrum bar** (frontier anchored right, generic-best positioned by efficacy retention `R`), confidence chips, and `Verified / Review / Provisional / Unverifiable` state badges.
+**Each drug as a chain of three steps.** Every step names the material itself, not just a category:
 
-**Disease Deep-Dive** — side-by-side regimen cards with mechanism, efficacy + CI on the named endpoint, the computed `R` and its evidence-quality tag, per-drug patent-cliff dates, full linked citations, and a partitioned **Emerging** band (preprints/pipeline, styled as unproven).
+1. **Made from**: the source material. That is pig intestinal mucosa for heparin, Chinese hamster ovary cells for many antibodies, and 4-chloro-2-nitroaniline for albendazole.
+2. **Active ingredient**: the exact form in the products (heparin sodium, not just heparin), with its structure, and the firms registered with FDA to supply it, by country.
+3. **Finished drug**: the dosage forms, the sites the labels name as making, testing and packing it, and every inactive ingredient.
 
-![Deep-Dive](docs/img/deepdive.png)
+Each step has a bar showing which countries it happens in, colored by region (United States, India, China, Europe, elsewhere).
 
-**Gap Landscape** — every weighted disease on **burden `wᵢ`** × **gap `1 − R`**, point size = mortality. The upper-right quadrant is where generic-only practice falls furthest behind on the highest-burden conditions (here: drug-resistant sepsis).
+![Albendazole: made from 4-chloro-2-nitroaniline, with the reference-book passage that names each material](docs/img/drug.png)
 
-![Gap Landscape](docs/img/landscape.png)
+**The reverse view.** Pick a country to see every drug with a step there, and the conditions that depend on them. Pick an ingredient to see who supplies it and every drug that contains it.
 
-**Formulary Simulator** — the **Allow biosimilars** and **Exclude shortaged** toggles recompute the system-wide retention `C_system` live, with the per-organ-system delta.
+![India: 343 of the 491 drugs on the site have at least one step there](docs/img/country.png)
 
-![Formulary Simulator](docs/img/simulator.png)
+**Treatment gaps.** For each condition, how much of the best treatment's benefit you keep using only generic drugs, built from cited trials and guidelines.
 
-## Findings that fell out of the real data
+![Treatment gaps by condition](docs/img/gaps.png)
 
-- **Drug shortages collapse acute care.** Excluding generics in live FDA shortage drops `C_system` from **91.3% → 52.6%**; the entire **Cardiovascular** contribution (STEMI) goes to **0%** because its generic-only pathway depends on heparin, which is in active shortage. Epinephrine, dexamethasone, lorazepam, morphine are all in shortage too.
-- **`ticagrelor` is now generic** (market entry ~2024 via settlements despite a 2036-listed pediatric patent) — closing the STEMI antiplatelet gap to `R ≈ 1`.
-- **`andexanet alfa` was withdrawn from the US market** (Dec 2025); the anticoagulant-reversal biologics have **no** generic substitute → genuine `TRANSFORMATIVE` gaps.
-- For most acute emergencies (anaphylaxis, status epilepticus, sepsis, meningitis, postpartum hemorrhage, severe pain) the **frontier already IS generic** — `R ≈ 1`, no gap to manufacture.
+## Where the data comes from
 
-## Quickstart
+| Source | What it gives |
+|---|---|
+| FDA Drug Establishments Current Registration Site | the firm and country behind every registered site |
+| FDA NDC unfinished drugs | firms registered to supply each active ingredient in bulk, and crude forms |
+| openFDA NDC directory | every product sold in the US, by application |
+| DailyMed product labels | the sites each label names, exact active and inactive ingredients, source statements |
+| FDA Global Substance Registration System | what each ingredient is: structure, formula, source organism or material |
+| PubChem Methods of Manufacturing | verbatim process notes from reference books |
+| FDA Orange and Purple Books, openFDA, PubMed, ClinicalTrials.gov | the treatment comparisons |
+
+As of the last build: 491 drugs, 5,215 labels read, 894 named sites, 358 drugs whose labels name a manufacturing site, 441 with a registered ingredient supplier, and 225 with materials named in their sources.
+
+The materials for each drug (starting materials, reagents, intermediates, biological sources) were picked out of the source passages by a language model. A program keeps one only when its name appears in a quote copied exactly from the source, and the site shows that quote beside every material. [`data/supply-chain.README.md`](data/supply-chain.README.md) describes the file, every source, and how each field is derived.
+
+## Limits
+
+- The records cover drugs sold in the US. Other countries' supply chains differ.
+- Being registered to supply an ingredient does not mean a firm supplies any given product today. Labels are stronger evidence but name ingredient makers less often than finished-drug sites.
+- Labels name sites only sometimes. A drug with no sites listed may still be made in many places.
+- Starting materials are rarely public, and reference books describe how a drug was first made, not necessarily how it is made now.
+- FDA's registry lists a contact person and email for each site. The pipeline never reads them, and a test fails if an email address reaches the published data.
+
+## Run it
 
 ```bash
 npm install
-npm test            # engine / schema / aggregation unit tests (86)
-npm run dev         # Vite dev server → open the printed localhost URL
+npm test        # 233 tests: name matching, chain assembly, verification, the published data itself
+npm run dev     # open the printed localhost URL
 ```
 
-The app reads `data/dashboard.json` (committed). To rebuild it from source:
+The site reads `data/dashboard.json`, `data/drugs.json` and `data/supply-chain.json`, all committed. To rebuild the supply chains from the sources:
 
 ```bash
-npm run resolve-facts   # live FDA: Orange Book t_cliff + openFDA N_gen/shortage → data/drug-facts.json
-npm run finalize        # validate raw TCRs (fail-closed) → confidence, coverage, C_system, DoD audit → data/dashboard.json
+npm run supply:harvest   # openFDA products and DailyMed labels (cached in data/cache/)
+npm run supply:enrich    # FDA substance records and PubChem manufacturing notes
+npm run supply:build     # data/supply-chain.json and the structure drawings
 ```
 
-## Architecture
+To rebuild the treatment comparisons:
 
-```
-packages/shared/   §3 TCR types + tier table + C_system engine — imported by BOTH sides (no schema drift)
-pipeline/          Node/TS. Fetches real data, runs the engines, emits validated JSON. Re-runnable.
-app/               Vite + React + Tailwind SPA. Read-only over data/. Owns one live compute: C_system.
-data/              Pipeline output (committed): dashboard.json, drug-facts.json, tcrs/, evidence-log.ndjson
-docs/              BUILD_SPEC.md (the operating manual), superpowers/ (design + plan)
+```bash
+npm run resolve-facts    # FDA Orange Book and openFDA facts → data/drug-facts.json
+npm run finalize         # validate, score and write data/dashboard.json
 ```
 
-The **engines** are the algorithmic core and are exhaustively unit-tested: `G(d)` generic-availability (all three §4 failure modes — expired-but-unlaunched, approved-but-unmarketed, in-shortage — plus the biosimilar toggle), the gap metric `R` (head-to-head / network-meta / indirect), confidence `C_cell = T·A·R_ec`, the authority-tier classifier that hard-blocks preprints from standard-of-care cells, and the fail-closed writer that derives each cell's state and refuses to persist any axiom violation.
+Pushing to `main` runs the tests and publishes the site to GitHub Pages (`.github/workflows/pages.yml`).
 
-## Documentation
+## Layout
 
-- **[`docs/BUILD_SPEC.md`](docs/BUILD_SPEC.md)** — the full build spec (data model, axioms, algorithms, definition-of-done).
-- **[`RUNNING.md`](RUNNING.md)** — architecture + provenance guide and how the pipeline produces `data/`.
-- **[`docs/superpowers/`](docs/superpowers/)** — the design spec and task-by-task implementation plan.
+```
+packages/shared/   types and engines shared by the pipeline and the site
+pipeline/          Node + TypeScript: fetches the public records and writes data/
+pipeline/src/supply/   the supply-chain pipeline: harvest, enrich, build, materials
+app/               Vite + React + Tailwind site, read-only over data/
+data/              the published data (committed)
+docs/              build spec, design notes, screenshots
+```
 
-## Honest scope
+## Treatment-gap findings
 
-This is the **acute seed**, not all ~170 GBD causes — a deliberate choice of real-verified-but-partial over synthetic-but-complete (the spec's own anti-hallucination thesis, applied honestly). Unbuilt nodes render as visible `Unverifiable`, never omitted; the pipeline is re-runnable to expand. The biosimilar toggle is near-flat for this seed by design — the acute frontier biologics have no marketed biosimilar; biosimilars chiefly recover *chronic* oncology/immunology gaps, which are out of scope.
+- **Drug shortages collapse acute care.** Excluding generics in live FDA shortage drops system-wide retention from 91.3% to 52.6%. The cardiovascular contribution (STEMI) falls to 0% because its generic-only pathway depends on heparin, which was in shortage. Epinephrine, dexamethasone, lorazepam and morphine were in shortage too.
+- **Ticagrelor is now generic**, closing the STEMI antiplatelet gap.
+- **Andexanet alfa was withdrawn from the US market** (December 2025). The anticoagulant-reversal biologics have no generic substitute.
+- For most acute emergencies (anaphylaxis, status epilepticus, sepsis, meningitis, postpartum hemorrhage, severe pain), the best treatment is already generic.
+
+More in [`docs/BUILD_SPEC.md`](docs/BUILD_SPEC.md) (data model and algorithms) and [`RUNNING.md`](RUNNING.md) (how the pipeline produces `data/`).
 
 ---
 
-*Data sources: FDA Orange Book · FDA Purple Book · openFDA (Drugs@FDA, NDC, Shortages) · PubMed/PMC · ClinicalTrials.gov. Not medical advice.*
+*Not medical advice.*
