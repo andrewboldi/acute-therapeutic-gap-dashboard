@@ -71,7 +71,7 @@ export function GapLandscape({
   return (
     <div className="px-4 py-3">
       <ViewIntro
-        title="Gap Landscape — where generics fall behind, weighted by burden"
+        title="Where generics fall behind, weighted by how common and deadly each condition is"
         lead={
           <>
             Each bubble is a condition; read it as a risk map. The{" "}
@@ -181,9 +181,13 @@ export function GapLandscape({
         </div>
       )}
       {noBurden.length > 0 && (
-        <div className="mt-3 text-xs text-muted">
-          Burden-unverified (no GBD <Gloss term="DALY">DALY</Gloss>, plotted off-axis): {noBurden.map((p) => p.name).join(", ")}
-        </div>
+        <details className="mt-3 text-sm text-fg3">
+          <summary className="cursor-pointer">
+            {noBurden.length} conditions have no Global Burden of Disease estimate (<Gloss term="DALY">DALY</Gloss>), so
+            they sit off the burden axis
+          </summary>
+          <p className="mt-2 text-xs">{noBurden.map((p) => p.name).join(", ")}</p>
+        </details>
       )}
     </div>
   );

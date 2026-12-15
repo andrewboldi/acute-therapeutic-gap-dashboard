@@ -2,41 +2,152 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Apothecary glass: clear paper, cobalt for anything you can follow,
+   amber for anything to watch. Region colors live in lib/regions.ts. */
 :root {
-  /* §10.3 instrument-panel neutrals + the diverging clinical gap scale */
-  --ink: #0b0e14;
-  --panel: #141a24;
-  --panel2: #1b2230;
-  --line: #26303e;
-  --text: #d7e0ea;
-  --muted: #8a97a6;
-  --gap-low: #3fb68b; /* retained */
-  --gap-mid: #e0b341;
-  --gap-high: #d9534f; /* lost */
+  --paper: #f6f7f5;
+  --surface: #ffffff;
+  --sunk: #edefea;
+  --rule: #d8dcd5;
+  --rule-strong: #b6bdb3;
+  --fg: #18212b;
+  --fg2: #46515d;
+  --fg3: #626d79;
+  --cobalt: #2343b0;
+  --cobalt-deep: #172f80;
+  --amber: #8a5800;
+  --gap-low: #1f7a4d;
+  --gap-mid: #9a6200;
+  --gap-high: #b42d2d;
+
+  /* names the treatment-gap views were written against */
+  --ink: var(--paper);
+  --panel: var(--surface);
+  --panel2: var(--sunk);
+  --line: var(--rule);
+  --text: var(--fg);
+  --muted: var(--fg3);
 }
 
+html {
+  -webkit-text-size-adjust: 100%;
+}
 html,
 body,
 #root {
-  height: 100%;
+  min-height: 100%;
 }
 body {
   margin: 0;
-  background: var(--ink);
-  color: var(--text);
-  font-family: "Inter Tight", Inter, system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--fg);
+  font-family: Archivo, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
 }
 
-/* Tabular monospace for all numerics — data reads as instrument output. */
+.boot {
+  padding: 3rem 1.5rem;
+  color: var(--fg3);
+  font-family: Archivo, system-ui, sans-serif;
+}
+
+/* Width is Archivo's second voice: expanded for names you navigate by,
+   condensed where many facts sit side by side. */
+.w-expanded {
+  font-stretch: 125%;
+}
+.w-semi {
+  font-stretch: 112%;
+}
+.w-narrow {
+  font-stretch: 87%;
+}
+.w-condensed {
+  font-stretch: 75%;
+}
+
 .num {
-  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
   font-variant-numeric: tabular-nums;
 }
 
+/* Serif means quoted: only verbatim text from a source is set in Literata. */
+.quote {
+  font-family: Literata, Georgia, serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  font-variation-settings: "opsz" 14;
+}
+
+a {
+  color: var(--cobalt);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in oklab, var(--cobalt), transparent 60%);
+}
+a:hover {
+  color: var(--cobalt-deep);
+  text-decoration-color: currentColor;
+}
+a.plain {
+  color: inherit;
+  text-decoration: none;
+}
+a.plain:hover {
+  color: var(--cobalt);
+}
+
 :focus-visible {
-  outline: 2px solid var(--gap-low);
+  outline: 2px solid var(--cobalt);
   outline-offset: 2px;
+  border-radius: 2px;
+}
+/* the page region takes focus on navigation for screen readers; no ring for that */
+main[tabindex="-1"]:focus,
+main[tabindex="-1"]:focus-visible {
+  outline: none;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--cobalt), transparent 80%);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* The one orchestrated motion: the hero strand draws itself once. */
+@keyframes draw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.strand-draw {
+  animation: draw 1.4s cubic-bezier(0.6, 0, 0.2, 1) both;
+}
+.strand-stop {
+  animation: rise 0.5s ease-out both;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -49,14 +160,37 @@ body {
   }
 }
 
-::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
+/* Unknown-country segments get a hatch so they never read as a region. */
+.hatch {
+  background-image: repeating-linear-gradient(
+    135deg,
+    var(--rule-strong) 0 2px,
+    transparent 2px 5px
+  );
+  background-color: var(--sunk);
 }
-::-webkit-scrollbar-thumb {
-  background: var(--line);
-  border-radius: 6px;
+
+@media (forced-colors: active) {
+  .seg {
+    forced-color-adjust: none;
+    border: 1px solid CanvasText;
+  }
 }
-::-webkit-scrollbar-track {
-  background: transparent;
+
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* A name picked out inside a verbatim quote: a highlighter stroke, not a colour change. */
+blockquote mark {
+  color: inherit;
+  background: linear-gradient(transparent 58%, rgb(240 196 72 / 0.42) 58%, rgb(240 196 72 / 0.42) 92%, transparent 92%);
+  padding: 0 1px;
+}
+@media (forced-colors: active) {
+  blockquote mark { background: none; text-decoration: underline; }
 }

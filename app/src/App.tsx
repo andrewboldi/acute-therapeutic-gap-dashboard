@@ -1,136 +1,147 @@
-import { useMemo, useState } from "react";
-import clsx from "clsx";
-import type { TCR } from "@acute/shared";
-import { CoverageBanner } from "./components/CoverageBanner";
-import { DrugDetail } from "./components/DrugDetail";
+import { useEffect, useRef } from "react";
+import { Search } from "./components/Search";
 import { dashboard } from "./lib/data";
-import { filterLifestyle, lifestyleCount, nodesById } from "./lib/selectors";
-import { DeepDive } from "./views/DeepDive";
-import { DrugEncyclopedia } from "./views/DrugEncyclopedia";
-import { FormularySimulator } from "./views/FormularySimulator";
-import { GapLandscape } from "./views/GapLandscape";
-import { MasterGrid } from "./views/MasterGrid";
+import { type Route, sameSection, useRoute } from "./lib/router";
+import { supply } from "./lib/supply";
+import { About } from "./pages/About";
+import { ConditionPage } from "./pages/Condition";
+import { Conditions } from "./pages/Conditions";
+import { Countries } from "./pages/Countries";
+import { CountryPage } from "./pages/Country";
+import { DrugPage } from "./pages/Drug";
+import { Drugs } from "./pages/Drugs";
+import { Gaps } from "./pages/Gaps";
+import { Home } from "./pages/Home";
+import { IngredientPage } from "./pages/Ingredient";
+import { Ingredients } from "./pages/Ingredients";
+import { NotFound } from "./pages/NotFound";
 
-type View = "grid" | "landscape" | "simulator" | "drugs";
-
-const TABS: { id: View; label: string }[] = [
-  { id: "grid", label: "Master Grid" },
-  { id: "landscape", label: "Gap Landscape" },
-  { id: "simulator", label: "Formulary Simulator" },
-  { id: "drugs", label: "Drug Encyclopedia" },
+const NAV: { page: Route["page"]; label: string; href: string }[] = [
+  { page: "conditions", label: "Conditions", href: "#/conditions" },
+  { page: "drugs", label: "Drugs", href: "#/drugs" },
+  { page: "ingredients", label: "Ingredients", href: "#/ingredients" },
+  { page: "countries", label: "Countries", href: "#/countries" },
+  { page: "gaps", label: "Treatment gaps", href: "#/gaps" },
+  { page: "about", label: "About the data", href: "#/about" },
 ];
 
-export function App() {
-  const [view, setView] = useState<View>("grid");
-  const [selected, setSelected] = useState<TCR | null>(null);
-  const [drugInn, setDrugInn] = useState<string | null>(null);
-  const [showLifestyle, setShowLifestyle] = useState(false);
-  const lifestyleN = lifestyleCount(dashboard);
-  const dash = useMemo(() => filterLifestyle(dashboard, showLifestyle), [showLifestyle]);
-  const byId = nodesById(dash);
-  const empty = dash.tcrs.length === 0;
+const REPO = "https://github.com/andrewboldi/acute-therapeutic-gap-dashboard";
 
+function Page({ route }: { route: Route }) {
+  switch (route.page) {
+    case "home":
+      return <Home />;
+    case "conditions":
+      return <Conditions />;
+    case "condition":
+      return <ConditionPage key={route.id} id={route.id} stratum={route.stratum} />;
+    case "drugs":
+      return <Drugs />;
+    case "drug":
+      return <DrugPage key={route.inn} inn={route.inn} />;
+    case "ingredients":
+      return <Ingredients />;
+    case "ingredient":
+      return <IngredientPage key={route.key} ingredientKey={route.key} />;
+    case "countries":
+      return <Countries />;
+    case "country":
+      return <CountryPage key={route.iso} iso={route.iso} />;
+    case "gaps":
+      return <Gaps tab={route.tab} />;
+    case "about":
+      return <About />;
+    default:
+      return <NotFound />;
+  }
+}
+
+function Wordmark() {
   return (
-    <div className="min-h-full flex flex-col">
-      <header className="border-b border-line px-4 py-3 sticky top-0 bg-ink/95 backdrop-blur z-30">
-        <div className="flex items-baseline justify-between flex-wrap gap-2">
-          <div>
-            <h1 className="text-lg font-semibold">
-              Acute Therapeutic Gap{" "}
-              <span className="text-muted font-normal">· frontier vs generic</span>
-            </h1>
-            <p className="text-xs text-muted max-w-2xl">
-              Acute, non-lifestyle-modifiable conditions where the frontier is a drug or procedure.
-              Real, citation-backed data only — sparse but true.
-            </p>
-          </div>
-          <nav className="flex gap-1" role="tablist" aria-label="Views">
-            {TABS.map((t) => (
-              <button
-                key={t.id}
-                role="tab"
-                aria-selected={view === t.id}
-                onClick={() => setView(t.id)}
-                className={clsx(
-                  "px-3 py-1.5 text-sm rounded transition-colors",
-                  view === t.id ? "bg-panel2 text-text" : "text-muted hover:text-text",
-                )}
-              >
-                {t.label}
-              </button>
-            ))}
-          </nav>
-        </div>
-        <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
-          <CoverageBanner coverage={dash.coverage} />
-          {lifestyleN > 0 && (
-            <button
-              type="button"
-              role="switch"
-              aria-checked={showLifestyle}
-              onClick={() => setShowLifestyle((v) => !v)}
-              className="flex items-center gap-2 text-xs text-muted hover:text-text"
-              title="Conditions whose real frontier is lifestyle/behavior (e.g. early T2DM → diet/fasting), not a drug"
-            >
-              <span
-                className="w-8 h-4 rounded-full relative transition-colors flex-shrink-0"
-                style={{ background: showLifestyle ? "var(--gap-mid)" : "var(--line)" }}
-              >
-                <span
-                  className="absolute top-0.5 w-3 h-3 rounded-full bg-ink transition-all"
-                  style={{ left: showLifestyle ? 18 : 2 }}
-                />
-              </span>
-              {showLifestyle ? "Showing" : "Hiding"} {lifestyleN} lifestyle-managed
-            </button>
-          )}
-        </div>
-      </header>
-
-      <main className="flex-1">
-        {view === "drugs" ? (
-          <DrugEncyclopedia />
-        ) : empty ? (
-          <EmptyState />
-        ) : view === "grid" ? (
-          <MasterGrid dashboard={dash} onOpenDrug={setDrugInn} />
-        ) : view === "landscape" ? (
-          <GapLandscape dashboard={dash} onSelect={setSelected} />
-        ) : (
-          <FormularySimulator dashboard={dash} />
-        )}
-      </main>
-
-      <footer className="border-t border-line px-4 py-3 text-xs text-muted">
-        <div className="mb-1">
-          <span className="text-text">Excluded by design</span> (frontier is lifestyle, not a
-          molecule): {dashboard.excluded.map((e) => e.name).join(" · ") || "—"}
-        </div>
-        <div className="num">
-          generated {dashboard.generated.slice(0, 10)} · FDA facts {dashboard.drug_facts_retrieved} ·
-          sources: FDA Orange/Purple Book, openFDA, PubMed/PMC, ClinicalTrials.gov
-        </div>
-      </footer>
-
-      {selected && (
-        <DeepDive
-          tcr={selected}
-          node={byId.get(selected.disease_id)}
-          onClose={() => setSelected(null)}
-          onOpenDrug={setDrugInn}
-        />
-      )}
-
-      <DrugDetail inn={drugInn} onClose={() => setDrugInn(null)} />
-    </div>
+    <a href="#/" className="plain inline-flex items-center gap-2.5 shrink-0" aria-label="Upstream, home">
+      <svg width="30" height="12" viewBox="0 0 30 12" aria-hidden>
+        <line x1="5" y1="6" x2="25" y2="6" stroke="var(--fg)" strokeWidth="2" />
+        <circle cx="5" cy="6" r="4" fill="#d99a1e" />
+        <circle cx="15" cy="6" r="4" fill="var(--cobalt)" />
+        <circle cx="25" cy="6" r="4" fill="var(--fg)" />
+      </svg>
+      <span className="text-xl font-extrabold w-expanded tracking-tight">Upstream</span>
+    </a>
   );
 }
 
-function EmptyState() {
+export function App() {
+  const route = useRoute();
+  const main = useRef<HTMLElement>(null);
+
+  // Move focus to the page on navigation, so keyboard and screen-reader users land on it.
+  const first = useRef(true);
+  useEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    main.current?.focus({ preventScroll: true });
+  }, [route]);
+
   return (
-    <div className="p-10 text-center text-muted">
-      No verified records yet. Run <code className="num text-text">npm run finalize</code> to
-      populate the dashboard from verified data.
+    <div className="flex min-h-screen flex-col">
+      <button
+        type="button"
+        onClick={() => main.current?.focus()}
+        className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-surface focus:px-3 focus:py-2"
+      >
+        Skip to content
+      </button>
+      <header className="top-0 z-30 border-b md:sticky border-rule bg-paper/95 backdrop-blur supports-[backdrop-filter]:bg-paper/85">
+        <div className="mx-auto flex max-w-page flex-wrap items-center gap-x-6 gap-y-2 px-5 py-3 md:px-8">
+          <Wordmark />
+          <nav aria-label="Sections" className="order-3 -mx-1 flex w-full flex-wrap gap-x-1 gap-y-0.5 md:order-none md:w-auto md:flex-nowrap">
+            {NAV.map((n) => {
+              const current = sameSection(route, n.page);
+              return (
+                <a
+                  key={n.page}
+                  href={n.href}
+                  aria-current={current ? "page" : undefined}
+                  className={`plain whitespace-nowrap rounded px-2 py-1 text-[15px] ${
+                    current ? "bg-sunk font-semibold text-fg" : "text-fg2"
+                  }`}
+                >
+                  {n.label}
+                </a>
+              );
+            })}
+          </nav>
+          <div className="ml-auto w-44 sm:w-64">
+            {route.page !== "home" && <Search />}
+          </div>
+        </div>
+      </header>
+
+      <main ref={main} tabIndex={-1} className="mx-auto w-full max-w-page flex-1 px-5 pb-16 outline-none md:px-8">
+        <Page route={route} />
+      </main>
+
+      <footer className="border-t border-rule bg-sunk">
+        <div className="mx-auto grid max-w-page gap-6 px-5 py-8 text-sm text-fg2 md:grid-cols-[2fr_1fr] md:px-8">
+          <p className="max-w-prose">
+            Built from public records: FDA's establishment registry, drug listings, product labels and substance
+            registry, PubChem, and a curated set of treatment comparisons. US market only. Every fact links to
+            where it came from; where the records are silent, the page says so.{" "}
+            <a href="#/about">How this was made</a>
+          </p>
+          <div className="space-y-1 md:text-right">
+            <div>Supply records {supply.meta.generated}</div>
+            <div>Treatment data {dashboard.generated.slice(0, 10)}</div>
+            <div>
+              <a href={REPO} target="_blank" rel="noreferrer">
+                Source code and data
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }

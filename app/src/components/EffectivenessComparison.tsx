@@ -92,7 +92,7 @@ export function EffectivenessComparison({ tcr }: { tcr: TCR }) {
       {/* absolute quality — how good each arm is *on its own*, not just relative to each other */}
       {(frontierAE || genericAE) && (
         <div className="mt-3 pt-2.5 border-t border-line">
-          <div className="text-[10px] uppercase tracking-wide text-muted mb-1.5">
+          <div className="text-[10px] text-muted mb-1.5">
             <Gloss term="absolute efficacy">Absolute quality</Gloss>
           </div>
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
@@ -111,7 +111,7 @@ export function EffectivenessComparison({ tcr }: { tcr: TCR }) {
 
       {/* native-unit detail */}
       <div className="mt-3 pt-2.5 border-t border-line">
-        <div className="text-[10px] uppercase tracking-wide text-muted mb-1.5">
+        <div className="text-[10px] text-muted mb-1.5">
           Native endpoint — <GlossText>{shortEndpoint(endpoint)}</GlossText>
           {f.comparator ? (
             <>

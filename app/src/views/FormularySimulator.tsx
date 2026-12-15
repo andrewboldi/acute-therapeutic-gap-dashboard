@@ -64,7 +64,7 @@ export function FormularySimulator({ dashboard }: { dashboard: Dashboard }) {
   return (
     <div className="px-4 py-3 max-w-3xl">
       <ViewIntro
-        title="Formulary Simulator — one number for the whole system"
+        title="If a health system could only buy generics"
         lead={
           <>
             <Gloss term="C_system">
@@ -130,7 +130,7 @@ export function FormularySimulator({ dashboard }: { dashboard: Dashboard }) {
 
       <div className="rounded-lg border border-line bg-panel p-5 mb-5 flex items-end gap-6">
         <div>
-          <div className="text-xs text-muted uppercase tracking-wide">
+          <div className="text-xs text-muted">
             <Gloss term="C_system">C_system</Gloss>
           </div>
           <div className="num text-5xl font-semibold" style={{ color: "var(--gap-low)" }}>
@@ -150,7 +150,7 @@ export function FormularySimulator({ dashboard }: { dashboard: Dashboard }) {
         </div>
       </div>
 
-      <h3 className="text-xs uppercase tracking-wide text-muted mb-2">Contribution by organ system</h3>
+      <h3 className="text-xs text-muted mb-2">Contribution by organ system</h3>
       <SystemBars current={current} baseMap={baseMap} max={maxContrib} />
 
       <p className="text-xs text-muted mt-5 leading-relaxed border-t border-line pt-3">
@@ -198,7 +198,7 @@ function ResultsSummary({ stats, cSystemPct }: { stats: FormularyStats; cSystemP
 
   return (
     <div className="rounded-lg border border-line bg-panel/40 px-4 py-3 mb-5 text-sm text-text leading-relaxed">
-      <span className="text-xs uppercase tracking-wide text-muted block mb-1.5">Results, in plain language</span>
+      <span className="text-xs text-muted block mb-1.5">Results, in plain language</span>
       <p>
         Across <span className="num">{stats.conditions}</span> acute conditions (
         <span className="num">{stats.strata}</span> strata, the line-of-therapy /

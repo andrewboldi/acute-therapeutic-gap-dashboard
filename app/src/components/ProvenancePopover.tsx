@@ -67,7 +67,7 @@ export function ProvenancePopover({
                 <span className="num font-semibold" style={{ color: tierColor(e.authority_tier) }}>
                   T{e.authority_tier}
                 </span>
-                <span className="text-muted uppercase tracking-wide" style={{ fontSize: 10 }}>
+                <span className="text-muted" style={{ fontSize: 10 }}>
                   {e.source_type.replace(/_/g, " ")}
                 </span>
                 {e.verification?.status === "conflict" && (
